@@ -16,6 +16,7 @@
 
 - 대학별 연구실과 연구 분야를 탐색하고, 연구실 상세 화면에서 게시 논문 목록을 확인합니다.
 - 분야별 주요 학회·저널을 살펴봅니다. 등급은 이 조사 안의 지표이며 공식 순위가 아닙니다.
+- **forfuturescientist** (`/forfuturescientist/`): 공학계의 최신 논문과 역사적인 고전 논문을 매일 뉴스 형식으로 전하는 자매 프로젝트입니다. 제작 절차와 정보원은 사이트의 ‘제작 과정’ 페이지(`site/forfuturescientist/process.md`)에 공개합니다.
 - 조사 범위와 집계의 한계는 사이트의 ‘조사 방법과 한계’에서 확인할 수 있습니다.
 
 로컬에서 실행하려면 Python 3만 있으면 됩니다. API 키나 별도 서버는 필요 없습니다.
@@ -26,7 +27,7 @@ cd mechanical-research-atlas
 python3 -m http.server 8000 --directory site
 ```
 
-브라우저에서 http://localhost:8000 을 엽니다. 데이터를 다시 수집할 때만 `.env.example`을 `.env`로 복사해 OpenAlex API 키를 넣고 `scripts/`의 스크립트를 실행합니다.
+브라우저에서 http://localhost:8000 을 엽니다. 뉴스 한 호는 `python3 scripts/forfuturescientist_collect.py`로 후보를 모으고, `site/forfuturescientist/issues/<날짜>.json`을 작성한 뒤 `python3 scripts/forfuturescientist_publish.py site/forfuturescientist/issues/<날짜>.json --check-links`로 검증·등록합니다. 데이터를 다시 수집할 때만 `.env.example`을 `.env`로 복사해 OpenAlex API 키를 넣고 `scripts/`의 스크립트를 실행합니다.
 
 ## 4. 최근 업데이트
 

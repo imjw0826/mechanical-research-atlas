@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>forfuturescientist — 공학 흐름 뉴스</title>
+<meta name="description" content="기계공학 연구 아틀라스의 공학 뉴스: 최신 논문, 오늘의 고전, 흐름 읽기">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+KR:wght@600;700;900&display=swap">
+<style>
+:root{
+  --bg:#f7f8f7;--surface:#fff;--muted:#eef0ee;--line:#dfe3df;--rule:#171b19;--fg:#171b19;--fg2:#5c6661;--accent:#0b6e5f;--accent-soft:#dcefe9;--warn:#8a5a00;--warn-soft:#f8ecd2;
+  --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --serif:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",Georgia,serif;
+  --ease:cubic-bezier(.22,1,.36,1);--r:8px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111513;--surface:#181d1a;--muted:#222825;--line:#2d3430;--rule:#e8ece9;--fg:#e8ece9;--fg2:#9aa59f;--accent:#5fcdb7;--accent-soft:#1c3a33;--warn:#e9bd68;--warn-soft:#3b2f17;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111513;--surface:#181d1a;--muted:#222825;--line:#2d3430;--rule:#e8ece9;--fg:#e8ece9;--fg2:#9aa59f;--accent:#5fcdb7;--accent-soft:#1c3a33;--warn:#e9bd68;--warn-soft:#3b2f17;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 var(--sans);word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:2px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--surface);padding:6px 10px;z-index:9}
+.skip:focus{left:16px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.topnav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding-block:10px;font-size:13px;border-bottom:1px solid var(--line)}
+.topnav a{text-decoration:none;font-weight:500}
+.topnav a:hover{text-decoration:underline}
+.topnav nav{display:flex;gap:16px}
+/* Masthead */
+.mast{text-align:center;padding:22px 0 10px;border-bottom:3px double var(--rule)}
+.mast .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg2)}
+.mast h1{font:900 clamp(36px,8vw,72px)/1.05 var(--serif);margin:6px 0 12px;letter-spacing:-.02em}
+.mast .tag{color:var(--fg2);font-size:13.5px;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:7px 0;border-bottom:1px solid var(--rule);font:500 12.5px/1.4 var(--mono);color:var(--fg2)}
+/* Controls */
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 0 4px}
+.ctrl .lbl{font-size:12.5px;color:var(--fg2);margin-right:4px}
+.chip{height:30px;padding:0 12px;border:1px solid var(--line);background:var(--surface);border-radius:15px;cursor:pointer;color:var(--fg2);font-size:12.5px;transition:background 150ms var(--ease),color 150ms var(--ease)}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:500}
+main{padding-block:12px 64px}
+.issue-head{padding:16px 0 18px;border-bottom:1px solid var(--line)}
+.issue-head h2{font:700 clamp(22px,3.6vw,30px)/1.3 var(--serif);margin:0 0 6px;text-wrap:balance}
+.issue-head p{margin:0;color:var(--fg2);max-width:72ch}
+/* Front page grid */
+.front{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:0 32px;padding-top:20px}
+.front>.col-side{border-left:1px solid var(--line);padding-left:24px}
+@media (max-width:860px){.front{grid-template-columns:1fr}.front>.col-side{border-left:0;padding-left:0;border-top:3px double var(--rule);margin-top:24px;padding-top:12px}}
+.sec-title{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px;padding-bottom:7px;border-bottom:1px solid var(--rule)}
+section{margin-bottom:28px}
+article{min-width:0}
+.area{display:inline-block;font-size:11.5px;line-height:19px;padding:0 8px;border-radius:9px;background:var(--accent-soft);color:var(--accent);font-weight:500;margin-bottom:6px}
+.hl{font-family:var(--serif);font-weight:700;line-height:1.3;margin:0 0 6px;text-wrap:balance}
+.lead .hl{font-size:clamp(25px,4.2vw,38px);font-weight:900;letter-spacing:-.01em}
+.lead .summary{font-size:16px}
+.lead{padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.summary{margin:0 0 8px;max-width:70ch}
+.why{margin:0 0 8px;padding:8px 12px;border-left:3px solid var(--accent);background:var(--surface);font-size:14px;max-width:70ch}
+.why b{color:var(--accent);font-weight:600;margin-right:4px}
+.meta{font-size:12.5px;color:var(--fg2);margin:6px 0 0;display:grid;gap:2px}
+.meta .pt{font-style:italic;color:var(--fg)}
+.meta .nums{font-family:var(--mono)}
+.signals{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 0;padding:0;list-style:none}
+.signals li{font-size:11.5px;padding:1px 8px;border-radius:6px;background:var(--warn-soft);color:var(--warn)}
+.src{font-size:12.5px;margin:6px 0 0;color:var(--fg2)}
+.src a{margin-right:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px 24px}
+.grid article{padding-top:12px;border-top:1px solid var(--line)}
+.grid .hl{font-size:19px}
+.classic{border:1px solid var(--rule);padding:16px 16px 14px;background:var(--surface);border-radius:2px}
+.classic .sec-title{border-bottom-style:dotted}
+.classic .hl{font-size:20px}
+.trend .hl{font-size:21px}
+.trend article+article,.classic article+article{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.trend .summary{font-family:var(--serif);font-size:15.5px;line-height:1.8}
+.briefs{list-style:none;margin:0;padding:0}
+.briefs li{padding:10px 0;border-bottom:1px dotted var(--line)}
+.briefs .hl{font-size:16px;margin-bottom:3px}
+.briefs .summary{font-size:13.5px;margin:0}
+.empty{color:var(--fg2);font-size:13.5px}
+.archive ol{list-style:none;margin:0;padding:0}
+.archive li{border-bottom:1px solid var(--line)}
+.archive a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:8px 4px;text-decoration:none;color:var(--fg)}
+.archive a:hover{background:var(--muted)}
+.archive a[aria-current="true"]{background:var(--accent-soft)}
+.archive time{font:500 12.5px/1.6 var(--mono);color:var(--accent)}
+.archive span{font-size:13.5px}
+.archive small{grid-column:2;color:var(--fg2);font-size:12px}
+.notice{padding:24px;border:1px solid var(--line);background:var(--surface);border-radius:var(--r)}
+footer{border-top:3px double var(--rule);padding:14px 0 40px;font-size:12.5px;color:var(--fg2)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="wrap">
+  <div class="topnav">
+    <a href="../">← 연구 아틀라스</a>
+    <nav aria-label="보조 메뉴"><a href="#archive">지난 호</a><a href="process.html">제작 과정</a></nav>
+  </div>
+  <header class="mast">
+    <div class="kicker">Mechanical Research Atlas</div>
+    <h1>forfuturescientist</h1>
+    <p class="tag">공학 흐름 뉴스 — 최신 논문, 오늘의 고전, 흐름 읽기</p>
+  </header>
+  <div class="dateline" aria-live="polite"><span id="dl-date">—</span><span id="dl-no">—</span><span id="dl-count">—</span></div>
+  <div class="ctrl" role="group" aria-label="분야 필터" id="filters"></div>
+  <main id="main" tabindex="-1"><p class="empty">불러오는 중…</p></main>
+  <footer>forfuturescientist는 <a href="../">기계공학 연구 아틀라스</a>의 부속 페이지입니다. 기사는 논문 메타데이터와 공개 출처를 바탕으로 정리하며, 각 기사 하단의 출처 링크로 원문을 확인할 수 있습니다. · <a href="process.html">제작 과정</a></footer>
+</div>
+<script>
+(()=>{
+const AREAS={robotics:'로보틱스·자율시스템',bio:'바이오·의공학',manufacturing:'설계·제조',fluids:'유체역학·항공',thermal:'열·에너지',solids:'고체역학·구조',dynamics:'동역학·제어·음향',materials:'재료·나노공학',ai:'AI·계산과학'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:null;
+const fmt=n=>Number(n||0).toLocaleString('ko-KR');
+const DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
+const st={index:null,issue:null,area:'all',cache:{}};
+
+function longDate(d){
+  const [y,m,day]=d.split('-').map(Number);const dt=new Date(Date.UTC(y,m-1,day));
+  const w='일월화수목금토'[dt.getUTCDay()];
+  return `${y}년 ${m}월 ${day}일 (${w})`;
+}
+function paperMeta(p){
+  if(!p)return '';
+  const doiUrl=p.doi?`https://doi.org/${encodeURI(p.doi)}`:null;
+  const link=safeUrl(p.url);
+  const authors=Array.isArray(p.authors)?(p.authors.length>3?p.authors.slice(0,3).join(', ')+' 외':p.authors.join(', ')):'';
+  const bits=[authors,p.venue,p.year].filter(Boolean).map(esc).join(' · ');
+  const nums=[];
+  if(doiUrl)nums.push(`DOI <a href="${esc(doiUrl)}" rel="noopener">${esc(p.doi)}</a>`);
+  else if(link)nums.push(`<a href="${esc(link)}" rel="noopener">원문</a>`);
+  if(p.cited_by!=null)nums.push(`인용 ${fmt(p.cited_by)}회`);
+  return `<div class="meta">${p.title?`<span class="pt">${esc(p.title)}</span>`:''}${bits?`<span>${bits}</span>`:''}${nums.length?`<span class="nums">${nums.join(' · ')}</span>`:''}</div>`;
+}
+function sources(it){
+  const s=(it.sources||[]).map(x=>{const u=safeUrl(x.url);return u?`<a href="${esc(u)}" rel="noopener">${esc(x.name||u)}</a>`:esc(x.name)}).filter(Boolean);
+  return s.length?`<p class="src">출처: ${s.join('')}</p>`:'';
+}
+function signals(it){
+  return (it.signals||[]).length?`<ul class="signals" aria-label="화제성 신호">${it.signals.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:'';
+}
+function areaTag(it){return it.area?`<span class="area">${esc(AREAS[it.area]||it.area)}</span>`:''}
+function article(it,level,cls=''){
+  const h=`h${level}`;
+  return `<article class="${cls}" id="${esc(it.id)}">${areaTag(it)}<${h} class="hl">${esc(it.headline)}</${h}>
+    ${it.summary?`<p class="summary">${esc(it.summary)}</p>`:''}
+    ${it.why?`<p class="why"><b>왜 중요한가</b>${esc(it.why)}</p>`:''}
+    ${paperMeta(it.paper)}${signals(it)}${sources(it)}</article>`;
+}
+
+function renderFilters(){
+  const used=new Set((st.issue?.items||[]).map(i=>i.area).filter(Boolean));
+  const list=[['all','전체'],...Object.entries(AREAS).filter(([k])=>used.has(k))];
+  if(!list.some(([k])=>k===st.area))st.area='all';
+  $('#filters').innerHTML=`<span class="lbl" aria-hidden="true">분야</span>`+list.map(([k,n])=>`<button type="button" class="chip" data-a="${k}" aria-pressed="${st.area===k}">${esc(n)}</button>`).join('');
+}
+$('#filters').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-a]');if(!b)return;
+  st.area=b.dataset.a;renderFilters();renderIssue();
+  const nb=$(`#filters [data-a="${st.area}"]`);nb&&nb.focus();
+});
+
+function renderArchive(){
+  const cur=st.issue?.date;
+  return `<section class="archive" id="archive" aria-labelledby="ar-t"><h2 class="sec-title" id="ar-t">지난 호</h2><ol>${st.index.issues.map(i=>
+    `<li><a href="#${esc(i.date)}"${i.date===cur?' aria-current="true"':''}><time datetime="${esc(i.date)}">${esc(i.date)}</time><span>${esc(i.title)}</span>${i.count!=null?`<small>기사 ${esc(i.count)}건</small>`:''}</a></li>`).join('')}</ol></section>`;
+}
+
+function renderIssue(){
+  const is=st.issue,m=$('#main');
+  const items=(is.items||[]).filter(i=>st.area==='all'||i.area===st.area);
+  const by=k=>items.filter(i=>i.kind===k);
+  const latest=by('latest'),classic=by('classic'),trend=by('trend'),brief=by('brief');
+  const [lead,...rest]=latest;
+  const filt=st.area==='all'?'':` <span class="area">${esc(AREAS[st.area])}</span>`;
+  m.innerHTML=`
+  <div class="issue-head"><h2>${esc(is.title)}${filt}</h2>${is.lede?`<p>${esc(is.lede)}</p>`:''}</div>
+  <div class="front">
+    <div class="col-main">
+      ${lead?`<section aria-labelledby="top-t"><h2 class="sec-title" id="top-t">톱기사</h2>${article(lead,3,'lead')}</section>`:''}
+      <section aria-labelledby="lp-t"><h2 class="sec-title" id="lp-t">Latest papers</h2>
+        ${rest.length?`<div class="grid">${rest.map(i=>article(i,3)).join('')}</div>`:`<p class="empty">${lead?'이 분야의 추가 최신 논문 기사가 없습니다.':'이 분야의 최신 논문 기사가 없습니다.'}</p>`}
+      </section>
+      ${trend.length?`<section class="trend" aria-labelledby="tr-t"><h2 class="sec-title" id="tr-t">흐름 읽기</h2>${trend.map(i=>article(i,3)).join('')}</section>`:''}
+    </div>
+    <div class="col-side">
+      ${classic.length?`<section class="classic" aria-labelledby="cl-t"><h2 class="sec-title" id="cl-t">오늘의 고전</h2>${classic.map(i=>article(i,3)).join('')}</section>`:''}
+      <section aria-labelledby="br-t"><h2 class="sec-title" id="br-t">단신</h2>
+        ${brief.length?`<ul class="briefs">${brief.map(i=>`<li>${article(i,3)}</li>`).join('')}</ul>`:'<p class="empty">단신이 없습니다.</p>'}
+      </section>
+      ${renderArchive()}
+    </div>
+  </div>`;
+  if(!items.length)m.querySelector('.front .col-main').insertAdjacentHTML('afterbegin','<p class="empty">선택한 분야의 기사가 이 호에는 없습니다.</p>');
+}
+
+function renderDateline(){
+  const is=st.issue,idx=st.index.issues;
+  const pos=idx.findIndex(i=>i.date===is.date);
+  const no=pos<0?'':`제 ${idx.length-pos}호`;
+  $('#dl-date').textContent=longDate(is.date);
+  $('#dl-no').textContent=no;
+  $('#dl-count').textContent=`기사 ${(is.items||[]).length}건`;
+  document.title=`forfuturescientist — ${is.date}`;
+}
+
+async function loadIssue(date){
+  if(!st.cache[date]){
+    const r=await fetch(`issues/${date}.json`);
+    if(!r.ok)throw new Error(`${date} 호를 찾을 수 없습니다 (HTTP ${r.status})`);
+    st.cache[date]=await r.json();
+  }
+  return st.cache[date];
+}
+async function route(focus){
+  const h=decodeURIComponent(location.hash.slice(1));
+  const known=st.index.issues.map(i=>i.date);
+  const date=DATE_RE.test(h)&&known.includes(h)?h:known[0];
+  if(!date){$('#main').innerHTML='<div class="notice">아직 발행된 호가 없습니다.</div>';return}
+  if(h&&DATE_RE.test(h)&&!known.includes(h)){
+    $('#main').innerHTML=`<div class="notice">${esc(h)} 호는 아카이브에 없습니다. <a href="#${esc(known[0])}">최신 호 보기</a></div>`;return;
+  }
+  try{
+    st.issue=await loadIssue(date);
+    renderFilters();renderDateline();renderIssue();
+    if(focus)$('#main').focus({preventScroll:false});
+  }catch(e){$('#main').innerHTML=`<div class="notice">${esc(e.message)}</div>`}
+}
+window.addEventListener('hashchange',()=>{
+  const h=location.hash.slice(1);
+  if(DATE_RE.test(h)){window.scrollTo(0,0);route(true)}
+});
+fetch('issues/index.json').then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json()}).then(idx=>{
+  idx.issues=(idx.issues||[]).filter(i=>DATE_RE.test(i.date)).sort((a,b)=>b.date.localeCompare(a.date));
+  st.index=idx;route(false);
+}).catch(e=>{$('#main').innerHTML=`<div class="notice">호 목록을 불러오지 못했습니다: ${esc(e.message)}</div>`});
+})();
+</script>
+</body>
+</html>

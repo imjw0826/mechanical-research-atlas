@@ -1,0 +1,1522 @@
+[
+ {
+  "area": "robotics",
+  "title": "A Kinematic Notation for Lower-Pair Mechanisms Based on Matrices",
+  "authors": [
+   "Jacques Denavit",
+   "Richard S. Hartenberg"
+  ],
+  "venue": "Journal of Applied Mechanics",
+  "year": 1955,
+  "doi": "10.1115/1.4011045",
+  "url": "https://doi.org/10.1115/1.4011045",
+  "cited_by": 5386,
+  "openalex_id": "W2246023205",
+  "headline": "로봇 팔을 숫자 네 개로 기술하다 — 데나빗-하텐버그 표기법",
+  "summary": "데나빗과 하텐버그는 링크와 조인트로 연결된 기구(lower-pair mechanism)의 기하를 4×4 동차변환 행렬로 표현하는 체계적 표기법을 제안했다. 각 관절 사이의 관계를 링크 길이, 비틀림 각, 오프셋, 관절각이라는 네 개의 매개변수로 정리한 것이 핵심이다. 이전에는 기구마다 제각각의 방식으로 운동을 기술했지만, 이 방법은 임의의 직렬 기구에 같은 절차를 적용할 수 있게 했다. 이 표기법은 이후 산업용 로봇 팔의 순기구학 계산에 널리 채택되었다.",
+  "why": "오늘날에도 로봇공학 교과서와 로봇 제어 소프트웨어에서 매니퓰레이터 모델링의 표준 출발점으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2246023205"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1115/1.4011045"
+   },
+   {
+    "name": "Wikipedia: Denavit–Hartenberg parameters",
+    "url": "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "robotics",
+  "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+  "authors": [
+   "Peter Hart",
+   "Nils J. Nilsson",
+   "Bertram Raphael"
+  ],
+  "venue": "IEEE Transactions on Systems Science and Cybernetics",
+  "year": 1968,
+  "doi": "10.1109/TSSC.1968.300136",
+  "url": "https://doi.org/10.1109/TSSC.1968.300136",
+  "cited_by": 16322,
+  "openalex_id": "W1969483458",
+  "headline": "최단 경로를 '똑똑하게' 찾는 법 — A* 알고리즘의 탄생",
+  "summary": "SRI의 하트, 닐슨, 라파엘은 그래프에서 최소 비용 경로를 찾을 때 지금까지의 비용과 목표까지의 추정 비용(휴리스틱)을 합해 탐색 순서를 정하는 알고리즘을 형식화했다. 휴리스틱이 실제 비용을 과대평가하지 않으면 최적 경로를 보장한다는 조건(허용성)을 증명한 것이 핵심 기여다. 이 연구는 이동 로봇 Shakey 프로젝트와 연계되어 진행되었다. 탐색의 효율성과 최적성을 동시에 이론적으로 다룬 초기 사례로 평가된다.",
+  "why": "이동 로봇 경로계획, 게임 AI, 지도 내비게이션 등에서 여전히 기본 알고리즘으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1969483458"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1109/TSSC.1968.300136"
+   },
+   {
+    "name": "Wikipedia: A* search algorithm",
+    "url": "https://en.wikipedia.org/wiki/A*_search_algorithm"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "robotics",
+  "title": "Real-Time Obstacle Avoidance for Manipulators and Mobile Robots",
+  "authors": [
+   "Oussama Khatib"
+  ],
+  "venue": "The International Journal of Robotics Research",
+  "year": 1986,
+  "doi": "10.1177/027836498600500106",
+  "url": "https://doi.org/10.1177/027836498600500106",
+  "cited_by": 8990,
+  "openalex_id": "W2103120971",
+  "headline": "장애물은 밀어내고 목표는 끌어당긴다 — 카팁의 인공 퍼텐셜장",
+  "summary": "카팁은 목표 지점은 인력을, 장애물은 척력을 만드는 인공 퍼텐셜장을 정의하고, 그 기울기를 따라 로봇 팔과 이동 로봇을 움직이는 실시간 장애물 회피 방법을 제안했다. 경로를 미리 전역적으로 계획하지 않고 제어 루프 안에서 바로 회피 동작을 계산할 수 있다는 점이 당시로서는 새로웠다. 조작 공간(operational space) 제어 틀 안에서 매니퓰레이터에 적용한 결과도 함께 제시했다. 국소 최소점에 빠질 수 있다는 한계도 이후 연구의 중요한 주제가 되었다.",
+  "why": "퍼텐셜장 기반 반응형 회피는 드론·이동 로봇·협동 로봇의 안전 제어에서 지금도 기본 기법으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2103120971"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1177/027836498600500106"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "robotics",
+  "title": "Impedance Control: An Approach to Manipulation: Part I—Theory",
+  "authors": [
+   "Neville Hogan"
+  ],
+  "venue": "Journal of Dynamic Systems Measurement and Control",
+  "year": 1985,
+  "doi": "10.1115/1.3140702",
+  "url": "https://doi.org/10.1115/1.3140702",
+  "cited_by": 4105,
+  "openalex_id": "W1967377907",
+  "headline": "힘과 위치 사이의 '관계'를 제어하라 — 호건의 임피던스 제어",
+  "summary": "호건은 로봇이 환경과 접촉할 때 위치나 힘 하나만 제어하는 대신, 둘 사이의 동적 관계(임피던스)를 제어해야 한다는 관점을 3부작 논문의 1부에서 이론적으로 정리했다. 로봇과 환경을 각각 임피던스와 어드미턴스로 보는 물리적 상호작용 모델을 제시했다. 이 접근은 조립, 연마처럼 접촉이 필수적인 작업을 하나의 틀로 다룰 수 있게 했다. 위치 제어 중심이던 당시 로봇 제어에 새로운 설계 철학을 제공했다.",
+  "why": "협동 로봇, 재활·외골격 로봇, 햅틱 장치의 안전한 상호작용 제어에 널리 쓰이는 개념적 기반이다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1967377907"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1115/1.3140702"
+   },
+   {
+    "name": "Wikipedia: Impedance control",
+    "url": "https://en.wikipedia.org/wiki/Impedance_control"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "robotics",
+  "title": "Probabilistic roadmaps for path planning in high-dimensional configuration spaces",
+  "authors": [
+   "Lydia E. Kavraki",
+   "Petr Svestka",
+   "J.-C. Latombe",
+   "Mark H. Overmars"
+  ],
+  "venue": "IEEE Transactions on Robotics and Automation",
+  "year": 1996,
+  "doi": "10.1109/70.508439",
+  "url": "https://doi.org/10.1109/70.508439",
+  "cited_by": 7604,
+  "openalex_id": "W2128990851",
+  "headline": "무작위 샘플로 고차원 공간의 길을 찾다 — 확률적 로드맵(PRM)",
+  "summary": "카브라키 등은 로봇의 구성 공간에서 충돌 없는 점들을 무작위로 샘플링하고 이웃끼리 연결해 로드맵 그래프를 만든 뒤, 질의 때 그래프 탐색으로 경로를 찾는 방법을 제안했다. 구성 공간을 명시적으로 구성하지 않아도 되므로 자유도가 많은 로봇에도 적용할 수 있었다. 학습(로드맵 구축) 단계와 질의 단계를 분리한 것이 특징이다. 이후 RRT 등과 함께 샘플링 기반 경로계획 계열을 이루는 대표 방법이 되었다.",
+  "why": "다관절 로봇 팔, 자율주행, 단백질 접힘 경로 탐색 등 고차원 계획 문제에서 기본 도구로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2128990851"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1109/70.508439"
+   },
+   {
+    "name": "Wikipedia: Probabilistic roadmap",
+    "url": "https://en.wikipedia.org/wiki/Probabilistic_roadmap"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "bio",
+  "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+  "authors": [
+   "Alan Lloyd Hodgkin",
+   "Andrew Fielding Huxley"
+  ],
+  "venue": "The Journal of Physiology",
+  "year": 1952,
+  "doi": "10.1113/jphysiol.1952.sp004764",
+  "url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+  "cited_by": 26890,
+  "openalex_id": "W1985940938",
+  "headline": "신경 신호를 미분방정식으로 — 호지킨-헉슬리 모델",
+  "summary": "호지킨과 헉슬리는 오징어 거대 축삭에서 전압 고정 실험으로 측정한 나트륨·칼륨 전류를 바탕으로, 막전위 변화를 기술하는 비선형 미분방정식 모델을 세웠다. 이 모델은 활동전위의 모양과 전파 속도를 정량적으로 재현했다. 이온 채널의 개폐를 게이팅 변수로 표현한 방식은 생물학적 현상을 공학적 회로 모델로 기술한 대표 사례다. 두 사람은 이 연구로 1963년 노벨 생리의학상을 공동 수상했다.",
+  "why": "계산 신경과학과 심장 전기생리 시뮬레이션, 뉴로모픽 회로 설계의 기본 모델로 계속 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1985940938"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "name": "Nobel Prize: Physiology or Medicine 1963",
+    "url": "https://www.nobelprize.org/prizes/medicine/1963/summary/"
+   },
+   {
+    "name": "Wikipedia: Hodgkin–Huxley model",
+    "url": "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "bio",
+  "title": "The heat of shortening and the dynamic constants of muscle",
+  "authors": [
+   "Archibald Vivian Hill"
+  ],
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "year": 1938,
+  "doi": "10.1098/rspb.1938.0050",
+  "url": "https://doi.org/10.1098/rspb.1938.0050",
+  "cited_by": 6787,
+  "openalex_id": "W2086061329",
+  "headline": "근육의 힘-속도 관계를 밝힌 힐의 방정식",
+  "summary": "힐은 개구리 근육이 수축할 때 발생하는 열을 정밀하게 측정해, 근육이 낼 수 있는 힘과 수축 속도 사이의 쌍곡선 관계를 제시했다. 이 관계는 '힐 방정식'으로 불리며 몇 개의 상수로 근육의 동적 특성을 요약한다. 열역학적 측정을 근육 역학 모델로 연결한 점이 독창적이었다. 힐은 이보다 앞선 근육 열 생산 연구로 1922년 노벨 생리의학상을 받았다.",
+  "why": "근골격 시뮬레이션(예: 보행 해석), 인공 근육과 외골격 설계에서 힐형 근육 모델이 표준적으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2086061329"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1098/rspb.1938.0050"
+   },
+   {
+    "name": "Wikipedia: Hill's muscle model",
+    "url": "https://en.wikipedia.org/wiki/Hill%27s_muscle_model"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "bio",
+  "title": "Tissue Engineering",
+  "authors": [
+   "Róbert Langer",
+   "Joseph Phillip Vacanti"
+  ],
+  "venue": "Science",
+  "year": 1993,
+  "doi": "10.1126/science.8493529",
+  "url": "https://doi.org/10.1126/science.8493529",
+  "cited_by": 12400,
+  "openalex_id": "W4211147424",
+  "headline": "살아있는 조직을 '공학'으로 만든다 — 조직공학 선언",
+  "summary": "랭어와 바칸티는 세포, 생분해성 고분자 지지체, 생체 신호를 결합해 손상된 조직을 대체하거나 재생하려는 분야를 '조직공학'으로 정리해 Science에 소개했다. 공학과 생명과학의 원리를 함께 적용한다는 정의와 함께 피부, 연골, 간 등 여러 조직에 대한 접근을 개관했다. 이 글은 흩어져 있던 연구들을 하나의 분야로 묶는 데 기여했다. 이후 생체재료와 재생의학 연구의 대표 인용 문헌이 되었다.",
+  "why": "3D 바이오프린팅, 오가노이드, 인공 장기 연구가 모두 이 논문이 정리한 틀 위에서 발전하고 있다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W4211147424"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1126/science.8493529"
+   },
+   {
+    "name": "Wikipedia: Tissue engineering",
+    "url": "https://en.wikipedia.org/wiki/Tissue_engineering"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "bio",
+  "title": "Tissue Cells Feel and Respond to the Stiffness of Their Substrate",
+  "authors": [
+   "Dennis E. Discher",
+   "Paul A. Janmey",
+   "Yu-Li Wang"
+  ],
+  "venue": "Science",
+  "year": 2005,
+  "doi": "10.1126/science.1116995",
+  "url": "https://doi.org/10.1126/science.1116995",
+  "cited_by": 7272,
+  "openalex_id": "W2054635074",
+  "headline": "세포는 바닥의 '딱딱함'을 느낀다",
+  "summary": "디셔, 얀메이, 왕은 세포가 붙어 있는 기질의 강성(stiffness)이 세포의 부착, 형태, 운동, 분화에 영향을 준다는 연구들을 종합해 Science 리뷰로 제시했다. 세포가 액틴-미오신 수축력으로 기질을 당기고 그 저항을 감지한다는 기계적 피드백 관점을 강조했다. 화학 신호 중심이던 세포생물학에 역학적 환경이 중요한 변수라는 메시지를 분명히 했다. 기계생물학(mechanobiology)의 확산에 영향을 준 대표 문헌이다.",
+  "why": "세포 배양용 하이드로젤 설계, 암 미세환경 연구, 섬유화 질환 연구에서 기질 강성 조절이 표준 실험 변수가 되었다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2054635074"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1126/science.1116995"
+   },
+   {
+    "name": "Wikipedia: Mechanotransduction",
+    "url": "https://en.wikipedia.org/wiki/Mechanotransduction"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "bio",
+  "title": "Matrix Elasticity Directs Stem Cell Lineage Specification",
+  "authors": [
+   "Adam Jeffrey Engler",
+   "Shamik Sen",
+   "Hugh Lee Sweeney",
+   "Dennis E. Discher"
+  ],
+  "venue": "Cell",
+  "year": 2006,
+  "doi": "10.1016/j.cell.2006.06.044",
+  "url": "https://doi.org/10.1016/j.cell.2006.06.044",
+  "cited_by": 15663,
+  "openalex_id": "W2134208433",
+  "headline": "기질 강성이 줄기세포의 운명을 정한다",
+  "summary": "엥글러 등은 강성이 서로 다른 겔 위에서 중간엽 줄기세포를 배양해, 뇌 조직처럼 부드러운 기질에서는 신경 계열, 근육 수준 강성에서는 근육 계열, 단단한 기질에서는 뼈 계열 표지가 나타남을 보였다. 비근육 미오신 II를 억제하면 이 효과가 차단된다는 결과로 세포의 수축력이 강성 감지에 관여함을 시사했다. 화학 인자 없이 역학적 조건만으로 분화 방향이 달라질 수 있음을 보여 큰 주목을 받았다. 이후 기계생물학 분야에서 가장 많이 인용되는 실험 논문 중 하나가 되었다.",
+  "why": "재생의학용 지지체와 줄기세포 배양 플랫폼을 설계할 때 기계적 물성을 핵심 설계 변수로 다루게 만든 연구다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2134208433"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/j.cell.2006.06.044"
+   },
+   {
+    "name": "Wikipedia: Mechanobiology",
+    "url": "https://en.wikipedia.org/wiki/Mechanobiology"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "manufacturing",
+  "title": "Mechanics of the Metal Cutting Process. I. Orthogonal Cutting and a Type 2 Chip",
+  "authors": [
+   "M. Eugene Merchant"
+  ],
+  "venue": "Journal of Applied Physics",
+  "year": 1945,
+  "doi": "10.1063/1.1707586",
+  "url": "https://doi.org/10.1063/1.1707586",
+  "cited_by": 1589,
+  "openalex_id": "W2048623989",
+  "headline": "금속 절삭을 힘의 원으로 풀다 — 머천트의 절삭 역학",
+  "summary": "머천트는 2차원 직교 절삭에서 공구, 칩, 전단면 사이의 힘 관계를 기하학적으로 정리하고, 전단각을 예측하는 이론을 제시했다. 최소 에너지 가정에서 전단각과 공구 경사각, 마찰각의 관계식을 유도한 것이 알려진 결과다. 경험에 의존하던 절삭 가공을 역학적 모델로 분석할 수 있는 기반을 마련했다. 이 논문의 힘 분해 도식은 '머천트 원'으로 불리며 교과서에 실려 있다.",
+  "why": "절삭력 예측, 공구 설계, 가공 시뮬레이션의 출발점으로 오늘날 기계가공 교육과 연구에 계속 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2048623989"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1063/1.1707586"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "manufacturing",
+  "title": "Fracture characteristics of three metals subjected to various strains, strain rates, temperatures and pressures",
+  "authors": [
+   "Gordon R. Johnson",
+   "William H. Cook"
+  ],
+  "venue": "Engineering Fracture Mechanics",
+  "year": 1985,
+  "doi": "10.1016/0013-7944(85)90052-9",
+  "url": "https://doi.org/10.1016/0013-7944(85)90052-9",
+  "cited_by": 7016,
+  "openalex_id": "W2086827153",
+  "headline": "충돌·가공 시뮬레이션의 표준 파괴 모델 — 존슨-쿡",
+  "summary": "존슨과 쿡은 세 가지 금속을 대상으로 변형률, 변형률 속도, 온도, 응력 삼축도를 바꿔 가며 실험해, 이들 변수의 함수로 파괴 변형률을 표현하는 경험적 모델을 제안했다. 앞서 1983년에 발표한 유동응력 모델과 함께 '존슨-쿡 모델'로 불린다. 매개변수가 적고 유한요소 코드에 넣기 쉬워 빠르게 보급되었다. 고속 충돌, 관통, 금속 절삭처럼 큰 변형과 높은 변형률 속도가 함께 나타나는 문제에 주로 쓰였다.",
+  "why": "상용 유한요소 소프트웨어에 기본 탑재되어 충돌 안전, 방호, 가공 시뮬레이션에서 지금도 널리 사용된다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2086827153"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/0013-7944(85)90052-9"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "manufacturing",
+  "title": "Analytical Prediction of Stability Lobes in Milling",
+  "authors": [
+   "Yusuf Altıntaş",
+   "Erhan Budak"
+  ],
+  "venue": "CIRP Annals",
+  "year": 1995,
+  "doi": "10.1016/S0007-8506(07)62342-7",
+  "url": "https://doi.org/10.1016/S0007-8506(07)62342-7",
+  "cited_by": 2104,
+  "openalex_id": "W2031391169",
+  "headline": "밀링 떨림을 미리 계산한다 — 안정성 로브 해석해",
+  "summary": "알틴타스와 부닥은 밀링 공정에서 공구와 공작물 사이의 재생 떨림(chatter)이 발생하지 않는 절삭 깊이와 회전수 영역, 즉 안정성 로브를 해석적으로 예측하는 방법을 제시했다. 시간에 따라 변하는 절삭력 계수를 평균화(0차 근사)해 주파수 영역에서 풀 수 있게 만든 것이 핵심이다. 시간 영역 시뮬레이션보다 훨씬 빠르게 안정 조건을 구할 수 있었다. 실험으로 예측 결과를 검증해 실용성을 보였다.",
+  "why": "고속 가공의 절삭 조건 선정과 공작기계 설계에서 안정성 로브 선도가 표준 도구로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2031391169"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/S0007-8506(07)62342-7"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "manufacturing",
+  "title": "Additive manufacturing of metallic components – Process, structure and properties",
+  "authors": [
+   "T. DebRoy",
+   "Huiliang Wei",
+   "James S. Zuback",
+   "Tuhin Mukherjee",
+   "John W. Elmer",
+   "John O. Milewski",
+   "Allison M. Beese",
+   "Alexander E. Wilson-Heid",
+   "Amitava De",
+   "Wei Zhang"
+  ],
+  "venue": "Progress in Materials Science",
+  "year": 2018,
+  "doi": "10.1016/j.pmatsci.2017.10.001",
+  "url": "https://doi.org/10.1016/j.pmatsci.2017.10.001",
+  "cited_by": 9718,
+  "openalex_id": "W2762367303",
+  "headline": "금속 3D 프린팅의 공정-조직-물성을 한 번에 정리하다",
+  "summary": "드브로이 등은 금속 적층제조(AM)에서 공정 변수가 용융풀의 열·유동, 응고 조직, 결함, 기계적 성질에 어떻게 이어지는지를 방대한 문헌을 바탕으로 정리한 리뷰를 발표했다. 분말상 용융, 직접 에너지 적층 등 공정별 특징과 잔류응력, 기공 같은 결함 문제를 함께 다뤘다. 실험 결과와 전산 모델링을 연결해 공정-구조-물성 관계를 체계화한 점이 특징이다. 짧은 기간에 이 분야에서 가장 많이 인용되는 문헌 중 하나가 되었다.",
+  "why": "항공·의료용 금속 부품 적층제조의 공정 최적화와 인증 연구에서 기본 참고문헌으로 쓰인다. (최근 문헌이지만 인용 규모로 포함)",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2762367303"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/j.pmatsci.2017.10.001"
+   },
+   {
+    "name": "Wikipedia: 3D printing",
+    "url": "https://en.wikipedia.org/wiki/3D_printing"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "fluids",
+  "title": "XXIX. An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous, and of the law of resistance in parallel channels",
+  "authors": [
+   "Osborne Reynolds"
+  ],
+  "venue": "Philosophical Transactions of the Royal Society of London",
+  "year": 1883,
+  "doi": "10.1098/rstl.1883.0029",
+  "url": "https://doi.org/10.1098/rstl.1883.0029",
+  "cited_by": 3369,
+  "openalex_id": "W2011796652",
+  "headline": "유리관 속 잉크 한 줄기 — 레이놀즈의 층류·난류 실험",
+  "summary": "레이놀즈는 물이 흐르는 유리관에 염료를 주입해, 흐름이 매끄러운 층류에서 불규칙한 난류로 바뀌는 조건을 체계적으로 관찰했다. 전이가 유속, 관 지름, 점성의 조합으로 결정된다는 것을 보였고, 이 무차원 조합은 훗날 '레이놀즈 수'로 불리게 되었다. 유동의 성격을 하나의 무차원수로 판별할 수 있다는 생각은 상사 법칙과 모형 실험의 기반이 되었다. 이 실험 장치는 지금도 맨체스터 대학에 보존되어 있다.",
+  "why": "레이놀즈 수는 배관 설계부터 항공기, 혈류 해석까지 모든 유체 문제에서 가장 먼저 계산하는 값이다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2011796652"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1098/rstl.1883.0029"
+   },
+   {
+    "name": "Wikipedia: Reynolds number",
+    "url": "https://en.wikipedia.org/wiki/Reynolds_number"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "fluids",
+  "title": "Sur le mouvement d'un liquide visqueux emplissant l'espace",
+  "authors": [
+   "Jean Leray"
+  ],
+  "venue": "Acta Mathematica",
+  "year": 1934,
+  "doi": "10.1007/BF02547354",
+  "url": "https://doi.org/10.1007/BF02547354",
+  "cited_by": 3701,
+  "openalex_id": "W2021964921",
+  "headline": "나비에-스토크스 방정식의 '약한 해' — 르레이의 1934년 논문",
+  "summary": "르레이는 3차원 전 공간을 채운 점성 비압축 유체의 나비에-스토크스 방정식에 대해, 에너지 부등식을 만족하는 전역 약해(weak solution)가 존재함을 증명했다. 해가 매끄럽게 유지되는지, 유한 시간에 특이점이 생기는지 문제도 이 논문에서 명확히 제기했다. 오늘날 '르레이-호프 약해'로 불리는 개념의 출발점이다. 3차원 해의 매끄러움 문제는 지금도 풀리지 않아 클레이 수학연구소 밀레니엄 문제 중 하나로 남아 있다.",
+  "why": "CFD의 수학적 정당성과 난류 이론의 근본 질문이 여전히 이 논문이 제기한 문제로 돌아간다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2021964921"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1007/BF02547354"
+   },
+   {
+    "name": "Clay Mathematics Institute: Navier–Stokes Equation",
+    "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+   },
+   {
+    "name": "Wikipedia: Navier–Stokes existence and smoothness",
+    "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "fluids",
+  "title": "The local structure of turbulence in incompressible viscous fluid for very large Reynolds numbers",
+  "authors": [
+   "Андрей Николаевич Колмогоров",
+   "V. Levin"
+  ],
+  "venue": "Proceedings of the Royal Society of London Series A Mathematical and Physical Sciences",
+  "year": 1991,
+  "doi": "10.1098/rspa.1991.0075",
+  "url": "https://doi.org/10.1098/rspa.1991.0075",
+  "cited_by": 3174,
+  "openalex_id": "W2120057787",
+  "headline": "난류의 보편 법칙 — 콜모고로프 1941 이론 (1991 영역판)",
+  "summary": "콜모고로프는 1941년 러시아어로 발표한 이 논문에서, 레이놀즈 수가 매우 큰 난류의 작은 규모 운동은 평균 유동과 무관하게 에너지 소산율과 점성만으로 통계적으로 결정된다는 가설을 세웠다. 이로부터 소산 규모(콜모고로프 길이)와 관성 아영역의 스케일링 법칙을 유도했다. 복잡한 난류에도 보편적인 통계 구조가 있다는 생각을 정량적으로 제시한 것이 핵심이다. 본 항목의 DOI와 인용수는 1991년 Proceedings of the Royal Society A에 실린 영어 번역판 기준이다.",
+  "why": "난류 모델링, LES의 아격자 모델, 격자 해상도 판단 등에서 콜모고로프 스케일은 기본 기준으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2120057787"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1098/rspa.1991.0075"
+   },
+   {
+    "name": "Wikipedia: Kolmogorov microscales",
+    "url": "https://en.wikipedia.org/wiki/Kolmogorov_microscales"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "fluids",
+  "title": "The numerical computation of turbulent flows",
+  "authors": [
+   "Brian E. Launder",
+   "Dudley Brian Spalding"
+  ],
+  "venue": "Computer Methods in Applied Mechanics and Engineering",
+  "year": 1974,
+  "doi": "10.1016/0045-7825(74)90029-2",
+  "url": "https://doi.org/10.1016/0045-7825(74)90029-2",
+  "cited_by": 15250,
+  "openalex_id": "W1981401379",
+  "headline": "공학 CFD의 일꾼 — 론더-스폴딩 k-ε 난류 모델",
+  "summary": "론더와 스폴딩은 난류 운동에너지(k)와 그 소산율(ε)에 대한 두 수송방정식으로 와점성을 계산하는 난류 모델과 경험 상수, 벽 함수 처리를 정리해 제시했다. 여러 표준 유동에 적용한 결과를 보여 실용 계산에 쓸 수 있음을 입증했다. 난류를 직접 풀지 않고도 공학 유동의 평균 거동을 계산할 수 있는 현실적 방법을 제공했다. 이후 많은 상용 CFD 코드의 기본 난류 모델이 되었다.",
+  "why": "산업 현장의 RANS 해석에서 k-ε 계열 모델은 지금도 가장 흔히 쓰이는 선택지 중 하나다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1981401379"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/0045-7825(74)90029-2"
+   },
+   {
+    "name": "Wikipedia: K-epsilon turbulence model",
+    "url": "https://en.wikipedia.org/wiki/K-epsilon_turbulence_model"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "fluids",
+  "title": "Volume of fluid (VOF) method for the dynamics of free boundaries",
+  "authors": [
+   "C.W. Hirt",
+   "B.D. Nichols"
+  ],
+  "venue": "Journal of Computational Physics",
+  "year": 1981,
+  "doi": "10.1016/0021-9991(81)90145-5",
+  "url": "https://doi.org/10.1016/0021-9991(81)90145-5",
+  "cited_by": 18464,
+  "openalex_id": "W2023248330",
+  "headline": "자유 표면을 추적하는 VOF 방법",
+  "summary": "허트와 니콜스는 각 계산 격자 안에서 유체가 차지하는 부피 분율을 수송방정식으로 추적해, 물과 공기 같은 두 유체의 경계면 움직임을 계산하는 VOF(Volume of Fluid) 방법을 제시했다. 경계면을 명시적으로 따라가지 않아도 되므로 파도가 부서지거나 액적이 합쳐지는 복잡한 형상 변화를 다룰 수 있었다. 저장해야 할 정보가 셀당 하나의 값이라는 점에서 효율적이었다. 이후 다상 유동 CFD의 대표 기법으로 자리 잡았다.",
+  "why": "주조, 연료 분무, 선박 유체역학, 잉크젯 등 자유 표면 문제를 푸는 상용·오픈소스 CFD에 기본 탑재되어 있다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2023248330"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/0021-9991(81)90145-5"
+   },
+   {
+    "name": "Wikipedia: Volume of fluid method",
+    "url": "https://en.wikipedia.org/wiki/Volume_of_fluid_method"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "thermal",
+  "title": "Detailed Balance Limit of Efficiency of p-n Junction Solar Cells",
+  "authors": [
+   "W. Shockley",
+   "Hans Joachim Queisser"
+  ],
+  "venue": "Journal of Applied Physics",
+  "year": 1961,
+  "doi": "10.1063/1.1736034",
+  "url": "https://doi.org/10.1063/1.1736034",
+  "cited_by": 15994,
+  "openalex_id": "W2029637177",
+  "headline": "태양전지 효율의 이론적 천장 — 쇼클리-퀘이서 한계",
+  "summary": "쇼클리와 퀘이서는 p-n 접합 태양전지가 흡수한 빛과 방출하는 복사 사이의 상세 균형 원리를 이용해, 단일 접합 태양전지가 도달할 수 있는 최대 변환 효율을 계산했다. 밴드갭보다 작은 에너지의 빛은 흡수되지 않고, 큰 에너지의 빛은 남는 에너지를 열로 잃는다는 점을 정량화했다. 그 결과 약 1.1 eV 밴드갭에서 약 30% 수준(태양 복사를 6000 K 흑체로 가정)의 상한을 제시했다. 이후 표준 태양 스펙트럼으로 재계산한 값(약 33%)과 함께 'SQ 한계'로 불린다.",
+  "why": "페로브스카이트·실리콘 전지의 성능 평가와 탠덤 전지 설계는 모두 이 한계를 기준선으로 삼는다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2029637177"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1063/1.1736034"
+   },
+   {
+    "name": "Wikipedia: Shockley–Queisser limit",
+    "url": "https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "thermal",
+  "title": "Heat transfer in automobile radiators of the tubular type",
+  "authors": [
+   "F. W. Dittus",
+   "L. M. K. Boelter"
+  ],
+  "venue": "International Communications in Heat and Mass Transfer",
+  "year": 1985,
+  "doi": "10.1016/0735-1933(85)90003-X",
+  "url": "https://doi.org/10.1016/0735-1933(85)90003-X",
+  "cited_by": 2622,
+  "openalex_id": "W1988518769",
+  "headline": "관 내 난류 열전달의 대표 상관식 — 디투스-뵐터",
+  "summary": "디투스와 뵐터는 1930년 캘리포니아대학 공학 출판물에 자동차 라디에이터 관 내부의 열전달 실험 결과를 발표했고, 이 결과에서 비롯된 Nu = 0.023 Re^0.8 Pr^n 형태의 상관식이 널리 쓰이게 되었다. 본 항목은 1985년 International Communications in Heat and Mass Transfer에 재수록된 판으로, DOI와 인용수도 이 재수록판 기준이다. 간단한 거듭제곱 형태로 난류 관 유동의 열전달 계수를 추정할 수 있게 한 것이 실용적 가치다. 이후 더 정확한 상관식들이 나왔지만 교과서의 첫 번째 상관식으로 남아 있다.",
+  "why": "열교환기 초기 설계와 냉각 채널 계산에서 지금도 빠른 추정용으로 가장 먼저 쓰이는 식이다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1988518769"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/0735-1933(85)90003-X"
+   },
+   {
+    "name": "Wikipedia: Nusselt number",
+    "url": "https://en.wikipedia.org/wiki/Nusselt_number"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "thermal",
+  "title": "Analysis of Tissue and Arterial Blood Temperatures in the Resting Human Forearm",
+  "authors": [
+   "Harry H. Pennes"
+  ],
+  "venue": "Journal of Applied Physiology",
+  "year": 1948,
+  "doi": "10.1152/jappl.1948.1.2.93",
+  "url": "https://doi.org/10.1152/jappl.1948.1.2.93",
+  "cited_by": 5822,
+  "openalex_id": "W4239526824",
+  "headline": "인체 열전달 방정식의 출발점 — 페네스 생체열 방정식",
+  "summary": "페네스는 사람 팔뚝의 조직 온도 분포를 측정하고, 이를 설명하기 위해 열전도 방정식에 혈액 관류에 의한 열 교환 항과 대사열 항을 더한 모델을 제시했다. 혈류의 효과를 국소적인 열원/열흡수원으로 단순화한 것이 핵심 가정이다. 측정값과 모델 예측을 비교해 모델의 타당성을 논의했다. 이 식은 이후 '페네스 생체열 방정식'으로 불리며 생체 열해석의 표준 모델이 되었다.",
+  "why": "온열 치료, 고주파 절제술, 웨어러블 기기의 열 안전성 해석에서 기본 모델로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W4239526824"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1152/jappl.1948.1.2.93"
+   },
+   {
+    "name": "Wikipedia: Bioheat transfer",
+    "url": "https://en.wikipedia.org/wiki/Bioheat_transfer"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "thermal",
+  "title": "High-performance heat sinking for VLSI",
+  "authors": [
+   "David B. Tuckerman",
+   "R. F. W. Pease"
+  ],
+  "venue": "IEEE Electron Device Letters",
+  "year": 1981,
+  "doi": "10.1109/EDL.1981.25367",
+  "url": "https://doi.org/10.1109/EDL.1981.25367",
+  "cited_by": 5772,
+  "openalex_id": "W2156259175",
+  "headline": "반도체 칩을 미세 채널로 식히다 — 터커먼-피즈",
+  "summary": "터커먼과 피즈는 실리콘 기판 뒷면에 폭 수십 마이크로미터의 미세 채널을 식각하고 물을 흘려, 매우 높은 열유속을 제거할 수 있음을 실험으로 보였다. 보고된 실험에서 약 790 W/cm² 수준의 열유속을 비교적 작은 온도 상승으로 냉각했다. 채널을 좁힐수록 열전달 계수가 커진다는 원리를 집적회로 냉각에 적용한 것이 핵심이다. 마이크로채널 냉각 연구의 출발점으로 널리 인용된다.",
+  "why": "고성능 프로세서, 전력 반도체, AI 가속기의 액체 냉각 설계에서 마이크로채널 히트싱크의 원형으로 꼽힌다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2156259175"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1109/EDL.1981.25367"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "thermal",
+  "title": "Passive radiative cooling below ambient air temperature under direct sunlight",
+  "authors": [
+   "Aaswath Pattabhi Raman",
+   "Marc Abou Anoma",
+   "Linxiao Zhu",
+   "Eden Rephaeli",
+   "Shanhui Fan"
+  ],
+  "venue": "Nature",
+  "year": 2014,
+  "doi": "10.1038/nature13883",
+  "url": "https://doi.org/10.1038/nature13883",
+  "cited_by": 3822,
+  "openalex_id": "W2076699264",
+  "headline": "햇빛 아래서도 주변보다 차가워지는 표면 — 복사 냉각",
+  "summary": "라만 등은 태양광을 대부분 반사하면서 대기의 창(8~13 µm) 파장대에서 열을 강하게 방출하는 다층 광자 구조를 설계해, 직사광선 아래에서도 주변 공기보다 약 5 °C 낮은 온도에 도달함을 실험으로 보였다. 에너지 투입 없이 우주로 열을 내보내는 주간 복사 냉각을 실증한 것이 핵심이다. 나노광학 설계를 열관리 문제에 적용한 사례로 주목받았다. 이후 페인트, 필름, 직물 형태의 복사 냉각 소재 연구가 빠르게 늘었다.",
+  "why": "건물 냉방 에너지 절감과 냉각 소재 산업화 연구의 출발점이 되었다. (최근 문헌이지만 분야 전환점으로 포함)",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2076699264"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1038/nature13883"
+   },
+   {
+    "name": "Wikipedia: Passive daytime radiative cooling",
+    "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "solids",
+  "title": "VI. The phenomena of rupture and flow in solids",
+  "authors": [
+   "Alan Arnold Griffith"
+  ],
+  "venue": "Philosophical Transactions of the Royal Society of London Series A Containing Papers of a Mathematical or Physical Character",
+  "year": 1921,
+  "doi": "10.1098/rsta.1921.0006",
+  "url": "https://doi.org/10.1098/rsta.1921.0006",
+  "cited_by": 16007,
+  "openalex_id": "W1987576086",
+  "headline": "유리는 왜 이론보다 약한가 — 그리피스의 파괴 이론",
+  "summary": "그리피스는 재료 안의 미세 균열이 자랄 때 방출되는 탄성 변형 에너지와 새로운 표면을 만드는 데 필요한 표면 에너지의 균형으로 파괴 조건을 설명했다. 이를 통해 유리 같은 취성 재료의 실제 강도가 원자 결합으로 계산한 이론 강도보다 훨씬 낮은 이유를 설명했다. 유리 섬유와 균열을 낸 유리관 실험으로 이론을 뒷받침했다. 에너지 관점의 균열 해석이라는 아이디어는 현대 파괴역학의 출발점이 되었다.",
+  "why": "항공기·원자로·교량 구조물의 결함 허용 설계와 수명 평가가 모두 이 에너지 균형 개념에 기반한다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1987576086"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1098/rsta.1921.0006"
+   },
+   {
+    "name": "Wikipedia: Fracture mechanics",
+    "url": "https://en.wikipedia.org/wiki/Fracture_mechanics"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "solids",
+  "title": "Analysis of Stresses and Strains Near the End of a Crack Traversing a Plate",
+  "authors": [
+   "G. R. Irwin"
+  ],
+  "venue": "Journal of Applied Mechanics",
+  "year": 1957,
+  "doi": "10.1115/1.4011547",
+  "url": "https://doi.org/10.1115/1.4011547",
+  "cited_by": 7309,
+  "openalex_id": "W2297929186",
+  "headline": "균열 끝의 응력을 하나의 숫자로 — 어윈의 응력확대계수",
+  "summary": "어윈은 균열 끝 근처의 응력장이 하중과 균열 형상에 관계없이 공통된 형태를 가지며, 그 세기를 하나의 매개변수로 나타낼 수 있음을 보였다. 이 매개변수가 오늘날 응력확대계수(K)로 불리는 양이다. 그리피스의 에너지 개념을 금속 같은 실제 공학 재료에 적용할 수 있도록 응력 해석과 연결했다. 이로써 선형 탄성 파괴역학이 공학 설계 도구로 자리 잡는 길이 열렸다.",
+  "why": "파괴인성 시험 규격과 구조물 손상허용 평가에서 K는 지금도 핵심 설계 변수다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2297929186"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1115/1.4011547"
+   },
+   {
+    "name": "Wikipedia: Stress intensity factor",
+    "url": "https://en.wikipedia.org/wiki/Stress_intensity_factor"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "solids",
+  "title": "The determination of the elastic field of an ellipsoidal inclusion, and related problems",
+  "authors": [
+   "John Douglas Eshelby"
+  ],
+  "venue": "Proceedings of the Royal Society of London A Mathematical and Physical Sciences",
+  "year": 1957,
+  "doi": "10.1098/rspa.1957.0133",
+  "url": "https://doi.org/10.1098/rspa.1957.0133",
+  "cited_by": 15934,
+  "openalex_id": "W2096105657",
+  "headline": "타원체 개재물 하나가 바꾼 복합재 역학 — 에셸비 해",
+  "summary": "에셸비는 무한 탄성체 안에 놓인 타원체 영역이 고유 변형(예: 상변태, 열팽창)을 겪을 때, 그 내부의 변형이 균일하다는 놀라운 결과를 해석적으로 보였다. 이를 이용해 탄성 성질이 다른 개재물이 있을 때의 응력장도 구할 수 있게 했다. 이 해는 '에셸비 텐서'로 정리되어 불균질 재료 해석의 기본 도구가 되었다. 미시역학과 균질화 이론의 출발점으로 평가된다.",
+  "why": "복합재료의 유효 물성 예측, 석출 경화 합금, 지질역학 등 불균질 재료 해석에서 핵심 이론으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2096105657"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1098/rspa.1957.0133"
+   },
+   {
+    "name": "Wikipedia: Eshelby's inclusion",
+    "url": "https://en.wikipedia.org/wiki/Eshelby%27s_inclusion"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "solids",
+  "title": "A Path Independent Integral and the Approximate Analysis of Strain Concentration by Notches and Cracks",
+  "authors": [
+   "JAMES R. RICE"
+  ],
+  "venue": "Journal of Applied Mechanics",
+  "year": 1968,
+  "doi": "10.1115/1.3601206",
+  "url": "https://doi.org/10.1115/1.3601206",
+  "cited_by": 9992,
+  "openalex_id": "W2084464066",
+  "headline": "경로와 무관한 적분으로 균열을 재다 — 라이스의 J-적분",
+  "summary": "라이스는 균열 끝을 둘러싼 임의의 경로를 따라 계산해도 같은 값이 나오는 선적분(J-적분)을 제시하고, 이것이 균열 진전 시 에너지 방출률과 같음을 보였다. 균열 끝 가까이의 복잡한 소성 영역을 직접 풀지 않고 먼 곳의 장으로 균열 끝 상태를 평가할 수 있다는 점이 핵심이다. 이로써 소성 변형이 큰 연성 재료로 파괴역학을 확장할 수 있었다. 유한요소 해석과 결합하기 쉬워 빠르게 표준이 되었다.",
+  "why": "탄소성 파괴역학 시험 규격과 원자력·배관 구조 건전성 평가에서 J-적분이 표준 지표로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2084464066"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1115/1.3601206"
+   },
+   {
+    "name": "Wikipedia: J-integral",
+    "url": "https://en.wikipedia.org/wiki/J-integral"
+   },
+   {
+    "name": "ASME Digital Collection: Foundational Papers",
+    "url": "https://asmedigitalcollection.asme.org/journals/pages/foundational_papers"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "solids",
+  "title": "Stiffness and Deflection Analysis of Complex Structures",
+  "authors": [
+   "M. J. TURNER",
+   "Ray W. Clough",
+   "Harold C. Martin",
+   "L. J. TOPP"
+  ],
+  "venue": "Journal of the aeronautical sciences. [REQUEST TITLE]",
+  "year": 1956,
+  "doi": "10.2514/8.3664",
+  "url": "https://doi.org/10.2514/8.3664",
+  "cited_by": 2230,
+  "openalex_id": "W1498045212",
+  "headline": "유한요소법의 출발점 — 보잉의 강성 해석 논문",
+  "summary": "터너, 클러프, 마틴, 톱은 항공기 날개처럼 복잡한 구조물을 삼각형 판 요소 등 작은 요소로 나누고, 각 요소의 강성 행렬을 조립해 전체 변형과 응력을 계산하는 방법을 제시했다. 이 직접 강성법은 오늘날 유한요소법(FEM)의 핵심 절차와 같은 구조를 가진다. 당시 등장한 디지털 컴퓨터로 대규모 행렬 계산을 할 수 있다는 점을 활용했다. '유한요소'라는 이름은 이후 클러프가 1960년 논문에서 붙였다.",
+  "why": "자동차·항공·건축·의료기기 등 거의 모든 공학 설계에서 쓰이는 유한요소 해석의 뿌리가 된 논문이다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1498045212"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.2514/8.3664"
+   },
+   {
+    "name": "Wikipedia: Finite element method",
+    "url": "https://en.wikipedia.org/wiki/Finite_element_method"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "dynamics",
+  "title": "A New Approach to Linear Filtering and Prediction Problems",
+  "authors": [
+   "Rudolf E. Kalman"
+  ],
+  "venue": "Journal of Basic Engineering",
+  "year": 1960,
+  "doi": "10.1115/1.3662552",
+  "url": "https://doi.org/10.1115/1.3662552",
+  "cited_by": 39978,
+  "openalex_id": "W2105934661",
+  "headline": "잡음 속에서 상태를 추정하다 — 칼만 필터",
+  "summary": "칼만은 상태공간 모델을 사용해, 잡음이 섞인 측정값으로부터 시스템의 상태를 순차적으로 최적 추정하는 재귀 필터를 제시했다. 주파수 영역 중심이던 위너 필터와 달리 시간 영역에서 계산하며, 새로운 측정이 들어올 때마다 추정값과 오차 공분산을 갱신한다. 계산이 재귀적이어서 디지털 컴퓨터에 구현하기 쉬웠다. 아폴로 계획의 항법 시스템에 응용되면서 빠르게 확산되었다.",
+  "why": "GPS·관성 항법, 자율주행 센서 융합, 로봇 SLAM, 경제 시계열 분석까지 상태 추정의 표준 도구로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2105934661"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1115/1.3662552"
+   },
+   {
+    "name": "Wikipedia: Kalman filter",
+    "url": "https://en.wikipedia.org/wiki/Kalman_filter"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "dynamics",
+  "title": "Deterministic Nonperiodic Flow",
+  "authors": [
+   "Edward N. Lorenz"
+  ],
+  "venue": "Journal of the Atmospheric Sciences",
+  "year": 1963,
+  "doi": "10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2",
+  "url": "https://doi.org/10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2",
+  "cited_by": 23149,
+  "openalex_id": "W2141394518",
+  "headline": "결정론적인데 예측할 수 없다 — 로렌츠의 카오스",
+  "summary": "로렌츠는 대류를 단순화한 세 변수 상미분방정식계를 수치적으로 풀어, 결정론적 방정식인데도 해가 주기적이지 않고 초기 조건의 작은 차이에 민감하게 달라진다는 것을 보였다. 해가 특정한 복잡한 집합(오늘날 로렌츠 끌개)에 머문다는 점도 관찰했다. 이 결과는 장기 기상 예측이 원리적으로 어렵다는 함의를 가졌다. 카오스 이론의 출발점이 된 논문으로 꼽힌다.",
+  "why": "날씨 예보의 앙상블 기법, 비선형 진동 해석, 난류 연구에서 초기값 민감성 개념의 근거가 된다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2141394518"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2"
+   },
+   {
+    "name": "Wikipedia: Lorenz system",
+    "url": "https://en.wikipedia.org/wiki/Lorenz_system"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "dynamics",
+  "title": "A Method of Computation for Structural Dynamics",
+  "authors": [
+   "Nathan M. Newmark"
+  ],
+  "venue": "Journal of the Engineering Mechanics Division",
+  "year": 1959,
+  "doi": "10.1061/JMCEA3.0000098",
+  "url": "https://doi.org/10.1061/JMCEA3.0000098",
+  "cited_by": 7226,
+  "openalex_id": "W2342464883",
+  "headline": "구조물 진동을 시간 단계로 푼다 — 뉴마크 β 방법",
+  "summary": "뉴마크는 구조물의 운동방정식을 시간에 따라 단계적으로 적분하는 수치 방법을 제시했다. 두 매개변수(β, γ)로 가속도의 변화를 가정하는 방식이며, 특정 값을 택하면 무조건 안정한 평균가속도법이 된다. 지진·충격·폭발 하중을 받는 구조물의 동적 응답을 계산하는 실용적 방법을 제공했다. 이후 많은 시간적분 기법이 이 방법을 기준으로 비교·개선되었다.",
+  "why": "구조 동역학용 유한요소 소프트웨어의 기본 시간적분기로 지금도 널리 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2342464883"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1061/JMCEA3.0000098"
+   },
+   {
+    "name": "Wikipedia: Newmark-beta method",
+    "url": "https://en.wikipedia.org/wiki/Newmark-beta_method"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "dynamics",
+  "title": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+  "authors": [
+   "James W. Cooley",
+   "John W. Tukey"
+  ],
+  "venue": "Mathematics of Computation",
+  "year": 1965,
+  "doi": "10.1090/S0025-5718-1965-0178586-1",
+  "url": "https://doi.org/10.1090/S0025-5718-1965-0178586-1",
+  "cited_by": 16899,
+  "openalex_id": "W2061171222",
+  "headline": "신호 처리를 바꾼 계산법 — 쿨리-튜키 고속 푸리에 변환",
+  "summary": "쿨리와 튜키는 N개 점의 이산 푸리에 변환을 N² 대신 N log N에 비례하는 연산으로 계산하는 알고리즘을 제시했다. 변환을 작은 크기의 변환들로 재귀적으로 분해하는 아이디어로, 비슷한 착상은 가우스 등에게서도 발견되지만 이 논문이 컴퓨터 시대에 방법을 널리 퍼뜨렸다. 진동 신호의 주파수 분석을 실시간에 가깝게 할 수 있게 만들었다. 이후 FFT는 과학계산 전반의 기본 알고리즘이 되었다.",
+  "why": "회전기계 진동 진단, 모드 시험, 음향, 통신, 의료영상 등에서 FFT 없이는 현재의 분석 도구가 성립하지 않는다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2061171222"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1090/S0025-5718-1965-0178586-1"
+   },
+   {
+    "name": "Wikipedia: Cooley–Tukey FFT algorithm",
+    "url": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "dynamics",
+  "title": "Optimum Settings for Automatic Controllers",
+  "authors": [
+   "J. G. Ziegler",
+   "N. B. Nichols"
+  ],
+  "venue": "Transactions of the American Society of Mechanical Engineers",
+  "year": 1942,
+  "doi": "10.1115/1.4019264",
+  "url": "https://doi.org/10.1115/1.4019264",
+  "cited_by": 6701,
+  "openalex_id": "W2980070341",
+  "headline": "PID 튜닝의 고전 — 지글러-니콜스 규칙",
+  "summary": "지글러와 니콜스는 산업 공정용 PID 제어기의 비례·적분·미분 이득을 실험적으로 정하는 간단한 규칙을 제시했다. 비례 제어만으로 지속 진동이 생기는 한계 이득과 진동 주기를 측정하거나, 계단 응답을 측정해 그 값으로 이득을 정하는 방법이다. 복잡한 모델 없이도 현장에서 제어기를 맞출 수 있게 했다는 점이 실용적 가치였다. 이후 수많은 개선된 튜닝 규칙의 기준이 되었다.",
+  "why": "제어공학 교육과 산업 현장의 PID 초기 튜닝에서 지금도 출발점으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2980070341"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1115/1.4019264"
+   },
+   {
+    "name": "Wikipedia: Ziegler–Nichols method",
+    "url": "https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "materials",
+  "title": "Helical microtubules of graphitic carbon",
+  "authors": [
+   "Sumio Iijima"
+  ],
+  "venue": "Nature",
+  "year": 1991,
+  "doi": "10.1038/354056a0",
+  "url": "https://doi.org/10.1038/354056a0",
+  "cited_by": 48325,
+  "openalex_id": "W2018858346",
+  "headline": "흑연을 말아 만든 대롱 — 이지마의 탄소나노튜브 보고",
+  "summary": "NEC의 이지마는 아크 방전으로 만든 탄소 생성물을 투과전자현미경으로 관찰해, 흑연 층이 동심원 형태로 말린 지름 수 나노미터의 바늘 모양 구조(다중벽 탄소나노튜브)를 보고했다. 전자 회절 분석으로 탄소 원자 배열이 튜브 축을 따라 나선형으로 감겨 있음을 보였다. 이 보고는 탄소나노튜브 연구 붐의 계기가 되었다. 이지마는 이 업적 등으로 2008년 카블리상 나노과학 부문을 공동 수상했다.",
+  "why": "고강도 복합재, 배터리 도전재, 전도성 필름 등에서 탄소나노튜브가 실제 산업 소재로 쓰이고 있다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2018858346"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1038/354056a0"
+   },
+   {
+    "name": "Wikipedia: Carbon nanotube",
+    "url": "https://en.wikipedia.org/wiki/Carbon_nanotube"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "materials",
+  "title": "Electric Field Effect in Atomically Thin Carbon Films",
+  "authors": [
+   "Kostya S. Novoselov",
+   "Andre K. Geim",
+   "Sergey V. Morozov",
+   "Da Jiang",
+   "Y. Zhang",
+   "S. V. Dubonos",
+   "I. V. Grigorieva",
+   "А. А. Firsov"
+  ],
+  "venue": "Science",
+  "year": 2004,
+  "doi": "10.1126/science.1102896",
+  "url": "https://doi.org/10.1126/science.1102896",
+  "cited_by": 73721,
+  "openalex_id": "W2058122340",
+  "headline": "스카치테이프로 떼어낸 원자 한 층 — 그래핀의 발견",
+  "summary": "노보셀로프, 가임 등은 흑연에서 접착 테이프로 얇은 층을 반복해 벗겨내는 방법으로 원자 몇 층 두께의 탄소 막(그래핀)을 얻고, 이를 소자로 만들어 전기장 효과를 측정했다. 이렇게 얇은 막이 안정적으로 존재하고 높은 전하 이동도를 보인다는 결과를 보고했다. 2차원 결정은 열역학적으로 불안정하리라는 통념이 있던 시기에 실험적으로 접근 가능한 2차원 물질을 제시했다. 가임과 노보셀로프는 2010년 노벨 물리학상을 받았다.",
+  "why": "그래핀을 비롯한 2차원 소재 연구 전체가 이 논문에서 출발했으며, 방열·센서·복합재 등으로 응용이 이어지고 있다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2058122340"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1126/science.1102896"
+   },
+   {
+    "name": "Nobel Prize in Physics 2010",
+    "url": "https://www.nobelprize.org/prizes/physics/2010/summary/"
+   },
+   {
+    "name": "Nobel Prize 2010 Scientific Background (ref. 1)",
+    "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2010.pdf"
+   },
+   {
+    "name": "Wikipedia: Graphene",
+    "url": "https://en.wikipedia.org/wiki/Graphene"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "materials",
+  "title": "An improved technique for determining hardness and elastic modulus using load and displacement sensing indentation experiments",
+  "authors": [
+   "W. C. Oliver",
+   "George M. Pharr"
+  ],
+  "venue": "Journal of materials research/Pratt's guide to venture capital sources",
+  "year": 1992,
+  "doi": "10.1557/JMR.1992.1564",
+  "url": "https://doi.org/10.1557/JMR.1992.1564",
+  "cited_by": 29491,
+  "openalex_id": "W2086933933",
+  "headline": "바늘로 눌러 물성을 읽는다 — 올리버-파르 나노압입법",
+  "summary": "올리버와 파르는 압입 시험에서 하중-변위 곡선의 하중 제거 구간을 분석해 경도와 탄성계수를 구하는 개선된 방법을 제시했다. 접촉 깊이를 추정하는 식과 압자 형상 보정 절차를 포함해, 압흔을 현미경으로 직접 보지 않고도 물성을 얻을 수 있게 했다. 박막처럼 매우 작은 부피의 재료를 시험하는 데 특히 유용했다. 이후 나노압입 장비의 표준 해석법으로 채택되었다.",
+  "why": "박막, 코팅, 반도체 소재, 생체조직의 국소 기계적 물성 측정에서 표준 분석법으로 쓰인다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2086933933"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1557/JMR.1992.1564"
+   },
+   {
+    "name": "Wikipedia: Nanoindentation",
+    "url": "https://en.wikipedia.org/wiki/Nanoindentation"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "materials",
+  "title": "The mechanism of plastic deformation of crystals. Part I.—Theoretical",
+  "authors": [
+   "Geoffrey Ingram Taylor"
+  ],
+  "venue": "Proceedings of the Royal Society of London Series A Containing Papers of a Mathematical and Physical Character",
+  "year": 1934,
+  "doi": "10.1098/rspa.1934.0106",
+  "url": "https://doi.org/10.1098/rspa.1934.0106",
+  "cited_by": 3346,
+  "openalex_id": "W2043179737",
+  "headline": "금속은 왜 쉽게 휘는가 — 테일러의 전위 이론",
+  "summary": "G. I. 테일러는 결정 속 선 결함인 전위(dislocation)가 움직이며 소성 변형이 일어난다는 이론을 제시했다. 완전한 결정을 한꺼번에 미끄러뜨리는 데 필요한 응력보다 실제 금속의 항복 응력이 훨씬 낮은 이유를 이것으로 설명했다. 같은 해 오로완과 폴라니도 독립적으로 비슷한 개념을 발표했다. 전위가 서로 얽혀 움직임을 방해한다는 생각은 가공 경화 설명의 출발점이 되었다.",
+  "why": "합금 설계, 결정소성 해석, 금속 성형 시뮬레이션은 모두 전위 개념을 바탕으로 한다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2043179737"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1098/rspa.1934.0106"
+   },
+   {
+    "name": "Wikipedia: Dislocation",
+    "url": "https://en.wikipedia.org/wiki/Dislocation"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "materials",
+  "title": "Nanostructured High‐Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes",
+  "authors": [
+   "J.‐W. Yeh",
+   "Swe-Kai Chen",
+   "S.‐J. Lin",
+   "J.Y. Gan",
+   "T.S. Chin",
+   "Tao-Tsung Shun",
+   "Chun-Huei Tsau",
+   "S.‐Y. Chang"
+  ],
+  "venue": "Advanced Engineering Materials",
+  "year": 2004,
+  "doi": "10.1002/adem.200300567",
+  "url": "https://doi.org/10.1002/adem.200300567",
+  "cited_by": 16220,
+  "openalex_id": "W2058085399",
+  "headline": "주원소 다섯 개 이상 — 고엔트로피 합금의 등장",
+  "summary": "예쥔웨이 등은 한두 개의 주원소에 소량 원소를 더하는 기존 합금 설계와 달리, 다섯 가지 이상의 원소를 비슷한 비율로 섞은 '고엔트로피 합금' 개념을 제안했다. 높은 혼합 엔트로피가 복잡한 금속간 화합물 대신 단순한 고용체 형성을 도울 수 있다는 가설을 제시했다. 같은 해 캔터 등도 등몰 다성분 합금 연구를 독립적으로 발표했다. 이후 합금 설계 공간을 넓힌 새 분야로 빠르게 성장했다.",
+  "why": "극저온·고온 구조재, 내방사선 소재 등에서 고엔트로피 합금 연구가 활발히 이어지고 있다. (2004년 논문으로 비교적 최근의 고전)",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2058085399"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1002/adem.200300567"
+   },
+   {
+    "name": "Wikipedia: High-entropy alloy",
+    "url": "https://en.wikipedia.org/wiki/High-entropy_alloy"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "ai",
+  "title": "Learning representations by back-propagating errors",
+  "authors": [
+   "David E. Rumelhart",
+   "Geoffrey E. Hinton",
+   "Ronald J. Williams"
+  ],
+  "venue": "Nature",
+  "year": 1986,
+  "doi": "10.1038/323533a0",
+  "url": "https://doi.org/10.1038/323533a0",
+  "cited_by": 41635,
+  "openalex_id": "W1498436455",
+  "headline": "신경망이 '스스로' 배우는 법 — 역전파",
+  "summary": "럼멜하트, 힌턴, 윌리엄스는 다층 신경망의 출력 오차를 연쇄법칙으로 뒤쪽 층까지 전파해 모든 연결 가중치를 경사하강법으로 학습시키는 방법을 Nature에 보고했다. 이렇게 학습한 은닉층이 과제에 필요한 내부 표현을 스스로 형성한다는 것을 예제로 보였다. 비슷한 아이디어는 이전에도 있었지만, 이 논문이 신경망 학습법으로서 역전파를 널리 알렸다. 힌턴은 신경망 연구 업적으로 2024년 노벨 물리학상을 공동 수상했다.",
+  "why": "오늘날 거의 모든 딥러닝 모델은 역전파(자동미분)로 학습되며, 공학용 대리모델과 PINN도 예외가 아니다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W1498436455"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1038/323533a0"
+   },
+   {
+    "name": "Nobel Prize in Physics 2024",
+    "url": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+   },
+   {
+    "name": "Wikipedia: Backpropagation",
+    "url": "https://en.wikipedia.org/wiki/Backpropagation"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "ai",
+  "title": "Gradient-based learning applied to document recognition",
+  "authors": [
+   "Yann LeCun",
+   "Léon Bottou",
+   "Yoshua Bengio",
+   "Patrick Haffner"
+  ],
+  "venue": "Proceedings of the IEEE",
+  "year": 1998,
+  "doi": "10.1109/5.726791",
+  "url": "https://doi.org/10.1109/5.726791",
+  "cited_by": 73756,
+  "openalex_id": "W2112796928",
+  "headline": "손글씨를 읽는 합성곱 신경망 — LeNet-5",
+  "summary": "르쿤, 보투, 벤지오, 하프너는 합성곱 신경망(CNN)을 경사 기반 학습으로 훈련해 손글씨 숫자 인식에서 우수한 성능을 보였고, 이를 수표 인식 같은 실제 문서 인식 시스템으로 확장했다. 지역 수용장, 가중치 공유, 하위 표본화로 이미지의 공간 구조를 활용하는 설계를 정리했다. MNIST 데이터셋도 이 연구와 함께 널리 쓰이게 되었다. 이후 딥러닝 기반 컴퓨터 비전의 원형으로 평가된다.",
+  "why": "결함 검사, 의료영상, 로봇 비전 등 공학 현장의 영상 인식 시스템 대부분이 CNN 계열에 기반한다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2112796928"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1109/5.726791"
+   },
+   {
+    "name": "Wikipedia: LeNet",
+    "url": "https://en.wikipedia.org/wiki/LeNet"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "ai",
+  "title": "Long Short-Term Memory",
+  "authors": [
+   "Sepp Hochreiter",
+   "Jürgen Schmidhuber"
+  ],
+  "venue": "Neural Computation",
+  "year": 1997,
+  "doi": "10.1162/neco.1997.9.8.1735",
+  "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+  "cited_by": 134075,
+  "openalex_id": "W2064675550",
+  "headline": "오래 기억하는 순환 신경망 — LSTM",
+  "summary": "호흐라이터와 슈미트후버는 순환 신경망이 긴 시간 간격의 의존성을 학습하지 못하는 기울기 소실 문제를 분석하고, 오차가 일정하게 흐르는 메모리 셀과 게이트 구조를 가진 LSTM을 제안했다. 이 구조로 수백 단계 이상 떨어진 정보를 학습하는 인공 과제를 풀 수 있음을 보였다. 이후 망각 게이트 등이 추가되며 표준 형태가 정착되었다. 음성 인식과 기계 번역 등에서 오랫동안 핵심 모델로 쓰였다.",
+  "why": "설비 고장 예측, 시계열 센서 데이터 분석, 동적 시스템 대리모델에서 여전히 널리 활용된다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2064675550"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1162/neco.1997.9.8.1735"
+   },
+   {
+    "name": "Wikipedia: Long short-term memory",
+    "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "ai",
+  "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+  "authors": [
+   "Maziar Raissi",
+   "Paris G. Perdikaris",
+   "George Em Karniadakis"
+  ],
+  "venue": "Journal of Computational Physics",
+  "year": 2019,
+  "doi": "10.1016/j.jcp.2018.10.045",
+  "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+  "cited_by": 28498,
+  "openalex_id": "W2899283552",
+  "headline": "물리 법칙을 손실 함수에 넣다 — 물리정보 신경망(PINN)",
+  "summary": "라이시, 페르디카리스, 카르니아다키스는 편미분방정식의 잔차를 신경망 학습의 손실 함수에 포함시켜, 적은 데이터로도 물리 법칙을 만족하는 해를 학습하는 '물리정보 신경망(PINN)' 프레임워크를 제시했다. 자동미분으로 신경망 출력의 도함수를 계산해 방정식 잔차를 구한다. 방정식의 해를 구하는 순문제와, 데이터로부터 방정식의 미지 계수를 찾는 역문제를 같은 틀로 다뤘다. 버거스, 나비에-스토크스 등 여러 예제로 방법을 보였다. (2018년 온라인 공개, 2019년 378권 게재)",
+  "why": "유체·열·고체역학의 역문제와 대리모델링에서 PINN은 AI와 계산역학을 잇는 대표 방법론이 되었다.",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2899283552"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1016/j.jcp.2018.10.045"
+   },
+   {
+    "name": "Wikipedia: Physics-informed neural networks",
+    "url": "https://en.wikipedia.org/wiki/Physics-informed_neural_networks"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ },
+ {
+  "area": "ai",
+  "title": "Discovering governing equations from data by sparse identification of nonlinear dynamical systems",
+  "authors": [
+   "Steven L. Brunton",
+   "Joshua L. Proctor",
+   "J. Nathan Kutz"
+  ],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "year": 2016,
+  "doi": "10.1073/pnas.1517384113",
+  "url": "https://doi.org/10.1073/pnas.1517384113",
+  "cited_by": 6773,
+  "openalex_id": "W2239232218",
+  "headline": "데이터에서 운동방정식을 찾아내다 — SINDy",
+  "summary": "브런턴, 프록터, 쿠츠는 측정 데이터로부터 동적 시스템의 지배방정식을 찾는 방법으로, 후보 함수 라이브러리에서 소수의 항만 고르는 희소 회귀를 사용하는 SINDy를 제시했다. 대부분의 물리 시스템이 몇 개 항만으로 기술된다는 가정을 활용해 해석 가능한 방정식을 얻는다. 로렌츠 시스템, 실린더 후류 유동 등 예제에서 방정식을 복원했다. 블랙박스 모델과 달리 사람이 읽을 수 있는 모델을 준다는 점이 주목받았다.",
+  "why": "데이터 기반 모델링, 축소 차수 모델, 제어 설계 분야에서 해석 가능한 기계학습의 대표 방법으로 쓰인다. (2016년 논문으로 비교적 최근의 고전)",
+  "sources": [
+   {
+    "name": "OpenAlex",
+    "url": "https://openalex.org/W2239232218"
+   },
+   {
+    "name": "DOI",
+    "url": "https://doi.org/10.1073/pnas.1517384113"
+   },
+   {
+    "name": "Wikipedia: Sparse identification of non-linear dynamics",
+    "url": "https://en.wikipedia.org/wiki/Sparse_identification_of_non-linear_dynamics"
+   }
+  ],
+  "verified": {
+   "openalex": "2026-11-24"
+  }
+ }
+]

@@ -1,0 +1,267 @@
+{
+ "date": "2026-11-24",
+ "title": "재료가 스스로 계산하기 시작했다 — 메타물질의 새 국면",
+ "lede": "forfuturescientist 창간호입니다. 오늘은 네트워크 과학을 끌어들인 Nature 메타물질 연구를 중심으로, 프로그래밍 가능한 구조물이라는 흐름을 짚습니다. 피치 제어 없는 조류 터빈, 외부 카메라 없이 나는 1.29g 로봇, 젤 없는 초음파, 엔진 속 X선 연소 관측도 함께 전합니다.",
+ "items": [
+  {
+   "id": "2026-11-24-1",
+   "kind": "latest",
+   "area": "solids",
+   "headline": "인터넷과 뇌의 연결망을 닮은 메타물질, 한 구조에 여러 길이 척도를 담다",
+   "summary": "지금까지의 기계적 메타물질은 같은 모양의 단위 셀을 반복해 만들었다. MIT·하버드·노스이스턴대 등의 공동 연구진은 네트워크 과학에서 쓰는 '척도가 풍부한(scale-rich)' 연결망 모델을 구조 설계에 옮겨, 리가먼트의 길이·두께·연결 수가 수십~수백 배까지 달라지는 메타물질을 만들었다. 설계는 매개변수 단 두 개로 조절된다. 시뮬레이션과 실험에서 이 구조는 탄성 이방성을 넓게 조정할 수 있었고, 변형이 한곳에 몰리지 않고 퍼지면서 에너지 흡수가 커졌으며, 동적 하중에서 에너지 소산이 늘고 탄성파의 진행도 설계대로 제어할 수 있었다.",
+   "why": "'균일한 반복'이라는 메타물질 설계의 기본 전제를 바꾼 연구다. 충격 흡수재나 진동 차단 구조처럼 여러 기능을 한 재료에서 동시에 구현하는 데 새 설계 공간을 연다.",
+   "paper": {
+    "title": "Scale-rich network-based metamaterials",
+    "authors": [
+     "Csaba Both",
+     "Andrew Yen-Jong Chen",
+     "Ting-Ting Gao",
+     "M. N. Mooij",
+     "외 4명"
+    ],
+    "venue": "Nature",
+    "year": 2026,
+    "doi": "10.1038/s41586-026-11191-2",
+    "url": "https://doi.org/10.1038/s41586-026-11191-2",
+    "cited_by": 5
+   },
+   "signals": [
+    "Nature 게재 (아틀라스 core 등급)",
+    "MIT News 보도",
+    "OpenAlex 동역학 분야 후보 상위"
+   ],
+   "sources": [
+    {
+     "name": "Nature 원문",
+     "url": "https://www.nature.com/articles/s41586-026-11191-2"
+    },
+    {
+     "name": "MIT News",
+     "url": "https://news.mit.edu/2026/engineers-design-stronger-resilient-nature-inspired-metamaterials-1111"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-2",
+   "kind": "latest",
+   "area": "fluids",
+   "headline": "고무 블레이드가 휘며 하중을 흘려보낸다 — 피치 제어 없는 조류 발전 터빈",
+   "summary": "조류 발전은 예측 가능성이 높은 재생에너지지만, 거친 바다의 비정상 유동이 터빈에 큰 하중 변동을 일으킨다. 대형 터빈은 이를 막기 위해 복잡하고 비싼 능동 피치 제어 장치를 쓴다. 에든버러대·칭화대·볼로냐대와 미쉐린 연구진은 뒷전(trailing edge)이 시위 방향으로 휘는 유연한 고무 블레이드를 제안했다. 모사한 조류 주기 실험에서 이 블레이드는 능동 피치 제어를 한 강체 블레이드와 같은 총 발전량을 냈고, 피로를 일으키는 고주파 하중 변동은 최대 3분의 1까지 줄였다. 하중이 커지면 블레이드의 캠버가 펴지는 유체-구조 변형이 하중을 수동적으로 조절한다.",
+   "why": "능동 기계 장치를 재료의 유연성으로 대체하는 수동 설계는 해양 장비의 유지보수 비용을 낮출 수 있다. 풍력·수력 블레이드 설계에도 같은 원리를 적용할 수 있다.",
+   "paper": {
+    "title": "Flexible rubber blades for tidal turbines",
+    "authors": [
+     "Zhehong Zhang",
+     "Junchen Tan",
+     "Eric-Carin Neba",
+     "Sylvain Morival",
+     "외 3명"
+    ],
+    "venue": "Nature",
+    "year": 2026,
+    "doi": "10.1038/s41586-026-11278-w",
+    "url": "https://doi.org/10.1038/s41586-026-11278-w",
+    "cited_by": 0
+   },
+   "signals": [
+    "Nature 게재",
+    "산업체(Michelin) 공동연구"
+   ],
+   "sources": [
+    {
+     "name": "Nature 원문",
+     "url": "https://www.nature.com/articles/s41586-026-11278-w"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-3",
+   "kind": "latest",
+   "area": "robotics",
+   "headline": "1.29g 곤충 크기 날갯짓 로봇, 외부 카메라 없이 스스로 날다",
+   "summary": "곤충만 한 비행 로봇은 그동안 모션캡처 카메라와 외부 컴퓨터에 기대야 안정적으로 날 수 있었다. MIT와 코넬대 연구진은 센서, 상태 추정기, 저수준 제어기를 모두 기체에 실은 1.29그램 날갯짓 로봇을 만들어 센티미터 수준의 위치 정확도로 호버링과 궤적 추종에 성공했다. 사람이 상위 명령만 내리는 계층형 제어기도 함께 개발했다. 모션캡처 시스템 밖에서 진행한 30초 비행 실험에서 로봇은 장애물을 피해 해바라기 위에 착륙했다.",
+   "why": "연구실 밖에서 날 수 있는 초소형 비행 로봇으로 가는 결정적 단계다. 수색·구조나 정밀 농업처럼 좁고 복잡한 환경에서 쓸 길이 열린다.",
+   "paper": {
+    "title": "Controlled flight of an insect-scale flapping-wing robot via integrated onboard sensing and computation",
+    "authors": [
+     "Yi-Hsuan Hsiao",
+     "Quang Phuc Kieu",
+     "Zhongtao Guan",
+     "Suhan Kim",
+     "외 5명"
+    ],
+    "venue": "Science Robotics",
+    "year": 2026,
+    "doi": "10.1126/scirobotics.aeg6618",
+    "url": "https://doi.org/10.1126/scirobotics.aeg6618",
+    "cited_by": 1
+   },
+   "signals": [
+    "Science Robotics 11월 18일 호"
+   ],
+   "sources": [
+    {
+     "name": "Science Robotics 원문",
+     "url": "https://www.science.org/doi/10.1126/scirobotics.aeg6618"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-4",
+   "kind": "latest",
+   "area": "bio",
+   "headline": "젤 없이 초음파 영상을 — 소리는 잘 통하고 마르지 않는 고무",
+   "summary": "초음파 검사에 쓰는 젤은 음향 손실이 적은 대신 액체 성분이라 마르거나 흘러내려 오래 착용하는 기기에는 맞지 않는다. 반대로 액체가 없는 엘라스토머는 안정적이지만 메가헤르츠 대역의 초음파를 크게 감쇠시킨다. MIT와 싱가포르 A*STAR 연구진은 분자 설계로 이 상충 관계를 깬 상호침투형 병솔(bottlebrush) 엘라스토머를 보고했다. 촘촘히 붙은 곁사슬이 주사슬의 전단 탄성률을 낮추면서도 전단 손실은 늘리지 않고, 잘 채워진 곁사슬이 체적 압축성을 줄여 음향 감쇠를 함께 억제한다.",
+   "why": "웨어러블 초음파 패치처럼 피부에 오래 붙이는 의료기기의 핵심 걸림돌인 결합재(couplant) 문제를 재료 설계로 푼 사례다.",
+   "paper": {
+    "title": "Interpenetrating bottlebrush elastomer for low-loss soft ultrasonic interfaces",
+    "authors": [
+     "Shu Wang",
+     "Runze Li",
+     "Zihan Tang",
+     "Ying Li",
+     "외 5명"
+    ],
+    "venue": "Science",
+    "year": 2026,
+    "doi": "10.1126/science.aef9553",
+    "url": "https://doi.org/10.1126/science.aef9553",
+    "cited_by": 0
+   },
+   "signals": [
+    "Science 11월 19일 호",
+    "MIT News 보도"
+   ],
+   "sources": [
+    {
+     "name": "Science 원문",
+     "url": "https://www.science.org/doi/10.1126/science.aef9553"
+    },
+    {
+     "name": "MIT News",
+     "url": "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-5",
+   "kind": "latest",
+   "area": "thermal",
+   "headline": "가동 중인 엔진 속 연소를 X선으로 실시간 관측",
+   "summary": "엔진 내부는 고압이고 진동이 심하며 빛이 통하지 않아, 실제 운전 중의 연소를 직접 측정하기가 어려웠다. 일본 연구진은 방사광의 고에너지 X선 콤프턴 산란을 이용해 글로 플러그가 달린 3.5cc 왕복동 메탄올 엔진의 연소를 실제 운전 조건에서 시간·공간 분해 측정했다. 콤프턴 프로파일을 분자 성분으로 분해한 결과, 연소는 거의 완전한 단일 단계 반응으로 진행됐다. 점화 지연은 약 0.33ms였고, 점화 후 약 0.6ms 안에 글로 플러그 근처 온도가 약 1300K까지 올랐다. 지름 6mm의 작은 연소실 안에서도 온도 차이가 최대 450K에 이를 만큼 불균일했다.",
+   "why": "메탄올·수소·암모니아 같은 차세대 연료의 연소를 실제 엔진 조건에서 정량적으로 진단하는 새 도구가 될 수 있다.",
+   "paper": {
+    "title": "Real-time x-ray imaging of combustion reaction inside an operating engine",
+    "authors": [
+     "Hiroyuki Yamase",
+     "Yuki Mizuno",
+     "Hiroaki Suzuki",
+     "Naruki Tsuji",
+     "외"
+    ],
+    "venue": "Communications Engineering",
+    "year": 2026,
+    "doi": "10.1038/s44172-026-00820-3",
+    "url": "https://doi.org/10.1038/s44172-026-00820-3",
+    "cited_by": null
+   },
+   "signals": [
+    "Nature 포트폴리오 공학 저널 11월 23일 게재"
+   ],
+   "sources": [
+    {
+     "name": "Communications Engineering 원문",
+     "url": "https://www.nature.com/articles/s44172-026-00820-3"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-6",
+   "kind": "trend",
+   "area": "dynamics",
+   "headline": "흐름 읽기: 메타물질, '고정된 구조'에서 '프로그래밍하는 기계'로",
+   "summary": "최근 2주 사이 주요 저널에 나온 메타물질 논문을 보면 공통된 방향이 보인다. 구조를 한 번 만들고 끝나는 것이 아니라, 온도·하중·파동에 따라 거동이 바뀌도록 '프로그래밍'한다. Nature의 척도 풍부 메타물질은 연결망의 불균일성으로 탄성파를 제어하고(오늘 톱기사), Communications Materials의 바이머티리얼 빔 메타구조는 열팽창 계수 차이를 이용해 단안정과 쌍안정 상태를 온도로 전환한다. Advanced Functional Materials에는 형상기억합금을 넣은 메타물질 셀이 탄성파를 이용해 논리 연산과 기억을 수행하는 '기계적 컴퓨팅' 회로가 실렸고, JMPS 최신호에도 다중안정 메타물질로 저주파 소리를 제어하는 연구가 이어졌다.",
+   "why": "재료가 감지하고 기억하고 반응하는 '기계적 지능(mechanical intelligence)'이 하나의 연구 흐름으로 자리 잡고 있다. 앞으로 소프트 로봇, 적응형 충격 흡수재, 전자 소자 없는 센서로 이어질 가능성이 크다.",
+   "signals": [
+    "2주간 core 저널 메타물질 논문 5편 이상",
+    "MIT News 보도"
+   ],
+   "sources": [
+    {
+     "name": "Nature — Scale-rich network-based metamaterials",
+     "url": "https://doi.org/10.1038/s41586-026-11191-2"
+    },
+    {
+     "name": "Communications Materials — Thermally programmable metamaterials",
+     "url": "https://doi.org/10.1038/s43246-026-01445-x"
+    },
+    {
+     "name": "Advanced Functional Materials — Thermoelastic wave-based logic",
+     "url": "https://doi.org/10.1002/adfm.79391"
+    },
+    {
+     "name": "JMPS — Multistable metamaterials for deep-subwavelength sound control",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0022509626004126"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-7",
+   "kind": "classic",
+   "area": "solids",
+   "headline": "오늘의 고전 — 유리는 왜 이론보다 약한가 — 그리피스의 파괴 이론",
+   "summary": "그리피스는 재료 안의 미세 균열이 자랄 때 방출되는 탄성 변형 에너지와 새로운 표면을 만드는 데 필요한 표면 에너지의 균형으로 파괴 조건을 설명했다. 이를 통해 유리 같은 취성 재료의 실제 강도가 원자 결합으로 계산한 이론 강도보다 훨씬 낮은 이유를 설명했다. 유리 섬유와 균열을 낸 유리관 실험으로 이론을 뒷받침했다. 에너지 관점의 균열 해석이라는 아이디어는 현대 파괴역학의 출발점이 되었다. 오늘 톱기사의 메타물질이 '변형을 퍼뜨려 에너지를 흡수한다'고 할 때, 그 기준이 되는 것도 그리피스가 세운 에너지 균형의 관점이다.",
+   "why": "항공기·원자로·교량 구조물의 결함 허용 설계와 수명 평가가 모두 이 에너지 균형 개념에 기반한다.",
+   "paper": {
+    "title": "VI. The phenomena of rupture and flow in solids",
+    "authors": [
+     "Alan Arnold Griffith"
+    ],
+    "venue": "Philosophical Transactions of the Royal Society A",
+    "year": 1921,
+    "doi": "10.1098/rsta.1921.0006",
+    "url": "https://doi.org/10.1098/rsta.1921.0006",
+    "cited_by": 16007
+   },
+   "sources": [
+    {
+     "name": "OpenAlex",
+     "url": "https://openalex.org/W1987576086"
+    },
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.1098/rsta.1921.0006"
+    },
+    {
+     "name": "Wikipedia: Fracture mechanics",
+     "url": "https://en.wikipedia.org/wiki/Fracture_mechanics"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24-8",
+   "kind": "brief",
+   "area": "manufacturing",
+   "headline": "단신: 책상 위 3D 프린터로 찍어낸 초속 4.7m 소프트 로봇",
+   "summary": "UC 샌디에이고 연구진이 복합 증기기관에서 착안한 이중 팽창 공압 발진기를 로봇 몸체에 통째로 3D 프린팅해 넣었다. 전자 장치 없이 고압 가스만으로 4상 압력 신호를 만들고, 육각 다리 로봇이 최고 초속 4.72m(추정 기계 출력 169W)로 달렸다. 거친 야외 지형과 물속에서도 움직였다.",
+   "paper": {
+    "title": "Printing powerful soft robots on a desktop",
+    "authors": [
+     "Yichen Zhai",
+     "Michael Thomas Tolley"
+    ],
+    "venue": "Science Robotics",
+    "year": 2026,
+    "doi": "10.1126/scirobotics.aei1264",
+    "url": "https://doi.org/10.1126/scirobotics.aei1264",
+    "cited_by": 0
+   },
+   "sources": [
+    {
+     "name": "Science Robotics 원문",
+     "url": "https://www.science.org/doi/10.1126/scirobotics.aei1264"
+    }
+   ]
+  }
+ ]
+}
