@@ -15,6 +15,7 @@ Sources:
 """
 import datetime as dt
 import email.utils
+import html
 import json
 import math
 import shutil
@@ -233,9 +234,27 @@ def rss(feed):
         if not title or not link or re.match(r"^(correction|retraction|author correction|publisher correction)", title, re.I):
             continue
         when = parse_date(t("pubDate") or t("updated") or t("published") or t(DC + "date"))
-        blurb = clean(t("description") or t("summary"))[:240]
-        out.append(item(title, link, name, kind, weight, when, blurb=blurb, venue=name))
+        desc = t("description") or t("summary") or t("{http://purl.org/rss/1.0/modules/content/}encoded")
+        blurb = clean(desc)[:280]
+        out.append(item(title, link, name, kind, weight, when, blurb=blurb, venue=name, image=image(e, desc)))
     return out
+
+
+MEDIA = "{http://search.yahoo.com/mrss/}"
+
+
+def image(e, desc):
+    """Best-effort thumbnail from an RSS entry: media:*, enclosure, then the first <img> in the description."""
+    for tag in (MEDIA + "thumbnail", MEDIA + "content", "enclosure"):
+        for el in e.iter(tag):
+            u = el.get("url") or ""
+            if u.startswith("http") and (tag != "enclosure" or (el.get("type") or "image").startswith("image")):
+                return html.unescape(u)
+    for raw in (desc or "", "".join(el.text or "" for el in e.iter("{http://purl.org/rss/1.0/modules/content/}encoded"))):
+        m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)', raw)
+        if m:
+            return html.unescape(m.group(1))
+    return None
 
 
 def norm(s):
