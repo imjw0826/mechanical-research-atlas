@@ -1,0 +1,53 @@
+"""Regression checks for the paper-only feed, without network requests."""
+import copy
+import datetime as dt
+import json
+import unittest
+from unittest.mock import patch
+
+import forfuturescientist_feed as feed
+
+
+class PaperFeedTests(unittest.TestCase):
+    def record(self, url="https://arxiv.org/abs/2611.34051", **changes):
+        record = feed.item("A recent research paper", url, "arXiv", "preprint", 10,
+                           dt.datetime(2026, 11, 25, tzinfo=dt.timezone.utc))
+        return dict(record, **changes)
+
+    def test_news_does_not_become_a_paper_because_of_its_publisher(self):
+        self.assertFalse(feed.is_paper(self.record("https://www.nature.com/articles/d41586-026-03800-x", kind="paper")))
+        self.assertFalse(feed.is_paper(self.record("https://news.mit.edu/story", kind="news")))
+        self.assertFalse(feed.is_paper(self.record("https://github.com/user/demo", kind="discussion")))
+        self.assertTrue(feed.is_paper(self.record("https://www.nature.com/articles/s41586-026-11228-6", kind="paper")))
+        self.assertFalse(feed.is_paper(self.record("https://www.science.org/doi/abs/10.1126/science.aem8414", kind="paper", blurb="Science, Page 945-945, November 2026.", abstract="Science, Page 945-945, November 2026.")))
+
+    def test_curated_publication_date_replaces_community_posting_date(self):
+        editorial = {"title":"Verified title", "url":"https://arxiv.org/abs/2611.34051", "published":"2026-11-25T09:30:49Z",
+                     "kind":"preprint", "venue":"arXiv", "headline":"왜 기억이 흔들릴까?", "summary":"원문에 근거한 해설"}
+        source = self.record(time="2026-11-28T00:00:00Z", points=135)
+        original = copy.deepcopy(source)
+        with patch.object(feed, "NOW", dt.datetime(2026, 11, 29, tzinfo=dt.timezone.utc)):
+            papers = feed.prepare_papers([source], [editorial])
+        self.assertEqual(len(papers), 1)
+        self.assertEqual(papers[0]["time"], editorial["published"])
+        self.assertEqual(papers[0]["points"], 135)
+        self.assertEqual(source, original)
+
+    def test_old_and_future_papers_cannot_be_promoted_by_an_explainer(self):
+        with patch.object(feed, "NOW", dt.datetime(2026, 11, 29, tzinfo=dt.timezone.utc)):
+            papers = feed.prepare_papers([self.record(time="2020-01-01T00:00:00Z"), self.record(url="https://arxiv.org/abs/2612.10000", time="2027-01-01T00:00:00Z")], [])
+        self.assertEqual(papers, [])
+
+    def test_arxiv_versions_share_one_reading_identity(self):
+        self.assertEqual(feed.paper_key("https://arxiv.org/pdf/2611.34051v2.pdf"), feed.paper_key("https://arxiv.org/abs/2611.34051"))
+
+    def test_huggingface_keeps_original_publication_and_abstract(self):
+        payload = [{"publishedAt":"2026-11-28T00:00:00Z", "paper":{"id":"2611.34051", "title":"Research", "publishedAt":"2026-11-25T09:30:49Z", "summary":"The original research abstract.", "authors":[]}}]
+        with patch.object(feed, "fetch", return_value=json.dumps(payload).encode()):
+            paper = feed.huggingface()[0]
+        self.assertEqual(paper["time"], "2026-11-25T09:30:49+00:00")
+        self.assertEqual(paper["abstract"], "The original research abstract.")
+
+
+if __name__ == "__main__":
+    unittest.main()

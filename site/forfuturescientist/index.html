@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>forfuturescientist — 오늘의 과학·공학</title>
-<meta name="description" content="가장 새로운 논문과 과학 뉴스, 그리고 시간이 증명한 고전 논문을 매일 아침 한 페이지로">
+<title>forfuturescientist — 요즘 주목받는 논문</title>
+<meta name="description" content="주목받는 최근 논문을 흥미로운 질문과 한국어 해설로 읽습니다. 연구의 핵심 결과, 방법, 의미와 한계까지.">
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -207,15 +207,15 @@ footer a{text-decoration:underline;text-underline-offset:2px}footer a:hover{colo
 @media (max-width:560px){.logo .word{display:none}.item{grid-template-columns:26px minmax(0,1fr)}.item .thumb{display:none}.side a.card{grid-template-columns:minmax(0,1fr) 84px}.search{flex:1 1 100%}.cgrid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="papers.css">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header>
   <div class="wrap bar">
-    <a class="logo" href="./" aria-label="forfuturescientist 처음으로"><span class="mark" aria-hidden="true"></span><span class="word">forfuturescientist</span></a>
     <div class="seg" role="tablist" aria-label="보기">
       <span class="pill" aria-hidden="true"></span>
-      <button role="tab" data-view="latest">최신</button>
+      <button role="tab" data-view="latest">최근 논문</button>
       <button role="tab" data-view="classics">고전</button>
     </div>
     <button class="icon-btn" id="theme" aria-label="밝기 전환" title="밝기 전환"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9"/></svg></button>
@@ -225,163 +225,10 @@ footer a{text-decoration:underline;text-underline-offset:2px}footer a:hover{colo
 <main id="main" class="wrap" tabindex="-1"></main>
 
 <div class="wrap"><footer>
-  forfuturescientist는 해커뉴스, Hugging Face Papers, arXiv, 학술지(Nature, Science, Cell, PNAS, PRL 등)와 과학 뉴스(Quanta, IEEE Spectrum, MIT News, New Scientist, NASA 등)에서 글을 모아 매일 06:00 KST에 순위를 새로 매깁니다.
-  순위는 출처의 무게와 커뮤니티 반응(해커뉴스 points, HF 추천 수)을 더하고, 시간이 지날수록 낮춥니다. 고전은 OpenAlex로 서지를 검증한 논문만 싣습니다.
+  최근 30일 안에 공개된 논문과 프리프린트를 모읍니다. 원문을 확인한 논문은 한국어로 핵심 결과와 한계를 풀어 씁니다. 커뮤니티 추천은 관심도의 신호이며 연구의 정확성이나 영향력을 보증하지 않습니다.
   <br><a href="process.html?doc=collection">수집 설명서</a> · <a href="process.html">제작 과정</a> · <a href="process.html?doc=sources">출처 기준</a> · <a href="issue.html">편집호 아카이브</a> · <a href="../">기계공학 연구 아틀라스</a>
 </footer></div>
 
-<script>
-const TOPICS={ai:["AI",265],robotics:["로봇",300],physics:["물리",230],space:["우주",285],bio:["생명·의학",350],earth:["지구·기후",185],energy:["에너지",85],materials:["재료",205],math:["수학",320],engineering:["공학",50],computing:["컴퓨팅",250],science:["과학",150]};
-const AREAS={robotics:["로봇",300],bio:["바이오",350],manufacturing:["설계·제조",50],fluids:["유체",230],thermal:["열·에너지",30],solids:["고체·구조",265],dynamics:["동역학·제어",185],materials:["재료",205],ai:["AI·계산",150]};
-const KIND={paper:"논문",preprint:"프리프린트",news:"뉴스",discussion:"토론"};
-const PAGE=24;
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safe=u=>/^https?:\/\//i.test(u||"")?u:null;
-const tc=h=>`--tc:oklch(.62 .15 ${h})`;
-const state={view:"latest",topic:"all",q:"",shown:PAGE,area:"all",lead:new Set()};
-let feed=null,classics=null;
-
-const ago=iso=>{if(!iso)return"";const m=Math.max(1,(Date.now()-new Date(iso))/6e4);return m<60?`${Math.round(m)}분 전`:m<1440?`${Math.round(m/60)}시간 전`:`${Math.round(m/1440)}일 전`};
-const topicOf=x=>TOPICS[x.topic]||TOPICS.science;
-function kicker(x,extra=""){const [n,h]=topicOf(x);return `<div class="kicker"><span class="topic" style="${tc(h)}">${esc(n)}</span><span class="dot"></span><span>${esc(x.source)}</span>${extra}</div>`}
-function media(x){
-  const [n,h]=topicOf(x),img=safe(x.image);
-  return `<div class="media" style="${tc(h)}"><div class="ph"><span>${esc(n)}</span></div>${img?`<img src="${esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>`;
-}
-function meta(x,{by=true,link=true}={}){
-  const m=[];
-  if(x.points!=null)m.push(`<span class="pts">${x.points} pts</span>`);
-  if(x.time)m.push(`<time datetime="${esc(x.time)}" title="${esc(new Date(x.time).toLocaleString("ko-KR"))}">${ago(x.time)}</time>`);
-  if(by&&x.by)m.push(`<span>${esc(x.by)}</span>`);
-  const d=safe(x.discussion);
-  if(d)m.push(link?`<a href="${esc(d)}" target="_blank" rel="noopener">${x.comments?`댓글 ${x.comments}`:"토론"}</a>`:`<span>${x.comments?`댓글 ${x.comments}`:"토론"}</span>`);
-  return `<div class="meta">${m.join("")}</div>`;
-}
-const href=x=>esc(safe(x.url)||"#");
-
-/* ---------- 최신 ---------- */
-function renderLatest(){
-  const S=feed.stories;
-  const hero=S.slice(0,12).find(x=>x.image)||S[0];
-  const side=S.filter(x=>x!==hero).slice(0,4);
-  state.lead=new Set([hero,...side]);
-  const gen=new Date(feed.generated);
-  const today=new Date().toLocaleDateString("ko-KR",{year:"numeric",month:"long",day:"numeric",weekday:"long"});
-  $("#main").innerHTML=`<div class="view-in">
-  <div class="dateline"><h1>오늘의 과학과 공학, <em>${S.length}</em>개의 소식</h1>
-    <p><span class="live">${esc(today)}</span> · ${gen.toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit"})} 업데이트</p></div>
-  <section class="lead" aria-label="주요 소식">
-    <a class="card hero" href="${href(hero)}" target="_blank" rel="noopener">${media(hero)}<div>${kicker(hero)}<h2>${esc(hero.title)}</h2>${hero.blurb&&!hero.blurb.includes(hero.title.slice(0,16))?`<p class="blurb">${esc(hero.blurb)}</p>`:""}${meta(hero,{link:false})}</div></a>
-    <div class="side">${side.map(x=>`<a class="card" href="${href(x)}" target="_blank" rel="noopener"><div>${kicker(x)}<h3>${esc(x.title)}</h3>${meta(x,{by:false,link:false})}</div>${media(x)}</a>`).join("")}</div>
-  </section>
-  <div class="toolbar" id="toolbar"><h2>최신 피드</h2><div class="chips" id="chips" role="group" aria-label="분야"></div>
-    <label class="search"><span hidden>검색</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색 ( / )" autocomplete="off" value="${esc(state.q)}"></label></div>
-  <div class="feedgrid"><div><ol class="feed" id="feed"></ol><div class="more" id="more"></div></div>${rail()}</div></div>`;
-  renderChips();renderFeed();
-  $("#q").addEventListener("input",e=>{clearTimeout(state.qt);state.qt=setTimeout(()=>{state.q=e.target.value.trim();state.shown=PAGE;sync();renderFeed()},120)});
-}
-function rail(){
-  const talked=feed.stories.filter(x=>x.comments).sort((a,b)=>b.comments-a.comments).slice(0,5);
-  const papers=feed.stories.filter(x=>x.kind==="paper"&&!state.lead.has(x)).slice(0,6);
-  const li=x=>`<li><a href="${href(x)}" target="_blank" rel="noopener">${esc(x.title)}</a><small>${esc(x.source)} · ${x.comments?`댓글 ${x.comments}`:ago(x.time)}</small></li>`;
-  return `<aside class="rail" aria-label="곁들여 보기">
-    <div class="panel"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>가장 많이 이야기된 글</h4><ol>${talked.map(li).join("")}</ol></div>
-    <div class="panel"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>이번 주 학술지 논문</h4><ol>${papers.map(li).join("")}</ol></div>
-    <div class="panel"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>오늘 읽은 출처</h4><div class="srcs">${Object.entries(feed.sources).filter(([,n])=>n).map(([k,n])=>`<span>${esc(k)}<b>${n}</b></span>`).join("")}</div></div>
-  </aside>`;
-}
-function pool(){
-  const filtered=state.topic!=="all"||state.q;
-  let s=feed.stories.filter(x=>filtered||!state.lead.has(x));
-  if(state.topic!=="all")s=s.filter(x=>x.topic===state.topic);
-  if(state.q){const q=state.q.toLowerCase();s=s.filter(x=>(x.title+" "+x.domain+" "+x.source+" "+(x.blurb||"")).toLowerCase().includes(q))}
-  return s;
-}
-function renderChips(){
-  const c={};feed.stories.forEach(x=>c[x.topic]=(c[x.topic]||0)+1);
-  $("#chips").innerHTML=[["all","전체",feed.stories.length],...Object.keys(TOPICS).filter(k=>c[k]).sort((a,b)=>c[b]-c[a]).map(k=>[k,TOPICS[k][0],c[k]])]
-    .map(([k,n,v])=>`<button class="chip" data-topic="${k}" aria-pressed="${state.topic===k}">${esc(n)}<b>${v}</b></button>`).join("");
-}
-function itemRow(x,i,from){
-  const img=safe(x.image);
-  return `<li class="item enter" style="--i:${i-from}"><span class="no">${String(i+1).padStart(2,"0")}</span>
-    <div>${kicker(x,`<span class="kind ${esc(x.kind)}">${KIND[x.kind]||""}</span>`)}
-      <h3><a href="${href(x)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.domain?`<span class="dom">${esc(x.domain)}</span>`:""}</h3>
-      ${x.blurb?`<p>${esc(x.blurb)}</p>`:""}${meta(x)}</div>
-    ${img?`<div class="thumb"><img src="${esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:"<span></span>"}</li>`;
-}
-function renderFeed(append=false){
-  const s=pool(),from=append?state.shown-PAGE:0;
-  const html=s.slice(from,state.shown).map((x,j)=>itemRow(x,from+j,from)).join("");
-  if(append)$("#feed").insertAdjacentHTML("beforeend",html);
-  else $("#feed").innerHTML=html||`<li class="empty">조건에 맞는 소식이 없습니다.</li>`;
-  $("#more").innerHTML=s.length>state.shown?`<button class="btn" id="morebtn">더 보기 · ${s.length-state.shown}</button>`:"";
-}
-
-/* ---------- 고전 ---------- */
-const ERAS=[["~1949","기초를 놓다",0,1949],["1950s","계산의 시작",1950,1959],["1960s","방법론의 시대",1960,1969],["1970–80s","현대 공학의 틀",1970,1989],["1990s–","데이터와 지능",1990,9999]];
-function renderClassics(){
-  const list=classics.filter(c=>state.area==="all"||c.area===state.area).sort((a,b)=>a.year-b.year);
-  const total=classics.reduce((s,c)=>s+(c.cited_by||0),0);
-  const counts={};classics.forEach(c=>counts[c.area]=(counts[c.area]||0)+1);
-  let i=0;
-  $("#main").innerHTML=`<div class="view-in">
-  <div class="dateline" style="padding-bottom:12px"><h1>시간이 증명한 <em>고전</em> 논문</h1></div>
-  <div class="c-hero"><p>오늘의 연구는 모두 어떤 논문 위에 서 있습니다. 유체·고체·제어·로봇·재료·바이오의 출발점이 된 논문을 골라, 무엇을 했고 왜 아직 중요한지 한국어로 정리했습니다. 카드를 누르면 펼쳐집니다.</p>
-    <div class="stats"><div><b>${classics.length}</b><span>편</span></div><div><b>${Math.min(...classics.map(c=>c.year))}</b><span>가장 오래된 해</span></div><div><b>${Math.round(total/1e3)}k</b><span>누적 인용</span></div></div></div>
-  <div class="toolbar"><div class="chips" role="group" aria-label="분야">${[["all","전체",classics.length],...Object.keys(AREAS).filter(k=>counts[k]).map(k=>[k,AREAS[k][0],counts[k]])].map(([k,n,v])=>`<button class="chip" data-area="${k}" aria-pressed="${state.area===k}">${esc(n)}<b>${v}</b></button>`).join("")}</div></div>
-  ${ERAS.map(([label,sub,a,b])=>{const cs=list.filter(c=>c.year>=a&&c.year<=b);if(!cs.length)return"";
-    return `<section class="era"><h3><b>${label}</b><span>${sub} · ${cs.length}편</span></h3><div class="cgrid">${cs.map(c=>classicCard(c,i++)).join("")}</div></section>`}).join("")}
-  </div>`;
-}
-function classicCard(c,i){
-  const [an,h]=AREAS[c.area]||["기타",270];
-  const links=(c.sources||[]).map(s=>{const u=safe(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`:""}).join("");
-  const au=(c.authors||[]).slice(0,3).join(", ")+((c.authors||[]).length>3?" 외":"");
-  return `<details class="ccard enter" style="--i:${i%16};${tc(h)}"><summary>
-    <div class="top"><span class="yr">${esc(c.year)}</span><span class="cites">인용 ${Number(c.cited_by||0).toLocaleString()}</span></div>
-    <h4>${esc(c.headline)}</h4><div class="en">${esc(c.title)} — ${esc(au)}, <i>${esc(c.venue)}</i></div><span class="area">${esc(an)}</span></summary>
-    <div class="body"><p>${esc(c.summary)}</p><p class="why"><b>왜 아직 중요한가</b>${esc(c.why)}</p><div class="links">${links}</div></div></details>`;
-}
-
-/* ---------- shell ---------- */
-function movePill(){
-  const b=document.querySelector(`.seg button[data-view="${state.view}"]`),p=$(".seg .pill");
-  document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-selected",x===b));
-  p.style.width=b.offsetWidth+"px";p.style.transform=`translateX(${b.offsetLeft}px)`;
-}
-function sync(){
-  const p=new URLSearchParams();
-  if(state.view!=="latest")p.set("view",state.view);
-  if(state.view==="latest"&&state.topic!=="all")p.set("topic",state.topic);
-  if(state.view==="latest"&&state.q)p.set("q",state.q);
-  if(state.view==="classics"&&state.area!=="all")p.set("area",state.area);
-  history.replaceState(null,"",p.toString()?"?"+p:location.pathname);
-}
-async function show(){
-  movePill();sync();
-  try{
-    if(state.view==="classics"){classics??=await (await fetch("feed/classics.json")).json();renderClassics()}
-    else{feed??=await (await fetch("feed/latest.json")).json();renderLatest()}
-  }catch(e){$("#main").innerHTML=`<p class="empty">불러오지 못했습니다: ${esc(e.message)}</p>`}
-}
-document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&b.dataset.view!==state.view){state.view=b.dataset.view;scrollTo({top:0});show()}});
-document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-topic]");
-  if(t){state.topic=t.dataset.topic;state.shown=PAGE;sync();renderChips();renderFeed();
-    const top=$("#toolbar").getBoundingClientRect().top;if(top<0||top>innerHeight)$("#toolbar").scrollIntoView({behavior:"smooth"});return}
-  const a=e.target.closest("[data-area]");
-  if(a){state.area=a.dataset.area;sync();renderClassics();return}
-  if(e.target.id==="morebtn"){state.shown+=PAGE;renderFeed(true)}
-});
-document.addEventListener("keydown",e=>{const q=$("#q");if(e.key==="/"&&q&&document.activeElement!==q){e.preventDefault();q.focus()}});
-$("#theme").addEventListener("click",()=>{const d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
-  d.dataset.theme=dark?"light":"dark";localStorage.setItem("ffs-theme",d.dataset.theme)});
-addEventListener("resize",movePill);
-{const t=localStorage.getItem("ffs-theme");if(t)document.documentElement.dataset.theme=t;
- const p=new URLSearchParams(location.search);state.view=p.get("view")==="classics"?"classics":"latest";state.topic=p.get("topic")||"all";state.q=p.get("q")||"";state.area=p.get("area")||"all"}
-show();document.fonts&&document.fonts.ready.then(movePill);
-</script>
+<script src="app.js" defer></script>
 </body>
 </html>

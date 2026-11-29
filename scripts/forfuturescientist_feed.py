@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""forfuturescientist: build the Hacker-News-style front page feed.
+"""Build a recent-paper feed with verified Korean paper explainers.
 
 Usage: forfuturescientist_feed.py [--hours 72] [--out site/forfuturescientist/feed]
 
@@ -11,7 +11,7 @@ Sources:
   Hacker News (Algolia)  — stories with points, filtered to science/engineering
   Hugging Face papers    — daily AI papers with upvotes
   arXiv                  — newest preprints across AI, robotics, physics, bio, math
-  RSS                    — journals (Nature, Science, Cell, PNAS…) and science news
+  RSS                    — primary journal research, excluding news and commentary
 """
 import datetime as dt
 import email.utils
@@ -27,6 +27,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "forfuturescientist/2.0 (+https://github.com/imjw0826/mechanical-research-atlas)"}
@@ -65,7 +66,6 @@ ARXIV_CATS = {
 # name, url, kind, base weight (rough stand-in for "points" of a fresh item)
 FEEDS = [
     ("Nature", "https://www.nature.com/nature.rss", "paper", 44),
-    ("Nature News", "https://www.nature.com/nature/articles?type=news&format=rss", "news", 36),
     ("Science", "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science", "paper", 42),
     ("Science Advances", "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv", "paper", 22),
     ("Science Robotics", "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=scirobotics", "paper", 26),
@@ -77,15 +77,6 @@ FEEDS = [
     ("Nature Physics", "https://www.nature.com/nphys.rss", "paper", 26),
     ("Communications Engineering", "https://www.nature.com/commseng.rss", "paper", 10),
     ("Physical Review Letters", "https://feeds.aps.org/rss/recent/prl.xml", "paper", 20),
-    ("Quanta Magazine", "https://api.quantamagazine.org/feed/", "news", 44),
-    ("IEEE Spectrum", "https://spectrum.ieee.org/feeds/feed.rss", "news", 30),
-    ("MIT News", "https://news.mit.edu/rss/research", "news", 28),
-    ("Phys.org", "https://phys.org/rss-feed/breaking/", "news", 18),
-    ("TechXplore", "https://techxplore.com/rss-feed/", "news", 16),
-    ("ScienceDaily", "https://www.sciencedaily.com/rss/top/science.xml", "news", 18),
-    ("New Scientist", "https://www.newscientist.com/feed/home/", "news", 24),
-    ("Ars Technica Science", "https://feeds.arstechnica.com/arstechnica/science", "news", 28),
-    ("NASA", "https://www.nasa.gov/news-release/feed/", "news", 20),
     ("engrXiv", "https://engrxiv.org/gateway/plugin/WebFeedGatewayPlugin/rss2", "preprint", 6),
 ]
 
@@ -187,8 +178,9 @@ def huggingface():
             continue
         out.append(item(paper.get("title", ""), f"https://arxiv.org/abs/{paper['id']}", "HF Papers", "paper",
                         12 + 7 * math.log2(1 + (paper.get("upvotes") or 0)),
-                        parse_date(p.get("publishedAt") or paper.get("publishedAt")), topic="ai", points=paper.get("upvotes") or 0, comments=p.get("numComments") or 0,
+                        parse_date(paper.get("publishedAt") or p.get("publishedAt")), topic="ai", points=paper.get("upvotes") or 0, comments=p.get("numComments") or 0,
                         discussion=f"https://huggingface.co/papers/{paper['id']}",
+                        abstract=clean(paper.get("summary", "")), blurb=clean(paper.get("summary", ""))[:280],
                         by=", ".join(a.get("name", "") for a in paper.get("authors", [])[:2])))
     return out
 
@@ -206,6 +198,8 @@ def arxiv(tp, cats, n=6):
         authors = [a.findtext("a:name", "", ns) for a in e.findall("a:author", ns)]
         out.append(item(e.findtext("a:title", "", ns), e.findtext("a:id", "", ns), "arXiv", "preprint", 5,
                         parse_date(e.findtext("a:published", "", ns)), topic=tp,
+                        abstract=clean(e.findtext("a:summary", "", ns)),
+                        blurb=clean(e.findtext("a:summary", "", ns))[:280],
                         by=authors[0] + (" et al." if len(authors) > 1 else "") if authors else None,
                         venue=cats[0]))
     return out
@@ -236,7 +230,12 @@ def rss(feed):
         when = parse_date(t("pubDate") or t("updated") or t("published") or t(DC + "date"))
         desc = t("description") or t("summary") or t("{http://purl.org/rss/1.0/modules/content/}encoded")
         blurb = clean(desc)[:280]
-        out.append(item(title, link, name, kind, weight, when, blurb=blurb, venue=name, image=image(e, desc)))
+        sections = " ".join((el.text or "") for el in e.iter()
+                            if el.tag.rsplit("}", 1)[-1] in {"type", "section", "category"})
+        record = item(title, link, name, kind, weight, when, blurb=blurb,
+                      abstract=clean(desc), venue=name, image=image(e, desc))
+        if is_paper(record) and not NON_RESEARCH.search(sections):
+            out.append(record)
     return out
 
 
@@ -282,6 +281,9 @@ def merge(items):
         if it["points"] is not None:
             cur["points"] = (cur["points"] or 0) + it["points"]
         cur["also"].append({"source": it["source"], "url": it.get("discussion") or it["url"]})
+        for field in ("abstract", "blurb", "image", "by", "venue"):
+            if not cur.get(field) and it.get(field):
+                cur[field] = it[field]
         if it["source"] == "Hacker News":  # HN discussion is the comment link of record
             cur.update(comments=it.get("comments", 0), discussion=it["discussion"], by=cur.get("by") or it.get("by"))
         if it["time"] and (not cur["time"] or it["time"] < cur["time"]):
@@ -304,36 +306,109 @@ def rank(it):
     return (it["heat"] + 1) / (hours + 8) ** 1.1
 
 
+NON_RESEARCH = re.compile(r"\b(news|editorial|perspective|commentary|correction|retraction|obituary|podcast|book review|expression of concern)\b", re.I)
+
+
+def paper_key(url):
+    """The same paper keeps its reading URL across publishers and version changes."""
+    match = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", url or "")
+    if match:
+        return "arxiv:" + match.group(1)
+    match = re.search(r"(10\.\d{4,9}/[^\s?#]+)", url or "")
+    if match:
+        return "doi:" + match.group(1).removesuffix(".pdf").lower()
+    return re.sub(r"[?#].*$", "", url or "").rstrip("/")
+
+
+def is_paper(record):
+    if record.get("kind") not in {"paper", "preprint"}:
+        return False
+    url = record.get("url", "")
+    if not url.startswith(("http://", "https://")):
+        return False
+    host = domain(url)
+    if NON_RESEARCH.search(record.get("title", "")):
+        return False
+    # TOC-only single-page entries are often editorials/book notices, not studies.
+    pages = re.search(r"\bPage\s+(\d+)\s*[-–]\s*(\d+)", record.get("blurb", ""))
+    if host.endswith("science.org") and pages and pages[1] == pages[2] and len(record.get("abstract", "")) < 180:
+        return False
+    # Nature's general RSS also contains journalism with d41586 identifiers.
+    if host.endswith("nature.com"):
+        return bool(re.search(r"/articles/s\d{5}-", url))
+    return host in {"arxiv.org", "export.arxiv.org", "doi.org", "www.doi.org", "openreview.net",
+                    "eprint.iacr.org", "science.org", "cell.com", "pnas.org", "journals.aps.org",
+                    "link.aps.org", "pubs.acs.org", "sciencedirect.com", "ieeexplore.ieee.org", "engrxiv.org"}
+
+
+def prepare_papers(records, explainers):
+    """Only recent primary papers survive; curated prose never changes paper facts."""
+    annotations = {paper_key(e["url"]): e for e in explainers}
+    candidates = [dict(r) for r in records if is_paper(r)]
+    present = {paper_key(r["url"]) for r in candidates}
+    for key, e in annotations.items():
+        if key not in present:
+            candidates.append(item(e["title"], e["url"], e["venue"], e["kind"], 25,
+                                   parse_date(e["published"]), by=e.get("authors"), abstract=e.get("abstract", "")))
+    cutoff = NOW - dt.timedelta(days=30)
+    result = []
+    for r in merge(candidates):
+        key = paper_key(r["url"])
+        e = annotations.get(key)
+        # Curated publication metadata is checked against the primary paper.
+        if e:
+            r.update(title=e["title"], time=e["published"], kind=e["kind"], venue=e["venue"],
+                     by=e.get("authors") or r.get("by"), headline=e["headline"],
+                     blurb=e["summary"], explainer=e)
+        when = parse_date(r.get("time"))
+        if not when or not (cutoff < when <= NOW + dt.timedelta(hours=12)):
+            continue
+        r["id"] = key
+        if "arxiv.org" in domain(r["url"]):
+            r["kind"] = "preprint"
+        r["rank_score"] = round(rank(r), 4)
+        result.append(r)
+    # Recent, source-checked explainers lead; community interest sorts each group.
+    return sorted(result, key=lambda r: (not bool(r.get("explainer")), -r["rank_score"]))[:160]
+
+
 def main():
     hours = int(sys.argv[sys.argv.index("--hours") + 1]) if "--hours" in sys.argv else 72
     out_dir = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join(ROOT, "site", "forfuturescientist", "feed")
 
-    with ThreadPoolExecutor(8) as pool:
-        rss_jobs = [pool.submit(rss, f) for f in FEEDS]
-        hn_job, hf_job = pool.submit(hackernews, hours), pool.submit(huggingface)
-        arx = []
-        for tp, cats in ARXIV_CATS.items():  # sequential: arXiv rate limit
-            arx += arxiv(tp, cats)
-        counts = {"Hacker News": len(hn := hn_job.result()), "HF Papers": len(hf := hf_job.result()), "arXiv": len(arx)}
-        feed_items = []
-        for f, j in zip(FEEDS, rss_jobs):
-            got = j.result()
-            counts[f[0]] = len(got)
-            feed_items += got
-
-    cutoff = NOW - dt.timedelta(days=10)
-    pool_items = [i for i in hn + hf + arx + feed_items
-                  if i["title"] and (not i["time"] or (cutoff < parse_date(i["time"]) <= NOW + dt.timedelta(hours=12)))]
-    stories = merge(pool_items)
-    for s in stories:
-        s["rank_score"] = round(rank(s), 4)
-        if not s["also"]:
-            s.pop("also")
-    stories.sort(key=lambda s: -s["rank_score"])
-    stories = stories[:240]
+    if "--from-cache" in sys.argv:
+        cached = os.path.join(out_dir, "latest.json")
+        records = json.load(open(cached))["stories"]
+        counts = {}
+    else:
+        with ThreadPoolExecutor(8) as pool:
+            rss_jobs = [pool.submit(rss, f) for f in FEEDS]
+            hn_job, hf_job = pool.submit(hackernews, hours), pool.submit(huggingface)
+            arx = []
+            for tp, cats in ARXIV_CATS.items():  # sequential: arXiv rate limit
+                arx += arxiv(tp, cats)
+            counts = {"Hacker News": len(hn := hn_job.result()), "HF Papers": len(hf := hf_job.result()), "arXiv": len(arx)}
+            feed_items = []
+            for f, j in zip(FEEDS, rss_jobs):
+                got = j.result()
+                counts[f[0]] = len(got)
+                feed_items += got
+            records = hf + arx + feed_items
+            # HN is an attention signal, never a source of standalone news items.
+            signals = {paper_key(s["url"]): s for s in hn}
+            for record in records:
+                signal = signals.get(paper_key(record["url"]))
+                if signal:
+                    record.update(heat=record["heat"] + signal["heat"], discussion=signal["discussion"],
+                                  comments=signal.get("comments", 0), hn_points=signal["points"])
+    editorial_path = os.path.join(ROOT, "data", "forfuturescientist", "explainers.json")
+    explainers = json.load(open(editorial_path))["papers"]
+    stories = prepare_papers(records, explainers)
+    counts = dict(Counter(s["source"] for s in stories))
 
     log("sources:", json.dumps(counts, ensure_ascii=False))
-    doc = {"generated": NOW.isoformat(timespec="seconds"), "window_hours": hours, "sources": counts,
+    doc = {"generated": NOW.isoformat(timespec="seconds"), "window_hours": 30 * 24, "sources": counts,
+           "focus": "research-papers", "explained_count": sum(bool(s.get("explainer")) for s in stories),
            "count": len(stories), "stories": stories}
     os.makedirs(out_dir, exist_ok=True)
     for name in ("latest.json", NOW.astimezone(dt.timezone(dt.timedelta(hours=9))).date().isoformat() + ".json"):
