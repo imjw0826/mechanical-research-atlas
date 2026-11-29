@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "0 21 * * *"   # 06:00 KST — refresh the forfuturescientist feed daily
 
 permissions:
   contents: read
@@ -22,6 +24,9 @@ jobs:
         uses: actions/checkout@v7
       - name: Configure Pages
         uses: actions/configure-pages@v6
+      - name: Refresh forfuturescientist feed
+        continue-on-error: true   # keep the committed feed if a source is down
+        run: python3 scripts/forfuturescientist_feed.py
       - name: Prepare website
         run: |
           mkdir -p _site
