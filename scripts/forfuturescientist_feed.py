@@ -32,6 +32,10 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "forfuturescientist/2.0 (+https://github.com/imjw0826/mechanical-research-atlas)"}
 NOW = dt.datetime.now(dt.timezone.utc)
+HF_LIMIT = 100
+RSS_LIMIT = 30
+ARXIV_LIMIT = 12
+MAX_PAPERS = 300
 
 # Topic tags: first match wins, so specific topics come before broad ones.
 TOPICS = [
@@ -75,6 +79,9 @@ FEEDS = [
     ("Nature Energy", "https://www.nature.com/nenergy.rss", "paper", 26),
     ("Nature Machine Intelligence", "https://www.nature.com/natmachintell.rss", "paper", 26),
     ("Nature Physics", "https://www.nature.com/nphys.rss", "paper", 26),
+    ("Nature Communications", "https://www.nature.com/ncomms.rss", "paper", 20),
+    ("Nature Chemistry", "https://www.nature.com/nchem.rss", "paper", 24),
+    ("Nature Biotechnology", "https://www.nature.com/nbt.rss", "paper", 26),
     ("Communications Engineering", "https://www.nature.com/commseng.rss", "paper", 10),
     ("Physical Review Letters", "https://feeds.aps.org/rss/recent/prl.xml", "paper", 20),
     ("engrXiv", "https://engrxiv.org/gateway/plugin/WebFeedGatewayPlugin/rss2", "preprint", 6),
@@ -170,7 +177,7 @@ def hackernews(hours):
 
 
 def huggingface():
-    raw = fetch("https://huggingface.co/api/daily_papers?limit=60")
+    raw = fetch(f"https://huggingface.co/api/daily_papers?limit={HF_LIMIT}")
     out = []
     for p in json.loads(raw) if raw else []:
         paper = p.get("paper") or {}
@@ -185,7 +192,7 @@ def huggingface():
     return out
 
 
-def arxiv(tp, cats, n=6):
+def arxiv(tp, cats, n=ARXIV_LIMIT):
     raw = fetch("https://export.arxiv.org/api/query?" + urllib.parse.urlencode(
         {"search_query": " OR ".join(f"cat:{c}" for c in cats), "sortBy": "submittedDate", "sortOrder": "descending",
          "max_results": n}))
@@ -217,7 +224,7 @@ def rss(feed):
     A, R, DC = "{http://www.w3.org/2005/Atom}", "{http://purl.org/rss/1.0/}", "{http://purl.org/dc/elements/1.1/}"
     entries = root.findall(".//item") or root.findall(f".//{A}entry") or root.findall(f".//{R}item")
     out = []
-    for e in entries[:15]:
+    for e in entries[:RSS_LIMIT]:
         def t(tag):
             for c in (tag, A + tag, R + tag):
                 el = e.find(c)
@@ -357,7 +364,8 @@ def prepare_papers(records, explainers):
         e = annotations.get(key)
         # Curated publication metadata is checked against the primary paper.
         if e:
-            r.update(title=e["title"], time=e["published"], kind=e["kind"], venue=e["venue"],
+            r.update(title=e["title"], url=e["url"], domain=domain(e["url"]),
+                     time=e["published"], kind=e["kind"], venue=e["venue"],
                      by=e.get("authors") or r.get("by"), headline=e["headline"],
                      blurb=e["summary"], explainer=e)
         when = parse_date(r.get("time"))
@@ -369,17 +377,31 @@ def prepare_papers(records, explainers):
         r["rank_score"] = round(rank(r), 4)
         result.append(r)
     # Recent, source-checked explainers lead; community interest sorts each group.
-    return sorted(result, key=lambda r: (not bool(r.get("explainer")), -r["rank_score"]))[:160]
+    return sorted(result, key=lambda r: (not bool(r.get("explainer")), -r["rank_score"]))[:MAX_PAPERS]
+
+
+def combine_with_cache(live, cached):
+    """Live records replace cached votes; absent papers stay eligible for 30 days."""
+    result = list(live)
+    seen = {paper_key(r["url"]) for r in result}
+    for record in cached:
+        key = paper_key(record["url"])
+        if key not in seen:
+            result.append(record)
+            seen.add(key)
+    return result
 
 
 def main():
     hours = int(sys.argv[sys.argv.index("--hours") + 1]) if "--hours" in sys.argv else 72
     out_dir = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join(ROOT, "site", "forfuturescientist", "feed")
+    cache_path = os.path.join(out_dir, "latest.json")
+    cached = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
+    carried = 0
 
     if "--from-cache" in sys.argv:
-        cached = os.path.join(out_dir, "latest.json")
-        records = json.load(open(cached))["stories"]
-        counts = {}
+        records = cached.get("stories", [])
+        candidate_counts = cached.get("collection", {}).get("candidate_counts", {})
     else:
         with ThreadPoolExecutor(8) as pool:
             rss_jobs = [pool.submit(rss, f) for f in FEEDS]
@@ -401,6 +423,12 @@ def main():
                 if signal:
                     record.update(heat=record["heat"] + signal["heat"], discussion=signal["discussion"],
                                   comments=signal.get("comments", 0), hn_points=signal["points"])
+            candidate_counts = counts.copy()
+        # Keep still-recent cached papers when a feed is unavailable or paginated.
+        # Replace duplicate cache entries with live records instead of adding votes.
+        fresh_count = len(records)
+        records = combine_with_cache(records, cached.get("stories", []))
+        carried = len(records) - fresh_count
     editorial_path = os.path.join(ROOT, "data", "forfuturescientist", "explainers.json")
     explainers = json.load(open(editorial_path))["papers"]
     stories = prepare_papers(records, explainers)
@@ -409,6 +437,10 @@ def main():
     log("sources:", json.dumps(counts, ensure_ascii=False))
     doc = {"generated": NOW.isoformat(timespec="seconds"), "window_hours": 30 * 24, "sources": counts,
            "focus": "research-papers", "explained_count": sum(bool(s.get("explainer")) for s in stories),
+           "collection": {"mode": "editorial-only" if "--from-cache" in sys.argv else "live",
+                          "candidate_counts": candidate_counts, "cache_carried_candidates": carried,
+                          "limits": {"hf": HF_LIMIT, "rss_per_feed": RSS_LIMIT,
+                                     "arxiv_per_group": ARXIV_LIMIT, "display": MAX_PAPERS}},
            "count": len(stories), "stories": stories}
     os.makedirs(out_dir, exist_ok=True)
     for name in ("latest.json", NOW.astimezone(dt.timezone(dt.timedelta(hours=9))).date().isoformat() + ".json"):

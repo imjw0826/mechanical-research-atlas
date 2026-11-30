@@ -4,6 +4,7 @@ body{font-size:16px}
 .reading-intro{padding:48px 0 28px;display:flex;justify-content:space-between;gap:24px;align-items:end}
 .reading-intro h1{font-size:clamp(28px,4vw,44px);line-height:1.2;letter-spacing:-.045em;margin:0 0 12px;font-weight:750}
 .reading-intro p{margin:0;color:var(--muted-foreground);font-size:16px}
+.reading-intro .feed-note{margin-top:12px;font-size:14px}.feed-note a{text-decoration:underline;text-underline-offset:3px}
 .edition-date{white-space:nowrap;font:13px var(--mono);color:var(--muted-foreground)}
 .paper-lead{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:36px;padding-bottom:36px;border-bottom:1px solid var(--border)}
 .spotlight{padding:30px 32px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-xl);display:flex;flex-direction:column;align-items:start;min-height:340px;box-shadow:var(--shadow)}
