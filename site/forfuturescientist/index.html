@@ -9,6 +9,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/style.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
 <style>
 /* shadcn/ui neutral tokens + one warm brand hue; motion tokens after transitions.dev (transform/opacity, ease-out) */
 :root{
@@ -21,6 +24,7 @@
   --shadow:0 1px 2px oklch(0 0 0 / .04),0 4px 16px -4px oklch(0 0 0 / .06);
   --shadow-lg:0 2px 4px oklch(0 0 0 / .04),0 16px 40px -12px oklch(0 0 0 / .14);
   --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",system-ui,sans-serif;
+  --serif:"Noto Serif KR","Apple Myungjo","AppleMyungjo","Nanum Myeongjo",serif;
   --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease-out:cubic-bezier(.23,1,.32,1);--d1:150ms;--d2:240ms;--d3:420ms;
 }
@@ -64,6 +68,8 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in oklch,var(--back
 .seg button{position:relative;z-index:1;height:32px;padding:0 16px;border:0;border-radius:999px;background:none;cursor:pointer;font-size:14px;font-weight:600;color:var(--muted-foreground);transition:color var(--d1) var(--ease-out)}
 .seg button[aria-selected="true"]{color:var(--foreground)}
 .seg .pill{position:absolute;top:3px;left:0;height:32px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);transition:transform var(--d2) var(--ease-out),width var(--d2) var(--ease-out)}
+.page-title{margin:0;min-width:0;font-size:19px;font-weight:750;letter-spacing:-.035em;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:560px){.page-title{font-size:15px;white-space:normal;line-height:1.25}}
 .icon-btn{display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:999px;background:none;color:var(--muted-foreground);cursor:pointer;transition:background var(--d1) var(--ease-out),color var(--d1) var(--ease-out)}
 .icon-btn:hover{background:var(--accent);color:var(--foreground)}
 .icon-btn svg{width:17px;height:17px}
@@ -213,6 +219,7 @@ footer a{text-decoration:underline;text-underline-offset:2px}footer a:hover{colo
 <a class="skip" href="#main">본문 바로가기</a>
 <header>
   <div class="wrap bar">
+    <h1 class="page-title" id="page-title">요즘, 어떤 논문이 재밌을까?</h1>
     <div class="seg" role="tablist" aria-label="보기">
       <span class="pill" aria-hidden="true"></span>
       <button role="tab" data-view="latest">최근 논문</button>
