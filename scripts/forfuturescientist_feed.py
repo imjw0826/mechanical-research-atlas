@@ -343,6 +343,9 @@ def is_paper(record):
     # Nature's general RSS also contains journalism with d41586 identifiers.
     if host.endswith("nature.com"):
         return bool(re.search(r"/articles/s\d{5}-", url))
+    # science.org/content/... is journalism; studies live under /doi/.
+    if host.endswith("science.org"):
+        return "/doi/" in url
     return host in {"arxiv.org", "export.arxiv.org", "doi.org", "www.doi.org", "openreview.net",
                     "eprint.iacr.org", "science.org", "cell.com", "pnas.org", "journals.aps.org",
                     "link.aps.org", "pubs.acs.org", "sciencedirect.com", "ieeexplore.ieee.org", "engrxiv.org"}
@@ -369,7 +372,11 @@ def prepare_papers(records, explainers):
                      by=e.get("authors") or r.get("by"), headline=e["headline"],
                      blurb=e["summary"], explainer=e)
         when = parse_date(r.get("time"))
-        if not when or not (cutoff < when <= NOW + dt.timedelta(hours=12)):
+        # A weekly pick may be an older paper that was discussed this week; it stays
+        # for 30 days from the pick, not from publication.
+        picked = parse_date(e.get("picked_at")) if e else None
+        recent = cutoff < when if when else False
+        if not when or when > NOW + dt.timedelta(hours=12) or not (recent or (picked and picked > cutoff)):
             continue
         r["id"] = key
         if "arxiv.org" in domain(r["url"]):
@@ -377,7 +384,25 @@ def prepare_papers(records, explainers):
         r["rank_score"] = round(rank(r), 4)
         result.append(r)
     # Recent, source-checked explainers lead; community interest sorts each group.
-    return sorted(result, key=lambda r: (not bool(r.get("explainer")), -r["rank_score"]))[:MAX_PAPERS]
+    # The newest weekly pick comes first, then older picks, then the rest by attention.
+    return sorted(result, key=lambda r: (not bool(r.get("explainer")), week_order(r), -r["rank_score"]))[:MAX_PAPERS]
+
+
+def week_order(record):
+    """Sort key: later ISO weeks first; explainers without a week after every weekly pick."""
+    week = (record.get("explainer") or {}).get("week") or ""
+    match = re.match(r"(\d{4})-W(\d{2})$", week)
+    return -(int(match[1]) * 100 + int(match[2])) if match else 0
+
+
+def latest_week(stories):
+    weeks = sorted({s["explainer"]["week"] for s in stories if (s.get("explainer") or {}).get("week")})
+    if not weeks:
+        return None
+    year, wk = weeks[-1].split("-W")
+    start = dt.date.fromisocalendar(int(year), int(wk), 1)
+    return {"id": weeks[-1], "from": start.isoformat(), "to": (start + dt.timedelta(days=6)).isoformat(),
+            "count": sum((s.get("explainer") or {}).get("week") == weeks[-1] for s in stories)}
 
 
 def combine_with_cache(live, cached):
@@ -436,7 +461,7 @@ def main():
 
     log("sources:", json.dumps(counts, ensure_ascii=False))
     doc = {"generated": NOW.isoformat(timespec="seconds"), "window_hours": 30 * 24, "sources": counts,
-           "focus": "research-papers", "explained_count": sum(bool(s.get("explainer")) for s in stories),
+           "focus": "research-papers", "week": latest_week(stories), "explained_count": sum(bool(s.get("explainer")) for s in stories),
            "collection": {"mode": "editorial-only" if "--from-cache" in sys.argv else "live",
                           "candidate_counts": candidate_counts, "cache_carried_candidates": carried,
                           "limits": {"hf": HF_LIMIT, "rss_per_feed": RSS_LIMIT,

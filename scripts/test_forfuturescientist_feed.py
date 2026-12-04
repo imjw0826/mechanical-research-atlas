@@ -72,6 +72,30 @@ class PaperFeedTests(unittest.TestCase):
         with patch.object(feed, "NOW", dt.datetime(2026, 11, 30, tzinfo=dt.timezone.utc)):
             self.assertEqual(feed.prepare_papers([record], [verified]), [])
 
+    def test_weekly_pick_of_an_older_paper_stays_for_thirty_days_from_the_pick(self):
+        editorial = {"title":"Older paper", "url":"https://arxiv.org/abs/2609.37693", "published":"2026-09-29T14:36:16Z",
+                     "kind":"preprint", "venue":"arXiv", "headline":"왜 이번 주에 화제가 됐을까?", "summary":"해설",
+                     "week":"2026-W48", "picked_at":"2026-11-30"}
+        with patch.object(feed, "NOW", dt.datetime(2026, 12, 4, tzinfo=dt.timezone.utc)):
+            papers = feed.prepare_papers([], [editorial])
+        self.assertEqual([p["id"] for p in papers], ["arxiv:2609.37693"])
+        with patch.object(feed, "NOW", dt.datetime(2027, 1, 15, tzinfo=dt.timezone.utc)):
+            self.assertEqual(feed.prepare_papers([], [editorial]), [])
+
+    def test_newest_weekly_picks_lead_the_list(self):
+        base = {"kind":"preprint", "venue":"arXiv", "headline":"질문?", "summary":"해설", "published":"2026-11-25T00:00:00Z"}
+        older = dict(base, title="A", url="https://arxiv.org/abs/2611.00001", week="2026-W47", picked_at="2026-11-23")
+        newer = dict(base, title="B", url="https://arxiv.org/abs/2611.00002", week="2026-W48", picked_at="2026-11-30")
+        plain = dict(base, title="C", url="https://arxiv.org/abs/2611.00003")
+        with patch.object(feed, "NOW", dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc)):
+            papers = feed.prepare_papers([], [plain, older, newer])
+        self.assertEqual([p["title"] for p in papers], ["B", "A", "C"])
+        self.assertEqual(feed.latest_week(papers)["id"], "2026-W48")
+
+    def test_science_news_articles_are_not_papers(self):
+        self.assertFalse(feed.is_paper(self.record("https://www.science.org/content/article/some-news", kind="paper")))
+        self.assertTrue(feed.is_paper(self.record("https://www.science.org/doi/10.1126/science.abc1234", kind="paper")))
+
 
 if __name__ == "__main__":
     unittest.main()

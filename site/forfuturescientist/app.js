@@ -34,7 +34,16 @@ function filteredPapers() {
 function renderList() {
   const all = filteredPapers();
   const list = state.q ? all : all.filter(p => !state.featured.has(p.id));
-  $('#paper-list').innerHTML = list.slice(0,state.shown).map(paperRow).join('') || '<li class="empty">검색 결과가 없습니다. 다른 제목이나 저자 이름으로 찾아보세요.</li>';
+  const week = !state.q && feed.week;
+  const inWeek = p => week && p.explainer?.week === week.id;
+  const head = (label, sub) => `<li class="list-head"><h2>${label}</h2>${sub ? `<span>${sub}</span>` : ''}</li>`;
+  const rows = list.slice(0,state.shown).map((p,i,arr) => {
+    let h = '';
+    if (week && i === 0 && inWeek(p)) h = head('이번 주의 논문', `${date(week.from)} – ${date(week.to)}`);
+    if (week && !inWeek(p) && (i === 0 || inWeek(arr[i-1]))) h = head('지난 논문', '');
+    return h + paperRow(p);
+  });
+  $('#paper-list').innerHTML = rows.join('') || '<li class="empty">검색 결과가 없습니다. 다른 제목이나 저자 이름으로 찾아보세요.</li>';
   $('#more').innerHTML = list.length > state.shown ? `<button class="btn" id="morebtn">논문 더 보기 · ${list.length-state.shown}편</button>` : '';
   $('#result-count').textContent = state.q ? `${all.length}편의 검색 결과` : '최근 논문';
 }
@@ -53,7 +62,7 @@ function renderPaper(paper) {
   const e = paper.explainer;
   const abstract = paper.abstract || ((paper.blurb || '').length > 180 ? paper.blurb : '');
   const blocks = e?.sections || [{title:abstract ? '원문 초록' : '논문 정보',body:abstract || '아래 논문 원문에서 연구의 초록과 실험 조건을 확인할 수 있습니다.'}];
-  $('#main').innerHTML = `<article class="reader view-in"><a class="back-link" href="#">논문 목록으로</a>${metadata(paper)}<h1>${esc(title(paper))}</h1>${paper.headline ? `<p class="original-title" lang="en">${esc(paper.title)}</p>` : ''}${paper.by ? `<p class="original-title">${esc(paper.by)}</p>` : ''}${e ? `<p class="standfirst">${esc(e.summary)}</p>` : ''}
+  $('#main').innerHTML = `<article class="reader view-in"><a class="back-link" href="#">논문 목록으로</a>${metadata(paper)}<h1>${esc(title(paper))}</h1>${paper.headline ? `<p class="original-title" lang="en">${esc(paper.title)}</p>` : ''}${paper.by ? `<p class="original-title">${esc(paper.by)}</p>` : ''}${e?.trend ? `<p class="trend-note"><b>이번 주에 화제가 된 이유</b>${esc(e.trend)}</p>` : ''}${e ? `<p class="standfirst">${esc(e.summary)}</p>` : ''}
     ${blocks.map(block => `<section><h2>${esc(block.title)}</h2>${(Array.isArray(block.body) ? block.body : [block.body]).map(p => `<p>${esc(p)}</p>`).join('')}</section>`).join('')}
     ${paper.kind === 'preprint' ? '<p class="preprint-note">프리프린트로 공개된 연구입니다. 동료 심사와 후속 검증에 따라 해석이나 결과가 달라질 수 있습니다.</p>' : ''}
     <div class="paper-reference"><h2>이 글이 소개한 논문</h2><p lang="en">${esc(paper.title)}</p><p>${esc(paper.by || '')}${paper.time ? ' · '+esc(date(paper.time)) : ''}</p>${safe(paper.url) ? `<a href="${esc(paper.url)}" target="_blank" rel="noopener">논문 원문 읽기</a>` : ''}${safe(paper.discussion) ? `<a href="${esc(paper.discussion)}" target="_blank" rel="noopener">연구자들의 반응 보기</a>` : ''}${(e?.sources || []).filter(s => safe(s.url) && s.url !== paper.url).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}${e?.checked_at ? `<p>원문 확인 ${esc(date(e.checked_at))} · 수치와 조건은 논문이 보고한 범위입니다.</p>` : ''}</div></article>`;
