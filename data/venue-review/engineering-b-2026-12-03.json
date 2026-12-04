@@ -1,0 +1,537 @@
+{
+  "as_of": "2026-12-03",
+  "venues": [
+    {
+      "name": "Journal of the Mechanics and Physics of Solids",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 220, In progress (February 2027)",
+        "date": "2027-02",
+        "url": "https://www.sciencedirect.com/journal/journal-of-the-mechanics-and-physics-of-solids/vol/220/suppl/C",
+        "verification": "공식 홈페이지 Read latest issue 링크를 따라가 TOC 확인. 진행 중이지만 final and fully citable이라고 명시. TOC에 연구논문 1편이 공개되어 있고 해당 논문 Version of Record는 2026-12-03이다.",
+        "scope": "최신 공개된 호 배정 세트. 호 표기일은 미래 날짜이며 최초 온라인 공개일과 다르다. 별도 Articles in press 탭에는 2026-12-01 공개 논문 등이 보이며, 선정 논문도 선게재 목록에 중복 잔존한다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 23,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "고유 논문 제목 노출 기준: 홈페이지 최신 8 + 최근 90일 다운로드 8 + 선게재 8 중 중복 1 제외=23. 일부 제목은 UI에서 축약. 최신호 TOC는 1편. 선정 논문의 원문 초록 전체를 읽었고 유료 본문은 읽지 않았다. 추가 접근 확인에서는 짧은 방법·검증·결론 절 미리보기만 검토했으며 fulltexts=0을 유지했다. 선택 논문에도 충분한 방법/결과 본문 접근이 확보되지 않았다."
+      },
+      "signals": [
+        {
+          "label": "공식 Most downloaded: 최근 90일 목록 확인(2026-12-03 관측). 선정 논문은 목록에 없음. 홈페이지 수상 뉴스는 심사자/연구자 상으로 선정 논문 수상 근거가 아니다.",
+          "url": "https://www.sciencedirect.com/journal/journal-of-the-mechanics-and-physics-of-solids"
+        }
+      ],
+      "papers": [
+        {
+          "title": "A constitutive model for light-induced hyperelastic-to-visco-hyperelastic transition through crosslink–entanglement interplay",
+          "authors": [
+            "Xinyu Liu",
+            "Xinhao Tao",
+            "Xia Liu",
+            "Wei Rao",
+            "Qingsheng Yang"
+          ],
+          "doi": "10.1016/j.jmps.2026.106935",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022509626004357",
+          "published": "2026-11-30",
+          "issue_label": "Volume 220, February 2027, Article 106935",
+          "belongs_to_latest": true,
+          "headline_ko": "빛에 따른 하이드로젤의 연화·경화를 가교와 얽힘의 경쟁으로 설명",
+          "summary_ko": "광반응성 동적 결합 하이드로젤의 탄성에서 점탄성으로의 전이를 다루는 구성모델 연구다. 화학적 가교 감소와 물리적 얽힘 증가를 함께 고려한다.",
+          "method_ko": "유한변형 점탄성 모델을 평형 가교 기여와 비평형 얽힘 기여로 분리한다. 초기 탄성률과 얽힘 풀림 완화시간 제약을 적용하고 자체 실험 및 문헌 데이터와 비교했다.",
+          "result_ko": "초록은 변형률 속도에 따라 빛이 응력을 낮추거나 높이는 현상을 재현하고, 얽힘 진화가 자체 제한되어 보강 효과가 포화된다고 보고한다. 평면 네 팔 구조를 수치적으로 탐색했다.",
+          "limitation_ko": "초록 수준 검토이므로 오차, 시험 범위와 파라미터 식별의 독립적 검증은 하지 못했다. 일반적인 모든 하이드로젤로의 확장을 주장하지 않는다.",
+          "selection_reason_ko": "최신 공개 TOC의 연구논문이며 광구동 연성 구조 설계와 연결되는 기전 중심 연구로 편집적으로 선정했다. 인기 입증은 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/journal-of-the-mechanics-and-physics-of-solids/vol/220/suppl/C",
+              "detail": "TOC: Volume 220; In progress (February 2027); title, five authors, Article 106935."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022509626004357",
+              "detail": "Original abstract read in full. Publication milestones: Received 10 September 2026; Revised 2 November 2026; Accepted 27 November 2026; Available online 30 November 2026; Version of Record 3 December 2026. DOI and Volume 220 confirmed."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022509626004357",
+              "detail": "Access rechecked during reading-deepening pass: publisher shows Article preview, Access through your organization, Purchase PDF and disabled View full text. Read available short Section snippets Material preparation, Constitutive model, Experimental validation, Application: design of a light-driven four-arm structure and Conclusions. Each is a truncated preview, not the substantial methods/results sections; no fulltext upgrade."
+            }
+          ],
+          "caveat_ko": "출판사 재확인에서도 기관 로그인/Purchase PDF가 필요한 Article preview였다. Material preparation·Constitutive model·Experimental validation·four-arm structure·Conclusions의 짧은 절 미리보기는 읽었으나 방법과 결과 전체를 실질 검토할 수 없어 abstract를 유지했다. 이 확인으로 다른 곳에 공개 저자 원고가 없다고 단정하지 않는다. 유료 본문 접근을 우회하지 않았다. 저자 Highlights는 editor_highlight가 아니다."
+        }
+      ],
+      "notes_ko": "진행 중 최신호를 완결호로 표현하지 않았다. 2027년 호 표기만으로 기준일 이후 논문으로 배제하지 않고 실제 온라인/정식 공개 이력을 확인했다. 선게재 탭의 중복보다 논문 페이지 및 최신호 TOC를 우선했다.",
+      "sources": [
+        {
+          "title": "Official journal homepage, latest/downloads/in-press tabs and news",
+          "url": "https://www.sciencedirect.com/journal/journal-of-the-mechanics-and-physics-of-solids"
+        },
+        {
+          "title": "Volume 220 public TOC",
+          "url": "https://www.sciencedirect.com/journal/journal-of-the-mechanics-and-physics-of-solids/vol/220/suppl/C"
+        },
+        {
+          "title": "Original article abstract and publication history",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022509626004357"
+        }
+      ]
+    },
+    {
+      "name": "Mechanical Systems and Signal Processing",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 264, In progress (15 January 2027)",
+        "date": "2027-01-15",
+        "url": "https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing/vol/264/suppl/C",
+        "verification": "검색/초기 홈페이지의 263권 링크를 검증하다 Next vol/issue로 264권을 확인. 현재 홈페이지 최신 목록도 264권 논문을 표시한다. 264권 TOC는 연구논문 7편, 다음 호 비활성. 선정 논문은 2026-12-02 온라인/정식 공개.",
+        "scope": "공개된 최신 진행 중 호. 263권과 혼동하지 않음. 별도 Articles in press 탭은 More articles in press 링크만 보이며 논문 항목은 표시되지 않아 선게재 전체 범위는 미확인."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 2,
+        "fulltexts": 1,
+        "note": "264권 제목 7편과 홈페이지 최신/최근 90일 다운로드 목록 검토. 263권 TOC는 100개 항목이 있으나 스냅샷이 잘려 전체를 읽지 않았으므로 총 고유 제목 수는 null. 263권 균열 예측 논문과 264권 선정 논문 초록을 각각 전체 읽음. 선정 논문 OA HTML의 2–7절(방법, 주요 실험/시뮬레이션 결과, 결론·한계)을 추가로 실질 검토하여 fulltexts=1로 갱신했다. 이는 선택 논문의 절별 본문 검토 편수이며 전체 최신호 본문 전수조사/모든 구성요소 완독 수가 아니다."
+      },
+      "signals": [
+        {
+          "label": "Most downloaded: 최근 90일 공식 목록(2026-12-03 관측). 선정 논문 미포함. 홈페이지 뉴스에는 선정 논문에 대한 수상·편집자 추천 근거가 보이지 않음.",
+          "url": "https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing"
+        }
+      ],
+      "papers": [
+        {
+          "title": "A ray-based sensitivity model for 2D ultrasonic array simulation",
+          "authors": [
+            "Yanghao Wu",
+            "Paul D. Wilcox",
+            "Anthony J. Croxford"
+          ],
+          "doi": "10.1016/j.ymssp.2026.115312",
+          "url": "https://www.sciencedirect.com/science/article/pii/S088832702601469X",
+          "published": "2026-12-02",
+          "issue_label": "Volume 264, 15 January 2027, Article 115312",
+          "belongs_to_latest": true,
+          "headline_ko": "초음파 배열의 결함 신호와 형상 잡음을 함께 예측",
+          "summary_ko": "체결공 균열 검사의 초음파 배열 설계에서 결함 감도와 구조물 반사에 의한 코히런트 잡음을 함께 평가하는 광선 기반 모델이다.",
+          "method_ko": "FMC A-scan을 물리적 광선 경로의 지연 펄스 합으로 구성하고, 목표 TFM 지연 구간과 겹치는 경로만 선택한다(2.1–2.2절). 결함 반사 경로와 결함 없는 형상 반사 경로를 나눠 감도와 코히런트 잡음 SNR을 계산한다. 5 MHz 선형 배열과 3 MHz 128소자 희소 배열을 사용한 알루미늄 측벽·체결공·EDM 슬롯 실험에서 구성 변화에 따른 추세를 비교했다(3절).",
+          "result_ko": "4.3절에서 20 mm 결합 블록과 3 mm 송수신쌍 선택 간격을 적용했을 때 두 균열 유형의 실측 SNR이 기존 배치보다 약 5 dB 개선됐다. 5.2절의 링형 배열 비교는 시뮬레이션으로, Poisson-disk 링은 평균 SNR이 높지만 방향별 편차가 있어 sunflower 링을 비교 후보 중 균형 잡힌 선택으로 제안한다. 6절의 약 20초 계산 시간은 저자 노트북에서의 광선 모델 실행값이며, FE 약 68시간은 동일 문제를 직접 실행한 결과가 아니라 문헌 계산량을 확장한 추정치다.",
+          "limitation_ko": "3.4·7.2절은 절대 감도/SNR의 정량 예측보다 설정별 추세·순위 예측이 목적이라고 명시한다. 배열 dead zone의 초기 펄스·링다운·수신기 회복·소자 간 누화는 모델링하지 않는다. 국소 평면 반사체와 해석 가능한 경계를 가정하며 균열 끝 회절, 거칠기·분기·부분 폐쇄 효과를 생략한다. 3 MHz에서 파장보다 작은 균열 결과는 참고적이다. 새 링 배열은 아직 제작·실험 검증되지 않았고 보편 최적 배열이라는 결론도 아니다.",
+          "selection_reason_ko": "최신 공개호에서 비파괴검사의 배열 설계와 검사 배치에 직접 연결되는 방법론을 편집적으로 선정했다. 수상이나 인기도가 입증된 선정은 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing/vol/264/suppl/C",
+              "detail": "Public TOC lists seven research articles including exact title, three authors and Article 115312; In progress (15 January 2027)."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S088832702601469X",
+              "detail": "Original abstract fully read. Reports ray-delay overlap with TFM view, FMC modelling, aluminum validation, approximately 5 dB measured SNR improvement. Publication milestones: Received 17 April 2026; Revised 21 October 2026; Accepted 24 November 2026; Available online 2 December 2026; Version of Record 2 December 2026."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S088832702601469X",
+              "detail": "OA publisher HTML substantially read: Section 2 including 2.1 Model theory and 2.2 Model workflow (path-delay overlap, Eqs 1–11, explicit assumptions); Section 3 including 3.1–3.4 (experimental setup, sensitivity/SNR comparisons and dead-zone validity); Sections 4.1–4.3 (inspection setup and experimental approximately 5 dB SNR improvement); Sections 5.1–5.2 (ring-array simulation comparisons); Section 6 (20 s CPU case vs extrapolated FE runtime); Sections 7.1 Conclusion and 7.2 Limitations and future work. Methods AND key results read; references and every figure pixel not independently audited."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML의 방법·실험 검증·두 설계 사례·계산 효율·결론/한계 절을 실질적으로 읽었다. reading_depth=fulltext는 이 절별 검토를 뜻하며 모든 수식·그림·참고문헌 완전 검증은 아니다. 새 링 배열의 성능은 시뮬레이션이며, 약 5 dB 개선만 기존 배열의 변경 배치 실험이다. 263권 초록 검토 논문은 여전히 선정에서 제외했다."
+        }
+      ],
+      "notes_ko": "263권과 264권 모두 동일한 2027-01-15 호 날짜를 표시한다. 권 번호와 실제 공개 TOC를 확인하여 최신 세트를 구분했다. 온라인 선게재 전체 목록은 별도 확인이 필요하다.",
+      "sources": [
+        {
+          "title": "Official journal homepage and attention/in-press tabs",
+          "url": "https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing"
+        },
+        {
+          "title": "Volume 263 TOC and next-volume navigation",
+          "url": "https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing/vol/263/suppl/C"
+        },
+        {
+          "title": "Latest Volume 264 TOC",
+          "url": "https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing/vol/264/suppl/C"
+        },
+        {
+          "title": "Selected original article",
+          "url": "https://www.sciencedirect.com/science/article/pii/S088832702601469X"
+        },
+        {
+          "title": "Older-volume abstract screened but not selected",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0888327026013750"
+        }
+      ]
+    },
+    {
+      "name": "Acta Materialia",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 324, In progress (1 January 2027)",
+        "date": "2027-01-01",
+        "url": "https://www.sciencedirect.com/journal/acta-materialia/vol/324/suppl/C",
+        "verification": "공식 323권 TOC의 Next vol/issue로 324권에 도달. 324권 다음 호 링크 비활성, 홈페이지 최신 목록도 324권과 일치. 선정 논문의 온라인 공개 2026-11-25, Version of Record 2026-11-30 확인.",
+        "scope": "최신 공개 권 번호 기준 진행 중 호. 323권은 15 January 2027, 324권은 1 January 2027로 날짜가 비단조적이므로 표시를 수정하거나 추정하지 않았다. 별도 선게재 탭에는 2026-12-02 공개 논문들이 있음."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "323·324권 TOC와 홈페이지 최신/선게재 목록의 제목 일부 검토. 긴 TOC가 잘려 총 제목 수는 미확정(null). 선정 논문 원문 초록 전체 1편, 본문 완독 0편. 추가 본문 접근 점검에서는 짧은 방법·개요·결론 미리보기만 확인하여 fulltexts=0을 유지했다. 본문을 검토한 것으로 계산하지 않았다."
+      },
+      "signals": [
+        {
+          "label": "2025 Acta Student Awards 공식 편집자 심사 수상 컬렉션, Last update 6 July 2026. 최신 324권 선정 논문 수상 근거가 아니므로 분리.",
+          "url": "https://www.sciencedirect.com/special-issue/1055C1V4TC5"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Interpretable machine learning-guided metastability engineering of FeCoCrNiMo alloys enabled by combinatorial additive manufacturing",
+          "authors": [
+            "Jae Heung Lee",
+            "Heeyeon Kim",
+            "Hyoung Seop Kim"
+          ],
+          "doi": "10.1016/j.actamat.2026.122985",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359645426010827",
+          "published": "2026-11-25",
+          "issue_label": "Volume 324, 1 January 2027, Article 122985",
+          "belongs_to_latest": true,
+          "headline_ko": "적층제조 실험과 해석 가능한 학습으로 준안정 합금 설계",
+          "summary_ko": "FeCoCrNiMo 합금의 조성을 넓게 탐색한 자체 실험 데이터로 상 경계를 학습하고, 해석 가능한 식을 이용해 준안정성을 설계했다.",
+          "method_ko": "조합형 적층제조로 합성한 52개 합금의 조성과 상 분류로 서포트벡터 분류기를 훈련했다. 기호 회귀로 γ/γ+α′ 경계식을 추출하고 경계 근처 조성을 설계했다.",
+          "result_ko": "초록은 Co와 Ni가 준안정성 조절의 주요 변수로 나타났고, 경계에 가까운 설계 합금에서 변형경화가 향상되어 의도한 준안정성 증가를 확인했다고 보고한다.",
+          "limitation_ko": "초록만 읽어 분류 성능의 정량값, 데이터 분할과 외삽 검증을 평가하지 못했다. 다른 합금계에도 일반화가 검증됐다고 단정하지 않는다.",
+          "selection_reason_ko": "최신 공개호에서 자체 실험·해석 가능한 상 경계·설계 검증을 연결한 연구로 편집적으로 선정했다. 수상이나 인기 입증은 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/acta-materialia/vol/324/suppl/C",
+              "detail": "Regular Articles lists exact title, three authors and Article 122985 in Volume 324, In progress (1 January 2027)."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359645426010827",
+              "detail": "Original abstract fully read: 52 CAM-synthesized alloys, support vector classifier, symbolic regression boundary equation, Co/Ni variables, strain-hardening validation. Milestones: Received 14 August 2026; Revised 14 October 2026; Accepted 24 November 2026; Available online 25 November 2026; Version of Record 30 November 2026."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359645426010827",
+              "detail": "Deepening access check: official publisher Article preview requires organizational access or Purchase PDF; View full text disabled. Read only the short preview fragments Combinatorial additive manufacturing, Overview of the framework and Conclusion. These fragments do not provide substantive complete methods/results. The Data availability fragment points to author code, not a verified article fulltext; repository not visited."
+            }
+          ],
+          "caveat_ko": "출판사 재확인에서도 기관 접근/Purchase PDF가 필요한 미리보기만 제공됐다. Combinatorial additive manufacturing·Overview of the framework·Conclusion의 짧은 조각을 추가로 읽었으나 실질적인 방법·결과 절이 확보되지 않아 abstract를 유지했다. 코드 링크는 논문 전문 접근으로 간주하지 않았고 저장소를 조사하지 않았다. 다른 곳에 공개 저자 원고가 없다고 단정하지 않는다. 유료 본문을 우회하지 않았다."
+        }
+      ],
+      "notes_ko": "공식 수상 컬렉션은 과거 연구의 별도 신호로만 기록하고 최신 논문 대신 선정하지 않았다. 선게재 목록과 호 배정 논문을 분리했다. 전체 TOC 검토를 완료했다고 주장하지 않는다.",
+      "sources": [
+        {
+          "title": "Official homepage and separate in-press tab",
+          "url": "https://www.sciencedirect.com/journal/acta-materialia"
+        },
+        {
+          "title": "Volume 323 navigation",
+          "url": "https://www.sciencedirect.com/journal/acta-materialia/vol/323/suppl/C"
+        },
+        {
+          "title": "Latest public Volume 324 TOC",
+          "url": "https://www.sciencedirect.com/journal/acta-materialia/vol/324/suppl/C"
+        },
+        {
+          "title": "Original article abstract and history",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359645426010827"
+        },
+        {
+          "title": "2025 Acta Student Awards",
+          "url": "https://www.sciencedirect.com/special-issue/1055C1V4TC5"
+        }
+      ]
+    },
+    {
+      "name": "Nature Energy",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 11 Issue 11, November 2026",
+        "date": "2026-11",
+        "url": "https://www.nature.com/nenergy/volumes/11/issues/11",
+        "verification": "홈페이지 Current issue/Read our Nov issue와 공식 Volume 11 목록을 교차 확인. 권 목록의 가장 최근 공개 항목은 No.11이며 TOC에 다음 호 링크가 없다. 12월호를 추정하지 않음.",
+        "scope": "최신 공개 호의 TOC. 온라인 최신 연구는 별개이며 연구 목록 첫 항목 Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage는 2026-12-02 Published, 논문 상단에 호·쪽수 없이 (2026)로 표시되어 별도 온라인 공개로 기록."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신호 TOC 전체 17개 콘텐츠 제목(연구논문 9편 포함)을 확인하고 홈페이지 및 최신 연구 목록 첫 페이지 20개 제목도 검토했다. 홈페이지 출력 일부가 잘려 전체 고유 제목 수는 null. 선정 논문 초록 전체 1편. 추가로 공식 OA HTML의 Methods와 두 결합 장치 주요 Results, Conclusions를 실질 검토하여 fulltexts=1로 갱신했다. 이 수는 절별 본문을 검토한 선택 논문 수이며 전체 최신호 본문 전수조사/보충자료 포함 완독 수가 아니다. 온라인 최신 논문은 제목·발행일 메타데이터만 확인."
+      },
+      "signals": [
+        {
+          "label": "November 2026 cover: Turning heat into cooling. 선정 논문 Hsiau et al.을 직접 연결하는 공식 표지 소개.",
+          "url": "https://www.nature.com/nenergy/volumes/11/issues/11"
+        },
+        {
+          "label": "공식 Research Briefing: A heat-driven route to elastocaloric cooling (TOC에서 확인; 별도 원문은 읽지 않음).",
+          "url": "https://www.nature.com/articles/s41560-026-02128-0"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Heat-driven elastocaloric cooling with shape memory films",
+          "authors": [
+            "Yi-Ting Hsiau",
+            "Shuichi Miyazaki",
+            "Manfred Kohl",
+            "Jingyuan Xu"
+          ],
+          "doi": null,
+          "url": "https://www.nature.com/articles/s41560-026-02122-6",
+          "published": "2026-08-28",
+          "issue_label": "Volume 11 Issue 11, November 2026, pages 1548–1558",
+          "belongs_to_latest": true,
+          "headline_ko": "열을 기계적 구동으로 바꿔 냉각하는 형상기억 박막",
+          "summary_ko": "열로 작동하는 형상기억합금 구동부와 탄성열량 냉각 박막을 결합해 전력 의존도를 줄이는 냉각 시제품을 실험했다.",
+          "method_ko": "Methods의 Device fabrication, Material fabrication and characterization, Device characterization, Calculation of figures of merit를 읽었다. TiNi 형상기억 구동 박막과 TiNiFe 초탄성 냉매 박막을 열적으로 분리된 고분자 커플러로 연결하고, 구리 열교환기를 반복 접촉시킨다. 기계시험·DSC·IR 영상·열전대로 재료와 장치 응답을 측정한다. 줄가열과 외부 접촉 열원 구동을 같은 0.83 Hz에서 비교하며 냉각능은 초기 온도기울기법과 직접 보상가열법으로 구분 평가했다.",
+          "result_ko": "주요 결과 두 절에서 줄가열 구동은 평균 박막 최고온도 86 °C에서 재료 온도차 12.9 K, 장치 온도차 4.0 K를 보고한다. 외부 접촉 열원은 130 °C에서 장치 온도차 2.2 K를 보였다. 보상가열법으로 평가한 영 온도리프트 냉각능은 각각 2.79 mW와 2.09 mW이며, 큰 온도차와 같은 운전점의 냉각능으로 혼동하면 안 된다. 줄가열 장치 COP 8.53×10⁻²는 열 입력 기준·일 회수 없음의 정의다. 80주기 안정성 시험에서 온도차와 최대 하중 저하는 없었으나 장기 수명 실증은 아니다.",
+          "limitation_ko": "Methods는 구동의 제한된 변형률속도·빈도, 유한 열전달과 열교환기 열용량이 재료 성능을 장치 성능으로 옮기는 병목이라고 설명한다. 외부 열원 장치는 미세히터로 가열한 접촉판을 사용한 개념검증이며 실제 폐열 회수 설비가 아니다. 열교환기 이동용 전기기계 액추에이터와 제어계가 남아 있어 무전력 냉각으로 부르면 안 된다. 박막 자체 인장시험 2,000주기 초과와 결합 장치 80주기 시험은 구분해야 한다. 다중 박막 병렬화·동기화·균일 응력 및 열공급 설계는 아직 구현되지 않았다. 보조 전력을 모두 포함한 실사용 총효율을 열 입력 기준 COP로 대체할 수 없다.",
+          "selection_reason_ko": "최신 11월호의 공식 표지 Turning heat into cooling이 이 연구를 직접 소개한다. 공식 편집 강조 근거가 있는 선정이며 인용·다운로드 기반 인기 순위 주장과는 다르다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://www.nature.com/nenergy/volumes/11/issues/11",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.nature.com/nenergy/volumes/11/issues/11",
+              "detail": "Cover Turning heat into cooling explicitly links Hsiau et al.; Research TOC includes the exact paper title and Research Briefings includes A heat-driven route to elastocaloric cooling."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41560-026-02122-6",
+              "detail": "Original abstract fully read; four authors; Published 28 August 2026; Nature Energy volume 11 pages 1548–1558. Abstract gives 12.9 K refrigerant and 4.0 K device spans under Joule heating at 86 °C; 2.2 K device span from external heat source. Publisher article URL identifier: s41560-026-02122-6; DOI not independently confirmed in the inspected text."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41560-026-02122-6",
+              "detail": "Substantially read official OA HTML: Methods — Device fabrication; Material fabrication and characterization; Device characterization (subsystems, coupled Joule-heated and external-heat-source actuation); Calculation of figures of merit. Also fully read the main-result sections Coupled heat-driven system using Joule heating and Coupled heat-driven system using an external heat source, including Figs 4–5 captions, and Conclusions. Methods states 0.83 Hz operation, two CP measurement approaches, 80-cycle/96 s coupled stability test and refrigerant-film tensile endurance beyond 2,000 cycles. Results distinguish 86 °C Joule actuation / 4.0 K device span / 2.79 mW zero-lift counter-heating CP from 130 °C external contact source / 2.2 K span / 2.09 mW CP. Joule system COP 8.53e-2 is thermal-input-based, without work recovery. Main text describes remaining electromechanical heat-exchanger actuators and unimplemented scale-up requirements. Supplementary files/videos and all references were not independently read."
+            }
+          ],
+          "caveat_ko": "기존 표지 선정 근거·최초 공개일·호 배정은 유지했다. 공식 공개 HTML의 Methods, 두 핵심 결합 장치 Results, Conclusions를 실질적으로 읽어 fulltext로 갱신했다. 보충자료·영상·참고문헌 전체와 모든 본문 절 완독을 주장하지 않는다. 온도차와 영 온도리프트 냉각능은 서로 다른 조건의 지표다. DOI는 기존 미확인 null을 유지했다."
+        }
+      ],
+      "notes_ko": "최초 온라인 공개일은 2026-08-28, 호 날짜는 2026-11이다. 2026-12-02 온라인 최신 논문을 11월호 논문으로 섞지 않았다. 모든 최신 온라인 논문의 호 배정 여부나 전체 본문을 조사한 것은 아니므로 partial.",
+      "sources": [
+        {
+          "title": "Official homepage Featured and Current issue",
+          "url": "https://www.nature.com/nenergy/"
+        },
+        {
+          "title": "Volume 11 public issue archive",
+          "url": "https://www.nature.com/nenergy/volumes/11"
+        },
+        {
+          "title": "November 2026 TOC and cover",
+          "url": "https://www.nature.com/nenergy/volumes/11/issues/11"
+        },
+        {
+          "title": "Original highlighted research article",
+          "url": "https://www.nature.com/articles/s41560-026-02122-6"
+        },
+        {
+          "title": "Research listing, newest first page",
+          "url": "https://www.nature.com/nenergy/research-articles"
+        },
+        {
+          "title": "Latest online article publication metadata",
+          "url": "https://www.nature.com/articles/s41560-026-02165-9"
+        }
+      ]
+    },
+    {
+      "name": "Journal of Mechanical Design",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 148 Issue 12, December 2026; Special Issue: Generative Artificial Intelligence in Design",
+        "date": "2026-12",
+        "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/issue/148/12",
+        "verification": "공식 ASME 홈페이지 Current Issue와 실제 TOC 교차 확인. 연도 선택은 2026이 최신이며 호 선택의 마지막 항목은 December - Volume 148, Issue 12. 연구논문·편집글·기술단보 등 TOC 공개.",
+        "scope": "호 배정 최신 세트는 ASME December 2026. 별도 Wiley Early View는 Online Version of Record before inclusion in an issue로 명시. 맨 위 연구는 A Structural Cognitive Analysis of Knowledge Networks of Professional Engineers in Problem Exploration, e70007, Version of Record online 2026-11-27. ASME Just Accepted 목록은 2013년 공고만 반환하여 현재 선게재 근거로 쓰지 않음."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "공식 최신호 전체 TOC에서 콘텐츠 제목 17개(편집글 1, 연구논문 13, 기술단보 2, Design Innovation Paper 1)를 읽었다. 홈페이지 최신 5개·Editor’s Pick 5개·2025 최다접근 소개와 Wiley 최신/Early View 일부도 확인했으나 출력 일부가 잘려 전체 고유 제목 수는 null. 선정 논문 초록 전체 1편. 특집 편집글의 서론·관련 요약 일부를 읽었으나 완독은 아니므로 fulltexts=0. 추가 점검에서 로봇 확인 후에도 선정 논문은 초록/참고문헌과 구독·구매 안내만 제공되어 fulltexts=0을 유지했다. 이미 읽은 초록 재열람을 새 초록 편수로 중복 계산하지 않았다."
+      },
+      "signals": [
+        {
+          "label": "공식 홈페이지 Editor’s Pick 5편과 Most Accessed Article in 2025 별도 표시 확인. 최신호 선정 논문이 이 추천 목록에 있다는 근거는 없음.",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign"
+        },
+        {
+          "label": "특집 편집글 Editorial: Generative Artificial Intelligence in Design은 냉각판 연구를 본문과 분류표에서 소개한다. 특집 전체 논문 소개이므로 독점적 Editor’s Pick 또는 입증된 인기 지표로 해석하지 않음.",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/120201/1236617/Editorial-Generative-Artificial-Intelligence-in"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Generative Design of Liquid-Cooled Cold Plates Via Enhanced Cross-Attention Conditional Diffusion Model",
+          "authors": [
+            "Hao Wu",
+            "Yuwei Zong",
+            "Jacob Coaty",
+            "Yanwen Xu",
+            "Pingfeng Wang"
+          ],
+          "doi": "10.1115/1.4071943",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/121702/1233076/Generative-Design-of-Liquid-Cooled-Cold-Plates-Via",
+          "published": "2026-06-22",
+          "issue_label": "Volume 148 Issue 12, December 2026, Article 121702",
+          "belongs_to_latest": true,
+          "headline_ko": "비대칭 열부하 조건에 맞춰 유로를 생성하는 확산모델",
+          "summary_ko": "액체 냉각판의 고차원 형상 설계를 위해 물리 조건을 반영한 생성모델과 열유동 성능 대리모델을 결합한다.",
+          "method_ko": "다목적 위상최적화로 형상·압력강하·평균 표면 온도차 데이터를 만든다. 다중 스케일 교차주의와 특징별 선형 변조로 물리 조건을 U-Net 잡음제거기에 주입하고, ResNet18 대리모델로 생성 형상을 빠르게 평가한다.",
+          "result_ko": "초록은 지정된 물리 조건에서 새로운 냉각판 형상을 생성하고 전차수 시뮬레이션 의존도를 줄이는 설계 흐름을 보고한다. 초록에 정량 성능 개선값이 없어 임의의 향상률이나 가속 배수를 쓰지 않았다.",
+          "limitation_ko": "초록만 검토해 실험 검증 여부, 데이터 외 조건의 일반화와 대리모델 오차를 평가하지 못했다. 비대칭 열부하에서 실제 제작품의 성능이 입증됐다고 단정하지 않는다.",
+          "selection_reason_ko": "최신 특집호에서 물리 기반 최적화·조건부 생성·성능 평가를 연결하는 열관리 설계 연구로 편집적으로 선정했다. 수상 또는 검증된 인기도 선정은 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/issue/148/12",
+              "detail": "Design Automation TOC lists exact title, five authors, December 2026 148(12):121702 and DOI 10.1115/1.4071943."
+            },
+            {
+              "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/121702/1233076/Generative-Design-of-Liquid-Cooled-Cold-Plates-Via",
+              "detail": "Publisher article redirects to public article-abstract view. Published Online: June 22, 2026; 12 pages; Paper No MD-25-1972. Original Main abstract fully read: multiscale cross-attention, feature-wise linear modulation, topology-optimization training data and ResNet18 surrogate. Full text requires purchase/institutional access."
+            },
+            {
+              "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/120201/1236617/Editorial-Generative-Artificial-Intelligence-in",
+              "detail": "Special-issue editorial includes this exact-title study in a classification table and a paragraph discussing ECA-Diff and ResNet18. Only relevant extracts read, not complete editorial."
+            },
+            {
+              "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/121702/1233076/Generative-Design-of-Liquid-Cooled-Cold-Plates-Via",
+              "detail": "Deepening pass: robot validation was completed normally, then official article page was rechecked. Only Abstract and References are available; page explicitly states You do not currently have access to this content and offers institutional sign-in / Purchase this Content ($25.00). No Methods or Results body sections are accessible in this session. No paywall bypass or purchase attempted; abstract label retained."
+            }
+          ],
+          "caveat_ko": "호 날짜·Published Online 날짜와 기존 선정은 유지했다. 이번 점검에서 로봇 확인을 통과한 뒤에도 Abstract/References와 기관 로그인·구매 안내만 열렸다. Methods·Results 본문을 읽지 못했으므로 abstract와 fulltexts=0을 유지한다. 추가 심층 검토에는 정당한 기관 접근 또는 공식 공개 저자 원고가 필요하며, 다른 곳에 저자 원고가 없다고 단정하지 않는다. 특집 편집글의 소개는 원 논문 방법·결과 읽기로 계산하지 않았다."
+        }
+      ],
+      "notes_ko": "ASME 기존 호별 콘텐츠와 Wiley Early View를 별도 출판 스트림으로 확인했다. Wiley 홈페이지에는 Browse Recent Issues 제목만 있고 공개된 호 링크가 보이지 않아 새 호 ID를 만들지 않았다. Just Accepted의 2013년 단일 결과는 불완전/낡은 목록으로 취급하고 Wiley Early View로 재확인했다. 선게재 전체 검토와 본문 검토는 미완료이므로 partial.",
+      "sources": [
+        {
+          "title": "ASME official homepage and Editor’s Pick",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign"
+        },
+        {
+          "title": "Current December 2026 official TOC",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/issue/148/12"
+        },
+        {
+          "title": "Original selected paper abstract and Published Online date",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/121702/1233076/Generative-Design-of-Liquid-Cooled-Cold-Plates-Via"
+        },
+        {
+          "title": "Special issue editorial",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/article/148/12/120201/1236617/Editorial-Generative-Artificial-Intelligence-in"
+        },
+        {
+          "title": "Legacy Just Accepted listing, stale",
+          "url": "https://asmedigitalcollection.asme.org/mechanicaldesign/accepted-manuscripts"
+        },
+        {
+          "title": "Official Wiley journal homepage and recent dates",
+          "url": "https://asme.onlinelibrary.wiley.com/journal/15289001"
+        },
+        {
+          "title": "Official Wiley Early View",
+          "url": "https://asme.onlinelibrary.wiley.com/toc/15289001/0/0"
+        }
+      ]
+    },
+    {
+      "name": "Automatica",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 196, In progress (February 2027)",
+        "date": "2027-02",
+        "url": "https://www.sciencedirect.com/journal/automatica/vol/196/suppl/C",
+        "verification": "공식 홈페이지 Read latest issue가 196권으로 연결. TOC와 비활성 Next vol/issue 확인. 선정 논문은 2026-10-28 Available online 및 Version of Record로 기준일 전에 공개됨.",
+        "scope": "최신 공개된 진행 중 호 배정 논문. 홈페이지에는 별도 Articles in press 탭이 없으므로 선게재 전용 목록의 존재/최신 항목은 확인하지 못함. 호 날짜와 최초 공개일을 분리."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신 TOC에는 34개 선택 항목이 존재하지만 출력이 잘려 모두 읽지는 않음. 홈페이지 최신 8편과 공식 수상 논문 제목 3편도 확인했으나 총 고유 제목 수는 null. 선정 논문 초록 전체 1편. 추가로 공식 OA HTML의 2–7절에서 방법·정리 조건·주요 결과·결론을 읽어 fulltexts=1로 갱신했다. 이는 선택 논문의 절별 본문 검토 수이지 최신호 전수 본문조사나 부록까지 완독한 편수가 아니다."
+      },
+      "signals": [
+        {
+          "label": "2026 IFAC Triennial Journal Awards, 공식 발표 2026-08-03. 수상 논문은 2024·2025년 논문이며 최신 196권 선정 논문과 다름.",
+          "url": "https://www.sciencedirect.com/journal/automatica/about/news/congratulations-to-the-winners-of-the-automatica-ifac-triennial-journal-awards-2026"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Efficient identification of linear, parameter-varying, and nonlinear systems with noise models",
+          "authors": [
+            "Alberto Bemporad",
+            "Roland Tóth"
+          ],
+          "doi": "10.1016/j.automatica.2026.113334",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0005109826005157",
+          "published": "2026-10-28",
+          "issue_label": "Volume 196, February 2027, Article 113334",
+          "belongs_to_latest": true,
+          "headline_ko": "잡음 모델까지 함께 추정하는 통합 시스템 식별",
+          "summary_ko": "선형 시불변·선형 파라미터 가변·비선형 상태공간 모델과 잡음 모델을 하나의 절차로 식별하는 방법을 제시한다.",
+          "method_ko": "2–4절은 결정론적 공정 모델과 역잡음 모델을 분리해 매개화하고, 결합 모델의 1단계 예측오차와 정규화 항을 최소화한다. 신경망 등으로 LTI·외생/자체 스케줄 LPV·일반 비선형 모델을 표현하며, JAX 자동미분과 L-BFGS-B를 사용한다. 비볼록 문제의 초기화를 위해 Adam 워밍업과 공정 모델부터 시작하는 부트스트랩을 적용하고 group-lasso 기반 구조 선택도 설명한다.",
+          "result_ko": "6절의 두 벤치마크는 불균형 원판과 제어모멘트 자이로스코프의 시뮬레이터 데이터이며 실물 실험 데이터가 아니다. 표 6의 자이로스코프 외생 LPV 공정 모델은 시험 BFR 98.13%, 최선 모델 학습 22.65초를 보고한다. 같은 표의 SUBNET은 시험 BFR 97.01%, 약 10시간이지만 구현·모델·하드웨어와 재시작 비용을 통제한 보편 가속 배수로 읽어서는 안 된다. 잡음 모델 추가가 항상 시뮬레이션 적합도를 높이지는 않으며 자체 스케줄 LPV의 결합 모델은 이 지표에서 악화된 사례도 있다.",
+          "limitation_ko": "3.4절은 매개화가 일반적으로 식별 가능하지 않으며 동일 예측기를 나타내는 동치류로 다룬다고 명시한다. 5절의 일치성은 정규화 없는 문제, 참 시스템을 포함한 모델 집합, 시스템·예측기 안정성, 충분한 가진, 입력과 백색 잡음의 독립성, 전역 최소해를 전제로 한다. 안정성은 실제 매개화에 강제되지 않았고 비볼록 최적화가 전역해에 도달한다는 보장도 없다. 6.1절은 기본 100회 초기값 중 시험 BFR이 가장 좋은 모델을 선택하고 그 모델의 학습시간만 보고한다(마지막 비선형 자이로스코프는 500회). 따라서 독립 최종 평가나 전체 모델 선택 계산비용과 구분해야 한다.",
+          "selection_reason_ko": "최신 공개호에서 동역학·잡음 분리와 여러 모델군을 잇는 기여가 있어 편집적으로 선정했다. 과거 IFAC 수상 논문의 명성을 전용하지 않았다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/automatica/vol/196/suppl/C",
+              "detail": "Regular Papers TOC: exact title, Alberto Bemporad and Roland Tóth, Article 113334, Open access."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0005109826005157",
+              "detail": "Original abstract fully read: deterministic/stochastic separation, ANN parametrization, prediction-error criterion, constrained quasi-Newton plus automatic differentiation, consistency guarantees and benchmark claims. Milestones: Received 15 April 2025; Revised 13 May 2026; Accepted 16 August 2026; Available online and Version of Record 28 October 2026."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0005109826005157",
+              "detail": "Publisher OA HTML substantially read: Sections 2.1–2.3 (process/noise separation, inverse-noise parametrization and PEM); Sections 3.1–3.4 (LTI/LPV/NL structures and non-identifiability); Sections 4.1–4.3 (regularization, L-BFGS-B, Adam warm start, group-lasso and initialization); Sections 5.1–5.2 (stability/excitation/model-set/global-minimum assumptions); Sections 6.1–6.3.4 including benchmark tables and Section 7 Conclusions. Table 6: externally scheduled LPV plant-only CMG test BFR 98.13%, 22.65 s, vs SUBNET 97.01%, approximately 10 h. Section 6.1 selects best test BFR among 100 random starts and reports best-model training time; 6.3.4 uses 500 starts. Appendix proof and every figure/reference not fully audited."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML의 방법·정리 가정·벤치마크 결과·결론을 절별로 실질 검토해 fulltext로 갱신했다. 부록 증명 완전 검증이나 전체 본문 구성요소 완독을 뜻하지 않는다. AI Reading Assistant 요약은 사용하지 않았다. 표의 예측 BFR과 잡음 없는 시뮬레이션 BFR은 서로 다른 지표이며, 최선 재시작 모델 시간은 전체 탐색 비용이 아니다."
+        }
+      ],
+      "notes_ko": "별도 과거 수상 이정표: Graph-based conditions for feedback stabilization of switched and LPV systems (Vol 160, 2024, 111427); Deep networks for system identification: A survey (Vol 171, 2025, 111907); Feedback stability analysis via dissipativity with dynamic supply rates (Vol 172, 2025, 112000). 모두 공식 2026 수상 발표에 있으나 최신 세트가 아니므로 papers에는 넣지 않았다.",
+      "sources": [
+        {
+          "title": "Official journal homepage",
+          "url": "https://www.sciencedirect.com/journal/automatica"
+        },
+        {
+          "title": "Latest public Volume 196 TOC",
+          "url": "https://www.sciencedirect.com/journal/automatica/vol/196/suppl/C"
+        },
+        {
+          "title": "Original selected paper",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0005109826005157"
+        },
+        {
+          "title": "Official 2026 triennial award announcement",
+          "url": "https://www.sciencedirect.com/journal/automatica/about/news/congratulations-to-the-winners-of-the-automatica-ifac-triennial-journal-awards-2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "as_of": "2026-12-03",
+  "venues": [
+    {
+      "name": "IEEE International Conference on Robotics and Automation (ICRA)",
+      "type": "conference",
+      "latest": {
+        "label": "ICRA 2026",
+        "date": null,
+        "url": "https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/",
+        "verification": "IEEE RAS의 2026 Best Conference Paper 수상 목록과 논문·저자 프로젝트를 대조했습니다.",
+        "scope": "2026 회차의 수상 논문을 우선 검토했습니다. 전체 논문집을 모두 정독하지 않았습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 2,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "전체 수상 2편의 제목을 확인하고 OmniRetarget의 초록·방법·실험 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
+          "url": "https://arxiv.org/abs/2509.26633",
+          "authors": "Lujie Yang, Xiaoyu Huang, Zhen Wu 외",
+          "doi": null,
+          "published": "2025-09-30",
+          "issue_label": "ICRA 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "사람 동작만 베끼면 로봇 발이 미끄러지는 이유",
+          "summary_ko": "인간과 로봇의 체형 차이뿐 아니라 물체·지면과의 접촉 관계까지 보존해 휴머노이드 학습용 동작을 만드는 연구입니다.",
+          "method_ko": "상호작용 메시의 변형을 줄이는 제약 최적화로 관절 범위·비침투·발 접촉을 맞춘 뒤 강화학습으로 동역학 차이를 보정합니다.",
+          "result_ko": "Unitree G1에서 물체 운반과 등반 등을 시연했습니다. 표 II의 물체 상호작용 시뮬레이션에서 후속 정책 성공률은 약 82.2%로 보고됩니다.",
+          "limitation_ko": "이 수치는 정해진 동작 벤치마크의 시뮬레이션 결과입니다. 임의의 집안일 성공률이 아니며 정책은 참조 동작을 따르는 방식입니다.",
+          "selection_reason_ko": "ICRA 2026 Best Conference Paper 공동 수상. 데이터 품질이 로봇 학습을 바꾸는 대표 사례입니다.",
+          "signal_type": "award",
+          "signal_url": "https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/",
+              "detail": "2026 Best Conference Paper 공동 수상자로 OmniRetarget을 명시."
+            },
+            {
+              "url": "https://arxiv.org/html/2509.26633v3",
+              "detail": "III–V절: 상호작용 메시·제약, 정책 입력, 실제 G1 시연, 표 II와 39개 동작의 후속 시뮬레이션 평가 확인."
+            }
+          ],
+          "caveat_ko": "2025년 사전공개, 2026년 학회 수상입니다. 본문 방법·실험 절을 확인했으며 전체 부록을 재현한 것은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "IEEE RAS 공식 ICRA 수상 기록",
+          "url": "https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/"
+        },
+        {
+          "title": "저자 프로젝트",
+          "url": "https://omniretarget.github.io/"
+        }
+      ],
+      "notes_ko": "최신 학회 회차와 논문의 최초 공개 연도는 다릅니다."
+    },
+    {
+      "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "type": "conference",
+      "latest": {
+        "label": "IROS 2026",
+        "date": null,
+        "url": "https://2026.ieee-iros.org/program/awards/",
+        "verification": "논문의 arXiv 채택 표기와 저자 프로젝트를 대조했습니다. 학회 전체 수상 페이지는 조회되지 않았습니다.",
+        "scope": "2026 채택 논문 중 장기 기억 연구를 선별. 전체 논문집·전체 수상자 교차 확인은 미완료."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "전체 목록을 검토한 수치는 미집계. LT-Mem의 원문 초록 1편을 확인했습니다. 추가 본문 검토: LT-Mem의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "LT-Mem: Volatility-Aware Spatio-Temporal Memory for Lifelong Scene Understanding",
+          "url": "https://arxiv.org/abs/2608.19059",
+          "authors": [
+            "Yumin Lee",
+            "Hyoseok Ju",
+            "Giseop Kim"
+          ],
+          "doi": null,
+          "published": "2026-08-19",
+          "issue_label": "IROS 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "로봇은 의자가 어제 어디 있었는지도 기억할 수 있을까?",
+          "summary_ko": "지도를 갱신할 때 과거를 잃는 문제를, 물체별 정체성과 변화 이력을 보존하는 기억 구조로 다룹니다.",
+          "method_ko": "여러 방문의 SLAM 관측을 정렬하고, 물체 변동성에 따라 덮어쓰기·보류·여러 가설 유지 중 하나를 선택합니다. 현재·변화·장기 패턴을 나누는 Tri-Memory를 사용합니다.",
+          "result_ko": "LT-VQA의 두 실내 환경 합산에서 Gemini 구성의 Event F1은 0.910, 사건 질문 정확도는 0.820으로 보고됩니다. 영상 배치 방식보다 적은 누적 토큰을 사용했습니다.",
+          "limitation_ko": "실내 평가는 환경 2곳에서 각각 물체 10개·방문 10회입니다. 토큰 표는 평가 전체의 누적 런타임이며 오프라인 인지 비용을 제외합니다. 비교 방법마다 답변 형식·지원 기능이 달라 모든 시스템의 보편적 우열을 뜻하지 않습니다.",
+          "selection_reason_ko": "장기간 쓰는 로봇의 기억 구조라는 연구적 중요성으로 선정했습니다. 저자 프로젝트는 IROS Best Paper 수상을 표기하지만 학회 전체 수상 목록은 직접 확인하지 못했습니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2608.19059",
+              "detail": "초록의 Tri-Memory·변동성 기반 갱신·LT-VQA 평가와 IROS 2026 채택 표기를 확인."
+            },
+            {
+              "url": "https://lt-mem.github.io/",
+              "detail": "저자 프로젝트는 IROS 2026 Best Paper Award를 표기. 이번 조사에서는 공식 학회 수상 페이지의 독립 대조가 불가능했음."
+            },
+            {
+              "url": "https://arxiv.org/html/2608.19059v1",
+              "detail": "III절의 재식별·정합 gating·변동성 갱신, IV절의 LT-VQA 구성·비교 기준·표 V 토큰 집계 범위를 확인."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "IROS 수상 페이지 — 이번 조회 실패",
+          "url": "https://2026.ieee-iros.org/program/awards/"
+        },
+        {
+          "title": "저자 프로젝트",
+          "url": "https://lt-mem.github.io/"
+        }
+      ],
+      "notes_ko": "저자 측 수상 표기와 독립 확인한 공식 수상을 구분했습니다."
+    },
+    {
+      "name": "Robotics: Science and Systems",
+      "type": "conference",
+      "latest": {
+        "label": "RSS 2026",
+        "date": null,
+        "url": "https://roboticsconference.org/2026/program/awards/",
+        "verification": "RSS 공식 2026 수상 목록 및 채택 목록에서 소속 회차를 확인했습니다.",
+        "scope": "2026 공식 수상·후보 목록을 먼저 검토한 후, 수상 2편의 원문을 읽었습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 8,
+        "abstracts": 2,
+        "fulltexts": 2,
+        "note": "수상·후보 목록의 중복을 뺀 8개 제목, 선정 2개 초록과 FlashSAC 본문 방법·실험 절 확인. 추가 본문 검토: NeuralActuator의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
+          "url": "https://arxiv.org/abs/2604.04539",
+          "authors": "Donghu Kim, Youngdo Lee, Minho Park 외",
+          "doi": null,
+          "published": "2026-04-06",
+          "issue_label": "RSS 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "휴머노이드 보행 학습이 몇 시간에서 수십 분으로?",
+          "summary_ko": "과거 경험을 재사용하는 강화학습의 불안정성을 줄이면서 병렬 데이터와 큰 신경망을 활용하는 제어 학습법입니다.",
+          "method_ko": "SAC에 큰 배치·모델과 적은 갱신 횟수를 결합하고, 가중치·특징·기울기 크기를 제어해 가치 추정 오차의 누적을 억제합니다.",
+          "result_ko": "본문 5.4절에서 G1 평지 보행은 약 20분 대 PPO 약 3시간, 계단은 약 4시간 대 약 20시간의 시뮬레이션 학습 후 실제 시연을 보고합니다.",
+          "limitation_ko": "학습 시간은 GPU·환경·비교 설정에 의존합니다. 모든 로봇 기술을 수십 분에 익힌다는 뜻이 아니며, 실물 로봇에서 직접 수십 분 학습했다는 주장도 아닙니다.",
+          "selection_reason_ko": "RSS 2026 Outstanding Paper Award 수상. 고차원 제어의 학습 비용과 안정성을 함께 다룹니다.",
+          "signal_type": "award",
+          "signal_url": "https://roboticsconference.org/2026/program/awards/",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://roboticsconference.org/2026/program/awards/",
+              "detail": "RSS 2026 Outstanding Paper Award 수상."
+            },
+            {
+              "url": "https://arxiv.org/html/2604.04539v2",
+              "detail": "4절 방법, 5절 벤치마크, 5.4절의 평지·계단 sim-to-real 시간과 PPO 비교 설정 확인."
+            }
+          ],
+          "caveat_ko": "본문의 방법·실험 절을 확인했습니다. 학습 시간은 논문 실험 조건에서의 보고값이고 독립 재현값이 아닙니다."
+        },
+        {
+          "title": "NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception",
+          "url": "https://arxiv.org/abs/2607.11734",
+          "authors": "Zhiyang Dou, John U. Onyemelukwe, Hangxing Zhang 외",
+          "doi": null,
+          "published": "2026-07-13",
+          "issue_label": "RSS 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "저렴한 로봇 모터도 접촉하는 힘을 짐작할 수 있을까?",
+          "summary_ko": "마찰·백래시·열 효과로 단순한 전류-토크 관계가 깨지는 모터의 동작을 신경망으로 모델링합니다.",
+          "method_ko": "실제 로봇 상태·모터 정보·외력 표지를 모은 데이터셋으로 시간 의존 모델을 학습합니다. 동역학 전파용 일반화 힘 대용값, 외력과 접촉 확률, 모터 상태를 함께 예측합니다.",
+          "result_ko": "OpenManipulator-X와 SO-101에서 동역학·외력 추정을, Franka에서는 오프라인 하중 추정을 평가합니다. 온라인 적응과 힘 정보를 이용한 실제 모방학습 활용도 제시합니다.",
+          "limitation_ko": "동역학 전파용 출력은 실제 모터 토크를 식별한 값이 아니라 모델 오차·외부 하중까지 흡수할 수 있는 대용값입니다. 외력 head는 학습 때 힘 표지가 필요하며 Franka 검증은 오프라인입니다.",
+          "selection_reason_ko": "RSS 2026 Outstanding Systems Paper 수상. 모터의 비이상적 동작이라는 기계공학 문제를 학습 모델과 연결합니다.",
+          "signal_type": "award",
+          "signal_url": "https://roboticsconference.org/2026/program/awards/",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://roboticsconference.org/2026/program/awards/",
+              "detail": "Outstanding Systems Paper in Memory of Seth Teller 수상."
+            },
+            {
+              "url": "https://arxiv.org/abs/2607.11734",
+              "detail": "초록에서 모델 출력·NAD 데이터·감독 방식·세 플랫폼과 오프라인 Franka 평가 구분 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2607.11734v1",
+              "detail": "III-B/C절에서 토크 대용값의 비식별성·힘 표지 수집을 확인하고 IV절의 온라인 적응·플랫폼별 실험을 읽음."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "RSS 공식 수상 목록",
+          "url": "https://roboticsconference.org/2026/program/awards/"
+        },
+        {
+          "title": "RSS 2026 채택 목록",
+          "url": "https://roboticsconference.org/2026/program/papers/"
+        }
+      ],
+      "notes_ko": "공식 수상이라는 주목 근거가 분명한 두 편입니다. 학회 전체 210편의 본문 정독을 의미하지 않습니다."
+    },
+    {
+      "name": "IEEE International Conference on Soft Robotics (RoboSoft)",
+      "type": "conference",
+      "latest": {
+        "label": "RoboSoft 2026",
+        "date": null,
+        "url": "https://www.robosoft2026.org/program/awards/",
+        "verification": "공식 2026 수상 목록과 IEEE Xplore의 2026 논문 정보를 대조했습니다.",
+        "scope": "학회 수상 논문을 우선한 1차 선별. 공개 초록까지 확인했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "수상 목록을 확인했으나 전체 제목 열람 수는 별도 집계하지 않았습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Pressure-free Magnetic Soft Growing Robot with Real-Time Shape Control and Sensing for Biome Sampling",
+          "url": "https://ieeexplore.ieee.org/document/11522898",
+          "authors": [
+            "Benjamin Calmé",
+            "Sukjun Kim",
+            "Tania K. Morimoto",
+            "Pietro Valdastri"
+          ],
+          "doi": "10.1109/RoboSoft67810.2026.11522898",
+          "published": "2026-05-22",
+          "issue_label": "RoboSoft 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "공기를 밀어 넣지 않아도 자라는 1.8mm 로봇?",
+          "summary_ko": "압력 없이 자라고 외부 자기장으로 형태를 조절하는 연성 로봇을 제시합니다.",
+          "method_ko": "자기 탄성 모델과 뒤집히며 성장하는 원리를 결합하고, 내장 자기화 패턴과 Hall 센서로 형태를 감지합니다.",
+          "result_ko": "초록은 직경 1.8mm, 성장 길이 6cm의 개념 실증과 최대 500Hz 형태 감지를 보고합니다. 카메라와 샘플링 브러시를 내부에 통합했습니다.",
+          "limitation_ko": "개념 실증이며 실제 환자에서의 안전성·임상 효용을 입증한 것은 아닙니다. 성장 길이와 감지 주파수는 보고된 장치 조건에 한정됩니다.",
+          "selection_reason_ko": "RoboSoft 2026 Best Paper Award 수상. 구동 방식·형태 제어·감지를 함께 설계한 연구입니다.",
+          "signal_type": "award",
+          "signal_url": "https://www.robosoft2026.org/program/awards/",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://ieeexplore.ieee.org/document/11522898",
+              "detail": "원문 공개 초록에서 연구 방법과 결과를 확인."
+            }
+          ],
+          "caveat_ko": "IEEE Xplore 등록일 2026-05-22를 공개일로 기록했습니다. 학회 개최는 4월이며 공개 초록만 확인했습니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "RoboSoft 공식 수상 목록",
+          "url": "https://www.robosoft2026.org/program/awards/"
+        },
+        {
+          "title": "IEEE 원문 초록",
+          "url": "https://ieeexplore.ieee.org/document/11522898"
+        }
+      ],
+      "notes_ko": "공식 수상 페이지의 Winner와 Finalist를 구분했습니다."
+    },
+    {
+      "name": "IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+      "type": "conference",
+      "latest": {
+        "label": "Humanoids 2026 공개 기술 프로그램 · 개최 전",
+        "date": "2026-12-06",
+        "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html",
+        "verification": "IEEE RAS PaperCept의 공식 회차 안내에서 연결한 2026 프로그램에 FORGE가 12월 8일 Oral 1의 TO11.2로 수록되어 있습니다. 개최일은 12월 6–9일이며 잠정 프로그램·정식 보존 논문집·수상 발표를 구분합니다.",
+        "scope": "12월 8일 Oral 1의 제목 6편·완전한 초록 5편을 검토하고 FORGE를 선정했습니다. 전체 논문집 정독은 미완료이며 2026 수상 근거는 확인하지 않았습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 6,
+        "abstracts": 5,
+        "fulltexts": 0,
+        "note": "Oral 1 제목 6편과 첫 5편의 초록을 확인. 마지막 6번째 초록의 일부 열람은 완전한 초록 수에 포함하지 않았습니다. FORGE 선정은 초록 기반입니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "FORGE: Feasible Online Reduced-Order Reference Generation and Whole-Body Execution for Agile Humanoid Locomotion",
+          "authors": [
+            "Adrian B. Ghansah",
+            "Yujin An",
+            "Jeeseop Kim",
+            "Soon-Jo Chung"
+          ],
+          "doi": null,
+          "url": "https://arxiv.org/abs/2610.37974",
+          "published": "2026-10-27",
+          "issue_label": "Humanoids 2026 공개 프로그램 TO11.2 · 정식 발행 전",
+          "belongs_to_latest": true,
+          "headline_ko": "앞뒤로 뛰고 한 발로 점프한다—하나의 휴머노이드 제어기로?",
+          "summary_ko": "간소화한 로봇 모델에서 동작 기준을 만들고 실제 전신 동작을 추종하는 정책으로 연결해, 하나의 정책 쌍으로 여러 보행 명령과 전환을 다루는 연구입니다.",
+          "method_ko": "단일 강체 동역학과 전신 운동학을 결합한 축소 모델에서 명령 조건부 기준 생성기를 먼저 학습합니다. 이 생성기를 고정한 뒤 온라인으로 만든 기준을 사용해 전신 동역학 모델의 추종 정책을 학습합니다.",
+          "result_ko": "저자 초록은 Unitree G1에서 전후 속도 −2.0~2.8 m/s, 좌우 속도 최대 ±1.0 m/s, 회전 속도 최대 ±3.0 rad/s와 한 발 점프·명령 간 연속 전환을 보고합니다. 이는 각각의 보고 범위이며 모든 최댓값의 동시 달성이나 임의 지형 성능을 뜻하지 않습니다.",
+          "limitation_ko": "초록과 프로그램을 확인한 단계로, 본문의 비교 실험·실패율·교란 및 지형 조건은 아직 검토하지 않았습니다. 실물 시연의 속도 범위를 상용 안전성·장기 신뢰성·다른 로봇 일반화의 증거로 확대할 수 없습니다.",
+          "selection_reason_ko": "축소 모델 기반 계획과 학습된 전신 추종을 결합하는 방법이 휴머노이드의 다양한 동작 전환에 중요하다는 편집 판단으로 선정했습니다. 공식 수상·인기 지표 확인에 따른 선정은 아닙니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html",
+              "detail": "공식 2026 기술 프로그램 TO11.2의 FORGE 제목·저자·초록과 G1 보고 범위 확인."
+            },
+            {
+              "url": "https://ras.papercept.net/conferences/scripts/start.pl",
+              "detail": "IEEE RAS 공식 제출 시스템에서 Humanoids 2026 개최일과 2026 온라인 프로그램 연결 확인."
+            },
+            {
+              "url": "https://arxiv.org/abs/2610.37974",
+              "detail": "저자 원문 초록·저자·최초 제출일 2026-10-27 대조. 본문은 이번 선정에서 미열람."
+            }
+          ],
+          "caveat_ko": "공식 회차 프로그램으로 채택을 대조했지만 개최 전 수상 결과를 추정하지 않았습니다. 초록 기반의 1차 해설이며 본문 검토는 남아 있습니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "IEEE RAS 회차 안내 및 프로그램 연결",
+          "url": "https://ras.papercept.net/conferences/scripts/start.pl"
+        },
+        {
+          "title": "Humanoids 2026 공식 공개 프로그램",
+          "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html"
+        }
+      ],
+      "notes_ko": "일반 홈페이지 접근의 불완전함을 공식 논문 제출 시스템의 프로그램으로 보완했습니다. 전체 회차의 모든 논문을 읽었다는 뜻은 아닙니다."
+    },
+    {
+      "name": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+      "type": "conference",
+      "latest": {
+        "label": "EMBC 2026",
+        "date": null,
+        "url": "https://embc.embs.org/2026/best-paper-award/",
+        "verification": "학회 공식 수상 목록과 발표 프로그램에서 논문 제목·저자·2026 회차를 대조했습니다.",
+        "scope": "수상 논문 후보를 식별했으나 초록·본문 확인은 보류 중입니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 0,
+        "fulltexts": 0,
+        "note": "수상 목록을 확인했고 선정 후보의 서지를 대조했습니다. 초록·본문은 미확인."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Automatic calibration of lower limb electrode location and stimulation amplitude for functional electrical stimulation",
+          "url": "https://cmsworkshops.com/EMBC2026/view_paper.php?PaperNum=2005&SessionID=1062&bare=1",
+          "authors": [
+            "Margaret Chen",
+            "Digby Chappell",
+            "Dabin Choe",
+            "Louis Awad",
+            "Shriya Srinivasan",
+            "Conor Walsh"
+          ],
+          "doi": null,
+          "published": null,
+          "issue_label": "EMBC 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "재활 전기자극의 전극 위치와 세기를 자동으로 맞춘다?",
+          "summary_ko": "기능적 전기자극에서 하지 전극 위치와 자극 세기를 자동 보정하는 주제의 수상 논문입니다. 현재 확인한 범위는 공식 서지·수상 정보입니다.",
+          "method_ko": "방법의 세부 절차를 공개 초록·본문에서 아직 확인하지 못했습니다.",
+          "result_ko": "정량 결과를 확인하지 못해 개선 폭이나 임상 효과를 요약하지 않았습니다.",
+          "limitation_ko": "수상 사실만으로 환자 효과를 판단할 수 없습니다. 초록·본문 확인이 필요한 읽기 후보입니다.",
+          "selection_reason_ko": "EMBC 공식 Best Paper 목록에 포함되며 저자 연구실도 Best Paper와 학생 논문 3위 수상을 표기합니다.",
+          "signal_type": "award",
+          "signal_url": "https://embc.embs.org/2026/best-paper-award/",
+          "reading_depth": "metadata",
+          "evidence": [
+            {
+              "url": "https://embc.embs.org/2026/best-paper-award/",
+              "detail": "2026 Best Paper Award 수상 목록에 논문과 저자 명시."
+            },
+            {
+              "url": "https://cmsworkshops.com/EMBC2026/view_paper.php?PaperNum=2005&SessionID=1062&bare=1",
+              "detail": "공식 프로그램의 7월 29일 발표·저자 확인. 초록 본문은 제공되지 않았음."
+            }
+          ],
+          "caveat_ko": "서지 확인 단계의 읽기 후보입니다. 내용 소개와 결과 평가는 초록·본문 확보 후 보완해야 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "EMBC 공식 수상 목록",
+          "url": "https://embc.embs.org/2026/best-paper-award/"
+        },
+        {
+          "title": "저자 연구실 수상 기록",
+          "url": "https://biodesign.seas.harvard.edu/labnews"
+        }
+      ],
+      "notes_ko": "정량 결과를 지어 넣지 않고 서지 단계의 후보임을 표시했습니다."
+    },
+    {
+      "name": "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)",
+      "type": "conference",
+      "latest": {
+        "label": "IEEE MEMS 2026",
+        "date": "2026-01-25",
+        "url": "https://mems26.org/home/award_winners.html",
+        "verification": "공식 2026 수상 목록과 IEEE 원문 초록의 소속 회차를 확인했습니다.",
+        "scope": "학생 발표 수상 논문 중 자기장 센서 연구를 선별했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 4,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "공식 수상 4개 제목과 선정 논문의 공개 초록 1편 확인."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Frequency Modulated Piezoelectric MEMS Magnetometer Based on Mechanically-Coupled Cantilevers",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11419634",
+          "authors": [
+            "Yi-Hsun Lee",
+            "Wei-Bin Fan",
+            "Chun-Yu Chou",
+            "Sheng-Shian Li",
+            "Ming-Huang Li"
+          ],
+          "doi": "10.1109/MEMS64181.2026.11419634",
+          "published": "2026-03-11",
+          "issue_label": "MEMS 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "자기장의 세기를 두 미세 캔틸레버의 주파수 차이로 읽는다",
+          "summary_ko": "서로 결합된 두 미세 진동자의 공진 주파수 변화를 이용해 자기장을 측정하는 센서입니다.",
+          "method_ko": "위상 제어 힘 되먹임으로 자기장 변화를 결합 강성 변화로 바꾸고, 두 진동 모드의 차동 주파수를 읽습니다. AlN/Si 압전 MEMS 플랫폼에서 제작했습니다.",
+          "result_ko": "대기압 시제품에서 전류 조건별 차동 감도를 측정해 제안한 주파수 변조 감지 원리를 검증했습니다.",
+          "limitation_ko": "초록으로 확인한 시제품 결과입니다. 잡음 바닥·장기 드리프트·소비전력까지 최상의 상용 센서라고 판단할 근거는 부족합니다.",
+          "selection_reason_ko": "MEMS 2026 Outstanding Student Oral Presentation Award 수상. 구조·되먹임·측정 원리를 연결한 설계가 중요합니다.",
+          "signal_type": "award",
+          "signal_url": "https://mems26.org/home/award_winners.html",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://ieeexplore.ieee.org/abstract/document/11419634",
+              "detail": "원문 공개 초록에서 연구 방법과 결과를 확인."
+            }
+          ],
+          "caveat_ko": "IEEE Xplore 등록일을 공개일로 기록했습니다. 수상은 학생 구두발표상이며 학회 전체 최우수 논문상과 구별됩니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MEMS 공식 수상자",
+          "url": "https://mems26.org/home/award_winners.html"
+        },
+        {
+          "title": "IEEE 공개 초록",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11419634"
+        }
+      ],
+      "notes_ko": "발표상 종류를 정확히 표시했습니다."
+    },
+    {
+      "name": "IEEE/RAS-EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob)",
+      "type": "conference",
+      "latest": {
+        "label": "BioRob 2026",
+        "date": null,
+        "url": "https://2026.ieeebiorob.org/call-for-papers/",
+        "verification": "공식 모집 안내의 TMRB fast-track 제도와 저자 소속 대학의 수상 발표·재게시 초록을 확인했습니다.",
+        "scope": "최신 학회에서 발표하고 TMRB로 출판되는 경로의 수상 논문을 선별. 학회 논문집 전체 목록은 미검토."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 1,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "소속 대학이 재게시한 원문 초록 1편 확인. 전체 논문집 검토는 미완료."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Hitting a target with a whip: The center of mass as a simplified internal model to control the whip",
+          "url": "https://bioe.northeastern.edu/news/sternad-and-krotov-win-best-conference-paper-award-at-biorob-2026-for-whip-control-study/",
+          "authors": [
+            "Aleksei Krotov",
+            "Dagmar Sternad"
+          ],
+          "doi": null,
+          "published": null,
+          "issue_label": "BioRob 2026 / IEEE TMRB 출판 경로",
+          "belongs_to_latest": true,
+          "headline_ko": "복잡한 채찍도 무게중심 하나를 겨냥하면 다룰 수 있을까?",
+          "summary_ko": "유연한 물체의 모든 자유도를 계산하는 대신 무게중심을 활용한 저차원 제어 설명이 가능한지 사람의 채찍 조작을 분석했습니다.",
+          "method_ko": "사람의 겨냥 동작에서 손·채찍 끝·무게중심의 방향을 비교하고 무게중심이 최대 속도에 이르는 시점의 겨냥과 과제 오차 관계를 살핍니다.",
+          "result_ko": "재게시 초록은 무게중심의 겨냥이 손·끝보다 정확하고 과제 오차를 예측한다고 보고합니다.",
+          "limitation_ko": "사람의 운동 제어를 분석한 결과입니다. 이 논문이 로봇의 모든 연성 물체 조작을 해결했다는 뜻은 아니며 수치·실험 조건은 본문 확인이 필요합니다.",
+          "selection_reason_ko": "저자 소속 대학이 BioRob 2026 Best Conference Paper Award 2위 수상을 발표했습니다.",
+          "signal_type": "award",
+          "signal_url": "https://bioe.northeastern.edu/news/sternad-and-krotov-win-best-conference-paper-award-at-biorob-2026-for-whip-control-study/",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://bioe.northeastern.edu/news/sternad-and-krotov-win-best-conference-paper-award-at-biorob-2026-for-whip-control-study/",
+              "detail": "저자 소속 대학의 2026-10-09 발표에서 수상 2위, 제목, TMRB 출판 예정 및 원문 초록 재게시 확인."
+            },
+            {
+              "url": "https://2026.ieeebiorob.org/call-for-papers/",
+              "detail": "BioRob 우수 논문은 학회 논문집 대신 TMRB 특별호로 출판될 수 있다는 공식 fast-track 안내."
+            }
+          ],
+          "caveat_ko": "출판사 원문 대신 저자 소속 대학이 재게시한 초록을 읽었습니다. 최초 온라인 출판일은 확인되지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "BioRob 공식 출판 경로",
+          "url": "https://2026.ieeebiorob.org/call-for-papers/"
+        },
+        {
+          "title": "저자 소속 대학의 수상·초록",
+          "url": "https://bioe.northeastern.edu/news/sternad-and-krotov-win-best-conference-paper-award-at-biorob-2026-for-whip-control-study/"
+        }
+      ],
+      "notes_ko": "TMRB로 출판되는 학회 발표 논문이므로 일반 proceedings 논문과 출판 경로를 구분했습니다."
+    }
+  ]
+}

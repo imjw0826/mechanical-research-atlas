@@ -34,6 +34,7 @@ jobs:
           cp -R site/pubs _site/pubs
           cp site/trend.md site/trend.html _site/
           cp -R site/forfuturescientist _site/forfuturescientist
+          cp -R site/venue-review _site/venue-review
           touch _site/.nojekyll
       - name: Upload website
         uses: actions/upload-pages-artifact@v5

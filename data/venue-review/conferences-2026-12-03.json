@@ -1,0 +1,649 @@
+{
+  "as_of": "2026-12-03",
+  "venues": [
+    {
+      "name": "Conference on Neural Information Processing Systems (NeurIPS)",
+      "type": "conference",
+      "latest": {
+        "label": "NeurIPS 2026 공개 채택 목록",
+        "date": null,
+        "url": "https://neurips.cc/Downloads/2026",
+        "verification": "공식 2026 Downloads 목록에 StepCAD가 포함됨을 확인했습니다.",
+        "scope": "2026년 학회 전 공개된 채택 논문 묶음입니다. 정식 보존 논문집·수상 발표와 구분하며 전체 목록을 정독하지 않았습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "공식 전체 목록에서 선정 논문 소속을 확인하고 원문 초록 1편을 읽었습니다. 전체 제목 검토 수는 미집계."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "StepCAD: Mesh-to-CAD Code Generation via LLM Policy and Geometry-Guided Search",
+          "url": "https://arxiv.org/abs/2610.03799",
+          "authors": [
+            "Ghadi Nehme",
+            "Faez Ahmed"
+          ],
+          "doi": null,
+          "published": "2026-10-01",
+          "issue_label": "NeurIPS 2026 채택·공개 목록",
+          "belongs_to_latest": true,
+          "headline_ko": "3D 메시를 수정 가능한 CAD 코드로 되돌린다?",
+          "summary_ko": "완성된 모양만 맞추는 대신 실행·편집 가능한 CAD 프로그램을 한 단계씩 복원하는 연구입니다.",
+          "method_ko": "목표 메시와 중간 형상을 조건으로 CAD 동작을 예측하고, 형상 IoU를 기준으로 트리 탐색과 국소 수정을 수행합니다.",
+          "result_ko": "복수 CAD 재구성 벤치마크에서 높은 유효성과 형상 정확도를 보고합니다. 복잡한 모양에서 개선이 컸다고 설명합니다.",
+          "limitation_ko": "CAD의 형상 IoU는 제조 가능성·강도·설계 의도까지 보장하지 않습니다. 초록을 확인한 단계이며 최대 개선율을 모든 형상에 일반화하지 않았습니다.",
+          "selection_reason_ko": "기계공학 설계와 직접 연결되는 방법적 중요성으로 선정했습니다. 공식 수상·다운로드 인기의 근거는 확보하지 않았습니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://neurips.cc/Downloads/2026",
+              "detail": "공식 2026 Downloads에서 StepCAD 제목과 poster/149665 연결 확인."
+            },
+            {
+              "url": "https://arxiv.org/abs/2610.03799",
+              "detail": "원문 초록의 상태 조건부 정책·IoU 탐색·ARCADE-1.5M·벤치마크 결론 및 v1 날짜 확인."
+            }
+          ],
+          "caveat_ko": "학회 개최·수상 발표 전 공개 채택 논문입니다. 최신 정식 proceedings가 모두 출판됐다는 뜻은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "NeurIPS 2026 공식 공개 목록",
+          "url": "https://neurips.cc/Downloads/2026"
+        },
+        {
+          "title": "공식 학회 안내",
+          "url": "https://neurips.cc/Conferences/2026"
+        }
+      ],
+      "notes_ko": "학회가 열리기 전이므로 수상작으로 소개하지 않았습니다."
+    },
+    {
+      "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "type": "conference",
+      "latest": {
+        "label": "CVPR 2026",
+        "date": null,
+        "url": "https://www.thecvf.com/?page_id=413",
+        "verification": "CVF 공식 2026 Best Paper 수상 기록과 CVPR 2026 원문을 확인했습니다.",
+        "scope": "최신 완료 회차의 수상 논문을 우선 검토했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "수상 목록과 선정 초록 1편 확인. 전체 채택 논문 전수 검토는 미완료. 추가 본문 검토: Efficiently Reconstructing Dynamic Scenes One D4RT at a Time의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
+          "url": "https://arxiv.org/abs/2512.08924",
+          "authors": "Chuhan Zhang, Guillaume Le Moing, Skanda Koppula 외",
+          "doi": null,
+          "published": "2025-12-09",
+          "issue_label": "CVPR 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "움직이는 영상 한 편에서 4차원 세계를 복원한다",
+          "summary_ko": "깊이·카메라·시간에 따른 점의 이동을 하나의 모델과 질의 인터페이스로 추정합니다.",
+          "method_ko": "영상을 공통 장면 표현으로 인코딩하고, 시공간 위치별 독립 질의를 통해 3D 좌표를 디코딩하는 feedforward Transformer를 사용합니다.",
+          "result_ko": "TAPVid-3D의 카메라·세계 좌표 추적과 여러 깊이 벤치마크를 평가했습니다. 하나의 인터페이스로 다수 과제를 지원하고, A100 처리량 비교에서 독립 질의 구조의 이점을 보입니다.",
+          "limitation_ko": "속도는 GPU·질의 수·목표 FPS에 의존합니다. 정답 카메라 내부 매개변수 제공 여부와 깊이 정합 방식이 다른 실험은 구분해야 하며, 모든 개별 지표가 항상 최고인 것은 아닙니다.",
+          "selection_reason_ko": "CVPR 2026 Best Paper 수상. 여러 기하 추정 작업을 통합한 표현과 효율성에 주목했습니다.",
+          "signal_type": "award",
+          "signal_url": "https://www.thecvf.com/?page_id=413",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.thecvf.com/?page_id=413",
+              "detail": "CVPR Best Paper 2026 수상 논문과 저자 명시."
+            },
+            {
+              "url": "https://arxiv.org/abs/2512.08924",
+              "detail": "원문 초록의 통합 질의 구조·4D 재구성 결과, 최초 제출일 확인."
+            },
+            {
+              "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.pdf",
+              "detail": "CVF 제공 채택 원문의 CVPR 2026 소속 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2512.08924v2",
+              "detail": "2절의 독립 질의·좌표계·카메라 추정, 4절 표 3–5의 처리량·추적·깊이 평가 조건을 확인."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "CVF 공식 수상 목록",
+          "url": "https://www.thecvf.com/?page_id=413"
+        },
+        {
+          "title": "CVPR 2026 공식 수상 발표",
+          "url": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers"
+        }
+      ],
+      "notes_ko": "뉴스 소개가 아니라 공식 수상 근거와 원문 초록을 연결했습니다."
+    },
+    {
+      "name": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "type": "conference",
+      "latest": {
+        "label": "ICCV 2025",
+        "date": null,
+        "url": "https://www.thecvf.com/?page_id=413",
+        "verification": "공식 CVF 수상 목록과 ICCV 2025 Open Access 원문에서 최신 완료 회차를 확인했습니다.",
+        "scope": "짝수 해 2026의 CVPR과 섞지 않고 2025 ICCV 논문을 검토했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신 수상 목록과 선정 논문 초록·서론 일부 확인. 본문 전체 정독으로 집계하지 않았습니다. 추가 본문 검토: Generating Physically Stable and Buildable Brick Structures from Text의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Generating Physically Stable and Buildable Brick Structures from Text",
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Pun_Generating_Physically_Stable_and_Buildable_Brick_Structures_from_Text_ICCV_2025_paper.pdf",
+          "authors": [
+            "Ava Pun",
+            "Kangle Deng",
+            "Ruixuan Liu",
+            "Deva Ramanan",
+            "Changliu Liu",
+            "Jun-Yan Zhu"
+          ],
+          "doi": null,
+          "published": null,
+          "issue_label": "ICCV 2025",
+          "belongs_to_latest": true,
+          "headline_ko": "말로 주문한 블록 구조물, 실제로 쌓아도 무너지지 않을까?",
+          "summary_ko": "BrickGPT는 문장에 맞는 블록 구조를 생성하면서 조립 가능성과 물리적 안정을 함께 고려합니다.",
+          "method_ko": "다음 블록을 예측하는 자기회귀 모델에 유효성 검사와 물리 기반 되돌리기를 결합해 불가능한 배치를 제거합니다.",
+          "result_ko": "생성 구조의 유효성·안정성을 비교하고, rejection sampling과 rollback을 뺀 경우의 저하를 보입니다. 사람과 두 로봇 팔을 이용한 실제 블록 조립도 시연합니다.",
+          "limitation_ko": "사전공개 v2의 설계 범위는 20×20×20 격자와 제한된 표준 블록·21개 범주입니다. 안정성은 고정 바닥판에서의 설정이며 건축물·임의 재료·모든 하중의 안전성을 보장하지 않습니다.",
+          "selection_reason_ko": "ICCV 2025 Marr Prize 수상. 시각적으로 그럴듯한 생성에서 물리적으로 만들 수 있는 생성으로 확장한 사례입니다.",
+          "signal_type": "award",
+          "signal_url": "https://www.thecvf.com/?page_id=413",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.thecvf.com/?page_id=413",
+              "detail": "ICCV 2025 Marr Prize 수상 제목과 저자 확인."
+            },
+            {
+              "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Pun_Generating_Physically_Stable_and_Buildable_Brick_Structures_from_Text_ICCV_2025_paper.pdf",
+              "detail": "원문 초록·서론에서 생성 모델, 물리 기반 rollback, 사람·로봇 조립 시연과 고정 바닥판 설정 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2505.05469v2",
+              "detail": "4절 유효성 검사와 rollback 알고리즘, 5절 생성 비교·로봇 조립, 6절 범위 한계를 확인. 사전공개 v2와 학회 정식 제목을 대조."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "CVF 공식 수상·연도 목록",
+          "url": "https://www.thecvf.com/?page_id=413"
+        },
+        {
+          "title": "CVF ICCV 원문",
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Pun_Generating_Physically_Stable_and_Buildable_Brick_Structures_from_Text_ICCV_2025_paper.pdf"
+        }
+      ],
+      "notes_ko": "이번 조사는 2025 정식 공개판을 대상으로 합니다."
+    },
+    {
+      "name": "AAAI Conference on Artificial Intelligence",
+      "type": "conference",
+      "latest": {
+        "label": "AAAI-26 (2026)",
+        "date": null,
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+        "verification": "AAAI 공식 Outstanding Paper 기록 및 2026 정식 원문과 대조했습니다.",
+        "scope": "메인 Outstanding Paper 중 로봇과 직접 연결되는 ReconVLA를 선별했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "공식 수상 목록과 선정 초록 1편 확인. 추가 본문 검토: ReconVLA의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver",
+          "url": "https://arxiv.org/abs/2508.10333",
+          "authors": "Wenxuan Song, Ziyang Zhou, Han Zhao 외",
+          "doi": null,
+          "published": "2025-08-14",
+          "issue_label": "AAAI-26",
+          "belongs_to_latest": true,
+          "headline_ko": "로봇이 엉뚱한 곳을 본다면, 조작할 곳을 다시 그리게 하자",
+          "summary_ko": "VLA 모델의 시각적 주의가 목표 물체에 집중되지 않는 문제를 시각 재구성 학습으로 다룹니다.",
+          "method_ko": "시각 출력으로부터 조작 대상 영역을 diffusion Transformer가 복원하게 해, 행동 모델이 목표 영역의 세밀한 표현을 익히도록 유도합니다.",
+          "result_ko": "CALVIN ABC→D에서 다섯 과제 연속 완료율 64.1%와 평균 완료 길이 3.95를 보고합니다. 실제 PiPer 팔에서도 네 가지 조작 및 미관측 물체 변형을 평가했습니다.",
+          "limitation_ko": "CALVIN의 첫 과제 성공률과 다섯 과제 연속 완료율은 다른 지표입니다. 실제 평가는 과제당 20회로 작고, 제한된 팔·물체·배경의 결과를 임의 환경의 일반화 보장으로 확대할 수 없습니다. 동명의 conformal-control ReconVLA와 다른 논문입니다.",
+          "selection_reason_ko": "AAAI-26 Outstanding Paper Award 수상. 인지 표현과 로봇 행동을 잇는 연구입니다.",
+          "signal_type": "award",
+          "signal_url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+              "detail": "2026 Outstanding Paper 수상 목록에 Reconstructive Vision-Language-Action 제목과 저자 명시."
+            },
+            {
+              "url": "https://arxiv.org/abs/2508.10333",
+              "detail": "원문 초록의 시선 영역 재구성·데이터·시뮬레이션 및 실제 실험 설명, 최초 제출일 확인."
+            },
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38921/42883",
+              "detail": "정식 원문 첫 페이지에서 AAAI-26 소속과 제목·저자 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2508.10333v1",
+              "detail": "3절의 잠재영역 재구성·학습 목적, 4절 CALVIN 분할·평가 지표와 4.6절 실제 실험 및 5절 결론을 확인."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AAAI 공식 수상 기록",
+          "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/"
+        },
+        {
+          "title": "AAAI 2026 정식 원문",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38921/42883"
+        }
+      ],
+      "notes_ko": "워크숍상이 아닌 AAAI Outstanding Paper 수상입니다."
+    },
+    {
+      "name": "IEEE Conference on Decision and Control (CDC)",
+      "type": "conference",
+      "latest": {
+        "label": "CDC 2026 공개 기술 프로그램 · 개최 전",
+        "date": "2026-12-15",
+        "url": "https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat2_06",
+        "verification": "공식 PaperPlaza의 2026 기술 프로그램(10월 16일 갱신)에 WeAT2.6으로 아래 논문이 수록되어 있음을 확인했습니다. 12월 15–18일 학회 이전에 공개된 잠정 프로그램이며 정식 논문집 발행·수상 결과와 구분합니다.",
+        "scope": "2026 공개 채택 프로그램에서 안전 제어 논문 1편을 편집적으로 선정. 전체 프로그램 전수 정독은 미완료. 2025 수상 논문은 이전 회차 참고로 분리했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 2,
+        "fulltexts": 1,
+        "note": "2026 프로그램에서 선정한 1편의 원문 초록과 2025 참고 논문의 초록·본문 일부를 읽었습니다. 본문 1편은 이전 회차 논문이며 최신 2026 논문 본문을 읽은 수가 아닙니다. 전체 프로그램 규모·전수 검토율은 집계하지 않았습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "High-Order Matrix Control Barrier Functions: Well-Posedness and Feasibility via Matrix Relative Degree",
+          "authors": [
+            "Samuel G. Gessow",
+            "Pio Ong",
+            "Aaron D. Ames",
+            "Brett T. Lopez"
+          ],
+          "doi": null,
+          "url": "https://arxiv.org/abs/2604.03450",
+          "published": "2026-04-03",
+          "issue_label": "CDC 2026 공개 프로그램 WeAT2.6 · 정식 발행 전",
+          "belongs_to_latest": true,
+          "headline_ko": "로봇의 안전 조건, 숫자 하나로 줄이지 않고 다룰 수 있을까?",
+          "summary_ko": "양의 정부호성처럼 행렬로 표현되는 안전 조건을 고차 동역학에서 직접 다루는 제어 배리어 함수 연구입니다.",
+          "method_ko": "행렬 상대차수를 이용해 고차 행렬 제어 배리어 함수를 정의하고 제약의 적절성과 실현 가능성 조건을 분석합니다. 최소 고유공간의 제어로 전방 불변성을 다루는 optimal-decay 구성을 제안합니다.",
+          "result_ko": "공식 프로그램과 저자 초록은 비선형 관측 모델을 가진 이중 적분기 위치추정 문제에서 정보행렬의 양의 정부호성을 유지하는 사례를 제시합니다. 수치 성능·비교 실험의 상세 값은 이번 초록 검토에서 평가하지 않았습니다.",
+          "limitation_ko": "이론의 가정·증명과 예제의 전체 결과를 본문으로 확인하지 않았습니다. 초록의 조건부 안전 보장을 모든 로봇·불확실성·입력 제약에 대한 보편적 보장으로 확대할 수 없습니다.",
+          "selection_reason_ko": "행렬 안전 제약과 고차 동역학의 결합이 로봇의 관측 가능성·안전 제어에 중요하다는 편집 판단으로 선정했습니다. 공식 수상·인용 인기 순위 근거는 확인하지 않았습니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat2_06",
+              "detail": "공식 CDC 2026 WeAT2.6의 제목·저자·초록과 잠정 프로그램 갱신일을 확인."
+            },
+            {
+              "url": "https://arxiv.org/abs/2604.03450",
+              "detail": "저자 초록과 최초 제출일 2026-04-03, v2 갱신일 2026-10-13을 확인. 본문·증명은 이번 선정에서 미열람."
+            }
+          ],
+          "caveat_ko": "2026년 수상작이 아니라 개최 전 공개 채택 프로그램에서 고른 논문입니다. 초록 기반 요약이며 최신 프로그램과 이전 회차 수상 기록을 분리했습니다."
+        },
+        {
+          "title": "Several Performance Bounds on Decentralized Online Optimization are Highly Conservative and Potentially Misleading",
+          "url": "https://arxiv.org/abs/2509.06466",
+          "authors": [
+            "Erwan Meunier",
+            "Julien M. Hendrickx"
+          ],
+          "doi": "10.1109/CDC57313.2025.11312212",
+          "published": "2025-09-08",
+          "issue_label": "CDC 2025 / 2026 Network Systems TC 수상",
+          "belongs_to_latest": false,
+          "headline_ko": "분산 최적화 알고리즘의 성능 보장, 너무 비관적이었을까?",
+          "summary_ko": "익숙한 이론적 상한이 알고리즘의 실제 최악 성능을 얼마나 보수적으로 설명하는지 분석합니다.",
+          "method_ko": "Performance Estimation Problem을 이용해 분산 온라인 최적화의 최악 성능을 계산하고 기존 보장·스텝 크기 선택을 비교합니다.",
+          "result_ko": "검토한 알고리즘·매개변수에서 기존 해석 상한과 PEP 기반 상한 사이 큰 차이를 보입니다. 스텝 크기 설계를 위한 비교 기준으로 더 긴밀한 최악 성능 분석을 제안합니다.",
+          "limitation_ko": "통신 행렬을 정확히 주면 tight한 PEP가 되지만 고유값 범위만 주는 경우에는 완화가 들어갑니다. 계산 예의 작은 에이전트 수·반복 수를 임의 규모 네트워크나 평균 실행 성능으로 일반화하면 안 됩니다.",
+          "selection_reason_ko": "IEEE CSS Network Systems 2026 TC Outstanding Student Paper Prize 대상. 수상은 2026년이지만 논문은 CDC 2025입니다.",
+          "signal_type": "award",
+          "signal_url": "https://ieeecss.org/technical-committee/network-systems/student-paper-prize",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://ieeecss.org/technical-committee/network-systems/student-paper-prize",
+              "detail": "2026 위원회 학생논문상 대상이 CDC Rio de Janeiro 2025 논문임을 명시."
+            },
+            {
+              "url": "https://arxiv.org/abs/2509.06466",
+              "detail": "원문 초록에서 PEP 분석·보수적인 상한·스텝 크기 개선 확인."
+            },
+            {
+              "url": "https://cdc2026.ieeecss.org/",
+              "detail": "2026 학회는 12월 15–18일 개최로 조사일보다 뒤임을 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2509.06466v1",
+              "detail": "II절 고정 그래프·Lipschitz·유계 영역 가정, IV절 PEP와 완화의 긴밀성, V절 수치 설정·상한 비교를 확인."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "CDC 2026 공식 일정",
+          "url": "https://cdc2026.ieeecss.org/"
+        },
+        {
+          "title": "IEEE CSS 공식 위원회 수상 기록",
+          "url": "https://ieeecss.org/technical-committee/network-systems/student-paper-prize"
+        },
+        {
+          "title": "CDC 2026 공식 공개 기술 프로그램",
+          "url": "https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat2_06"
+        }
+      ],
+      "notes_ko": "개최 전이라도 공개 채택 프로그램을 최신 집합으로 다룹니다. 2025 논문의 2026 위원회 수상을 최신 2026 회차 수상으로 바꾸어 표시하지 않습니다."
+    },
+    {
+      "name": "American Control Conference (ACC)",
+      "type": "conference",
+      "latest": {
+        "label": "ACC 2026",
+        "date": null,
+        "url": "https://a2c2.org/paper-award/acc-best-student-paper-award",
+        "verification": "학회 주관 A2C2의 2026 Best Student Paper 수상 기록을 확인했습니다.",
+        "scope": "최신 회차의 공식 학생논문상 수상작을 검토했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 1,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "2026 수상 제목과 일치하는 원문 초록 1편 확인. 추가 본문 검토: A Lyapunov-Based Small-Gain Theorem for Fixed-Time Stability의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "A Lyapunov-Based Small-Gain Theorem for Fixed-Time Stability",
+          "url": "https://arxiv.org/abs/2511.23474",
+          "authors": [
+            "Michael Tang",
+            "Miroslav Krstic",
+            "Jorge I. Poveda"
+          ],
+          "doi": null,
+          "published": "2025-11-28",
+          "issue_label": "ACC 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "시작 상태가 달라도 정해진 시간 안에 안정화할 수 있을까?",
+          "summary_ko": "여러 비선형 시스템을 연결했을 때 고정 시간 안정성을 보장하는 조건을 제시합니다.",
+          "method_ko": "각 부분 시스템의 고정 시간 입력-상태 안정성 Lyapunov 함수와 비선형 small-gain 조건으로 전체 연결 시스템을 분석합니다.",
+          "result_ko": "부분 시스템의 Lyapunov 조건과 확장 gain의 합성 조건 아래 전체의 고정 시간 안정성을 보입니다. IV절에서는 별도 가정 하의 피드백 최적화에 적용합니다.",
+          "limitation_ko": "본문 정리 1은 두 부분 시스템의 연결과 특정 Lyapunov·gain 구조를 가정합니다. 임의 대규모 네트워크의 보편적 보장으로 확대하지 않았고, 수치 예를 실제 장치 검증으로 취급하지 않았습니다.",
+          "selection_reason_ko": "ACC 2026 Best Student Paper Award 수상. 제어·최적화에서 다수 시스템을 연결할 때 쓸 수 있는 이론입니다.",
+          "signal_type": "award",
+          "signal_url": "https://a2c2.org/paper-award/acc-best-student-paper-award",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://a2c2.org/paper-award/acc-best-student-paper-award",
+              "detail": "2026 Best Student Paper 수상 제목·저자 확인."
+            },
+            {
+              "url": "https://arxiv.org/abs/2511.23474",
+              "detail": "원문 초록의 FxT-ISS Lyapunov 가정, small-gain 결론, 수치 예·최적화 활용 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2511.23474v1",
+              "detail": "III절 Assumption 1과 Theorem 1의 gain 조건, IV절 피드백 최적화 가정과 Theorem 3을 확인. 부록 증명의 독립 검산은 하지 않음."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "A2C2 공식 ACC 수상 기록",
+          "url": "https://a2c2.org/paper-award/acc-best-student-paper-award"
+        }
+      ],
+      "notes_ko": "수학 정리의 조건부 결론을 일반 제어 보장처럼 과장하지 않았습니다."
+    },
+    {
+      "name": "AIAA SciTech Forum",
+      "type": "conference",
+      "latest": {
+        "label": "AIAA SciTech 2026",
+        "date": null,
+        "url": "https://arc.aiaa.org/doi/book/10.2514/MSCITECH26",
+        "verification": "AIAA 공식 수상 발표와 NASA가 제공한 2026 정식 원문을 대조했습니다.",
+        "scope": "최신 회차의 기체 설계·구조 분야 수상작 중 화성 로터 연구를 검토했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "공식 수상 목록 확인, NASA 정식 원문 초록 1편을 이미지·텍스트로 확인."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Guidelines and Designs for Helicopter Airfoils and Blades for Mars Applications with Experimental Validation",
+          "url": "https://rotorcraft.arc.nasa.gov/Publications/files/PerezPerez_SciTech_2026.pdf",
+          "authors": "B. Natalia Perez Perez, Haley V. Cummings, Witold J. F. Koning 외",
+          "doi": "10.2514/6.2026-2433",
+          "published": null,
+          "issue_label": "AIAA SciTech 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "화성 헬리콥터의 날개, 지구의 상식대로 만들면 안 되는 이유",
+          "summary_ko": "화성의 낮은 밀도와 특이한 Reynolds·Mach 수 조건에 맞춰 로터의 공력·구조를 함께 설계하고 실험으로 검증합니다.",
+          "method_ko": "고해상도 CFD와 풍동 시험, 얇은 익형의 내부 구조 설계 및 저압 호버 시험 장비를 결합합니다.",
+          "result_ko": "정식 원문 초록은 설계 밀도에서 전규모 ROAMX 로터의 최대 Figure of Merit가 Ingenuity 대비 29% 높아졌다고 보고합니다.",
+          "limitation_ko": "지상에서 화성 조건을 모사한 로터 성능입니다. 화성에서의 실제 비행 성과나 비행시간 29% 증가를 의미하지 않습니다.",
+          "selection_reason_ko": "AIAA 2026 Aerospace Design and Structures 및 Structural Dynamics Best Paper 수상 목록에 포함됩니다.",
+          "signal_type": "award",
+          "signal_url": "https://aerospaceamerica.aiaa.org/institute/2026-aiaa-best-professional-and-student-papers/",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://aerospaceamerica.aiaa.org/institute/2026-aiaa-best-professional-and-student-papers/",
+              "detail": "2026 Aerospace Design and Structures 및 Structural Dynamics 수상 제목과 AIAA 2026-2433 번호 확인."
+            },
+            {
+              "url": "https://rotorcraft.arc.nasa.gov/Publications/files/PerezPerez_SciTech_2026.pdf",
+              "detail": "NASA 제공 정식 PDF 1쪽 전체 초록을 텍스트 추출·이미지로 대조. CFD·풍동·정적 인장·저압 호버 시험과 Figure of Merit 결과 확인."
+            }
+          ],
+          "caveat_ko": "정식 PDF 1쪽 전체 초록을 확인했습니다. 정확한 최초 온라인 출판일은 확정하지 않았습니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AIAA 공식 수상 발표",
+          "url": "https://aerospaceamerica.aiaa.org/institute/2026-aiaa-best-professional-and-student-papers/"
+        },
+        {
+          "title": "NASA 공식 2026 논문 목록",
+          "url": "https://rotorcraft.arc.nasa.gov/Publications/2026.html"
+        }
+      ],
+      "notes_ko": "Figure of Merit와 실제 임무 성능을 구분했습니다."
+    },
+    {
+      "name": "ASME Turbo Expo: Turbomachinery Technical Conference and Exposition (GT)",
+      "type": "conference",
+      "latest": {
+        "label": "ASME Turbo Expo 2026",
+        "date": null,
+        "url": "https://www.asme.org/get-involved/groups-sections-and-technical-divisions/technical-divisions/technical-divisions-community-pages/international-gas-turbine-institute-igti",
+        "verification": "ASME 공식 개최 기록과 GT2026 논문 DOI·소속을 확인했습니다.",
+        "scope": "2026 공개 논문 중 수소 항공엔진의 열관리 모델을 편집 판단으로 선정했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "최신 행사·소속 확인 및 선정 논문의 출판사 공개 초록 확인."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "A Unified Modeling Framework for Reconfigurable Thermal Management Test System of Hydrogen-Fueled Aero-Engines",
+          "url": "https://doi.org/10.1115/GT2026-178286",
+          "authors": [
+            "Ai He",
+            "Jiashuai Liu",
+            "Xiting Wang"
+          ],
+          "doi": "10.1115/GT2026-178286",
+          "published": "2026-10-19",
+          "issue_label": "GT2026-178286 / V001T03A016",
+          "belongs_to_latest": true,
+          "headline_ko": "수소 항공엔진 냉각 회로, 연결 방식부터 바꿔 설계한다",
+          "summary_ko": "수소의 임계 영역 물성 변화와 여러 열원의 결합을 다루기 위한 재구성 가능한 열관리 모델입니다.",
+          "method_ko": "상태공간 표현과 그래프 이론으로 열역학 상태·연결 행렬을 정의하고, 엔탈피 적분으로 상변화 특이점을 다룹니다.",
+          "result_ko": "초록은 병렬·직렬 구성의 동적 응답과 에너지 활용 차이를 비교하고, 하류 열관성을 완충으로 활용하는 구성을 제시합니다.",
+          "limitation_ko": "모델·동적 시뮬레이션 연구입니다. 실제 항공엔진 비행 시험이나 산업 적용 완료를 뜻하지 않습니다.",
+          "selection_reason_ko": "수소 추진의 열관리·시스템 토폴로지 설계라는 기계공학 중요성으로 선정했습니다. 수상·인기 지표는 확보하지 않았습니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://doi.org/10.1115/GT2026-178286",
+              "detail": "ASME 공개 초록의 제목·저자·2026-10-19 온라인 공개일, 상태공간·연결 행렬·열관리 구성 비교 확인."
+            }
+          ],
+          "caveat_ko": "2026 시상식이 2025 논문을 대상으로 하는 경우가 있어 이 논문을 수상작으로 부르지 않았습니다. 공개 초록 범위입니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASME 공식 최신·과거 행사 기록",
+          "url": "https://www.asme.org/get-involved/groups-sections-and-technical-divisions/technical-divisions/technical-divisions-community-pages/international-gas-turbine-institute-igti"
+        },
+        {
+          "title": "GT2026 원문 DOI",
+          "url": "https://doi.org/10.1115/GT2026-178286"
+        },
+        {
+          "title": "수상 연도와 발표 연도 구분 사례",
+          "url": "https://www.girton.cam.ac.uk/news/ASME-best-paper"
+        }
+      ],
+      "notes_ko": "2026년에 시상한 2025 논문을 2026 최신 논문으로 넣지 않았습니다."
+    },
+    {
+      "name": "ASME International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC/CIE)",
+      "type": "conference",
+      "latest": {
+        "label": "IDETC/CIE 2026",
+        "date": null,
+        "url": "https://event.asme.org/IDETC-CIE-2026",
+        "verification": "ASME 공식 2026 행사와 저자 MIT 연구실의 채택·수상 표기를 확인했습니다. 전체 출판 논문집의 완결성은 확인하지 못했습니다.",
+        "scope": "2026 채택·발표 논문 중 공개 사전원문과 수상 표기가 있는 연구를 선별했습니다."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": null,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "공식 행사·저자 소속 연구실의 서지와 선정 원문 초록 1편 확인. 추가 본문 검토: FLARE의 근거에 명시한 절을 읽었습니다."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "FLARE: A Data-Efficient Surrogate for Predicting Displacement Fields in Directed Energy Deposition",
+          "url": "https://arxiv.org/abs/2604.16649",
+          "authors": "Kittipong Thiamchaiboonthawee, Ghadi Nehme, Ram Mohan Telikicherla 외",
+          "doi": null,
+          "published": "2026-04-17",
+          "issue_label": "IDETC/CIE 2026 채택·저자 수상 기록",
+          "belongs_to_latest": true,
+          "headline_ko": "금속을 적층한 뒤 얼마나 휘어질지, 적은 데이터로 예측한다",
+          "summary_ko": "DED 금속 적층 제조의 냉각 후 변위장을 적은 시뮬레이션 데이터로 추정하는 대리모델입니다.",
+          "method_ko": "각 시뮬레이션을 암시적 신경장으로 표현하고, 입력 매개변수의 affine 구조가 신경망 가중치에도 나타나도록 규제합니다. 새로운 매개변수에서는 가중치를 혼합합니다.",
+          "result_ko": "제시한 DED 시뮬레이션에서 보간·외삽 오차를 비교했습니다. 질의당 약 1.45초 대 유한요소 계산 약 2.5시간을 보고하지만, 오프라인 모델 학습 비용은 별도입니다.",
+          "limitation_ko": "동심 링 계열 기하와 7개 매개변수의 시뮬레이션 데이터에 한정됩니다. 수직 변위 예측은 상대적으로 어렵고, affine 가중치 가정과 기하별 정규화에 제약이 있습니다. 실험으로 변위장을 검증하지 않았다고 저자가 명시합니다.",
+          "selection_reason_ko": "MIT 저자 연구실은 IDETC 2026 CIE Best Conference Paper와 AI/ML TC Best Paper 수상을 표기합니다. 출판사 독립 수상 목록 대조는 미완료입니다.",
+          "signal_type": "award",
+          "signal_url": "https://decode.mit.edu/publications/",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://decode.mit.edu/publications/",
+              "detail": "저자 소속 MIT 연구실의 2026 채택 및 CIE·AI/ML TC 수상 표기 확인."
+            },
+            {
+              "url": "https://arxiv.org/abs/2604.16649",
+              "detail": "원문 초록의 DED 시뮬레이션 데이터·affine 가중치 재구성·외삽 평가와 최초 제출일 확인."
+            },
+            {
+              "url": "https://arxiv.org/html/2604.16649v1",
+              "detail": "3–4절 DED 데이터 생성·좌표 정규화·가중치 재구성, 5절 표 2/3·계산 비용 및 6절 한계를 확인."
+            }
+          ],
+          "caveat_ko": "공개된 사전원문의 방법·결과 절을 확인했습니다. 버전을 명시했으며 학회 최종본 전체·부록의 완독이나 독립 재현은 아닙니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASME 공식 2026 행사",
+          "url": "https://event.asme.org/IDETC-CIE-2026"
+        },
+        {
+          "title": "MIT 연구실 채택·수상 기록",
+          "url": "https://decode.mit.edu/publications/"
+        },
+        {
+          "title": "공개 사전원문",
+          "url": "https://arxiv.org/abs/2604.16649"
+        }
+      ],
+      "notes_ko": "공식 proceedings의 전체 검토를 마쳤다는 뜻이 아닙니다."
+    }
+  ]
+}

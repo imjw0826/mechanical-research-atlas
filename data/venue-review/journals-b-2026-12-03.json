@@ -1,0 +1,522 @@
+{
+  "as_of": "2026-12-03",
+  "venues": [
+    {
+      "name": "The International Journal of Robotics Research",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 45, Issue 13 (November 2026)",
+        "date": "2026-11",
+        "url": "https://journals.sagepub.com/toc/ijra/45/13",
+        "verification": "공식 All issues가 November 2026을 아카이브 끝으로 표시하고 45(13)을 CURRENT ISSUE로 지정. 실제 공개 TOC의 연구논문 7편과 정정 1건 확인.",
+        "scope": "정규 공개 발행호 기준. 별도 OnlineFirst를 실제 브라우저에서 Date 정렬로 확인: 최상단은 2026-12-02 최초 공개 Enabling decoupled, omnidirectional and continuous motion of multiple microrobots: A multilayer wire array actuation system design. 1–10 of 118 results 표시. 선공개 목록과 11월호 선정 집합을 혼합하지 않음. 추출기의 Last updated June 08, 2026보다 실제 항목별 공개일을 우선함."
+      },
+      "status": "verified_issue_abstract_selection",
+      "screened": {
+        "titles": 7,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신 호 제목 7편, 초록 1편의 기존 집계 유지(정정 1건 제외). 선정 논문 1편의 공식 OA HTML에서 방법·주요 실험 결과·Discussion/Conclusions를 실질적으로 읽었으므로 fulltexts=1은 전문 일부 절을 참조한 고유 논문 수다. 전편 완독 수나 호 전체 전문 조사 수가 아니다. OnlineFirst·수상 컬렉션은 이 호 선별 집계에서 제외."
+      },
+      "signals": [
+        {
+          "label": "Prize Winning IJRR Papers 공식 컬렉션을 확인했으나 선정 논문의 수상 근거는 확인되지 않음. 홈페이지 Most read/Most cited/Trending의 과거 논문으로 대체하지 않음.",
+          "url": "https://journals.sagepub.com/topic/collections-ijr/ijr-1-prize-winning-ijrr-papers?publicationCode=ijr"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Gravity-aware proactive joint-level compensation for portable soft slender robots using a single IMU and real-time simulation",
+          "authors": [
+            "Jiewen Lai",
+            "Tian-Ao Ren",
+            "Pengfei Ye",
+            "Yanjun Liu",
+            "Jingyao Sun",
+            "Hongliang Ren"
+          ],
+          "doi": "10.1177/02783649261416061",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/02783649261416061",
+          "published": "2026-01-31",
+          "issue_label": "Volume 45, Issue 13 (November 2026)",
+          "belongs_to_latest": true,
+          "headline_ko": "단일 IMU와 물리 시뮬레이션으로 소프트 로봇의 중력 처짐 보상",
+          "summary_ko": "기저부 IMU의 자세를 FEM 시뮬레이션의 중력 방향에 반영하고, 시뮬레이션이 산출한 케이블 변위를 실제 로봇에 적용해 중력 처짐을 선제 보상한다. 단일 IMU는 운영 중 제어 입력의 의미이며, 모델 조정과 성능 검증에는 외부 추적기를 사용했다.",
+          "method_ko": "공식 HTML의 Simulation environment, QP-based inverse solving, Real2Sim2Real gravity-aware architecture, System description을 읽었다. SOFA에서 몸체를 회전시키는 대신 가상 중력을 회전시키며, 장력의 비음수 제약과 목표 끝단 위치를 포함한 QPCC 역문제로 케이블 변위를 계산한다. IMU에는 온도 PID·EKF·관측 검정을 적용한다. Physical simulation fine-tuning에서는 EM 추적기로 측정한 자연 처짐을 기준으로 Young’s modulus와 Rayleigh damping을 조정하며, 별도 EM·광학 추적기로 실험을 평가한다.",
+          "result_ko": "Experiments의 정적·저속 이동·휴대형 팬텀 결과를 읽었다. 정적 자세에서 실측·시뮬레이션 끝단 궤적의 Pearson 상관계수는 0.9984–0.9993이었다. 이는 위치 정확도 99%라는 뜻이 아니다. 약 6 fps의 시뮬레이션과 약 3초의 sim2real 지연이 보고됐고, 연장한 로봇에서는 보상 후에도 중간부 처짐이 남았다. 저속 로봇팔 이동 및 손으로 조작하는 관강·대장 팬텀에서 무보상 대비 형상 유지가 개선됐다.",
+          "limitation_ko": "Discussion/Conclusions는 sim2real 지연에 따른 저속 제약, 사전 메시·물성 조정의 시행착오, 외부 PC 의존성을 명시한다. 시뮬레이션은 외부 접촉 없이 케이블 제약만 있는 조건을 가정하며, 외력 상호작용은 향후 과제로 남겼다. 완전히 곧은 형상은 보상만으로 달성하지 못했고, 팬텀 검증을 환자 임상 유효성으로 해석할 수 없다.",
+          "selection_reason_ko": "최신 호에서 센서 간소화와 시뮬레이션 기반 소프트 로봇 제어를 연결하는 연구로 편집적으로 선정했다. 검증된 인기 순위가 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://journals.sagepub.com/toc/IJR/current",
+              "detail": "Volume 45 Issue 13, November 2026 TOC에 정확한 제목 및 DOI가 등재되어 있다."
+            },
+            {
+              "url": "https://journals.sagepub.com/doi/full/10.1177/02783649261416061",
+              "detail": "First published online January 31, 2026; 저자, Volume 45 Issue 13 표시와 원문 Abstract의 IMU/SOFA/QP 및 정적·저속 실험 설명을 확인."
+            },
+            {
+              "url": "https://journals.sagepub.com/doi/full/10.1177/02783649261416061",
+              "detail": "실질적으로 읽은 방법 절: Simulation deployment > Simulation environment; QP-based inverse solving; Real2Sim2Real gravity-aware architecture; System description > Interchangeable cable-driven soft slender robots, Filters for IMU drifts, Real-time communication. 운영 중 단일 IMU와 장력 제약 QPCC, 온도/EKF 필터를 확인."
+            },
+            {
+              "url": "https://journals.sagepub.com/doi/full/10.1177/02783649261416061",
+              "detail": "읽은 실험 절: Experiments > IMU filtering, Physical simulation fine-tuning, Real2Sim, Real2Sim2Real: Static cases, Portable Real2Sim2Real: Continuously change cases > Robot arm held 및 Hand held. Fig. 8 물성 조정, Figs. 12–14 정적·연장 로봇, Fig. 15 저속 이동, Figs. 17–19 관강/대장 팬텀의 본문·캡션을 확인. 정적 Pearson r=0.9984/0.9991/0.9993 및 약 3초 지연을 읽음. 영상 자체는 보지 않음."
+            },
+            {
+              "url": "https://journals.sagepub.com/doi/full/10.1177/02783649261416061",
+              "detail": "Discussion의 Limitations 문단과 Conclusions를 읽음: 지연·저속, 사전 mesh/parameter tuning, 외부 PC 의존, 향후 외력 상호작용 명시. Simulation environment의 외부 환경 접촉 없음 가정도 확인."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML의 방법·주요 결과·Discussion/Conclusions를 부분 절 정독해 reading_depth=fulltext로 갱신했다. 전 논문·부록·보충자료·영상 완독이나 수식 유도 재검증은 아니다. 추출에서 일부 수식 표기가 빠져 서술과 실험 본문·캡션에 근거했다. 최초 공개일·호 배정·편집적 선정은 기존 기록을 유지한다."
+        }
+      ],
+      "notes_ko": "최신 발행호가 2026년이라고 가정하지 않고 공식 아카이브와 TOC를 대조했다. 수상 컬렉션에는 설명용 더미 문구와 잘린 발췌가 있어 특정 상명·수상연도를 추론하지 않았다. 더 오래된 유명 논문은 선정하지 않았다. OnlineFirst 재확인으로 초기 추출 날짜 불일치를 해소했다. 최신 선공개 논문은 12월 2일로 확인했으며 연구내용 선정은 최신 발행호에 한정했다.",
+      "sources": [
+        {
+          "title": "IJRR All issues",
+          "url": "https://journals.sagepub.com/loi/ijr"
+        },
+        {
+          "title": "IJRR current issue TOC",
+          "url": "https://journals.sagepub.com/toc/IJR/current"
+        },
+        {
+          "title": "IJRR OnlineFirst",
+          "url": "https://journals.sagepub.com/toc/ijra/0/0"
+        },
+        {
+          "title": "IJRR journal homepage",
+          "url": "https://journals.sagepub.com/home/ijr"
+        },
+        {
+          "title": "Original article",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/02783649261416061"
+        },
+        {
+          "title": "Prize Winning IJRR Papers",
+          "url": "https://journals.sagepub.com/topic/collections-ijr/ijr-1-prize-winning-ijrr-papers?publicationCode=ijr"
+        },
+        {
+          "title": "Fixed latest issue TOC",
+          "url": "https://journals.sagepub.com/toc/ijra/45/13"
+        }
+      ]
+    },
+    {
+      "name": "Lab on a Chip",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 26, Issue 23",
+        "date": "2026-11-24",
+        "url": "https://pubs.rsc.org/lc/issue/26/23",
+        "verification": "실제 공식 2026년 Issue 선택 메뉴의 마지막 항목은 23호이며, 선택 후 24 November 2026 및 공개 TOC를 확인. 검색 결과/홈페이지의 22호 캐시보다 우선했다.",
+        "scope": "발행호 기준. 별도 Latest articles의 Advance Articles에는 2026-12-02 논문 A dual-cue platform for acousto-thermotactic sperm separation (10.1039/d6lc00619a)이 공개돼 있으나 호 배정이 없어 선정 집합에 혼합하지 않음. Accepted manuscripts 탭도 별도 존재."
+      },
+      "status": "verified_issue_abstract_selection",
+      "screened": {
+        "titles": 12,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신 23호 제목 12편·초록 1편의 기존 집계 유지. 선정 논문 1편의 OA 본문 방법·주요 결과·논의/결론 절을 읽어 fulltexts=1로 갱신. 전문 일부 절을 참조한 고유 논문 수이며 전편 완독 수나 최신 호 전체 전문 조사 수가 아니다. 표지·목차·정정, 22호 및 온라인 피드 탐색은 기존과 같이 제외."
+      },
+      "signals": [
+        {
+          "label": "공식 23호 Covers와 Front cover의 Visual Abstract 확인. 선정 논문과의 대응을 텍스트로 검증하지 못했으므로 표지 선정/인기도 근거로 사용하지 않음.",
+          "url": "https://pubs.rsc.org/lc/issue/26/23"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Label-free all-electrical tracking of individual and collective cell migration on a megapixel CMOS capacitance sensor",
+          "authors": [
+            "Hyuntae Jeong",
+            "Pushkaraj Joshi",
+            "Yinshi Hu",
+            "Jiwon Kim",
+            "Anh Hoang Vu",
+            "Jacob K. Rosenstein",
+            "Ian Y. Wong"
+          ],
+          "doi": "10.1039/d6lc00530f",
+          "url": "https://pubs.rsc.org/lc/article/26/23/6136/1368963/Label-free-all-electrical-tracking-of-individual",
+          "published": "2026-09-30",
+          "issue_label": "Volume 26, Issue 23 (24 November 2026)",
+          "belongs_to_latest": true,
+          "headline_ko": "메가픽셀 정전용량 센서로 세포와 조직의 이동을 비표지 추적",
+          "summary_ko": "메가픽셀 정전용량 배열과 영상 추적 알고리즘을 결합해 평면에 부착한 단일세포부터 집단 조직의 이동을 비표지로 추적한다. 가변 virtual pixel은 높이 관련 정보를 제공하지만 정밀한 3차원 구조 재구성이 확립된 것은 아니다.",
+          "method_ko": "공식 OA HTML의 II. Methods and materials A–G를 읽었다. 1024×1024 전극, 10 μm 간격의 CMOS-MEA를 순차 주사하고 MDA-MB-231·MCF-10A 세포와 스페로이드·벌집 조직을 배양한다. 정전용량 임계값 마스크, Farnebäck optical flow, 이웃 그래프 예측과 Hungarian assignment로 궤적을 연결하며, 형광·위상차 영상으로 비교한다. 전극을 가변 크기의 virtual pixel로 묶어 상호 정전용량을 읽고 COMSOL 정전계 모델과 비교해 표면 위 구조에 대한 민감도를 분석한다.",
+          "result_ko": "III. Results B–F를 읽었다. 단일세포 위치·형태는 형광 영상과 대체로 대응했고, 시간 연속 영상에서 이동·분열 궤적을 복원했다. 스페로이드는 빠르게 바깥으로 움직이는 주변부와 정체된 중심부가 구분됐다. virtual pixel을 크게 하면 더 높은 구조에 민감해지는 대신 측면 해상도가 낮아졌으며, 조직 높이 해석은 COMSOL과의 정성적 일치에 근거한 개념 검증이다. 밀리미터급 벌집 조직에서도 공간적으로 불균일한 접착·퍼짐을 관측했다.",
+          "limitation_ko": "III.B는 칩 자체 형광과 격자 표면이 형광 비교 영상을 저하시켰음을 명시하므로 모든 광학 현미경보다 우월하다고 결론낼 수 없다. III.C의 추적은 잡음·공간 해상도·프레임 간격에 민감하다. IV. Discussion and conclusion은 10 μm 화소의 광학 현미경 대비 거친 해상도, virtual pixel의 측면 해상도·읽기 속도 절충을 지적한다. 검증은 평면 부착 세포·조직 중심이며 3차원 하이드로젤·면역세포·현장 진단은 향후 응용 전망이다.",
+          "selection_reason_ko": "최신 호에서 반도체 센서와 세포 역학을 결합한 실험 플랫폼으로 선정. 수상·다운로드·인용 기반의 인기 주장 대신 편집적 선정으로 한정한다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://pubs.rsc.org/lc/issue/26/23",
+              "detail": "Papers 목록에 제목, 전 저자, DOI, 26(23):6136–6152 등재."
+            },
+            {
+              "url": "https://pubs.rsc.org/lc/article/26/23/6136/1368963/Label-free-all-electrical-tracking-of-individual",
+              "detail": "Paper | 30 September 2026, Volume 26 Issue 23 | 24 November 2026을 구분하여 표시. Main abstract 전체에서 capacitance sensor, optical flow, spheroid, honeycomb tissue 설명 확인."
+            },
+            {
+              "url": "https://pubs.rsc.org/lc/article/26/23/6136/1368963/Label-free-all-electrical-tracking-of-individual",
+              "detail": "읽은 방법 절: II. Methods and materials A. CMOS-MEA device fabrication and operation; B. Cell culture and seeding; C. Live imaging using fluorescence microscopy; D. Cell segmentation and tracking from capacitance images; E. Fluorescence microscopy of fixed cells; F. Spheroid and honeycomb tissue preparation; G. COMSOL simulation of spheroid capacitance. Farnebäck/이웃 그래프 예측 및 Hungarian matching, virtual electrodes 모델을 확인."
+            },
+            {
+              "url": "https://pubs.rsc.org/lc/article/26/23/6136/1368963/Label-free-all-electrical-tracking-of-individual",
+              "detail": "실질적으로 읽은 결과: III.B Single cell detection (Fig.2), III.C Tracking individual cell migration (Fig.3), III.D Analyzing collective migration dynamics (Fig.4), III.E Depth-sensitive mutual capacitance measurements using virtual pixels (Fig.5), III.F Spatially heterogeneous spreading of millimeter-scale honeycomb tissues (Fig.6)의 본문·캡션. 광학 비교의 표면 autofluorescence 제한과 정성적 깊이 감도 검증을 구분. 보충 그림/영상 자체는 열람하지 않음."
+            },
+            {
+              "url": "https://pubs.rsc.org/lc/article/26/23/6136/1368963/Label-free-all-electrical-tracking-of-individual",
+              "detail": "IV. Discussion and conclusion을 읽음. 광학 대비 낮은 공간 해상도, virtual pixel 크기의 깊이 감도/측면 해상도 절충, 여러 모드의 느린 readout 및 3D hydrogel·작은 면역세포 응용이 미래 과제임을 명시."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML의 Methods A–G, 주요 Results B–F, Discussion and conclusion을 실질적으로 읽어 fulltext로 갱신했다. 이는 선택한 본문 절의 참조이며 전 논문·보충 PDF·영상·데이터 완독이나 재분석이 아니다. 일부 수식 렌더링을 재검증하지 않았으며 정량적 3차원 측정으로 과장하지 않았다. 최초 공개일·호 날짜·최신 호 소속은 유지한다."
+        }
+      ],
+      "notes_ko": "상위 검색 결과의 오래된 Current Issue 표시를 그대로 채택하지 않았다. 실제 호 선택 메뉴와 23호 공개 목차로 검증. 온라인 선공개는 별도 구분하며 수상/계량 인기도는 검증되지 않았다.",
+      "sources": [
+        {
+          "title": "Official issue 26(23)",
+          "url": "https://pubs.rsc.org/lc/issue/26/23"
+        },
+        {
+          "title": "Original article and abstract",
+          "url": "https://pubs.rsc.org/lc/article/26/23/6136/1368963/Label-free-all-electrical-tracking-of-individual"
+        },
+        {
+          "title": "Advance Articles and Accepted manuscripts",
+          "url": "https://pubs.rsc.org/lc/latest-articles"
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 394, Issue 6827",
+        "date": "2026-11-26",
+        "url": "https://www.science.org/toc/science/394/6827",
+        "verification": "실제 Current Issue 페이지가 Contents | Science 394, 6827, 26 Nov 2026을 표시하고 Next가 disabled. First Release 페이지의 Recent Issues도 6827을 최상단으로 표시. 12월 3일호가 있다고 추정하지 않음.",
+        "scope": "정규 공개 발행호 기준. 별도 First Release를 실제 브라우저에서 https://www.science.org/toc/science/0/0?sortBy=Date 로 재확인: 최상단 날짜 묶음은 2026-11-26이며 Binding kinetics enable tumor-selective MAPK and growth suppression by a Type 1 RAF inhibitor, AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer, Mechanisms of nucleosome disruption shape epigenetic inheritance pathway choice가 표시된다. 이 선공개 집합을 최신 발행호와 혼합하지 않음. 선정 논문은 2026-10-08 최초 온라인 공개 후 2026-11-26호에 배정됨."
+      },
+      "status": "verified_issue_abstract_selection",
+      "screened": {
+        "titles": 34,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "최신 TOC의 h3 논문·기사 제목 34개를 검토(섹션 라벨 In Science Journals/In Other Journals 2개 제외). 이 중 연구논문 제목은 14개. 선정 논문의 Structured Abstract와 일반 Abstract를 모두 읽었으나 동일 논문이므로 abstracts=1. Editor’s summary와 표지 설명도 읽음. HTML 본문 일부가 반환됐으나 전문 완독은 하지 않음."
+      },
+      "signals": [
+        {
+          "label": "2026-11-26 공식 표지: human milk multiomics; 선정 논문 DOI와 동반 논문을 직접 연결.",
+          "url": "https://www.science.org/toc/science/current"
+        },
+        {
+          "label": "원문 Editor’s summary, Yevgeniya Nusinovich: Jauhal et al.와 Dailey-Chwalibóg et al.의 모체–모유–영아 multiomics 연구 소개.",
+          "url": "https://www.science.org/doi/10.1126/science.aee7240"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Shared patterns of human milk composition link mammary gland function to infant growth",
+          "authors": [
+            "April Jauhal",
+            "Bianca Cordazzo-Vargas",
+            "Daniel Sunko",
+            "Pratima Niroula",
+            "Lishi Deng",
+            "Laeticia Celine Toe",
+            "Ameer Muhammad",
+            "Aneela Pasha",
+            "Yasir Shafiq",
+            "Naveed Iqbal",
+            "Waqasuddin Khan",
+            "Andrew Mertens",
+            "Kelsey Fehr",
+            "Joann M. McDermid",
+            "Melissa B. Manus",
+            "Chi-Hung Shu",
+            "Daniela Hampel",
+            "Setareh Shahab-Ferdows",
+            "Megan R. Beggs",
+            "Kim A. Lagerborg",
+            "Mohit Jain",
+            "Carl Lachat",
+            "Mark D. DeBoer",
+            "Jennifer Van Eyk",
+            "Natalie Rodriguez",
+            "Theo J. Moraes",
+            "Padmaja Subbarao",
+            "Alan Hubbard",
+            "Muhammad Imran Nisar",
+            "Lars Bode",
+            "Lindsay Allen",
+            "Donna Geddes",
+            "Michelle Kay McGuire",
+            "Nima Aghaeepour",
+            "Trenton Dailey-Chwalibóg",
+            "Fyezah Jehan",
+            "Meghan B. Azad",
+            "Liat Shenhav"
+          ],
+          "doi": "10.1126/science.aee7240",
+          "url": "https://www.science.org/doi/10.1126/science.aee7240",
+          "published": "2026-10-08",
+          "issue_label": "Volume 394, Issue 6827 (26 November 2026)",
+          "belongs_to_latest": true,
+          "headline_ko": "모유 멀티오믹스로 모체 영양·유선 기능·영아 성장의 연결 추적",
+          "summary_ko": "임상 코호트의 모유 분자 자료를 통합해 모체 영양과 영아 성장에 공통으로 연관되는 유선 기능 신호를 찾았다.",
+          "method_ko": "영양 보충 무작위시험과 관찰 코호트의 대사체·단백질·영양소·면역인자·모유 올리고당을 통합했다. 성장 궤적 모델, 지도·비지도 학습, Human Protein Atlas 기반 단백질 해석으로 유선의 합성·장벽·면역 회복 기능을 분석했다.",
+          "result_ko": "영양 보충과 성장 회복에 연결되는 공통 모유 조성 축을 제시하고, valerylcarnitine 증가와 pantothenic acid 감소를 유선 기능 및 성장과 연관된 대사 신호로 지목했다.",
+          "limitation_ko": "저자들의 초록 결론은 단일 인과 영양소를 확정한 것이 아니라 후보 바이오마커와 가능한 대사 경로를 제안한다. 특정 영양소 보충의 임상 처방 효과로 단정할 수 없다.",
+          "selection_reason_ko": "최신 호 공식 표지가 원문 DOI를 직접 지목하고 담당 편집자의 요약이 연구의 의미를 설명한다. 공식 편집 강조를 근거로 선정하며 인기 순위나 최다 인용을 뜻하지 않는다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://www.science.org/toc/science/current",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://www.science.org/toc/science/current",
+              "detail": "Volume 394 Issue 6827, 26 Nov 2026; COVER 설명의 page 965 링크가 10.1126/science.aee7240을 가리키며 TOC에 정확한 제목 등재."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/science.aee7240",
+              "detail": "제목, 전체 저자 목록, Science 8 Oct 2026 및 Published In: Volume 394 Issue 6827, 26 November 2026 확인. Article versions의 8 October 2026 Previous PDF (Version 1)도 최초 공개일을 뒷받침."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/science.aee7240",
+              "detail": "Editor’s summary와 Structured Abstract 전체, 일반 Abstract를 읽음. 결론은 단일 인과 영양소 확정이 아니라 통합 바이오마커 패널 및 후보 대사 축 제안임."
+            }
+          ],
+          "caveat_ko": "초록 기반 요약이며 전문 완독은 하지 않았다. 최초 공개일 10월 8일과 호 날짜 11월 26일은 구분한다. 표지·편집자 요약은 공식 주목 신호이나 독자 인기도의 정량 증거는 아니다."
+        }
+      ],
+      "notes_ko": "사용한 근거는 AAAS Science 원문·목차·First Release뿐이다. 처음 추출에서는 선공개 목록이 누락됐으나 실제 브라우저의 Date 정렬 목록을 재확인해 최신 날짜를 2026-11-26으로 확인했다. 공개 다운로드 버튼의 수치는 별도 검증 없이 인기 신호로 쓰지 않았다.",
+      "sources": [
+        {
+          "title": "Science current issue TOC",
+          "url": "https://www.science.org/toc/science/current"
+        },
+        {
+          "title": "Science issue 394(6827)",
+          "url": "https://www.science.org/toc/science/394/6827"
+        },
+        {
+          "title": "Original article, editor summary and publication history",
+          "url": "https://www.science.org/doi/10.1126/science.aee7240"
+        },
+        {
+          "title": "Science First Release",
+          "url": "https://www.science.org/toc/science/0/0"
+        },
+        {
+          "title": "Date-sorted official First Release list",
+          "url": "https://www.science.org/toc/science/0/0?sortBy=Date"
+        }
+      ]
+    },
+    {
+      "name": "Nature Biomedical Engineering",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 10, Issue 11 (November 2026)",
+        "date": "2026-11",
+        "url": "https://www.nature.com/natbiomedeng/volumes/10/issues/11",
+        "verification": "실제 /current-issue가 공식 10권 11호로 리디렉션. 페이지 제목과 공개 전체 TOC, 표지 설명 확인. issue navigation에는 Previous issue만 표시.",
+        "scope": "정규 발행호 기준. 공식 홈페이지 Latest Research articles에는 2026-12-02의 A versatile foundation model for AI-enabled mammogram interpretation 및 A foundation model for proactive, personalized and counterfactual-guided intraoperative care가 별도로 공개 표시. 이 최신 온라인 피드를 11월호 TOC와 혼합하지 않음. 이 선공개 항목들의 개별 호 배정은 조사하지 않음."
+      },
+      "status": "verified_issue_abstract_selection_fulltext_paywalled",
+      "screened": {
+        "titles": 17,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "최신 호 제목 17편·초록 1편의 기존 집계 유지(정정/철회 제목 5건 제외). 선정 원문을 재확인했으나 subscription preview에서 Methods/Results 본문이 차단돼 fulltexts=0이다. 초록 재열람을 추가 논문으로 중복 집계하지 않았다. 최신 온라인 피드는 호 선별 집계에서 제외."
+      },
+      "signals": [
+        {
+          "label": "공식 2026년 11월호 표지 Bacterial therapy for infectious disease가 Yang et al. DOI 10.1038/s41551-025-01600-8에 직접 연결.",
+          "url": "https://www.nature.com/natbiomedeng/volumes/10/issues/11"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Chemically modified and inactivated bacteria enable intra-biofilm drug delivery and long-term immunity against implant infections",
+          "authors": [
+            "Chuang Yang",
+            "Qimanguli Saiding",
+            "Wei Chen",
+            "Soohwan An",
+            "Senfeng Zhao",
+            "Muhammad Muzamil Khan",
+            "Na Kong",
+            "Min Ge",
+            "Jianlin Shi",
+            "Han Lin",
+            "Wei Tao"
+          ],
+          "doi": "10.1038/s41551-025-01600-8",
+          "url": "https://www.nature.com/articles/s41551-025-01600-8",
+          "published": "2026-01-16",
+          "issue_label": "Volume 10, Issue 11 (November 2026)",
+          "belongs_to_latest": true,
+          "headline_ko": "불활성화·약물 적재 세균으로 바이오필름 내부 전달과 감염 면역 유도",
+          "summary_ko": "약물을 실은 변형 세균을 같은 종의 바이오필름 내부로 통합시키고 국소 환경에 반응해 방출하도록 하는 항감염 전략이다.",
+          "method_ko": "염화칼슘 처리와 항생제 적재 후 자외선으로 불활성화한 세균을 사용한다. 같은 종의 바이오필름에 선택적으로 통합시켜 pH와 과산화수소 반응성 방출을 유도하고, 대식세포 반응 및 동물의 피하·골 임플란트 감염 모델을 평가했다.",
+          "result_ko": "초록은 여러 병원체의 바이오필름에 대한 효능, 바이오필름 유래 L-arginine 방출을 통한 대식세포 면역 반응 회복, 항생제 단독보다 강한 동물 모델의 제거 효과와 재감염 저항을 보고한다.",
+          "limitation_ko": "종 일치에 따른 선택적 통합이 중요하며 불일치 균주는 공간적으로 분리된다. 동물 임플란트 감염 결과이고 사람에서의 안전성·임상 유효성이나 환자 맞춤 제조 가능성이 확정된 것은 아니다.",
+          "selection_reason_ko": "최신 11월호의 공식 표지 설명이 이 원문을 직접 강조한다. 온라인 공개는 1월이지만 최신 호 소속을 실제 TOC로 검증했으며 오래된 명성 때문에 고른 논문이 아니다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://www.nature.com/natbiomedeng/volumes/10/issues/11",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://www.nature.com/natbiomedeng/volumes/10/issues/11",
+              "detail": "Volume 10 Issue 11, November 2026. 표지 Bacterial therapy for infectious disease의 See Yang et al. 링크가 선정 DOI로 연결되고 Research TOC에도 정확한 제목이 등재됨."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41551-025-01600-8",
+              "detail": "Published: 16 January 2026; 전 저자와 volume 10, pages 2416–2435 확인. Abstract 전체에서 calcium chloride, antibiotic loading, ultraviolet inactivation, species-specific integration, macrophages, animal implant models 확인. This is a preview of subscription content 표시."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41551-025-01600-8",
+              "detail": "심화 열람 재확인: 공식 원문에 This is a preview of subscription content, access via your institution 및 구독/구매 옵션이 표시됨. 공개 영역은 Abstract, Data availability, References와 부가 메타데이터이며 본문 Methods/Results는 열리지 않음. 유료 장벽을 우회하지 않음."
+            }
+          ],
+          "caveat_ko": "심화 확인에서도 공식 페이지는 구독 미리보기였으므로 reading_depth=abstract, screened.fulltexts=0을 유지한다. 공개 초록만 근거로 한 방법·결과 요약이며, Methods/Results 본문을 읽었다고 주장하지 않는다. 별도 기관 인증·결제·비공식 사본 접근은 하지 않았다. 최초 공개일 2026-01-16, 11월호 배정과 표지 선정의 의미는 기존 기록 그대로다."
+        }
+      ],
+      "notes_ko": "공식 current-issue의 11월호와 최신 연구 피드의 12월 논문을 분리했다. 이 호에 있는 정정과 철회 공지도 제목 수준에서 확인했으며 선정 논문을 해당 철회 논문과 혼동하지 않았다. 접근 장벽을 우회하지 않았다.",
+      "sources": [
+        {
+          "title": "Official current-issue resolver",
+          "url": "https://www.nature.com/natbiomedeng/current-issue"
+        },
+        {
+          "title": "Official November issue TOC and cover",
+          "url": "https://www.nature.com/natbiomedeng/volumes/10/issues/11"
+        },
+        {
+          "title": "Original article abstract",
+          "url": "https://www.nature.com/articles/s41551-025-01600-8"
+        },
+        {
+          "title": "Official latest online research feed",
+          "url": "https://www.nature.com/natbiomedeng"
+        }
+      ]
+    },
+    {
+      "name": "Nature Machine Intelligence",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 8, Issue 11 (November 2026)",
+        "date": "2026-11",
+        "url": "https://www.nature.com/natmachintell/volumes/8/issues/11",
+        "verification": "실제 /current-issue가 공식 Volume 8 Issue 11, November 2026으로 리디렉션. 표지 설명과 공개 TOC 전체 확인. issue navigation에는 Previous issue만 표시.",
+        "scope": "정규 발행호 기준. 공식 홈페이지 Latest Research articles는 별도로 2026-12-02 Interpretable attribution of decision-relevant uncertainty in AI와 2026-12-01 Multi-large language model systems exhibit robust semantic collapse를 표시한다. 이 온라인 최신 피드와 11월호 소속을 혼동하지 않으며 두 항목의 호 배정은 조사하지 않음."
+      },
+      "status": "verified_issue_abstract_selection",
+      "screened": {
+        "titles": 18,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신 호 제목 18편·초록 1편의 기존 집계 유지. 선정 논문 1편의 Methods·주요 Results·Discussion and outlook을 실질적으로 읽었으므로 fulltexts=1. 이는 전문 일부 절을 참조한 고유 논문 수이며 전편 완독/전수 조사 수가 아니다. 온라인 피드 탐색은 이 최신 호 집계에서 제외."
+      },
+      "signals": [
+        {
+          "label": "공식 2026년 11월호 표지 Elastic dynamics for animal-inspired quadruped robotics가 Schmidt et al., DOI 10.1038/s42256-026-01320-x로 직접 연결.",
+          "url": "https://www.nature.com/natmachintell/volumes/8/issues/11"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+          "authors": [
+            "Annika Schmidt",
+            "Davide Calzolari",
+            "Arne Sachtler",
+            "Florian Christoph Loeffl",
+            "Daniel Seidel",
+            "Milan Hermann",
+            "Robert Burger",
+            "Thomas Gumpert",
+            "Antonin Raffin",
+            "Tristan Ehlert",
+            "Maximilian Pries",
+            "David Wandinger",
+            "Florian Schmidt",
+            "Manuel Keppler",
+            "Jinoh Lee",
+            "Alin Albu-Schäffer"
+          ],
+          "doi": "10.1038/s42256-026-01320-x",
+          "url": "https://www.nature.com/articles/s42256-026-01320-x",
+          "published": "2026-11-27",
+          "issue_label": "Volume 8, Issue 11 (November 2026)",
+          "belongs_to_latest": true,
+          "headline_ko": "비선형 공진을 설계해 사족 로봇의 다양한 보행을 몸체 역학에서 유도",
+          "summary_ko": "유연한 사족 로봇 eBert의 기계적 비선형 정상모드를 계산하고 간단한 상태 전환 제어로 공진을 유지해 보행으로 연결했다. 여섯 모드의 실물 진동은 검증했지만 실물의 지속 보행은 네 모드에서 구현됐으며, 나머지는 전달계 미끄럼에 막혔다.",
+          "method_ko": "공식 OA HTML Methods의 설계·운동학·강성·에너지 추정, Simulation model and pipeline, Nonlinear modal analysis, Mode excitation controller, Quantifying the exploitation of nonlinear resonance, 초기 자세·발 쌍 인코딩·Stepping controller·Optimizing step length를 읽었다. 발을 고정한 보존계 다물체 모델의 선형 고유벡터에서 수치 연속법으로 비선형 모드를 구한다. 상태 전환 제어는 진동 전환점에서 에너지를 공급하며, 모드 대칭성이 지정한 발 쌍에 스텝을 추가한다. 보폭 관련 관절값과 에너지 입력 크기는 CMA-ES로 시뮬레이션에서 최적화한 뒤 실물에서 재조정했다.",
+          "result_ko": "Results의 Existence of modal oscillations on hardware와 From modes to locomotion을 읽었다. 여섯 예상 모드 모두 실물에서 가진·유지됐지만 실제 주파수는 이상 보존계와 달랐다. 실물 보행으로 이어진 것은 M1·M3·M4·M6였으며, M2·M5는 뒷다리 전달 벨트 미끄럼 때문에 지속되지 못했다. 수동 기계적 일의 기여 지표는 계산했지만 보행 자체의 에너지 효율과 타 로봇 대비 우위는 아직 평가하지 않았다고 명시한다.",
+          "limitation_ko": "Discussion and outlook의 각 하위 절을 읽었다. 고정 접촉·매끄러운 보존계에서 정의된 NNM과 간헐 접촉 보행의 attractor 사이에 엄밀한 수학적 동등성은 없고, 저자들은 NNM을 조정 템플릿으로 해석한다. 마찰·모터 지연·전환점 에너지 입력의 방향 오차와 히스테리시스, 벨트 미끄럼이 남았다. 다양한 제어기·교란·비정형 지형 및 효율·안정성의 체계적 비교가 부족하며 상용 사족 보행의 일반적 우월성을 입증하지 않는다.",
+          "selection_reason_ko": "최신 호 공식 표지가 원문을 직접 연결하고 기계적 공진과 최소 제어에 기반한 보행 설계의 의미를 설명하므로 공식 편집 강조 논문으로 선정했다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://www.nature.com/natmachintell/volumes/8/issues/11",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.nature.com/natmachintell/volumes/8/issues/11",
+              "detail": "Volume 8 Issue 11, November 2026 표지 설명의 See Schmidt et al. 링크가 선정 DOI로 연결되며 Research TOC에도 정확한 제목과 27 Nov 2026 날짜 등재."
+            },
+            {
+              "url": "https://www.nature.com/articles/s42256-026-01320-x",
+              "detail": "Published: 27 November 2026; 전 저자 및 volume 8, pages 1718–1732 표시. Abstract 전체에서 eBert, six nonlinear normal modes, simulation/hardware validation, black-box optimization 및 proof-of-concept 명시 확인."
+            },
+            {
+              "url": "https://www.nature.com/articles/s42256-026-01320-x",
+              "detail": "Change history, 02 December 2026: 일부 공저자의 소속 번호를 2에서 1(DLR Institute of Robotics and Mechatronics)로 수정했으며 HTML/PDF에 반영했다고 명시."
+            },
+            {
+              "url": "https://www.nature.com/articles/s42256-026-01320-x",
+              "detail": "실질적으로 읽은 방법: Methods > Design for purposeful oscillations in eBert (Kinematics, Stiffness approximations, Energy considerations), Simulation model and pipeline, Nonlinear modal analysis, Mode excitation controller, Quantifying the exploitation of nonlinear resonance, Initial joint configurations, Encoding of modal feet couplings, Stepping controller, Optimizing step length. 고정 발 보존 모델/수치 연속법, 상태 전환 가진, CMA-ES와 실물 후속 최적화를 확인."
+            },
+            {
+              "url": "https://www.nature.com/articles/s42256-026-01320-x",
+              "detail": "읽은 주요 결과: Results > Existence of modal oscillations on hardware 및 From modes to locomotion; Figs.3–5를 설명하는 본문/캡션. 여섯 모드 가진, M1/M3/M4/M6 실물 보행과 M2/M5 벨트 미끄럼으로 인한 미실현을 구분. 보충 영상 자체는 열람하지 않음."
+            },
+            {
+              "url": "https://www.nature.com/articles/s42256-026-01320-x",
+              "detail": "Discussion and outlook 본문 및 eBert as a test platform, Applicability of conservative NNMs, Limitations of excitation methods and control approach, Potential of gaits emerging from NNMs, Robotic design aided by intrinsic dynamics를 읽음. 보행 에너지 효율 미평가, NNM/하이브리드 보행의 엄밀 동등성 없음, 교란·비정형 환경/제어기 비교 부재를 확인."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML에서 Methods와 주요 Results, Discussion and outlook을 실질적으로 읽어 fulltext로 갱신했다. 전문 일부 절 참조이며 전편·보충 Methods PDF·영상·데이터 완독 또는 수식/성능 재현은 아니다. 2026-12-02 소속 정정, 최초 공개일 2026-11-27, 최신 호 소속 및 공식 표지 신호는 유지한다. 수동 기계적 일 지표를 보행의 검증된 에너지 효율로 바꾸어 해석하지 않는다."
+        }
+      ],
+      "notes_ko": "검색의 October issue 캐시 대신 실제 current-issue 리디렉션과 11월호 제목을 사용했다. 원문 Change history까지 확인했다. 홈페이지 Accesses/Altmetric의 순간값은 별도 계량 검증 없이 인기도 근거로 사용하지 않았다. 과거 유명 논문은 대체 선정하지 않았다.",
+      "sources": [
+        {
+          "title": "Official current-issue resolver",
+          "url": "https://www.nature.com/natmachintell/current-issue"
+        },
+        {
+          "title": "Official November issue TOC and cover",
+          "url": "https://www.nature.com/natmachintell/volumes/8/issues/11"
+        },
+        {
+          "title": "Original article and change history",
+          "url": "https://www.nature.com/articles/s42256-026-01320-x"
+        },
+        {
+          "title": "Official latest online research feed",
+          "url": "https://www.nature.com/natmachintell"
+        }
+      ]
+    }
+  ]
+}

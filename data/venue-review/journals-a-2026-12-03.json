@@ -1,0 +1,614 @@
+{
+  "as_of": "2026-12-03",
+  "venues": [
+    {
+      "name": "Nature Communications",
+      "type": "journal",
+      "latest": {
+        "label": "2026, Volume 17; continuous online publication, latest listed online articles 3 December 2026",
+        "date": "2026-12-03",
+        "url": "https://www.nature.com/ncomms/articles?year=2026",
+        "verification": "Official volumes index identifies 2026 as Volume 17; publisher describes continuous online publication. Live year and research lists show two articles dated 3 December 2026. Selected article explicitly marked early shared peer-reviewed accepted research; its citation has no final volume/article number. Final typeset assignment is not verified.",
+        "scope": "Continuous publication, not a numbered weekly/monthly issue. Latest online-first accepted manuscripts distinguished from final volume assignment; screened only first list pages, not entire annual volume."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 25,
+        "abstracts": 2,
+        "fulltexts": 1,
+        "note": "Unchanged 25 unique title and 2 original abstract counts (selected peptide and previously screened unselected edible robot). One unique full text now consulted: official 14-page accepted-manuscript PDF, substantial selected Results, Discussion and Methods/statistics reading pp.2–11. Not all supplementary files/source data/references read and not an annual full-paper census."
+      },
+      "signals": [],
+      "papers": [
+        {
+          "title": "Design and discovery of disulfide-stabilized triple β-hairpins for protein recognition",
+          "authors": [
+            "Sicong Yao",
+            "Jun Zha",
+            "Shihui Fan",
+            "Adam Moyer",
+            "Ranfeng Ye",
+            "Yike Zhang",
+            "Xiaoting Meng",
+            "Gaocan Dai",
+            "David Baker",
+            "Yu-Hsuan Tsai",
+            "Chuanliu Wu"
+          ],
+          "doi": "10.1038/s41467-026-80129-z",
+          "url": "https://www.nature.com/articles/s41467-026-80129-z",
+          "published": "2026-12-03",
+          "issue_label": "Online-first accepted manuscript; final volume/article number not displayed",
+          "belongs_to_latest": true,
+          "headline_ko": "단백질 인식을 위한 진화 가능한 이황화결합 β-헤어핀 펩타이드",
+          "summary_ko": "구조적으로 제한된 펩타이드 골격을 설계하고 세포 표면 수용체에 결합하는 리간드를 탐색했다.",
+          "method_ko": "공식 승인 원고 PDF의 결과·방법을 읽었다. Pen/Cys 이황화결합 설계와 산화접힘을 HPLC-MS·CD·NMR로 평가하고, 생물학적 발현용 all-Cys 골격의 두 바깥 루프를 단계적으로 다양화한 파지 라이브러리를 선별했다. 재조합 발현 펩타이드의 결합을 SPR로 측정하고 유세포분석·공초점 영상 및 양쪽 종양을 이식한 생쥐의 형광 영상으로 검증했다.",
+          "result_ko": "2차 ICOS 선별에서 얻은 LI-2-ox·LI-3-ox의 대표 SPR 실험 KD는 각각 4.45 nM·5.61 nM이며, 상호 전환하는 구조 이성질체 평형집합의 겉보기 친화도다. Cy5-LI-3-ox의 생쥐 3마리에서 2–8시간 ICOS 양성/대조 종양 AUC 비율은 1.61·1.47·1.37로, 기하평균 1.48의 제한적 우선 축적을 보였다. 모든 분석 시점의 생체 내 대비는 2배 미만이었다.",
+          "limitation_ko": "ICOS 결합 상태의 세부 β-헤어핀 구조는 직접 확정하지 않았다. CD는 집합 수준의 간접 증거이고 AlphaFold3 모델은 예측이다. 동물 영상은 탐색적 소규모 실험으로 프로브당 3마리이며 사전 표본수 계산·종양 위치 무작위화가 없고 서로 다른 프로브 군의 직접 확증 비교도 하지 않았다. 빠른 배설·불안정성·비특이적 흡수 등의 원인은 개별 검증되지 않아 고대비·진단 유용성·최적화 성능을 주장할 수 없다. CTLA-4 결합값은 단일 실험의 대략적 추정이며 추가 친화도 개선에 실패했다.",
+          "selection_reason_ko": "최신 공개일 논문 중 분자 설계와 실험적 결합체 발굴을 연결하는 연구로 편집적 선정했다. 공식 수상·하이라이트·인기 지표는 확인하지 못했다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.nature.com/articles/s41467-026-80129-z",
+              "detail": "Original abstract describes DST-β-hairpin architecture, phage-display screening, ICOS binders, modest xenograft accumulation and need for structural/pharmacokinetic optimization. Published 3 December 2026; early accepted-research notice; DOI shown."
+            },
+            {
+              "url": "https://www.nature.com/ncomms/research-articles",
+              "detail": "Selected title appears first in current research listing."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41467-026-80129-z_reference.pdf",
+              "detail": "Official OA Article in Press PDF, 14 pages. Substantially read Results pp.2–8 (scaffold sequence tolerance, library design, CTLA-4/ICOS selection, cell and animal validation), Discussion pp.8–9, Methods pp.9–11 including peptide synthesis/folding, CD/NMR, AF3, library construction/panning, expression, SPR, cell assays, in/ex vivo imaging and Statistics and reproducibility. Not supplemental-file or reference-list census."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41467-026-80129-z_reference.pdf#page=6",
+              "detail": "p.6 and Fig.4 caption p.7: representative KD 4.45 nM and 5.61 nM; independent SPR experiments n=3 per peptide, equilibrium-conformer apparent affinities. CD/AF3 do not experimentally determine target-bound topology."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41467-026-80129-z_reference.pdf#page=11",
+              "detail": "pp.7–8,11: n=3 animals/probe; fixed tumor laterality, no prospective sample-size calculation; within-animal 2–8h AUC ratios 1.61/1.47/1.37, geometric mean 1.48; all in-vivo analyzed time-point contrast below twofold; separate probe cohorts not confirmatory head-to-head comparison."
+            }
+          ],
+          "caveat_ko": "공식 OA 승인 원고 PDF의 Results(2–8쪽), Discussion(8–9쪽), Methods 및 Statistics and reproducibility(9–11쪽)를 읽어 fulltext로 갱신했다. HTML에는 초록만 있어 PDF로 확인했다. 보충정보·원자료·모든 참고문헌을 완독하지 않았다. 최신 온라인 공개 집합 소속이며 최종 조판 권·논문번호는 여전히 미확인이다. 기존 12월 3일 논문과 편집적 선정 이유를 유지하고 12월 2일 로봇 논문으로 교체하지 않았다."
+        }
+      ],
+      "notes_ko": "공식 권 목록과 연속 온라인 출판 안내를 확인했다. 최신 온라인 목록은 확인했으나 최종 조판 완료 논문만의 최신 집합은 분리 검증하지 못해 partial로 표시했다. 오래된 유명 논문으로 대체하지 않았다. 별도 수상/편집 하이라이트 목록은 검증하지 못했다.",
+      "sources": [
+        {
+          "title": "Articles in 2026",
+          "url": "https://www.nature.com/ncomms/articles?year=2026"
+        },
+        {
+          "title": "Research articles",
+          "url": "https://www.nature.com/ncomms/research-articles"
+        },
+        {
+          "title": "Volumes",
+          "url": "https://www.nature.com/ncomms/volumes"
+        },
+        {
+          "title": "Nature Communications publication model",
+          "url": "https://www.nature.com/nature-portfolio/about-journals/nature-communications"
+        },
+        {
+          "title": "Selected original article",
+          "url": "https://www.nature.com/articles/s41467-026-80129-z"
+        },
+        {
+          "title": "Unselected abstract screened: edible tensegrity robot",
+          "url": "https://www.nature.com/articles/s41467-026-79994-5"
+        },
+        {
+          "title": "Official OA accepted-manuscript full text",
+          "url": "https://www.nature.com/articles/s41467-026-80129-z_reference.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Nature",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 660 Issue 8143, 3 December 2026",
+        "date": "2026-12-03",
+        "url": "https://www.nature.com/nature/volumes/660/issues/8143",
+        "verification": "Official current-issue URL redirected to Volume 660 Issue 8143 dated 3 December 2026; rendered heading and TOC confirm latest public issue. Selected article is in the issue and cites Nature 660, 138–147; first published 2 December. Separately inspected live 2026 research-articles list: first 20 records dated 2 December 2026, including titles absent from the issue. This mixed online list was not silently treated as the issue TOC; individual unassigned-paper version status was not audited.",
+        "scope": "Latest assigned public issue; separate latest online research first page checked. Selected paper belongs to issue, not substituted from a different online-only set."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 86,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "69 issue TOC titles plus 20 latest online research-list titles, deduplicated by exact displayed title. One original abstract read. Nonresearch issue items included; related recommendations/reference lists excluded. Main selected paper is subscription restricted; no bypass attempted. Access rechecked during deeper-reading pass: still subscription preview; zero full-text sources consulted for the selected paper. No older differently titled manuscript substituted."
+      },
+      "signals": [
+        {
+          "label": "Official issue cover feature “Cracked it” and same-issue News & Views “How eggshells both resist and enable fractures”",
+          "url": "https://www.nature.com/nature/volumes/660/issues/8143"
+        }
+      ],
+      "papers": [
+        {
+          "title": "The strong but breakable biomechanical design of the avian eggshell",
+          "authors": [
+            "Mary Caswell Stoddard",
+            "Zhifei Deng",
+            "Zian Jia",
+            "David Ocampo",
+            "Thilina N. De Silva",
+            "Yang Geng",
+            "Jack Alvarenga",
+            "Dylan Wainwright",
+            "Pavel D. Shevchenko",
+            "Francesco De Carlo",
+            "Admir Masic",
+            "Shahrouz Amini",
+            "Emily M. Peterman",
+            "James C. Weaver",
+            "Ling Li"
+          ],
+          "doi": "10.1038/s41586-026-11323-8",
+          "url": "https://www.nature.com/articles/s41586-026-11323-8",
+          "published": "2026-12-02",
+          "issue_label": "Nature 660, 138–147; Issue 8143, 3 December 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "단단하면서 부화 때는 깨지는 알껍데기의 복합재료 설계",
+          "summary_ko": "에뮤 알의 석회질 껍데기와 유기막이 파괴 방향에 따라 서로 다른 역할을 수행하는 원리를 설명했다.",
+          "method_ko": "에뮤 알을 모델로 기계 실험과 모델링을 수행하고, 공식 표지 설명에 따르면 싱크로트론 미세 단층촬영과 전자 후방산란 회절 등으로 구조를 분석했다.",
+          "result_ko": "안쪽 유두상 돌기는 결함처럼 작용하지만 막과 함께 응력을 재분배하고 에너지를 소산시킨다. 내부 하중에서는 막의 노치 민감도와 부화 중 약해진 계면 등이 파괴를 돕는다.",
+          "limitation_ko": "원문 초록과 표지 설명만 읽었다. 에뮤 중심의 결과를 모든 조류나 공학 소재의 정량 성능으로 일반화하지 않았다.",
+          "selection_reason_ko": "최신 호의 공식 표지 주제이며 News & Views에서도 다뤄져 편집부 주목 신호가 명시적으로 확인된다. 다운로드·인용 기반 인기 입증과는 다르다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://www.nature.com/nature/volumes/660/issues/8143",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://www.nature.com/nature/volumes/660/issues/8143",
+              "detail": "Current issue heading; cover “Cracked it” names Stoddard research and methods; research TOC includes exact original title and News & Views item."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41586-026-11323-8",
+              "detail": "Original abstract explains shell/membrane cooperation, external versus internal loading and incubation-associated interface weakening. Article shows Published 02 December 2026, Nature volume 660 pages 138–147; subscription preview."
+            },
+            {
+              "url": "https://www.nature.com/nature/research-articles?year=2026",
+              "detail": "Separately inspected latest online research list: first 20 items dated 2 December 2026, including titles absent from latest issue TOC. Not treated as the issue itself."
+            },
+            {
+              "url": "https://www.nature.com/articles/s41586-026-11323-8",
+              "detail": "Access recheck: explicit “This is a preview of subscription content”, institutional/subscription/purchase options, original abstract and ancillary metadata only; no Methods/Results body consulted. Different older eggshell manuscripts in bounded author-copy lookup rejected as not the selected exact paper."
+            }
+          ],
+          "caveat_ko": "공식 논문 페이지를 다시 확인했으나 subscription content preview와 기관 접속·구독·구매 옵션이 표시되고 Methods·Results 본문은 제공되지 않았다. 초록·기존 표지 설명 범위만 유지한다. 저자 전문 탐색에서 나온 다른 제목·이전 연도의 알껍데기 논문은 동일한 원문으로 간주하거나 대체하지 않았다. 최신 호 및 온라인 목록의 구분은 유지한다."
+        }
+      ],
+      "notes_ko": "최신 정식 공개 호, 공식 표지·해설 신호, 별도의 최신 온라인 연구 목록을 검증했다. 두 목록은 동일하지 않으며 선택 논문은 정식 호 TOC에서 골랐다. 수상작으로 주장하지 않는다.",
+      "sources": [
+        {
+          "title": "Current issue entry point",
+          "url": "https://www.nature.com/nature/current-issue"
+        },
+        {
+          "title": "Volume 660 Issue 8143",
+          "url": "https://www.nature.com/nature/volumes/660/issues/8143"
+        },
+        {
+          "title": "Selected original article",
+          "url": "https://www.nature.com/articles/s41586-026-11323-8"
+        },
+        {
+          "title": "Separate latest online research articles, year 2026",
+          "url": "https://www.nature.com/nature/research-articles?year=2026"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Materials",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 38, Issue 67, 1 December 2026",
+        "date": "2026-12-01",
+        "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/2026/38/67",
+        "verification": "Live current TOC heading shows Volume 38 Issue 67 and 1 December 2026; original article links back to same issue. Separate Early View page explicitly says Online Version of Record before inclusion in an issue; first entries are dated 2 December 2026.",
+        "scope": "Latest publicly displayed assigned issue. Separate Early View inspected, not treated as Issue 67. Current TOC has 20 titled entries, including five covers/frontispiece and issue information."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 28,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "Unchanged 28 title and 1 unique original abstract counts. Revisited publisher abstract and followed official full-text link; subscription/institutional/purchase access wall, no Methods/Results body consulted. fulltexts=0; repeated abstract viewing is not a new abstract count. No bypass."
+      },
+      "signals": [
+        {
+          "label": "Issue 67 Inside Front Cover “Wireless Health Monitoring”, DOI 10.1002/adma.75841 explicitly links original research DOI 10.1002/adma.75549",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75841"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Continuous and Wireless Monitoring of Myocardial Dynamics Using Biocompatible Magneto‐Viscoelastic Patches",
+          "authors": [
+            "Sunjin Lee",
+            "Sumin Kim",
+            "Jeongmin Yoo",
+            "Ji Hoo Kim",
+            "Eun Saem Kang",
+            "Eojin Lee",
+            "Seung Min Yu",
+            "Ji-Hoon Kim",
+            "Siyeon An",
+            "Dong-Soo Han",
+            "Pei Liu",
+            "Raudel Avila",
+            "Youn-Kyoung Baek",
+            "Mikyung Shin",
+            "Yoonseok Park"
+          ],
+          "doi": "10.1002/adma.75549",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75549",
+          "published": "2026-10-28",
+          "issue_label": "Advanced Materials 38(67), e75549; 1 December 2026",
+          "belongs_to_latest": true,
+          "headline_ko": "배터리 없는 자성 패치로 수술 후 심장 기계 운동을 무선 추적",
+          "summary_ko": "심장 표면에 부착한 생체적합 자성 패치의 신호를 외부에서 읽어 심장 운동과 심근 속도 정보를 재구성한다.",
+          "method_ko": "질화철 미세입자를 포함한 자성 입자 매트릭스 패치를 심외막에 부착하고, 외부 자력계와 기계학습 회귀 모델로 자기장 변화를 공간 좌표와 심근 속도 프로파일로 변환했다.",
+          "result_ko": "설치류 생체 실험에서 심장 기계 운동과 급성 이완기 기능장애를 구분하고 표면 심전도로 포착되지 않는 병리 변화를 검출했다고 보고했다. 장기 이식 생체적합성도 평가했다.",
+          "limitation_ko": "원문 초록의 설치류 연구이며 임상 유효성을 입증한 것으로 해석하지 않는다. 수술 중 심외막 부착과 외부 자력계가 필요하다. 본문을 읽지 않아 상세 보정·오차 조건은 검증하지 않았다.",
+          "selection_reason_ko": "최신 호의 Inside Front Cover에 선정됐고 해당 커버가 원 연구 DOI를 명시한다. 공식 표지 선정은 확인되지만 대중적 인기나 인용 우위를 뜻하지 않는다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75841",
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/current",
+              "detail": "Live TOC shows Issue 67 dated 1 December 2026, Inside Front Cover and original research title/e75549. Cover synopsis links research DOI 10.1002/adma.75549."
+            },
+            {
+              "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75549",
+              "detail": "Original abstract describes passive epicardial magnetic patch, external magnetometry, ML regression and rodent validation. Article metadata: First published 28 October 2026, issue 38(67), 1 December 2026, e75549."
+            },
+            {
+              "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/0/0",
+              "detail": "Separately inspected Early View: Online Version of Record before inclusion in an issue; top records dated 2 December 2026."
+            },
+            {
+              "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adma.75549",
+              "detail": "Rechecked official Read the full text link: page explicitly says Get access to the full version, shows Institutional Login/personal login/Purchase Instant Access and only original abstract, COI and data-availability statement. No Methods or Results body accessible in this session; fulltexts remains 0."
+            }
+          ],
+          "caveat_ko": "최초 온라인 공개일 10월 28일과 호 날짜 12월 1일은 유지한다. 공식 Read the full text 링크를 열었으나 기관 로그인·개인 로그인·유료 구매 옵션과 초록만 제공됐다. 방법·결과 본문을 읽지 못했으므로 abstract를 유지하고 fulltexts는 0이다. 커버 논문이 아닌 원 연구를 선정했으며 유료벽을 우회하지 않았다."
+        }
+      ],
+      "notes_ko": "검색 색인의 65·66호보다 최신인 67호를 실제 공식 페이지에서 확인했다. 온라인 선게재는 별도 목록으로 구분했으며 추가 후보로 섞지 않았다.",
+      "sources": [
+        {
+          "title": "Current issue",
+          "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/current"
+        },
+        {
+          "title": "Volume 38 Issue 67",
+          "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/2026/38/67"
+        },
+        {
+          "title": "Early View",
+          "url": "https://advanced.onlinelibrary.wiley.com/toc/15214095/0/0"
+        },
+        {
+          "title": "Original cardiac patch article",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75549"
+        },
+        {
+          "title": "Inside front cover",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75841"
+        }
+      ]
+    },
+    {
+      "name": "IEEE Robotics and Automation Letters",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 12, Issue 1, January 2027 (already publicly listed)",
+        "date": "2027-01",
+        "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7083369",
+        "verification": "Live Current Issue shows Issue 1 • Jan.-2027 and 106 items; selected original article shows Volume 12 Issue 1, January 2027, pages 41–48, Date of Publication 30 October 2026. All Issues includes 2027. This is a future-dated assigned issue with public TOC and original text available on the as-of date, not an inferred 2027 publication. Separate Early Access page shows 47 items sorted Newest.",
+        "scope": "Latest publicly available assigned issue; first 25 of 106 titles screened. Separate unassigned Early Access first page inspected, not conflated with assigned issue. Exact day of January issue not supplied."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 50,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "Unchanged 50 title and 1 abstract counts. One unique OA HTML full text consulted, now including Methods III-A–D, Results IV-A–C (simulation comparisons and physical experimental protocol/results), and Conclusion V. Selected sections substantially read, not all figures/table images, supplementary files or a complete full-paper census."
+      },
+      "signals": [
+        {
+          "label": "242 Full Text Views shown on original IEEE record, observed 2026-12-03; no time window/rank supplied and not evidence of exceptional popularity",
+          "url": "https://ieeexplore.ieee.org/document/11769583"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Vision-Based Ergodic Control for Robotic Defect Detection",
+          "authors": [
+            "Veronica Campana",
+            "Andrea Del Prete",
+            "Luigi Palopoli",
+            "Daniele Fontanelli"
+          ],
+          "doi": "10.1109/LRA.2026.3749184",
+          "url": "https://ieeexplore.ieee.org/document/11769583",
+          "published": "2026-10-30",
+          "issue_label": "IEEE Robotics and Automation Letters 12(1), 41–48, January 2027",
+          "belongs_to_latest": true,
+          "headline_ko": "결함 사전분포를 활용해 검사 경로를 적응시키는 에르고딕 제어",
+          "summary_ko": "표면을 균등하게 훑는 대신 결함이 나타날 가능성과 관측을 함께 활용해 로봇의 검사 경로를 갱신한다.",
+          "method_ko": "표면을 격자로 나눠 결함 면적 비율과 불확실성을 칼만 필터로 갱신하고, 추정 결함량·불확실성을 조합한 GMM을 에르고딕 제어의 목표분포로 사용한다. 평면 말단경로 최적화 후 UR5 관절경로를 따로 최적화하며, 각 경로를 실행한 뒤 관측을 묶어 다음 표면의 믿음 상태를 갱신한다.",
+          "result_ko": "동일 검사시간의 시뮬레이션에서 결함 검출률은 제안법 83.8%, 균등 주사 51.7%, 동일 믿음 갱신 구조를 쓰는 수정 베이지안 최적화 78.29%로 보고됐다. 이 비교는 결함분포 10개와 분포당 표면 15개를 사용한 시뮬레이션 평균이다. 실제 UR5·RealSense D415 실험에서는 인쇄한 결함 종이에서 시뮬레이션과 비슷한 경향을 보였으나 센서 오차로 검출률이 다소 낮았다.",
+          "limitation_ko": "핵심 로봇 검증 대상은 실제 연속 생산라인이 아니라 검은 결함을 인쇄한 평면 종이다. 용접 스패터 표면의 이진 영상으로 모사 타당성을 보완했지만, 조명·반사·측정창 정렬 오차가 남는다. 정상 결함분포에서는 순수 활용 전략이 더 좋은 추정 성능을 보이므로 제안법이 모든 조건에서 우월하지 않다. 곡면과 다중 시스템은 향후 과제이며, 보고된 83.8%를 실제 산업 검출률로 전용하면 안 된다.",
+          "selection_reason_ko": "최신 공개 호에서 제조 품질검사와 능동 인지 제어를 연결하는 연구로 편집적 선정했다. 공식 수상/하이라이트 연결은 확인하지 못했고 조회수만으로 인기 우위를 주장하지 않는다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7083369",
+              "detail": "Current issue Jan.-2027, 106 results, selected title appears at pages 41–48."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/document/11769583",
+              "detail": "Original abstract: GMM target distribution, Kalman-filter belief update, simulations and UR5 vision experiments. Metadata: Volume 12 Issue 1 January 2027; publication 30 October 2026; DOI 10.1109/LRA.2026.3749184; 242 Full Text Views observed. Accessible Introduction/Background/partial Methods consulted."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=7339444",
+              "detail": "Separate Early Access explains accepted peer-reviewed items may not yet be fully edited or assigned to issue/volume; 47 results sorted Newest."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/document/11769583#sec3a",
+              "detail": "Substantial Methods reading: III-A State Belief Update via Kalman Filter; III-B Target Probability Distribution for Ergodic Control; III-C Ergodic Trajectory Planning; III-D Modelling the Defects Generation Distribution. Read state/observation equations, exploration-exploitation weights, two-stage planning and defect-generation model."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/document/11769583#sec4b",
+              "detail": "Results IV-A, IV-B(1–5), IV-C read. IV-B(4–5) explicitly reports 51.7% uniform scanning, 83.8% ergodic and 78.29% modified BO, averaged over 10 defect distributions with 15 surfaces each. IV-C uses printed defect sheets with UR5/D415, not an industrial line; discusses lighting/reflection/window-alignment errors."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/document/11769583#sec5",
+              "detail": "Conclusion V read: future extensions to curved surfaces and multi-system scenarios. IV-B also reports pure exploitation best under stationary probability maps, limiting universal-superiority claims."
+            }
+          ],
+          "caveat_ko": "방법 III-A~D, 결과 IV-A~C, 결론 V를 실질적으로 읽어 fulltext로 갱신했다. 본문 전체·보충자료·표 이미지의 모든 수치를 완독/재현한 것은 아니다. 2027년 호 날짜와 2026년 온라인 공개일은 구분하며 편집적 선정과 기존 최신 집합을 유지했다."
+        }
+      ],
+      "notes_ko": "공식 Best Paper Award 안내는 전년도 논문을 다음 해 ICRA에서 시상하는 제도다. 이 기준을 최신 2027년 배정 호 논문에 소급 적용하지 않았다. 오래된 수상작으로 대체하지 않았다.",
+      "sources": [
+        {
+          "title": "Current issue",
+          "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7083369"
+        },
+        {
+          "title": "All issues",
+          "url": "https://ieeexplore.ieee.org/xpl/issues?punumber=7083369&isnumber=11797729"
+        },
+        {
+          "title": "Early Access",
+          "url": "https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=7339444"
+        },
+        {
+          "title": "Original selected record and HTML text",
+          "url": "https://ieeexplore.ieee.org/document/11769583"
+        },
+        {
+          "title": "Official RA-L Best Paper Award eligibility",
+          "url": "https://www.ieee-ras.org/awards-recognition/publications-awards/ieee-robotics-and-automation-letters-best-paper-award"
+        }
+      ]
+    },
+    {
+      "name": "IEEE Transactions on Robotics",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 43 (2027), already publicly listed Current Volume",
+        "date": "2027",
+        "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8860",
+        "verification": "Live Current Volume shows Volume 43 -2027 and 5 public records. Selected original record independently shows Volume 43, pages 37–56, Date of Publication 02 November 2026. No issue number or exact 2027 issue day is displayed, so none is invented. Separate Early Access list has 35 records, sorted Newest.",
+        "scope": "Latest publicly displayed assigned annual volume, not a numbered issue. All five Current Volume titles reviewed; separate Early Access first page inspected. Future cover year is distinct from actual online publication date."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 35,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "Five journal-home Popular titles, all five Current Volume titles and first 25 Early Access titles screened, with no overlap among these displayed titles. One original abstract read. Selected PDF explicitly unavailable to current session, no bypass attempted."
+      },
+      "signals": [
+        {
+          "label": "Original IEEE record: 1 Cites in Paper and 70 Full Text Views, observed 2026-12-03; no attention ranking or metric window verified",
+          "url": "https://ieeexplore.ieee.org/document/11769755"
+        }
+      ],
+      "papers": [
+        {
+          "title": "DeFM: Learning Foundation Representations From Depth for Robotics",
+          "authors": [
+            "Manthan Patel",
+            "Jonas Frey",
+            "Mayank Mittal",
+            "Fan Yang",
+            "Alexander Hansson",
+            "Amir Bar",
+            "Cesar Cadena",
+            "Marco Hutter"
+          ],
+          "doi": "10.1109/TRO.2026.3749449",
+          "url": "https://ieeexplore.ieee.org/document/11769755",
+          "published": "2026-11-02",
+          "issue_label": "IEEE Transactions on Robotics, Volume 43 (2027), pages 37–56; no issue number displayed",
+          "belongs_to_latest": true,
+          "headline_ko": "깊이 영상만으로 학습하는 로봇용 기반 표현 모델",
+          "summary_ko": "RGB 중심의 기반 모델을 보완하기 위해 깊이 영상에서 기하·의미 표현을 자기지도 방식으로 학습한다.",
+          "method_ko": "DINO 계열 자기증류 목표로 깊이 영상 기반 모델을 학습하고, 여러 스케일에서 거리 정보를 유지하기 위한 입력 정규화와 경량 모델 증류를 도입했다.",
+          "result_ko": "분류·분할·항법·보행·조작을 포함한 여러 벤치마크에서 성능과 시뮬레이션에서 실제 환경으로의 일반화를 보고했다. 이는 초록의 저자 주장으로, 개별 벤치마크 수치는 독립 검증하지 않았다.",
+          "limitation_ko": "초록만 접근 가능했다. 데이터 구성, 비교 모델의 공정성, 실패 조건과 센서별 오차는 본문을 읽지 않아 평가하지 못했다.",
+          "selection_reason_ko": "최신 공개 권의 논문 중 깊이 센서 기반 로봇 학습의 여러 과제를 연결하는 기반 모델 연구를 편집적으로 선정했다. 표시된 소수 인용·조회수만으로 인기 우위를 입증하지 않는다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8860",
+              "detail": "Current Volume header Volume 43 -2027, all 5 results; DeFM authors and pages 37–56 shown."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/document/11769755",
+              "detail": "Original abstract describes depth-only self-supervised DINO-style training, metric-aware normalization, compact distillation and robot-task evaluations. Metadata shows publication 2 November 2026, Volume 43, DOI 10.1109/TRO.2026.3749449. PDF link explicitly says no access. Observed 1 citation and 70 full-text views."
+            },
+            {
+              "url": "https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4359257",
+              "detail": "Separate Early Access page: 35 records sorted Newest; accepted peer-reviewed items may not yet be assigned to issue/volume."
+            }
+          ],
+          "caveat_ko": "2027년 43권은 현재 공개된 배정 권이며 온라인 최초 공개일은 2026년 11월 2일이다. 공식 주제 분류 Foundation Models for Robotics를 편집 하이라이트나 수상으로 오인하지 않았다."
+        }
+      ],
+      "notes_ko": "공식 RAS 자료의 FAST-LIVO2 수상 기록은 이전 출판연도 논문에 대한 상으로 최신 공개 권과 별개다. 최신 권 논문 대신 오래된 수상작을 넣지 않았다. 권 전체가 완간됐다는 뜻은 아니다.",
+      "sources": [
+        {
+          "title": "Journal home and Popular titles",
+          "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8860"
+        },
+        {
+          "title": "Current Volume",
+          "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8860"
+        },
+        {
+          "title": "Early Access",
+          "url": "https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4359257"
+        },
+        {
+          "title": "DeFM original record",
+          "url": "https://ieeexplore.ieee.org/document/11769755"
+        },
+        {
+          "title": "Official RAS T-RO journal and awards information",
+          "url": "https://www.ieee-ras.org/Publications/T-RO"
+        },
+        {
+          "title": "Official 2026 RAS awards brochure",
+          "url": "https://www.ieee-ras.org/wp-content/uploads/2026/06/RAS-2026-ICRA-Brochure.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Science Robotics",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 11, Issue 121, December 2026; 10th Anniversary special issue",
+        "date": "2026-12",
+        "url": "https://www.science.org/toc/scirobotics/current",
+        "verification": "Live current TOC and journal homepage both show Volume 11 Issue 121 Dec 2026; next issue disabled. Three public contents entries all dated 2 December 2026; selected original review independently shows Vol 11 Issue 121 and 2 Dec 2026. Exact issue day is not specified in TOC. No separate online-first collection was identified in inspected homepage/current navigation; latest homepage items agree with current issue, not proof that an unlisted first-release collection does not exist.",
+        "scope": "Latest public issue contents: two Viewpoints and one Review. Latest set has no original experimental Research Article, so a current Review is selected and explicitly identified rather than substituting an older research paper. Online-first boundary only partially verified."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 21,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "최신 호 제목 21편·초록 1편 집계 유지. 선정 Review의 서론, 재료·제조, 생체모사·체화지능, Discussion/Conclusions 등 본문 일부 절을 실질적으로 읽어 fulltexts=1로 기록했습니다. 실험 논문과 달리 서술형 종합과 선정 논리를 읽은 것이며 전편·전 참고문헌 완독이 아닙니다."
+      },
+      "signals": [
+        {
+          "label": "Journal homepage prominently features the review as “The evolving grand challenges of robotics” on the 10th-anniversary issue landing page, observed 2026-12-03; not a download/citation popularity claim",
+          "url": "https://www.science.org/journal/scirobotics"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Evolving grand challenges of robotics",
+          "authors": [
+            "Guang-Zhong Yang",
+            "James Bellingham",
+            "Pierre E. Dupont",
+            "Peer Fischer",
+            "Robert Full",
+            "Ken Goldberg",
+            "Neil Jacobstein",
+            "Christoph Keplinger",
+            "Vijay Kumar",
+            "Cecilia Laschi",
+            "Hod Lipson",
+            "Robin R. Murphy",
+            "Marcia McNutt",
+            "Bradley J. Nelson",
+            "Salvador Pané",
+            "Brian Scassellati",
+            "Russell H. Taylor",
+            "Douglas J. Weber",
+            "Robert J. Wood"
+          ],
+          "doi": "10.1126/scirobotics.aej7050",
+          "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050",
+          "published": "2026-12-02",
+          "issue_label": "Science Robotics 11(121), December 2026; Review",
+          "belongs_to_latest": true,
+          "headline_ko": "로봇공학의 다음 과제를 재정의한 10주년 전망 리뷰",
+          "summary_ko": "재료·제조·체화지능·에너지·학습·인간 공생·의료·지속가능성·극한환경·윤리를 함께 다루며 다음 시기의 연구 과제를 제안한다.",
+          "method_ko": "서론에서 설명한 방법은 기존 grand challenges를 출발점으로 저자 합의에 따라 주제를 확장·재구성하는 서술형 리뷰다. 체계적 검색·포함 기준이나 신규 실험 Methods 절은 없다. 이번에는 서론의 선정 논리와 재료·제조 및 생체모사·체화지능 절의 사례 종합·기술적 과제를 함께 읽었다.",
+          "result_ko": "재료·제조 절은 개별 성능 향상보다 센싱·구동·구조·에너지·수명·폐기를 함께 설계하는 통합 문제가 남아 있다고 종합한다. 체화지능 절은 촉각·고유감각 상호작용, 물리 모델과 학습의 결합, 형태·재료의 공동 설계를 강조하며 데이터·시뮬레이션 규모만으로 접촉과 분포 변화의 취약성이 해소되지 않는다고 설명한다. 결론은 최고 성능 데모보다 실제 환경에서 실패 감지·적응·복구와 안전한 성능 저하를 중시한다. 이는 리뷰의 종합 판단이지 신규 실험의 측정 결과가 아니다.",
+          "limitation_ko": "주제 선정은 저자 합의에 기반하고 비망라적이라고 서론이 명시한다. 과제들은 비중과 유형이 서로 다르며, 결론은 단일한 지표나 최적 설계가 없다고 경고한다. 모든 분야·참고문헌을 검증하지 않았으며 체계적 문헌고찰이나 신규 실험의 정량 우열로 해석할 수 없다.",
+          "selection_reason_ko": "최신 호의 유일한 리뷰이며 공식 홈페이지 주요 특집으로 노출되어 아틀라스의 분야 연결·연구 의제 설명에 적합하다. 홈페이지 편집 노출 신호이지 입증된 대중적 인기나 수상은 아니다.",
+          "signal_type": "editor_highlight",
+          "signal_url": "https://www.science.org/journal/scirobotics",
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.science.org/toc/scirobotics/current",
+              "detail": "Live issue Vol 11 No 121 Dec 2026, 10th Anniversary; only two Viewpoints and this Review listed, all dated 2 December 2026."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050",
+              "detail": "Original abstract enumerates ten evolving challenges. Free HTML Introduction and later sustainability/extreme-environment/ethics/conclusion sections read. Authors panel expanded to verify all 19 authors. Metadata: Review, 2 Dec 2026, Vol 11 Issue 121, DOI aej7050. Conclusion explicitly says challenges differ in weight and type."
+            },
+            {
+              "url": "https://www.science.org/journal/scirobotics",
+              "detail": "Homepage featured item “The evolving grand challenges of robotics”, Review 2 Dec 2026; current issue 121. Most Read section instead contains older papers, not evidence for this selected review."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050#sec-1",
+              "detail": "Review methodology/scope read in Introduction: topics based on author consensus, by no means exhaustive; prior grand challenges expanded/restructured. No dedicated experimental Methods/Results sections or systematic-search protocol."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050#sec-2-1",
+              "detail": "Substantially read complete “New materials and fabrication schemes”, including metamaterials, biohybrid/living materials, multifunctional codesign and fabrication subsections. Synthesized trade-offs, scalability, cyclic durability, vascularization and lifetime constraints; not new experimental results."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050#sec-2-2",
+              "detail": "Substantially read complete “Bioinspired design and embodied intelligence”, including interaction-grounded representation, learning in feedback loops, body intelligence, transfer/graceful degradation, safety/verification. Read part of “Low energy autonomy” only; not claiming complete section reading."
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050#sec-3",
+              "detail": "Discussion and Conclusions substantially read, in addition to previously consulted sustainability/extreme-environment/ethics sections. Review synthesis is not a new experimental Methods/Results pair; Section-level full-text consultation of a narrative Review; not an experimental study."
+            }
+          ],
+          "caveat_ko": "무료 HTML에서 서론의 주제 선정 논리, 재료·제조 및 생체모사·체화지능 절의 종합, Discussion/Conclusions를 읽었습니다. 서술형 Review이므로 신규 실험의 Methods·Results나 정량 우열을 제시한 연구와 구분합니다. 본문 일부 절의 열람이며 전 절·전 참고문헌 완독은 아닙니다."
+        }
+      ],
+      "notes_ko": "11월 120호라는 검색 결과를 그대로 사용하지 않고 실제 12월 121호를 확인했다. 최신 호에 연구논문이 없다고 오래된 Autane 등으로 대체하지 않았다. 홈페이지 Most Read의 이전 호 논문은 별도 맥락이며 최신 리뷰의 인기 근거로 전용하지 않았다.",
+      "sources": [
+        {
+          "title": "Current issue: Volume 11 Issue 121",
+          "url": "https://www.science.org/toc/scirobotics/current"
+        },
+        {
+          "title": "Journal homepage and feature/Most Read areas",
+          "url": "https://www.science.org/journal/scirobotics"
+        },
+        {
+          "title": "Original review, full text and authors panel",
+          "url": "https://www.science.org/doi/10.1126/scirobotics.aej7050"
+        }
+      ]
+    }
+  ]
+}

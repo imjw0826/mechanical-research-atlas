@@ -1,0 +1,579 @@
+{
+  "as_of": "2026-12-03",
+  "venues": [
+    {
+      "name": "Physics of Fluids",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 38, Issue 12 (In Progress)",
+        "date": "2026-12",
+        "url": "https://pubs.aip.org/aip/pof/issue/38/12",
+        "verification": "공식 2026년 호 선택기에 December - Volume 38, Issue 12 (In Progress)가 표시되고 실제 공개 목차와 2026-12-02 논문 초록을 확인했다. 홈페이지 Current Issue는 여전히 11월을 가리켜 호 선택기 및 실제 공개 논문을 우선했다.",
+        "scope": "2026-12-03 현재 공개된 진행 중 12월 호. 완결 호는 38(11). 최신 호 제목 55개 검토. Browse 메뉴에는 Newest Issue와 All Issues만 표시되어 별도 online-first/accepted 목록은 확인하지 못함; 호 배정 논문의 실제 온라인 공개일을 따로 기록."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 55,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "수치는 최신 12월 호에서 실제 읽은 고유 제목/전체 초록/전체 본문 수. 11월 목차 및 홈페이지 추천 제목은 수치에서 제외. 유료 본문을 읽지 않았다."
+      },
+      "signals": [
+        {
+          "label": "공식 홈페이지 Featured Articles 및 Editor’s Picks 검토: 노출 항목은 11월 논문이므로 최신 12월 호의 인기 근거로 전용하지 않음",
+          "url": "https://pubs.aip.org/aip/pof"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Flow and heat transfer enhancement characteristics of flexible helical-electrode electrohydrodynamic pumps for electronics cooling",
+          "authors": [
+            "Dong-Lin Liu",
+            "Wei-Shuai Wang",
+            "Hong-Jia Li",
+            "Xue-Lin Gao",
+            "Kang Luo",
+            "Jian Wu",
+            "Hong-Liang Yi"
+          ],
+          "doi": "10.1063/5.0357867",
+          "url": "https://pubs.aip.org/aip/pof/article-abstract/38/12/123604/3409617/Flow-and-heat-transfer-enhancement-characteristics?redirectedFrom=fulltext",
+          "published": "2026-12-02",
+          "issue_label": "Physics of Fluids 38(12), 123604 (December 2026)",
+          "belongs_to_latest": true,
+          "headline_ko": "움직이는 부품 없는 유연 EHD 펌프의 전자기기 냉각 실험",
+          "summary_ko": "유연한 나선 전극 펌프를 제작하고 단일 펌프, 배열, 폐회로 냉각까지 연결해 유동과 열관리 특성을 실험했다.",
+          "method_ko": "홈이 있는 PVA 지지체와 열수축 튜브를 이용한 열성형·지지체 용해 공정으로 제작하고 전극 선경, 전압, 유체 연결 방식에 따른 유량·압력·전류 및 벽면 온도를 측정했다.",
+          "result_ko": "가느다란 전극은 최대 절대 유량·압력을, 굵은 전극은 중고전압 구간의 전력 대비 유량에 이점을 보였다. 유체 직렬 배열의 전류는 단순 가산되지 않았고, 폐회로 가동은 가열 중 벽면 온도 상승을 반전시켰다.",
+          "limitation_ko": "초록만 확인했다. 최대 유량과 영유량 정압은 서로 다른 시험 조건에서 얻었으므로 동시 성능으로 해석하면 안 된다. 단계 간 유체 결합은 가능성으로 제시됐으며 장기 내구성·안전성은 여기서 검증하지 못했다.",
+          "selection_reason_ko": "최신 호에서 제작-배열-폐회로 검증을 연결한 열관리 응용성이 뚜렷해 편집적 선정했다. 공식 수상·편집자 추천·날짜 있는 인기도 수치가 확인된 인기 논문이라는 뜻은 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://pubs.aip.org/aip/pof/issue/38/12",
+              "detail": "최신 공개 진행 중 호의 목차에 해당 제목과 38, 123604 및 DOI 표시."
+            },
+            {
+              "url": "https://pubs.aip.org/aip/pof/article-abstract/38/12/123604/3409617/Flow-and-heat-transfer-enhancement-characteristics?redirectedFrom=fulltext",
+              "detail": "Research Article | December 02 2026, 저자 전원, DOI와 Main abstract 전문 확인. 초록은 최대 유량과 영유량 정압이 separate test conditions임을 명시한다."
+            }
+          ],
+          "caveat_ko": "원문 본문 미열람. 초록이 보고한 결과만 요약했으며 인기도를 주장하지 않는다."
+        }
+      ],
+      "notes_ko": "공식 홈페이지 추천은 최신 호보다 뒤처져 있었다. 이전 호의 유명·추천 논문으로 대체하지 않았다. Browse 메뉴에 별도 온라인 선게재 목록이 노출되지 않았으므로 그 목록의 최신성까지 확인했다고 주장하지 않는다.",
+      "sources": [
+        {
+          "title": "Volume 38 Issue 12 | Physics of Fluids",
+          "url": "https://pubs.aip.org/aip/pof/issue/38/12"
+        },
+        {
+          "title": "Physics of Fluids 공식 홈페이지: Current Issue, Featured Articles, Editor’s Picks, Most Recent",
+          "url": "https://pubs.aip.org/aip/pof"
+        },
+        {
+          "title": "선정 논문 공식 초록",
+          "url": "https://pubs.aip.org/aip/pof/article-abstract/38/12/123604/3409617/Flow-and-heat-transfer-enhancement-characteristics?redirectedFrom=fulltext"
+        }
+      ]
+    },
+    {
+      "name": "Journal of Fluid Mechanics",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 1048",
+        "date": "2026-12-10",
+        "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/latest-issue",
+        "verification": "공식 Latest volume 페이지에서 Volume 1048 - 10 December 2026와 2페이지의 공개 목차 30개를 확인. 선정 논문 페이지가 2026-12-02 온라인 공개 및 Volume 1048, A34 배정을 동시에 명시한다.",
+        "scope": "명목 권 날짜는 기준일 이후지만 이미 공개된 논문만 대상. 12월 10일에 전권 발행이 끝났다는 뜻이 아니다. 온라인 선게재는 권 날짜와 분리하여 각 논문의 Published online로 확인. 독립적인 미배정 FirstView 목록은 확인되지 않음."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 30,
+        "abstracts": 20,
+        "fulltexts": 1,
+        "note": "최신 권 제목 30개·초록 20개는 기존 검토 수 그대로다. 선정 논문 1편의 OA HTML에서 §2.1–2.2, §3.1·3.2·3.5, §4를 정독했다. fulltexts=1은 방법·결과 본문을 실질적으로 검토한 고유 논문 수이며 전권·전 논문 완독 수가 아니다. 나머지 결과 절·부록·보충자료 전체는 미정독."
+      },
+      "signals": [
+        {
+          "label": "공식 Focus on Fluids 최신 노출 해설은 Volume 1036의 Stripes in granular avalanches로 최신 1048권 선정 논문에 대한 추천 신호가 아님",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/focus-on-fluids"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Suppressing wall modes in confined rotating turbulent convection",
+          "authors": [
+            "Lázaro Martínez-Ortíz",
+            "Maarten Minartz",
+            "Youri H. Lemm",
+            "Xander M. de Wit",
+            "Herman J.H. Clercx",
+            "Rudie P.J. Kunnen"
+          ],
+          "doi": "10.1017/jfm.2026.12361",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA",
+          "published": "2026-12-02",
+          "issue_label": "Journal of Fluid Mechanics, Volume 1048, 10 December 2026, A34",
+          "belongs_to_latest": true,
+          "headline_ko": "측벽 고리 장벽으로 회전 난류 대류의 벽 모드 억제",
+          "summary_ko": "원통형 회전 대류에서 측벽에 붙은 파동형 유동이 열수송과 벌크 유동을 교란하는 문제를 실험과 직접수치모사로 다뤘다.",
+          "method_ko": "높이 0.4 m·지름 0.2 m의 물 충전 회전 대류 셀에서 무장벽·단일·이중 고리 장벽을 비교하고 측면·상부 PIV로 속도를 측정했다. 실험은 Pr≈5.5, Ra=1.57×10^9–8.3×10^9 범위다. Boussinesq 비압축성 방정식의 DNS에는 no-slip 경계, 단열 측벽, 고정 온도 상하판 및 체적 페널티 장벽을 적용하고, 측벽 없는 수평 주기 영역의 열수송과 비교했다.",
+          "result_ko": "§3.1에서 장벽은 벽 근처 수직 속도 피크와 파동 구조를 억제했으나 고정 Ek에서 열적 구동이 커지면 약한 벽 모드가 재출현했다. §3.2의 고정 Ek DNS에서 이중 장벽은 Ra≤3.93×10^10 범위의 원통-주기 영역 열수송 차이를 80% 넘게 줄였다. 장벽 폭은 벽 모드 최대속도 위치 척도 이상이되 벌크 경계 척도 이하여야 하며, 너무 넓으면 벌크 열수송도 억제한다.",
+          "limitation_ko": "§3.5에서 장벽 주변의 정상 경압성 방위각 유동을 확인했다. 기본 DNS는 장벽 위·아래의 양의 유동을 예측하지만 실험은 위 양·아래 음의 비대칭을 보였고, 원심 효과·장벽 열전도도 단순화와 장벽 아래 광학 왜곡이 한계로 논의된다. 경압성 유동 두께의 Ek 지수는 네 점에 근거한 경험 추세다. 모든 구동 영역에 통하는 장벽 수·폭의 보편 설계식은 확립되지 않았다.",
+          "selection_reason_ko": "벽 경계가 기초 난류·열전달 측정에 주는 편향을 줄이는 실험과 수치모사의 결합이 유용해 편집적으로 선정했다. 최신 권 논문의 수상·편집자 추천 또는 날짜 있는 주목도 지표는 확인하지 못했다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/latest-issue",
+              "detail": "Volume 1048 공개 목차의 A34로 등재; 2026-12-02 온라인 공개 표시."
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA",
+              "detail": "원 논문 Abstract 전문, 저자 목록, Published online 02 December 2026, Information의 Volume 1048 / 10 December 2026 / A34 / DOI 확인. 실험+DNS, 장벽의 벽 모드 억제와 국소 경압성 유동을 초록이 명시."
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA#s2",
+              "detail": "추가 본문 검토: §2.1 Experimental set-up and procedure 및 §2.2 Direct numerical simulations 전문. 셀 치수, 물/Pr, PIV, 경계조건, 장벽 체적 페널티, 주기 영역 대조 설정 확인."
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA#s3-1",
+              "detail": "추가 본문 검토: §3.1 Vertical-velocity component 및 Fig.2–4 설명. 장벽 폭과 δm·δknee의 관계, 강한 열적 구동에서 벽 모드 재출현 및 보편 설계식 부재 확인."
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA#s3-2",
+              "detail": "추가 본문 검토: §3.2 Heat transfer 및 Fig.5 설명. 고정 Ek=1.1×10^-6에서 이중 장벽의 열수송 차이 80% 초과 감소 조건과, 과도한 장벽 폭에서 벌크 대류 억제를 확인."
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA#s3-5",
+              "detail": "추가 본문 검토: §3.5 Baroclinic flow induced by the barrier, Fig.8–10 설명 및 §4 Conclusion. 실험/DNS 위아래 유동 대칭성 차이, 광학 측정 한계, 열전도도·원심효과 단순화, 네 점에 근거한 경험 지수 및 둥근 알루미늄 장벽의 부차 유동 저감 확인."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML에서 §2.1–2.2 방법, §3.1·3.2·3.5 핵심 결과, §4 결론을 실질적으로 읽었다. reading_depth=fulltext는 방법과 결과의 본문 검토를 뜻하며 논문 전체 완독은 아니다. §3.3–3.4 및 부록 A–D·보충자료 전체는 정독하지 않았다. 최신 권·발행일·편집적 선정 상태는 종전 그대로다."
+        }
+      ],
+      "notes_ko": "최신 공개 권과 온라인 공개일을 구별했다. Focus on Fluids는 해설이며 원 논문 저자·제목과 다를 수 있다. 이전 유명 논문이나 타 저널의 에디터 추천으로 최신 논문을 대체하지 않았다. 권 미배정 온라인 선게재의 별도 완전성은 미확인이라 partial.",
+      "sources": [
+        {
+          "title": "Latest volume | Journal of Fluid Mechanics",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/latest-issue"
+        },
+        {
+          "title": "최신 권 목차 2페이지",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/latest-issue?sort=canonical.position%3Adesc&pageNum=2"
+        },
+        {
+          "title": "선정 논문 공식 페이지",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/suppressing-wall-modes-in-confined-rotating-turbulent-convection/57096F18447A8CCE8BD0A67A923ACACA"
+        },
+        {
+          "title": "Focus on Fluids",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/focus-on-fluids"
+        },
+        {
+          "title": "Journal of Fluid Mechanics 공식 홈페이지",
+          "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics"
+        }
+      ]
+    },
+    {
+      "name": "Applied Energy",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 429 (In progress)",
+        "date": "2027-02-22",
+        "url": "https://www.sciencedirect.com/journal/applied-energy/vol/429/suppl/C",
+        "verification": "공식 홈페이지 Read latest issue 링크와 해당 목차에서 Volume 429, In progress (22 February 2027), final and fully citable 안내 및 25개 제목을 확인. 선정 논문의 Available online 및 Version of Record는 모두 2026-12-01.",
+        "scope": "기준일에 이미 공개된 최신 진행 중 권. 명목 호 날짜는 2027년이며 실제 최초 공개일과 다르다. 별도 Articles in press 공식 목록은 currently does not have articles in press로 표시."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 25,
+        "abstracts": 1,
+        "fulltexts": 0,
+        "note": "최신 권 제목25개·초록1개는 기존 수 그대로다. 공식 공개 Introduction 및 Model of the packed-bed heat storage device/Correlation analysis/Conclusions의 Section snippets를 읽었으나 subscription preview 경계로 전체 Methods/Results는 미열람. fulltexts=0; 재확인·재독은 제목/초록 수에 중복 가산하지 않았다."
+      },
+      "signals": [
+        {
+          "label": "공식 홈페이지의 Latest published/Top cited/Most downloaded/Most popular 분류와 뉴스 검색 확인. 최신 권 선정 논문에 대한 날짜 있는 인기도 수치나 수상·편집자 추천을 확인하지 못함",
+          "url": "https://www.sciencedirect.com/journal/applied-energy"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Thermocline suppression mechanism and rapid design methodology for the packed-bed heat storage device: Combined theoretical and experimental investigation",
+          "authors": [
+            "Chang-Hao Fan",
+            "Ming-Jia Li",
+            "Meng-Jie Li",
+            "Shen Du",
+            "Teng Zhang"
+          ],
+          "doi": "10.1016/j.apenergy.2026.129336",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0306261926019926",
+          "published": "2026-12-01",
+          "issue_label": "Applied Energy, Volume 429, 22 February 2027, 129336",
+          "belongs_to_latest": true,
+          "headline_ko": "설명 가능한 머신러닝과 실험으로 축열조 열성층 확산 억제 설계",
+          "summary_ko": "충전층 축열 장치에서 열성층 두께를 지배하는 설계 인자를 찾고 빠른 성능 예측 상관식을 실험으로 검증했다.",
+          "method_ko": "재료·구조·운전 조건을 포괄하는 수치모사 데이터셋에 상관분석과 설명 가능한 머신러닝을 적용했다. SHAP으로 중요 인자를 해석한 뒤 무차원 열성층 두께와 축열 유효도 상관식을 개발하고 실험실 장치로 검증했다.",
+          "result_ko": "장치 높이, 입자 지름, 유체 열전도율이 주요 인자로 제시됐다. 높이·열전도율 증가와 입자 소형화가 열성층 확산을 억제했다. 초록은 두께와 유효도 예측의 실험 대비 상대 편차를 각각 5.5%, 8.1%로 보고한다.",
+          "limitation_ko": "검증은 실험실 규모 장치이며 대규모 설비의 압력손실·장기 반복 운전으로의 일반화는 확인하지 않았다. 데이터 기반 중요도 해석을 모든 운전 조건의 인과 법칙으로 단정하지 않는다.",
+          "selection_reason_ko": "열전달 메커니즘 해석과 실용 설계식·실험 검증을 연결해 편집적으로 선정했다. 논문 내 Highlights는 저자 측 논문 요점이며 저널 편집자 추천이나 검증된 인기 신호가 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "abstract",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/applied-energy/vol/429/suppl/C",
+              "detail": "공개 목차에 제목과 Article 129336 등재, 진행 중 최신 권으로 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0306261926019926",
+              "detail": "초록 전문 및 공개 Introduction 읽음. Show more: Received 2 March 2026, Revised 26 September 2026, Accepted 22 November 2026, Available online 1 December 2026, Version of Record 1 December 2026. DOI·저자 전원 확인. 초록이 상대 편차 5.5%와 8.1%를 명시."
+            },
+            {
+              "url": "https://www.sciencedirect.com/journal/applied-energy/articles-in-press?sortBy=recency",
+              "detail": "공식 별도 온라인 선게재 목록: This journal currently does not have articles in press. 호 배정 시 선게재 목록에서 빠지고 최초 온라인 날짜를 유지한다는 안내."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306261926019926",
+              "detail": "심화 접근 재확인: 정규 논문 URL이 /science/article/abs/pii/S0306261926019926로 리디렉션된다. Article preview에 초록·Introduction·Section snippets만 있고 Access through your organization/Purchase PDF가 표시된다. Model of the packed-bed heat storage device, Correlation analysis, Conclusions의 공개 발췌문을 읽었으나 Methods/Results 전체는 접근되지 않음. 유료 접근을 우회하지 않았다."
+            }
+          ],
+          "caveat_ko": "공식 페이지가 subscription Article preview로 연결되어 초록·공개 Introduction·방법/결론의 짧은 Section snippets까지만 읽었다. 전체 방법 및 핵심 결과를 읽지 못해 reading_depth=abstract, screened.fulltexts=0 유지. 조직 접근·PDF 구매가 필요한 전체 본문은 열람·우회하지 않았다. 상관식의 전체 계수·적용범위·실험 불확실성을 본문으로 확인한 것으로 해석하지 않는다."
+        }
+      ],
+      "notes_ko": "2026년 12월 권을 기계적으로 최신으로 가정하지 않았다. 홈페이지가 실제 연결한 2027년 2월 진행 중 권의 공개 내용을 검토했다. 최신 권에서 확인되지 않은 과거 ICAE 수상은 선정 근거로 쓰지 않았다.",
+      "sources": [
+        {
+          "title": "Applied Energy 공식 홈페이지",
+          "url": "https://www.sciencedirect.com/journal/applied-energy"
+        },
+        {
+          "title": "Volume 429 공개 목차",
+          "url": "https://www.sciencedirect.com/journal/applied-energy/vol/429/suppl/C"
+        },
+        {
+          "title": "Articles in press",
+          "url": "https://www.sciencedirect.com/journal/applied-energy/articles-in-press?sortBy=recency"
+        },
+        {
+          "title": "선정 논문 원 초록·이력",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0306261926019926"
+        }
+      ]
+    },
+    {
+      "name": "Computer Methods in Applied Mechanics and Engineering",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 464, Part C (In progress)",
+        "date": "2027-02-01",
+        "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering/vol/464/part/PC",
+        "verification": "공식 홈페이지 Read latest issue가 연결한 Volume 464, Part C의 공개 목차 42개 제목과 In progress (1 February 2027), final and fully citable 안내를 확인. 선정 논문은 2026-11-17 이미 온라인 공개된 Version of Record.",
+        "scope": "최신 공개 진행 중 Part C만 선정 범위. 같은 권 Part A/B를 전부 검토한 것은 아님. 별도 Articles in press 공식 목록은 currently does not have articles in press로 표시. 2027년 호 날짜와 2026년 실제 온라인 공개일을 분리."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 42,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "기존 제목 42개·초록 1개 수 유지. 선정 OA 논문 1편의 §2.3–2.5, §3.1·3.3, §4·4.1, §5를 정독했다. fulltexts=1은 방법·결과를 실질적으로 읽은 고유 본문 수이며 전체 호/모든 본문 완독이 아니다. §3.2·부록 전체는 미정독."
+      },
+      "signals": [
+        {
+          "label": "공식 News의 Oden-Hughes Award Winner (2022-2023) 공지는 과거 수상이며 최신 Part C 논문의 수상 근거가 아님",
+          "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering/about/news"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Thermal Variational Deep Material Networks: Physics-based surrogates for heat transport under microstructural uncertainty",
+          "authors": [
+            "Noah M. Francis",
+            "Andreas E. Robertson",
+            "Rémi Dingreville"
+          ],
+          "doi": "10.1016/j.cma.2026.119563",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340",
+          "published": "2026-11-17",
+          "issue_label": "Computer Methods in Applied Mechanics and Engineering, Volume 464, Part C, 1 February 2027, 119563",
+          "belongs_to_latest": true,
+          "headline_ko": "미세구조 불확실성을 거시 온도장까지 전달하는 물리 기반 대리모델",
+          "summary_ko": "재료 미세구조의 형태 변동이 만드는 유효 열전도도 분포를 학습하고 이를 유한요소 부품 해석의 온도장으로 전달한다.",
+          "method_ko": "§2.3–2.5의 계층적 rank-1 적층 네트워크에서 체적분율·방향을 확률변수로 두고 1차 Taylor 근사로 평균·공분산을 해석적으로 전파한다. 출력은 SPD(2) 다양체의 접공간 가우시안과 지수 사상으로 물리적 양정치를 보존한다. 각 미세구조 계열의 30개 형상과 100개 상 열전도도 대비를 FFT 균질화한 데이터로 학습하고, §3.3에서 균질 및 50층 브래킷의 정상 온도장을 유한요소법으로 계산했다.",
+          "result_ko": "§3.1의 두 계열 검증은 평균 열전도도와 불확실성 구간, 결합분포 보정의 일치를 보고했다. §3.3은 미세구조 변동이 형상 주변 온도 불확실성 또는 층별 비균질성으로 전달됨을 보인다. §4.1 Table 4의 10개 표본 비교에서 FE-FFT 대비 평균 온도장 L2 상대오차는 1.02×10^-2, 표준편차장 L2 상대오차는 3.79×10^-1로, 평균보다 산포 예측 오차가 컸다. 계산비 이점은 온라인만이 아니라 데이터 생성·학습 비용과 표본 수에 좌우된다.",
+          "limitation_ko": "방법은 정상·선형 열전도와 저차 누적량 근사에 한정되며 왜도·두꺼운 꼬리 및 비가우시안성을 표현하지 못한다. 학습/검증 분할은 형상별이 아니고 시험도 같은 형상에서 새 물성 대비를 사용하므로 미지 형상 일반화 검증과 다르다. 50층 예제는 층 간 독립·규모 분리·주어진 미세구조 통계를 가정한 수치 시연으로 실적층 부품 실험 검증이 아니다. 고대비 외삽에서 가우시안 가정의 저하가 논의됐고, 원 미세구조 복원·sub-RVE 국소장 및 비선형 열기계 검증은 남아 있다.",
+          "selection_reason_ko": "물리적 균질화, 불확실성 전달, 부품 수준 해석을 연결하는 방법론적 가치 때문에 편집적으로 선정했다. 논문 자체 Highlights를 편집자 추천으로 오인하지 않았으며 검증된 인기 신호는 없다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering/vol/464/part/PC",
+              "detail": "최신 Part C 목차에 제목·저자·Article 119563이 등재됨."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340",
+              "detail": "초록 전문, DOI, 저자 확인. Show more: Received 10 September 2026, Revised 4 November 2026, Accepted 4 November 2026, Available online 17 November 2026, Version of Record 17 November 2026. 초록이 thermal VDMN, cumulant propagation, FE-VDMN, spinodal/superalloy-like microstructures, FE-FFT reference comparisons를 명시."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340#sec2.3",
+              "detail": "추가 본문 검토: §2.3 Deep material network, §2.4.1–2.4.3 및 §2.5.1–2.5.2. 1차 누적량 전파, SPD 접공간 출력, 비제한 Gaussian 체적분율의 경험적 작은 분산, 30 형상×100 대비, 형상 분리 없는 80/20 분할과 같은 형상 시험을 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340#sec3.1",
+              "detail": "추가 본문 검토: §3.1.1–3.1.2 및 Fig.3–4 설명. 평균/구간 및 PIT-ECDF 결합분포 검증을 확인. 편향 방향에 관한 서술은 절 내 표현이 상반되어 방향 해석은 요약에 채택하지 않음."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340#sec3.3",
+              "detail": "추가 본문 검토: §3.3.1–3.3.2와 Fig.5–6 설명. 균질 온도장 200표본, 50층의 독립성·규모 분리 가정, Fig.6이 한 실현의 시연이지 계열 간 통계 비교가 아님을 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340#sec4",
+              "detail": "추가 본문 검토: §4 Discussion, §4.1 및 Tables 2–4, §5 Conclusion. 저차 누적량·원 형상 복원·Monte Carlo 꼬리 수렴 한계, 온라인/오프라인 비용 구분, Table4 평균/표준편차장 L2 오차 1.02e-2/3.79e-1, 고대비 외삽 한계와 비선형 검증의 향후 과제 확인."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML에서 §2.3–2.5(하위 절 포함), §3.1·3.3, §4·4.1 및 §5를 실질적으로 읽었다. 방법·결과를 읽어 fulltext로 올렸지만 논문 전체 완독은 아니다. §2.1–2.2는 구조·공개 표시 확인에 그쳤고 §3.2·부록 A–D·모든 보충자료를 정독하지 않았다. 시간 비교는 동일한 거시 FE 해석을 제외한 물성 사전계산 루프에 대한 것으로 전체 솔버 가속 배수로 전용하지 않았다."
+        }
+      ],
+      "notes_ko": "검색 결과에는 최신 Part B 링크도 남아 있었지만 실제 공식 홈페이지의 Part C 링크와 목차를 우선했다. 과거 Oden-Hughes 수상작을 최신 논문 대신 넣지 않았다.",
+      "sources": [
+        {
+          "title": "CMAME 공식 홈페이지",
+          "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering"
+        },
+        {
+          "title": "Volume 464 Part C 공개 목차",
+          "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering/vol/464/part/PC"
+        },
+        {
+          "title": "Articles in press",
+          "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering/articles-in-press"
+        },
+        {
+          "title": "공식 News",
+          "url": "https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering/about/news"
+        },
+        {
+          "title": "선정 논문 원 초록·이력",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0045782526008340"
+        }
+      ]
+    },
+    {
+      "name": "Additive Manufacturing",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 132 (In progress)",
+        "date": "2026-09-25",
+        "url": "https://www.sciencedirect.com/journal/additive-manufacturing/vol/132/suppl/C",
+        "verification": "공식 홈페이지 Read latest issue, All issues의 2026 — Volumes 115-132, Volume 132 공개 목차가 모두 132권을 최신으로 표시. 다음 호 링크는 비활성. 명목 날짜는 In progress (25 September 2026). 별도 Articles in press의 9개 공개 제목 및 최신 Available online 1 December 2026를 확인했다.",
+        "scope": "호 배정 최신 세트는 132권 19개 제목. 별도 선게재는 9개 제목이며 최신 항목은 High entropy lattice architectures for enhanced mechanical behavior (2026-12-01, Journal Pre-proof), 아직 권 미배정. 선정은 최신 배정 호에서 1편. 명목 호 날짜가 선정 논문의 접수·온라인 이력보다 이르다는 출판사 표시상의 시간 역전을 그대로 기록하고 임의로 수정하지 않음."
+      },
+      "status": "partial",
+      "screened": {
+        "titles": 28,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "기존 제목 28개(호 19+선게재 9)·초록 1개 유지. OA 선정 논문 1편의 §2.3, §3.1·3.3, §4.1–4.4, §5.3, §6을 정독했다. fulltexts=1은 방법·결과 본문을 실질적으로 검토한 수이지 전 논문 완독 수가 아니다. 모든 모의실험 절·부록은 미정독. 호 날짜 역전의 기존 partial 제한 유지."
+      },
+      "signals": [
+        {
+          "label": "공식 홈페이지의 최신/인용/다운로드/인기 분류와 논문별 공개 정보를 검토했으나 선정 논문의 공식 수상·편집자 추천·날짜 있는 주목도 수치를 확인하지 못함",
+          "url": "https://www.sciencedirect.com/journal/additive-manufacturing"
+        }
+      ],
+      "papers": [
+        {
+          "title": "Multi-scale closed-loop melt pool control for LPBF via policy optimization",
+          "authors": [
+            "Junan Lin",
+            "Riccardo Zuliani",
+            "Barış Kavas",
+            "Markus Bambach",
+            "John Lygeros",
+            "Efe C. Balta"
+          ],
+          "doi": "10.1016/j.addma.2026.105418",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453",
+          "published": "2026-11-09",
+          "issue_label": "Additive Manufacturing, Volume 132, 25 September 2026, 105418",
+          "belongs_to_latest": true,
+          "headline_ko": "오프라인 정책 최적화로 LPBF 용융풀의 다중스케일 폐루프 제어",
+          "summary_ko": "층 내부의 빠른 피드백과 층 사이의 피드포워드 학습을 결합해 금속 적층제조의 온도 안정화를 다룬다.",
+          "method_ko": "§3의 정책경사 기반 오프라인 층내 피드백 설계와 층간 보정 구조를 검토했다. 실제 §4 실험은 단일 무제어층의 파이로미터 데이터로 열모델·센서 선형 사상을 보정하고, 정책 최적화로 PI 이득과 고정 피드포워드를 튜닝했다. 316L을 Aconity3D Midi+ 장비로 150층 쐐기 형상에 적층해 BO·고정출력 기준과 비교하고 광학 단면 및 3D 형상을 관찰했다. 실제 장비는 완전한 층간 갱신·입력 포화를 쓰지 못했다.",
+          "result_ko": "§5.3의 50–80층 평균 신호 비교에서 제안 제어기의 추종 오차는 6.47 mV로 BO의 6.70 mV보다 3.43% 낮고, 평균 입력 제약 위반은 9.44 W로 17.99 W보다 47.53% 낮았다. 다만 같은 설정의 최대 위반은 BO보다 컸다. 열적 편차와 벡터 시작부 팽윤은 줄었지만 Fig.19의 무제어 시편 기공률은 0.33%로 가장 낮았다. 제어 시편은 BO보다 개선됐어도 열신호 추종이 밀도 최적화를 보장하지 않았다.",
+          "limitation_ko": "§2.3·§6에서 단일 형상·재료·스캔 및 공정 조건, 비선형 용융풀 물리 생략, 큰 조건 변화 시 재보정 필요를 명시한다. 물리 실험은 PI+고정 피드포워드로 축소한 버전이며 완전 이중루프는 실험 검증되지 않았다. 파이로미터 신호의 안정화는 결함·기공률의 동시 최소화가 아니고 입력 제약과 형상/밀도 간 절충이 있다. 진동 입력에 따른 팽윤 저감의 물리 기전과 안전 보장은 미해결이다.",
+          "selection_reason_ko": "단일 보정층의 비제어 출력 데이터로 오프라인 튜닝한 제어기의 sim-to-real 검증과 한계를 함께 제시해 편집적으로 선정했다. 유명한 과거 논문을 대신 넣은 것이 아니라 현재 공식 최신 배정 호의 논문이다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/additive-manufacturing/vol/132/suppl/C",
+              "detail": "진행 중 Volume 132 공개 목차에 선정 제목 및 Article 105418 등재."
+            },
+            {
+              "url": "https://www.sciencedirect.com/journal/additive-manufacturing/issues",
+              "detail": "All issues의 최상단 2026 — Volumes 115-132에서 Volume 132 In progress (25 September 2026) 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453",
+              "detail": "초록 전문 및 저자·DOI 확인. Publication milestones: Received 22 July 2026, Revised 29 September 2026, Accepted 30 October 2026, Available online 9 November 2026, Version of Record 19 November 2026. 3.43%와 47.53% 개선은 simplified, hardware-constrained version 실험에 대한 초록 수치."
+            },
+            {
+              "url": "https://www.sciencedirect.com/journal/additive-manufacturing/articles-in-press",
+              "detail": "9개 별도 선게재 제목 확인. 최신 항목 High entropy lattice architectures for enhanced mechanical behavior는 Journal Pre-proof, Available online 1 December 2026; 132권 소속으로 간주하지 않음."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453#sec3.1",
+              "detail": "추가 본문 검토: §2.3 모델 한계, §3.1 Control architecture 및 §3.3 In-layer control loop design. 불확실성·측정잡음 분포에 대한 오프라인 Adam 최적화, 조건 변화/층별 형상 변화 한계 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453#sec4",
+              "detail": "추가 본문 검토: §4.1–4.4. 단일 무제어층 보정, PI+고정 feedforward와 입력 projection 제외의 하드웨어 제약, 316L·150층 쐐기·Aconity3D 실험 및 BO 기준의 튜닝 차이 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453#sec5.3",
+              "detail": "추가 본문 검토: §5.3, Table2, Fig.15–20 설명. 6.47/6.70 mV와 9.44/17.99 W, 평균/최대 제약 위반의 절충, Fig.19 BO 5.52%, 제어 2.84%(λ=150,η=0), 무제어 0.33% 및 온도 추종이 밀도 최적화를 보장하지 않는다는 논의 확인. 각 수치는 서로 다른 제어 설정이므로 하나의 동시 최적 성능으로 합치지 않음."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453#sec6",
+              "detail": "추가 본문 검토: §6 Conclusion and limitations. 단일 형상·공정 조건 및 축소 PI+고정 feedforward 실험, 완전 아키텍처의 후속 검증, 입력 진동의 미해결 기전·안전 보장 필요를 명시."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML에서 §2.3, §3.1·3.3, §4.1–4.4, §5.3 및 §6을 실질적으로 읽었다. 방법·물리 결과 본문을 읽어 fulltext로 올렸지만 전체 완독은 아니다. §2.1–2.2·§3.2 및 §5.1–5.2 전체·부록/모든 보충자료는 정독하지 않았다. 최초 온라인 2026-11-09, Version of Record 2026-11-19 및 명목 호 날짜 2026-09-25의 기존 불일치 기록은 유지한다."
+        }
+      ],
+      "notes_ko": "[partial] 공식 최신 호·전체 호 목록은 서로 일치하지만 호 날짜와 논문 발행 이력 사이의 시간 역전은 해소하지 못했다. 확인을 이어갈 경우 출판사에 132권의 명목 날짜와 실제 배포 이력을 문의해야 한다. 별도 12월 선게재를 배정 호에 섞지 않았다. 유명한 이전 수상작으로 대체하지 않았다.",
+      "sources": [
+        {
+          "title": "Additive Manufacturing 공식 홈페이지",
+          "url": "https://www.sciencedirect.com/journal/additive-manufacturing"
+        },
+        {
+          "title": "All journal issues",
+          "url": "https://www.sciencedirect.com/journal/additive-manufacturing/issues"
+        },
+        {
+          "title": "Volume 132 공개 목차",
+          "url": "https://www.sciencedirect.com/journal/additive-manufacturing/vol/132/suppl/C"
+        },
+        {
+          "title": "별도 Articles in press",
+          "url": "https://www.sciencedirect.com/journal/additive-manufacturing/articles-in-press"
+        },
+        {
+          "title": "선정 논문 원 초록·이력",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860426003453"
+        }
+      ]
+    },
+    {
+      "name": "International Journal of Heat and Mass Transfer",
+      "type": "journal",
+      "latest": {
+        "label": "Volume 275 (In progress)",
+        "date": "2027-04",
+        "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer/vol/275/suppl/C",
+        "verification": "공식 홈페이지 Read latest issue 링크가 연결한 Volume 275의 공개 목차 54개 제목, In progress (April 2027), final and fully citable 안내를 확인. 선정 논문은 2026-11-20 온라인 및 Version of Record 공개. 별도 Articles in press는 권 미배정 Corrected Proof 1개, Available online 19 November 2026를 표시.",
+        "scope": "기준일에 공개된 최신 진행 중 275권과 별도 선게재 1편을 구분. 2027년 4월은 명목 호 날짜로, 2027년에 처음 공개됐다는 뜻이나 전권 완결을 뜻하지 않는다. 공식 목차의 섹션명이 논문 종류와 어긋나는 항목은 수상·하이라이트로 해석하지 않음."
+      },
+      "status": "verified",
+      "screened": {
+        "titles": 55,
+        "abstracts": 1,
+        "fulltexts": 1,
+        "note": "기존 제목 55개(호54+선게재1)·초록1개 유지. 선정 OA 논문1편의 §2.1–2.2, §3.1–3.2, §4를 정독했다. fulltexts=1은 방법·결과를 읽은 고유 본문 수로 전체 호/논문 전부 완독 수가 아니다. 보충자료·측정 불확실성 Table S1은 미열람."
+      },
+      "signals": [
+        {
+          "label": "공식 홈페이지의 최신 논문·특집 목록과 원 논문의 Highlights를 검토. 선정 논문의 수상·편집자 추천·날짜 있는 다운로드/인용 지표는 확인되지 않아 편집적 선정으로 분류",
+          "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer"
+        }
+      ],
+      "papers": [
+        {
+          "title": "A direct experimental link between three-phase contact line behavior and microscale heat transfer mechanisms beneath individual bubbles",
+          "authors": [
+            "Mahdi Roodbari",
+            "Md Tanbin Hasan Mondal",
+            "Hanna Elliott",
+            "Riley Lamonte",
+            "Arden L. Moore"
+          ],
+          "doi": "10.1016/j.ijheatmasstransfer.2026.129933",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091",
+          "published": "2026-11-20",
+          "issue_label": "International Journal of Heat and Mass Transfer, Volume 275, April 2027, 129933",
+          "belongs_to_latest": true,
+          "headline_ko": "접촉선 운동과 기포 아래 열전달을 독립 센서로 직접 연결",
+          "summary_ko": "개별 기포 아래의 삼상 접촉선 위치와 표면 온도를 따로 측정해 핵비등의 미세 열전달 과정 사이 연결을 실험적으로 확인했다.",
+          "method_ko": "§2에서 인공 핵생성 공동 주위에 RTD 4개와 빗살 전극 정전용량 센서 4개를 공위치 배치한 MEMS 소자를 제작했다. 약 98°C의 탈이온수와 2.7 W 소자 가열 조건에서 두 신호를 100 S/s로 동시 수집하고, 800 fps 영상으로 기포 진화를 보조 확인했다. §3.2의 접촉선 속도는 센서 유효 반경의 차이를 통과 시간 차이로 나눈 구간 평균으로 계산했다.",
+          "result_ko": "§3.1–3.2에서 기포 성장 중 접촉선 전진은 완만한 표면 온도 상승에, 재습윤의 빠른 후퇴는 급격한 냉각에 대응했다. 조사 조건의 구간 평균 속도는 전진 약 15 mm/s, 후퇴 약 52 mm/s로 후퇴가 세 배 이상 빨랐다. 세 소자의 동일 조건 반복 시험에서 관계를 관찰했다. 접촉선 신호가 열응답보다 앞선다는 해석은 유효 시간 분해능을 고려해 근사적인 사건 순서로 받아들여야 한다.",
+          "limitation_ko": "§2.1·§3.1의 실제 유효 시간 분해능은 10 ms로, 약 90 ms 주기의 주요 사건은 구분하지만 더 빠른 과도현상과 정확한 IDE-RTD 지연을 독립 분해하지 못한다. 센서는 유한 면적의 이산 위치를 읽으며 연속 2차원 장이나 순간 국소 속도가 아니다. 미세액막 두께·증발과 접촉선 주변의 다른 열전달 기여는 독립 분리하지 못했다. 기포 이탈 시각도 신호만으로 명확히 식별되지 않으며 더 넓은 과열도·열유속에서 속도비 일반화는 향후 과제다.",
+          "selection_reason_ko": "온도만으로 상계면 거동을 추정하던 한계를 독립 센서 결합으로 줄인 기초 열전달 계측의 가치 때문에 편집적으로 선정했다. 논문 내 Highlights는 편집자 추천이나 인기도 근거가 아니다.",
+          "signal_type": "editorial",
+          "signal_url": null,
+          "reading_depth": "fulltext",
+          "evidence": [
+            {
+              "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer/vol/275/suppl/C",
+              "detail": "최신 진행 중 Volume 275 공개 목차에 제목, 저자 및 Article 129933 등재."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091",
+              "detail": "원 초록 전문, 저자, DOI 확인. Publication milestones: Received 24 April 2026, Revised 1 October 2026, Accepted 15 November 2026, Available online 20 November 2026, Version of Record 20 November 2026. 초록은 독립 정전용량·열 센싱과 후퇴/전진 접촉선의 세 배 이상 속도 차이를 명시."
+            },
+            {
+              "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer/articles-in-press",
+              "detail": "별도 선게재 1개: Hierarchical thermo-fluid modeling framework of CuIO-coated manifold microchannels for high-heat-flux electronics cooling, In Press, Corrected Proof, Available online 19 November 2026. 권 미배정임을 목록 상단에서 명시."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091#sec0010",
+              "detail": "추가 본문 검토: §2.1 Microdevice overview 및 §2.2 Experimental setup, Fig.1–2·Table1 설명. RTD/IDE 공위치, 100 S/s·10 ms 유효 시간 분해능, DI water 핵비등 실험 구성 확인. 보충 Table S1 자체는 미열람."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091#sec0030",
+              "detail": "추가 본문 검토: §3.1 Bubble cycle, sensor response, and visualization, Fig.3–6 설명. 98°C·2.7 W의 대표 조건, 약90 ms 주기, 10 ms 미만 사건/정확한 지연의 미분해, 800 fps 영상 보조 및 미세액막 직접 측정 불가를 확인."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091#sec0035",
+              "detail": "추가 본문 검토: §3.2 CL motion and local thermal response, Fig.7 설명. 세 소자 반복 시험, 전진15/후퇴52 mm/s는 유한 센서 반경 간 구간 평균임을 확인. 이탈시각 미식별, 미세액막 등 열전달 기여 미분리, 이산 위치 계측이 full-field 기술의 대체물이 아님을 명시."
+            },
+            {
+              "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091#sec0040",
+              "detail": "추가 본문 검토: §4 Conclusions. 재습윤 급냉·성장 가열 순서와 후퇴 속도비, 더 넓은 wall superheat/heat flux에서 일반성 검증 필요 확인."
+            }
+          ],
+          "caveat_ko": "공식 OA HTML에서 §2.1–2.2 방법, §3.1–3.2 결과·논의, §4 결론을 실질적으로 읽었다. fulltext는 방법·결과 본문 검토를 뜻하며 서론·참고문헌·보충자료의 전체 완독은 아니다. Table S1의 측정 불확실성 세부 자료는 열람하지 않아 전체 불확실성 예산을 검증했다고 주장하지 않는다. 데이터센터 등의 실규모 성능을 입증한 연구로 해석하지 않는다."
+        }
+      ],
+      "notes_ko": "최신 진행 중 호의 공개 시점과 명목 호 날짜를 분리했다. 공식 목차가 첫 리뷰 항목을 In Memoriam 아래에 표시하더라도 내용·선정 의미를 추정하지 않았다. 과거 유명·수상 논문으로 대체하지 않았고 확인되지 않은 인기 수치는 넣지 않았다.",
+      "sources": [
+        {
+          "title": "International Journal of Heat and Mass Transfer 공식 홈페이지",
+          "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer"
+        },
+        {
+          "title": "Volume 275 공개 목차",
+          "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer/vol/275/suppl/C"
+        },
+        {
+          "title": "별도 Articles in press",
+          "url": "https://www.sciencedirect.com/journal/international-journal-of-heat-and-mass-transfer/articles-in-press"
+        },
+        {
+          "title": "선정 논문 원 초록·이력",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0017931026016091"
+        }
+      ]
+    }
+  ]
+}
