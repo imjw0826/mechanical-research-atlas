@@ -72,19 +72,12 @@
   });
   function revealHash() {
     const target = document.getElementById(location.hash.slice(1));
-    if (target?.id === 'method') {
-      target.open = true;
-      target.scrollIntoView();
-    }
     if (target?.classList.contains('paper')) {
       if (target.hidden || target.closest('.topic-group').hidden) clear();
       target.scrollIntoView();
     }
   }
   window.addEventListener('hashchange', revealHash);
-  document.querySelector('a[href="#method"]').addEventListener('click', () => {
-    document.getElementById('method').open = true;
-  });
   if (location.hash) requestAnimationFrame(revealHash);
 
   const theme = document.getElementById('theme');
