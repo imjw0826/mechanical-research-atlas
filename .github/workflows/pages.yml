@@ -29,12 +29,14 @@ jobs:
         run: python3 scripts/forfuturescientist_feed.py
       - name: Prepare website
         run: |
+          python3 scripts/build_ai_conferences.py --check
           mkdir -p _site
           cp site/index.html _site/index.html
           cp -R site/pubs _site/pubs
           cp site/trend.md site/trend.html _site/
           cp -R site/forfuturescientist _site/forfuturescientist
           cp -R site/venue-review _site/venue-review
+          cp -R site/ai-conferences _site/ai-conferences
           touch _site/.nojekyll
       - name: Upload website
         uses: actions/upload-pages-artifact@v5

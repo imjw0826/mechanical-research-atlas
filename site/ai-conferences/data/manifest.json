@@ -1,0 +1,736 @@
+{
+  "as_of": "2026-12-07",
+  "year": 2026,
+  "categories": [
+    [
+      "language",
+      "언어·LLM·에이전트"
+    ],
+    [
+      "vision",
+      "비전·멀티모달"
+    ],
+    [
+      "generative",
+      "생성모델"
+    ],
+    [
+      "rl",
+      "강화학습·로봇"
+    ],
+    [
+      "theory",
+      "이론·최적화"
+    ],
+    [
+      "learning",
+      "학습방법·표현학습"
+    ],
+    [
+      "trust",
+      "신뢰성·안전·사회"
+    ],
+    [
+      "science",
+      "과학·의료 응용"
+    ],
+    [
+      "data",
+      "데이터·평가·시스템"
+    ],
+    [
+      "applications",
+      "기타 응용·시계열"
+    ],
+    [
+      "other",
+      "기타·분야 미기재"
+    ]
+  ],
+  "tracks": {
+    "main": "본 학회",
+    "datasets": "데이터셋·평가",
+    "position": "포지션 페이퍼",
+    "journal": "저널 연계",
+    "reproducibility": "재현성"
+  },
+  "conferences": [
+    {
+      "schema_version": 1,
+      "conference": "neurips",
+      "name": "NeurIPS",
+      "domain": "neurips.cc",
+      "full_name": "Conference on Neural Information Processing Systems",
+      "year": 2026,
+      "as_of": "2026-12-07",
+      "scope": "All research-paper entries in the official public Papers index; duplicate oral/poster events merged. Main, datasets/evaluations, position, journal and reproducibility tracks included where listed. Workshops, blog posts, outreach and session headings excluded.",
+      "sources": {
+        "orals-posters": {
+          "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+          "sha256": "f892322f4be700facd4c2e10b49243cd150eaa8f7a34081214808e3ee1b1a5f2",
+          "bytes": 22780697
+        },
+        "abstracts": {
+          "url": "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+          "sha256": "c95f748edf15b7920ce72336b9385a3f036c7e6769dfc1877c634a1d969b98e2",
+          "bytes": 13697469
+        },
+        "downloads": {
+          "url": "https://neurips.cc/Downloads/2026",
+          "sha256": "7a8227f6bdbca9241d5be3990b23bfae6adba3e93523b0573938f6202a104232",
+          "bytes": 1387834
+        }
+      },
+      "coverage": {
+        "raw_events": 9275,
+        "unique_papers": 9106,
+        "represented_events": 9239,
+        "merged_presentations": 133,
+        "excluded_events": [
+          {
+            "event_id": 137836,
+            "title": "Wikair (Student-Led Nonprofit), a Global, Youth-Led, Interdisciplinary AI Education Program",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137831,
+            "title": "AI and Data Science for Her: Training the Next Generation of High School Girls in Nigeria",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137873,
+            "title": "AI and Data Science for Her: Training the Next Generation of High School Girls in Nigeria",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137882,
+            "title": "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137879,
+            "title": "AI and Data Science for Her: Training the Next Generation of High School Girls in Nigeria",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137876,
+            "title": "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137883,
+            "title": "FATE-AI: Futures of Agriculture, Technology, and Ecology in Artificial Intelligence",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137878,
+            "title": "Wikair (Student-Led Nonprofit), a Global, Youth-Led, Interdisciplinary AI Education Program",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137884,
+            "title": "Wikair (Student-Led Nonprofit), a Global, Youth-Led, Interdisciplinary AI Education Program",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137828,
+            "title": "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137835,
+            "title": "FATE-AI: Futures of Agriculture, Technology, and Ecology in Artificial Intelligence",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137834,
+            "title": "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137877,
+            "title": "FATE-AI: Futures of Agriculture, Technology, and Ecology in Artificial Intelligence",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137860,
+            "title": "Wikair (Student-Led Nonprofit), a Global, Youth-Led, Interdisciplinary AI Education Program",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137854,
+            "title": "Wikair (Student-Led Nonprofit), a Global, Youth-Led, Interdisciplinary AI Education Program",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137855,
+            "title": "AI and Data Science for Her: Training the Next Generation of High School Girls in Nigeria",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137849,
+            "title": "AI and Data Science for Her: Training the Next Generation of High School Girls in Nigeria",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137858,
+            "title": "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137852,
+            "title": "The 100x Challenge: Compression-First Research Pipeline for Bandwidth-Constrained Regions",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137859,
+            "title": "FATE-AI: Futures of Agriculture, Technology, and Ecology in Artificial Intelligence",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137880,
+            "title": "The Voice-Native Classroom: Multilingual AI Co-Teachers for Global ML Education",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137874,
+            "title": "The Voice-Native Classroom: Multilingual AI Co-Teachers for Global ML Education",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137856,
+            "title": "The Voice-Native Classroom: Multilingual AI Co-Teachers for Global ML Education",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137850,
+            "title": "The Voice-Native Classroom: Multilingual AI Co-Teachers for Global ML Education",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137832,
+            "title": "The Voice-Native Classroom: Multilingual AI Co-Teachers for Global ML Education",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137826,
+            "title": "The Voice-Native Classroom: Multilingual AI Co-Teachers for Global ML Education",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137881,
+            "title": "DTCH Digital Turcologist Bootcamp: Evidence-First, Evaluation-First AI/ML for Under-Resourced Historical Turkic Languages and Cultural Heritage Data",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137875,
+            "title": "DTCH Digital Turcologist Bootcamp: Evidence-First, Evaluation-First AI/ML for Under-Resourced Historical Turkic Languages and Cultural Heritage Data",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137857,
+            "title": "DTCH Digital Turcologist Bootcamp: Evidence-First, Evaluation-First AI/ML for Under-Resourced Historical Turkic Languages and Cultural Heritage Data",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137851,
+            "title": "DTCH Digital Turcologist Bootcamp: Evidence-First, Evaluation-First AI/ML for Under-Resourced Historical Turkic Languages and Cultural Heritage Data",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137853,
+            "title": "FATE-AI: Futures of Agriculture, Technology, and Ecology in Artificial Intelligence",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137829,
+            "title": "FATE-AI: Futures of Agriculture, Technology, and Ecology in Artificial Intelligence",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137833,
+            "title": "DTCH Digital Turcologist Bootcamp: Evidence-First, Evaluation-First AI/ML for Under-Resourced Historical Turkic Languages and Cultural Heritage Data",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137830,
+            "title": "Wikair (Student-Led Nonprofit), a Global, Youth-Led, Interdisciplinary AI Education Program",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137827,
+            "title": "DTCH Digital Turcologist Bootcamp: Evidence-First, Evaluation-First AI/ML for Under-Resourced Historical Turkic Languages and Cultural Heritage Data",
+            "reason": "outreach_poster_not_paper"
+          },
+          {
+            "event_id": 137825,
+            "title": "AI and Data Science for Her: Training the Next Generation of High School Girls in Nigeria",
+            "reason": "outreach_poster_not_paper"
+          }
+        ],
+        "download_poster_count": 9142,
+        "program_poster_count": 9142,
+        "program_only_poster_ids": [],
+        "missing_source_event_ids": [],
+        "missing_summaries": 0,
+        "categories": {
+          "trust": 1007,
+          "vision": 1262,
+          "learning": 1409,
+          "science": 818,
+          "theory": 1382,
+          "language": 537,
+          "applications": 335,
+          "rl": 1058,
+          "generative": 860,
+          "data": 294,
+          "other": 144
+        },
+        "tracks": {
+          "journal": 87,
+          "main": 7896,
+          "datasets": 970,
+          "reproducibility": 16,
+          "position": 137
+        },
+        "summary_kinds": {
+          "abstract_excerpt": 9106
+        },
+        "category_sources": {
+          "official_topic": 8514,
+          "title_rule": 448,
+          "unclassified": 144
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "conference": "icml",
+      "name": "ICML",
+      "domain": "icml.cc",
+      "full_name": "International Conference on Machine Learning",
+      "year": 2026,
+      "as_of": "2026-12-07",
+      "scope": "All research-paper entries in the official public Papers index; duplicate oral/poster events merged. Main, datasets/evaluations, position, journal and reproducibility tracks included where listed. Workshops, blog posts, outreach and session headings excluded.",
+      "sources": {
+        "orals-posters": {
+          "url": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
+          "sha256": "b1711de4e583723b579090a6fba17c11fa70792b29c3193779adc1dfb775ebf5",
+          "bytes": 16408461
+        },
+        "abstracts": {
+          "url": "https://icml.cc/static/virtual/data/icml-2026-abstracts.json",
+          "sha256": "05f825de19a74b8a3e97c21784eef057934d4d8829ee555c0f3ecc54fc2d5ad7",
+          "bytes": 8776249
+        },
+        "downloads": {
+          "url": "https://icml.cc/Downloads/2026",
+          "sha256": "4cc155e64dce10bb2128e53d78cf5d179eed35fddf7e28d1087ea61a92b4b4ca",
+          "bytes": 1013799
+        }
+      },
+      "coverage": {
+        "raw_events": 6797,
+        "unique_papers": 6628,
+        "represented_events": 6796,
+        "merged_presentations": 168,
+        "excluded_events": [
+          {
+            "event_id": 83917,
+            "title": "Oral Presentations",
+            "reason": "session_heading_not_paper"
+          }
+        ],
+        "download_poster_count": 6628,
+        "program_poster_count": 6628,
+        "program_only_poster_ids": [],
+        "missing_source_event_ids": [],
+        "missing_summaries": 0,
+        "categories": {
+          "theory": 831,
+          "learning": 1115,
+          "language": 1470,
+          "vision": 505,
+          "data": 151,
+          "rl": 595,
+          "trust": 753,
+          "science": 462,
+          "generative": 380,
+          "applications": 226,
+          "other": 140
+        },
+        "tracks": {
+          "main": 6341,
+          "journal": 74,
+          "position": 213
+        },
+        "summary_kinds": {
+          "abstract_excerpt": 6628
+        },
+        "category_sources": {
+          "official_topic": 6062,
+          "title_rule": 426,
+          "unclassified": 140
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "conference": "iclr",
+      "name": "ICLR",
+      "domain": "iclr.cc",
+      "full_name": "International Conference on Learning Representations",
+      "year": 2026,
+      "as_of": "2026-12-07",
+      "scope": "All research-paper entries in the official public Papers index; duplicate oral/poster events merged. Main, datasets/evaluations, position, journal and reproducibility tracks included where listed. Workshops, blog posts, outreach and session headings excluded.",
+      "sources": {
+        "orals-posters": {
+          "url": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
+          "sha256": "064c43404a720a56ae51831dd6db48bfb58ec79f300f29b8d7cc8f889fcf1aca",
+          "bytes": 15031089
+        },
+        "abstracts": {
+          "url": "https://iclr.cc/static/virtual/data/iclr-2026-abstracts.json",
+          "sha256": "2272dfefab54bb8de3736d43dcab3925be4db2c35fe2b75b59fbf90563844c41",
+          "bytes": 8118594
+        },
+        "downloads": {
+          "url": "https://iclr.cc/Downloads/2026",
+          "sha256": "14960dd4b302c6976af464eae48e523334bc100d3e0c8690fa502bd69dd78e2f",
+          "bytes": 845696
+        }
+      },
+      "coverage": {
+        "raw_events": 5691,
+        "unique_papers": 5410,
+        "represented_events": 5633,
+        "merged_presentations": 223,
+        "excluded_events": [
+          {
+            "event_id": 10012109,
+            "title": "Where’s the Chicken? Unpacking Spatial Awareness in Vision-Language Models",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012134,
+            "title": "JustRL: Scaling a 1.5B LLM with a Simple RL Recipe",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012131,
+            "title": "Computer Use Survey - A Visual Survey of Computer Use Agents",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012128,
+            "title": "From U-Nets to DiTs: The Architectural Evolution of Text-to-Image Diffusion Models (2021–2025)",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012126,
+            "title": "Loneliness as a Case Study for Social Reward Misalignment",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012125,
+            "title": "What (and What Not) are Calibrated Probabilities Actually Useful for?",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012122,
+            "title": "Discretisation invariance",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012114,
+            "title": "Revisiting the NetHack Learning Environment",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012113,
+            "title": "AI Fundamentals: Valuing AI Agents & Data Assets",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012112,
+            "title": "Why AI Evaluations Need Error Bars",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012105,
+            "title": "From REINFORCE to Dr. GRPO: A Unified Perspective on LLM Post-Training",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012103,
+            "title": "From Trajectories to Operators — A Unified Flow Map Perspective on Generative Modeling",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012099,
+            "title": "Language as a Window Into the Mind: How NLP and LLMs Advance Human Sciences",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012098,
+            "title": "Don't Look Up (Every Token): Escaping Quadratic Complexity via Geometric Patterns and Algorithms",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012097,
+            "title": "Dynamic Parameter Reuse Augments Reasoning via Latent Chain of Thought",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012091,
+            "title": "Navigating the Manifold — A Geometric Perspective on Diffusion-Based Inverse Problems",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012088,
+            "title": "How To Open the Black Box: Modern Models for Mechanistic Interpretability",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012085,
+            "title": "Is the evidence in 'Language Models Learn to Mislead Humans via RLHF' valid?",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012084,
+            "title": "Tracing the Principles Behind Modern Diffusion Models",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012078,
+            "title": "Extracting Model Precision from 20 Logprobs",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012092,
+            "title": "Effect of Parallel Environments and Rollout Steps in PPO",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012118,
+            "title": "The Layered Ontology of Models, Resolving the Epistemological Crisis of AI",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012115,
+            "title": "Wait, Do We Need to Wait? Revisiting Budget Forcing for Sequential Test-Time Scaling",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012080,
+            "title": "Learning to Maximize Rewards via Reaching Goals",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012111,
+            "title": "Budget Alignment: Making Models Reason in the User's Language",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012089,
+            "title": "Visualizing LLM Latent Space Geometry Through Dimensionality Reduction",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012090,
+            "title": "Evaluating Machine Learned Inter-Atomic Potentials for a Practical Simulation Workflow",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012117,
+            "title": "Rethinking the Diffusion Model from a Langevin Perspective",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012130,
+            "title": "Content Promotion as a Strategic Game: How to Design Agentic Publishers for the Evolving Search Ecosystem in the GenAI Era?",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012093,
+            "title": "Using Graph Neural Networks in Reinforcement Learning: A Practical Guide",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012100,
+            "title": "Square Peg, Round Hole: Plugging Non-Sequential Data into Sequential Language Models",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012121,
+            "title": "Diffusion as Infinite HVAEs: Do Diffusion Models Generalize Better than Deep VAEs?",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012132,
+            "title": "Trade-offs in LLM Compute for Reasoning-Intensive Information Retrieval",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012129,
+            "title": "Evolution of Flash Attention",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012082,
+            "title": "Performative Prediction made practical",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012104,
+            "title": "Defining and quantifying compositional structure",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012119,
+            "title": "Dissecting Non-Determinism in Large Language Models",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012081,
+            "title": "Divide, Conquer, and Standardize — A Recursive Architecture for Multi-Agent Systems (MAS)",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012106,
+            "title": "The Adversarial Conditioning Paradox: Why Attacked Inputs Are More Stable, Not Less",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012101,
+            "title": "The human knowledge loophole in the 'bitter lesson' for LLMs",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012102,
+            "title": "UnigramLM: An Attempt at Writing The Missing Manual",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012108,
+            "title": "ChunkTabPFN: Training-free Long Context",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012123,
+            "title": "The effect of feature resolution on embedding dimension",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012127,
+            "title": "dLLM - Rethinking Generation Beyond Autoregressive Models",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012133,
+            "title": "Flow Where You Want",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012110,
+            "title": "Artistic Style and the Play of Neural Style Representations",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012083,
+            "title": "The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012094,
+            "title": "An Overview of Subliminal Learning",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012096,
+            "title": "Misalignments and RL Failure Modes in the Early Stage of Superintelligence",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012124,
+            "title": "In-context learning of representations can be explained by induction circuits",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012079,
+            "title": "Probabilistic Circuits for Uncertainty Quantification",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012095,
+            "title": "Destruction is a General Strategy to Learn Generation; Diffusion's Strength is to Take it Seriously; Exploration is the Future",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012135,
+            "title": "Faster SVD via Accelerated Newton-Schulz Iteration",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012120,
+            "title": "Ready For General Agents? Let's test it.",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012116,
+            "title": "Model Misspecification in Simulation-Based Inference - Recent Advances and Open Challenges",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012087,
+            "title": "Generative AI Archaeology",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012086,
+            "title": "Understanding and Fixing Bottlenecks in State Space Models: What Recency and Over-Smoothing Tell Us",
+            "reason": "blog_post_not_paper"
+          },
+          {
+            "event_id": 10012107,
+            "title": "Heuristic-Based Ideation for Guiding LLMs Toward Structured Creativity",
+            "reason": "blog_post_not_paper"
+          }
+        ],
+        "download_poster_count": 5466,
+        "program_poster_count": 5468,
+        "program_only_poster_ids": [
+          10011665,
+          10020875
+        ],
+        "missing_source_event_ids": [],
+        "missing_summaries": 0,
+        "categories": {
+          "generative": 648,
+          "learning": 891,
+          "theory": 551,
+          "language": 547,
+          "vision": 709,
+          "rl": 638,
+          "science": 384,
+          "trust": 617,
+          "applications": 229,
+          "other": 160,
+          "data": 36
+        },
+        "tracks": {
+          "main": 5353,
+          "journal": 57
+        },
+        "summary_kinds": {
+          "abstract_excerpt": 5410
+        },
+        "category_sources": {
+          "official_topic": 4652,
+          "title_rule": 598,
+          "unclassified": 160
+        }
+      }
+    }
+  ]
+}
