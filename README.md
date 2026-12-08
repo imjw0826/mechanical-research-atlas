@@ -20,6 +20,7 @@
 - **forfuturescientist** (`/forfuturescientist/`): 최근 주목받는 논문을 질문형 제목과 한국어 해설로 읽고, 역사적인 고전 논문도 함께 살펴보는 자매 프로젝트입니다. 제작 절차와 정보원은 사이트의 ‘제작 과정’ 페이지(`site/forfuturescientist/process.md`)에 공개합니다.
 - **학회·저널별 논문 읽기** (`/venue-review/`): 대표 학회 17곳·저널 23곳의 최신 공개판에서 논문을 선별한 2026-12-03 기준 조사입니다. 선정 근거, 읽은 범위와 한계를 표시하며 전수 정독 결과는 아닙니다. [조사 데이터와 재생성 방법](data/venue-review/README.md)을 참고하세요.
 - **AI 3대 학회 논문 아카이브** (`/ai-conferences/`): NeurIPS·ICML·ICLR 2026의 공식 Papers 목록을 모두 수록합니다. 발표 중복을 통합한 21,144편을 주제별로 분류하고 저자 영어 초록의 짧은 발췌와 연결합니다. [수집 범위·대조 방법](data/ai-conferences/README.md)을 참고하세요.
+- **기계공학 학회 논문 아카이브** (`/mechanical-conferences/`): ASME의 IDETC/CIE·IMECE·Turbo Expo·MSEC·OMAE·FEDSM 최신 공개 출판본 48권의 연구 논문 3,452편을 수록합니다. 주제·논문집 권별 필터, 제목·저자 검색, 저자 영어 초록 발췌와 원문 링크를 제공합니다. [선정 기준·출처·대조 방법](data/mechanical-conferences/README.md)을 참고하세요.
 - 조사 범위와 집계의 한계는 사이트의 ‘조사 방법과 한계’에서 확인할 수 있습니다.
 
 로컬에서 실행하려면 Python 3만 있으면 됩니다. API 키나 별도 서버는 필요 없습니다.

@@ -30,6 +30,7 @@ def main():
         prefix = '../' * (len(path.relative_to(ROOT).parts) - 1)
         active = ('papers' if rel.startswith('forfuturescientist/') else
                   'ai' if rel.startswith('ai-conferences/') else
+                  'mechanical' if rel.startswith('mechanical-conferences/') else
                   'venues' if rel.startswith('venue-review/') else
                   'trend' if rel == 'trend.html' else 'atlas')
         assert head(prefix) in text, f'Stale or missing shared styles: {rel}'

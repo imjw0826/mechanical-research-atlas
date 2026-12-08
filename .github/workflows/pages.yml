@@ -30,6 +30,7 @@ jobs:
       - name: Prepare website
         run: |
           python3 scripts/build_ai_conferences.py --check
+          python3 scripts/build_mechanical_conferences.py --check
           python3 scripts/check_site_design.py
           mkdir -p _site
           cp site/index.html _site/index.html
@@ -39,6 +40,7 @@ jobs:
           cp -R site/forfuturescientist _site/forfuturescientist
           cp -R site/venue-review _site/venue-review
           cp -R site/ai-conferences _site/ai-conferences
+          cp -R site/mechanical-conferences _site/mechanical-conferences
           touch _site/.nojekyll
       - name: Upload website
         uses: actions/upload-pages-artifact@v5

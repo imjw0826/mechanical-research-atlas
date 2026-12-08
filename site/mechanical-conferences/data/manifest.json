@@ -1,0 +1,487 @@
+{
+  "as_of": "2026-12-08",
+  "conferences": [
+    {
+      "conference": "idetc",
+      "name": "IDETC/CIE",
+      "full_name": "International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
+      "year": 2025,
+      "source_url": "https://asmedigitalcollection.asme.org/IDETC-CIE",
+      "coverage": {
+        "source_records": 524,
+        "unique_papers": 516,
+        "volumes": 8,
+        "excluded_records": [
+          {
+            "doi": "10.1115/detc2025-fm1",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89190"
+          },
+          {
+            "doi": "10.1115/detc2025-fm2a",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89206"
+          },
+          {
+            "doi": "10.1115/detc2025-fm2b",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89213"
+          },
+          {
+            "doi": "10.1115/detc2025-fm3a",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89220"
+          },
+          {
+            "doi": "10.1115/detc2025-fm3b",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89237"
+          },
+          {
+            "doi": "10.1115/detc2025-fm4",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89244"
+          },
+          {
+            "doi": "10.1115/detc2025-fm5",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89251"
+          },
+          {
+            "doi": "10.1115/detc2025-fm6",
+            "title": "IDETC-CIE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89268"
+          }
+        ],
+        "missing_source_dois": [],
+        "missing_summaries": 0,
+        "categories": {
+          "control": 138,
+          "design": 186,
+          "manufacturing": 64,
+          "computing": 44,
+          "materials": 16,
+          "general": 4,
+          "marine": 3,
+          "dynamics": 29,
+          "bio": 8,
+          "fluids": 9,
+          "energy": 9,
+          "thermal": 6
+        },
+        "summary_types": {
+          "abstract_excerpt": 516
+        }
+      }
+    },
+    {
+      "conference": "imece",
+      "name": "IMECE",
+      "full_name": "International Mechanical Engineering Congress and Exposition",
+      "year": 2025,
+      "source_url": "https://asmedigitalcollection.asme.org/IMECE",
+      "coverage": {
+        "source_records": 709,
+        "unique_papers": 700,
+        "volumes": 9,
+        "excluded_records": [
+          {
+            "doi": "10.1115/imece2025-fm2",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89336"
+          },
+          {
+            "doi": "10.1115/imece2025-fm3",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89343"
+          },
+          {
+            "doi": "10.1115/imece2025-fm4",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89350"
+          },
+          {
+            "doi": "10.1115/imece2025-fm5",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89367"
+          },
+          {
+            "doi": "10.1115/imece2025-fm6",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89374"
+          },
+          {
+            "doi": "10.1115/imece2025-fm7",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89381"
+          },
+          {
+            "doi": "10.1115/imece2025-fm8",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89398"
+          },
+          {
+            "doi": "10.1115/imece2025-fm9",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89404"
+          },
+          {
+            "doi": "10.1115/imece2025-fm1",
+            "title": "IMECE2025 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89329"
+          }
+        ],
+        "missing_source_dois": [],
+        "missing_summaries": 0,
+        "categories": {
+          "manufacturing": 121,
+          "bio": 42,
+          "thermal": 67,
+          "control": 87,
+          "energy": 55,
+          "design": 55,
+          "computing": 40,
+          "dynamics": 74,
+          "materials": 59,
+          "general": 28,
+          "fluids": 68,
+          "marine": 4
+        },
+        "summary_types": {
+          "abstract_excerpt": 700
+        }
+      }
+    },
+    {
+      "conference": "turbo-expo",
+      "name": "Turbo Expo",
+      "full_name": "ASME Turbo Expo: Turbomachinery Technical Conference and Exposition",
+      "year": 2026,
+      "source_url": "https://asmedigitalcollection.asme.org/GT",
+      "coverage": {
+        "source_records": 865,
+        "unique_papers": 852,
+        "volumes": 13,
+        "excluded_records": [
+          {
+            "doi": "10.1115/gt2026-fm10",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89800"
+          },
+          {
+            "doi": "10.1115/gt2026-fm12",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89824"
+          },
+          {
+            "doi": "10.1115/gt2026-fm11",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89817"
+          },
+          {
+            "doi": "10.1115/gt2026-fm9",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89794"
+          },
+          {
+            "doi": "10.1115/gt2026-fm8",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89787"
+          },
+          {
+            "doi": "10.1115/gt2026-fm7",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89770"
+          },
+          {
+            "doi": "10.1115/gt2026-fm6",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89763"
+          },
+          {
+            "doi": "10.1115/gt2026-fm5",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89756"
+          },
+          {
+            "doi": "10.1115/gt2026-fm4",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89749"
+          },
+          {
+            "doi": "10.1115/gt2026-fm3",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89732"
+          },
+          {
+            "doi": "10.1115/gt2026-fm2b",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89725"
+          },
+          {
+            "doi": "10.1115/gt2026-fm2a",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89718"
+          },
+          {
+            "doi": "10.1115/gt2026-fm1",
+            "title": "GT2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89701"
+          }
+        ],
+        "missing_source_dois": [],
+        "missing_summaries": 0,
+        "categories": {
+          "fluids": 209,
+          "thermal": 120,
+          "energy": 207,
+          "manufacturing": 70,
+          "dynamics": 89,
+          "control": 48,
+          "design": 36,
+          "computing": 39,
+          "marine": 8,
+          "materials": 26
+        },
+        "summary_types": {
+          "abstract_excerpt": 852
+        }
+      }
+    },
+    {
+      "conference": "msec",
+      "name": "MSEC",
+      "full_name": "International Manufacturing Science and Engineering Conference",
+      "year": 2026,
+      "source_url": "https://asmedigitalcollection.asme.org/MSEC",
+      "coverage": {
+        "source_records": 212,
+        "unique_papers": 210,
+        "volumes": 2,
+        "excluded_records": [
+          {
+            "doi": "10.1115/msec2026-fm2",
+            "title": "MSEC2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89633"
+          },
+          {
+            "doi": "10.1115/msec2026-fm1",
+            "title": "MSEC2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89626"
+          }
+        ],
+        "missing_source_dois": [],
+        "missing_summaries": 0,
+        "categories": {
+          "manufacturing": 148,
+          "materials": 16,
+          "design": 7,
+          "energy": 2,
+          "dynamics": 6,
+          "control": 12,
+          "bio": 4,
+          "fluids": 3,
+          "computing": 10,
+          "marine": 1,
+          "thermal": 1
+        },
+        "summary_types": {
+          "abstract_excerpt": 210
+        }
+      }
+    },
+    {
+      "conference": "omae",
+      "name": "OMAE",
+      "full_name": "International Conference on Ocean, Offshore and Arctic Engineering",
+      "year": 2026,
+      "source_url": "https://asmedigitalcollection.asme.org/OMAE",
+      "coverage": {
+        "source_records": 1028,
+        "unique_papers": 1014,
+        "volumes": 14,
+        "excluded_records": [
+          {
+            "doi": "10.1115/omae2026-fm11",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89602"
+          },
+          {
+            "doi": "10.1115/omae2026-fm10",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89596"
+          },
+          {
+            "doi": "10.1115/omae2026-fm9",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89589"
+          },
+          {
+            "doi": "10.1115/omae2026-fm8",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89572"
+          },
+          {
+            "doi": "10.1115/omae2026-fm7b",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89565"
+          },
+          {
+            "doi": "10.1115/omae2026-fm7a",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89558"
+          },
+          {
+            "doi": "10.1115/omae2026-fm5b",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89534"
+          },
+          {
+            "doi": "10.1115/omae2026-fm5a",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89527"
+          },
+          {
+            "doi": "10.1115/omae2026-fm6",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89541"
+          },
+          {
+            "doi": "10.1115/omae2026-fm3",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89503"
+          },
+          {
+            "doi": "10.1115/omae2026-fm2b",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89497"
+          },
+          {
+            "doi": "10.1115/omae2026-fm2a",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89480"
+          },
+          {
+            "doi": "10.1115/omae2026-fm4",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89510"
+          },
+          {
+            "doi": "10.1115/omae2026-fm1",
+            "title": "OMAE2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89473"
+          }
+        ],
+        "missing_source_dois": [],
+        "missing_summaries": 0,
+        "categories": {
+          "energy": 122,
+          "fluids": 140,
+          "marine": 428,
+          "dynamics": 152,
+          "control": 48,
+          "computing": 43,
+          "materials": 49,
+          "design": 17,
+          "bio": 3,
+          "thermal": 2,
+          "manufacturing": 10
+        },
+        "summary_types": {
+          "abstract_excerpt": 1014
+        }
+      }
+    },
+    {
+      "conference": "fedsm",
+      "name": "FEDSM",
+      "full_name": "Fluids Engineering Division Summer Meeting",
+      "year": 2026,
+      "source_url": "https://asmedigitalcollection.asme.org/FEDSM",
+      "coverage": {
+        "source_records": 162,
+        "unique_papers": 160,
+        "volumes": 2,
+        "excluded_records": [
+          {
+            "doi": "10.1115/fedsm2026-fm2",
+            "title": "FEDSM2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89848"
+          },
+          {
+            "doi": "10.1115/fedsm2026-fm1",
+            "title": "FEDSM2026 Front Matter",
+            "reason": "front_matter_not_research_paper",
+            "volume_id": "89831"
+          }
+        ],
+        "missing_source_dois": [],
+        "missing_summaries": 0,
+        "categories": {
+          "fluids": 87,
+          "design": 6,
+          "control": 9,
+          "computing": 13,
+          "bio": 23,
+          "thermal": 5,
+          "marine": 4,
+          "energy": 2,
+          "manufacturing": 2,
+          "materials": 3,
+          "dynamics": 5,
+          "general": 1
+        },
+        "summary_types": {
+          "abstract_excerpt": 160
+        }
+      }
+    }
+  ]
+}

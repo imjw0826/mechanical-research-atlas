@@ -1,0 +1,7 @@
+/* The same archive UI, with six conference tabs in a bounded scroll area. */
+.conference-tabs{display:flex;width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.conference-tabs::-webkit-scrollbar{display:none}
+.conference-tabs a{flex:none}
+.toolbar select{max-width:180px}
+.topic-buttons button>span:first-child{min-width:0}
+@media(max-width:900px){.toolbar select{flex:none;width:auto;max-width:100%}}

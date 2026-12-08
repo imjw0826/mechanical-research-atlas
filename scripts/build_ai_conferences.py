@@ -13,6 +13,7 @@ from site_design import head as design_head, header as design_header
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'site/ai-conferences'
+ARCHIVE_VERSION = '20261208-mechanical'
 
 
 def e(value):
@@ -99,7 +100,7 @@ def render(data, manifest):
 <title>{name} {year} 전체 논문 {count:,}편 · AI 논문 아카이브</title>
 <meta name="description" content="{name} {year} 공식 공개 논문 목록 전체 {count:,}편. 주제별 분류, 영어 한 줄 요약과 원문 링크를 제공합니다.">
 {design_head(atlas)}
-<link rel="stylesheet" href="{base}archive.css">
+<link rel="stylesheet" href="{base}archive.css?v={ARCHIVE_VERSION}">
 </head><body data-conference="{slug}" data-total="{count}">
 <a class="skip" href="#papers">논문 목록으로 건너뛰기</a>
 {design_header(atlas, 'ai')}
@@ -111,7 +112,7 @@ def render(data, manifest):
 <div id="papers">{''.join(sections)}</div><div id="empty" hidden><h2>검색 결과가 없습니다</h2><button type="button" id="empty-reset">초기화</button></div>
 </div></div>
 <footer><a href="#" class="back-top">맨 위로 ↑</a></footer>
-</main><script src="{base}archive.js" defer></script></body></html>'''
+</main><script src="{base}archive.js?v={ARCHIVE_VERSION}" defer></script></body></html>'''
 
 
 def main():

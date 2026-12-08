@@ -1,0 +1,379 @@
+{
+  "as_of": "2026-12-08",
+  "source": "Official ASME Digital Collection volume TOCs",
+  "papers_definition": "All proceedings TOC entries excluding Front Matter.",
+  "hash_definition": "SHA256 of UTF-8 encoded, lexicographically sorted, lowercase bare DOIs for ALL TOC entries including front matter, joined with LF, without a trailing newline.",
+  "columns": [
+    "url",
+    "papers",
+    "front_matter",
+    "sha256"
+  ],
+  "verification": {
+    "volumes_audited": 48,
+    "papers": 3452,
+    "front_matter": 48,
+    "unique_dois": 3500,
+    "missing_dois": 0,
+    "duplicate_dois": 0,
+    "hashes_independently_recomputed": 48,
+    "all_requested_totals_match": true,
+    "abstract_content_audit": "Sampled, not exhaustive."
+  },
+  "venues": [
+    {
+      "venue": "IDETC/CIE",
+      "latest_digital_collection_year": 2025,
+      "totals": {
+        "volumes": 8,
+        "papers": 516,
+        "front_matter": 8
+      },
+      "volumes": [
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89190",
+          19,
+          1,
+          "9b77a3f072b8ff4e45e18fd56a208517a3588e506f8a0913c6ddcccf1a33f62c"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89206",
+          60,
+          1,
+          "eaf7e6500045963c298bf103dc32e3de5243b07e41bd4b3c99efa5127d988c7e"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89213",
+          62,
+          1,
+          "c6de4de9155f7d7fbe6f08048d28617c13efcf166ab4df3ae330358610c7c592"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89220",
+          51,
+          1,
+          "363677cc5fd79b59142858417fe4c17306e4d5d6751da173e13bb8d86ea0510a"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89237",
+          50,
+          1,
+          "a75988d26f7e9ac6432006fc979e8a356c71908446bd48b097c7e3077e39f743"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89244",
+          83,
+          1,
+          "4922e6499e2067eee70b9651d958a659615690828dde092fa3cf3b6754fe7503"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89251",
+          106,
+          1,
+          "011a222c3f2eceb56de401499833498bf00477374341e0cce6e5e4268bf5d852"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IDETC-CIE/IDETC-CIE2025/volume/89268",
+          85,
+          1,
+          "451d7327eb62e7b787e2f1a721cb7e85ec37362e357403f9f59663d6c48fabb8"
+        ]
+      ]
+    },
+    {
+      "venue": "IMECE",
+      "latest_digital_collection_year": 2025,
+      "totals": {
+        "volumes": 9,
+        "papers": 700,
+        "front_matter": 9
+      },
+      "volumes": [
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89329",
+          53,
+          1,
+          "3a77ac139e31cef52a2b91ffec61b3bda8882147d3661ea5d4dfb6a02f02484a"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89336",
+          95,
+          1,
+          "1dc8c601b3c12b77b1b7ca9f4c05378ac39a855b1e5e4283c011238d167c07d0"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89343",
+          79,
+          1,
+          "0d955500a4b3f2cd528d839c2d525f16fc684d36f0c275a2c22ce5701cb3fe19"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89350",
+          65,
+          1,
+          "94addc68fe5fac0bacc841587d40040d511ed86c52fef1c8d4d04d44a9cea438"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89367",
+          69,
+          1,
+          "bc3002fffaedf3b26cfc99ea2bcbaea14239097cdf3b3116e00897ff70b19f11"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89374",
+          82,
+          1,
+          "a68c967052d5f70d918d722f9c6288a968bb422591717c269f69f4805e944b2c"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89381",
+          95,
+          1,
+          "d0f840016a7b46781268eec27b5922b67547c4c0fdbb564327be6516b44dc7f6"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89398",
+          93,
+          1,
+          "50110787640098a36eafc5b42527e7f5375afd4aeaa24d64e277db6d8c993599"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/IMECE/IMECE2025/volume/89404",
+          69,
+          1,
+          "46742d012d505cdf679ec9eb69f7e881fc02b13bb53209452ddca7f08ef36cfd"
+        ]
+      ]
+    },
+    {
+      "venue": "Turbo Expo",
+      "latest_digital_collection_year": 2026,
+      "totals": {
+        "volumes": 13,
+        "papers": 852,
+        "front_matter": 13
+      },
+      "volumes": [
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89701",
+          79,
+          1,
+          "7ffadd9e5f03d0e72a8d0f22ad479dac582059e1e41d0f2da5ab27d7a4f56dbc"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89718",
+          48,
+          1,
+          "69ad2b124b4f99b1fecafffeea6be6aa6a499802e6a01d64fe3492f49df83bbb"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89725",
+          45,
+          1,
+          "54c100ae7e3febd8ab626414baa8bf252bd18974160bec38cad09d3a79a7d8d1"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89732",
+          74,
+          1,
+          "f4762bb2f23c77c5015e540b26d7081a7b841275d79d000727a7072d34474ede"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89749",
+          76,
+          1,
+          "ad3746f5bb441c110f3d94768d00dc22f31cd019cc8d166589ca1ed7535b1126"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89756",
+          65,
+          1,
+          "a350497e52d54ff684e39e5bb118dcbf8c4f296401698a1c50c16edc5e09714b"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89763",
+          80,
+          1,
+          "ce4b4ff83d1154f2eea89468d36ba4c967a577657ba2e747633ef3f6c9d8f0ca"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89770",
+          83,
+          1,
+          "9814fdf7e7aa18bf5ab68dd77f83a3ae4c122ac8b9b3c6ae768bec2249a17eab"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89787",
+          84,
+          1,
+          "23f14ef0aaf9c91fcbeaff6d038d30a62f229feb09f7d877fcc79c959723d852"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89794",
+          69,
+          1,
+          "963c0e65699dc6233ad8251db753c826e7c13a741881458fb6384571068ef541"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89800",
+          50,
+          1,
+          "73258384ef81f34e37bc02f51075b130b1794339175ee6b676487b6d05c220c3"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89817",
+          64,
+          1,
+          "f4734687cde7f4fcdb29ae5bba474df1058ff7634dbdbe2ef705146f3b5c3d96"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/GT/GT2026/volume/89824",
+          35,
+          1,
+          "4c4234acb5952510f2dd1d58a15546dfbb7433a613bc2032483c60dff8ef32bd"
+        ]
+      ]
+    },
+    {
+      "venue": "OMAE",
+      "latest_digital_collection_year": 2026,
+      "totals": {
+        "volumes": 14,
+        "papers": 1014,
+        "front_matter": 14
+      },
+      "volumes": [
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89473",
+          68,
+          1,
+          "71393deaa484d0d4a60dc1096b4b114070a36bd5e1adecb3dd74999bddb9549f"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89480",
+          52,
+          1,
+          "9ab3442c60222769091a0520d98c11accb093a62715c47bbf0b671b7f6761f51"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89497",
+          58,
+          1,
+          "19ebe2c99f066caf60018876de868e9a1d7f0648491a06c955584d032b1a45ff"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89503",
+          91,
+          1,
+          "3e291c8cbd08dd5614976641ac8e646cb8abba34afd762eedea4ea2adb91cacd"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89510",
+          55,
+          1,
+          "8c201fc720c98c8d4ce219bf5e638858e22c40728a90747016fbdd6c904a5062"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89527",
+          94,
+          1,
+          "0daf74ec4e93ac9566f102a3198b8bf4f0eee4e318cb7ec12480dfdc166acae1"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89534",
+          97,
+          1,
+          "1d8b7217451e1ffd79c81147be224828a0843c0eeeabe40f3cadbd777867374a"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89541",
+          101,
+          1,
+          "a79acb758a67527bc2929dbb3cf96483d8f9335c397276a8993f27d0c92e1ff5"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89558",
+          69,
+          1,
+          "88e5b1b66baa72ddc381a00bebcb32274b700732c7fdd3e0e23c651fc44a632d"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89565",
+          80,
+          1,
+          "5490bc4a8591ea7908bcea95775fb0081d67fbe88dcf68a89506a2e336042fa7"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89572",
+          32,
+          1,
+          "40bea9d63646741a936bc4a0696896d6aa9269e1ed04cc37fe7808bd49160c1f"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89589",
+          69,
+          1,
+          "8a31f5e7f9f7798b45625f8e91abffcf42d4e0fb5fc04124500171a6754d4b50"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89596",
+          74,
+          1,
+          "60e7b795e3a14f2a997ef44dd7cd963fd982780d757bc32089a73a6264770842"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/OMAE/OMAE2026/volume/89602",
+          74,
+          1,
+          "0296b634e1b9015d882df14c339263ccefadefb42a5c6b0aeb5c7cbebf0fdfc5"
+        ]
+      ]
+    },
+    {
+      "venue": "MSEC",
+      "latest_digital_collection_year": 2026,
+      "totals": {
+        "volumes": 2,
+        "papers": 210,
+        "front_matter": 2
+      },
+      "volumes": [
+        [
+          "https://asmedigitalcollection.asme.org/MSEC/MSEC2026/volume/89626",
+          107,
+          1,
+          "ac5096dbf50c4660f74449c261cbf442e74397cfffe10ac036e111a8e35a9a45"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/MSEC/MSEC2026/volume/89633",
+          103,
+          1,
+          "ed09b6a166d05aca89d79e74aa33e55186d63554f4a0bbe6400770ca3fc28c7f"
+        ]
+      ]
+    },
+    {
+      "venue": "FEDSM",
+      "latest_digital_collection_year": 2026,
+      "totals": {
+        "volumes": 2,
+        "papers": 160,
+        "front_matter": 2
+      },
+      "volumes": [
+        [
+          "https://asmedigitalcollection.asme.org/FEDSM/FEDSM2026/volume/89831",
+          76,
+          1,
+          "2abed04da189b947589cf1dfc543aeddfc8a6fcc26505cb54f752021ac0861d0"
+        ],
+        [
+          "https://asmedigitalcollection.asme.org/FEDSM/FEDSM2026/volume/89848",
+          84,
+          1,
+          "643e42f709d10648c52ed8d182c62f52bac9f1a2f28230d951c4d292bdd7fd1c"
+        ]
+      ]
+    }
+  ]
+}

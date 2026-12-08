@@ -19,6 +19,7 @@
   const format = n => n.toLocaleString('en-US');
 
   function filter() {
+    const presentationValue = presentation?.value || 'all';
     const words = search.value.normalize('NFKC').toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
     let visible = 0;
     for (const group of groups) {
@@ -26,7 +27,7 @@
       for (const paper of group.papers) {
         const show = (activeCategory === 'all' || activeCategory === group.category)
           && (track.value === 'all' || paper.tracks.includes(track.value))
-          && (presentation.value === 'all' || paper.presentations.includes(presentation.value))
+          && (presentationValue === 'all' || paper.presentations.includes(presentationValue))
           && words.every(word => paper.text.includes(word));
         if (paper.row.hidden === show) paper.row.hidden = !show;
         if (show) groupVisible++;
@@ -35,7 +36,7 @@
       group.count.textContent = `${format(groupVisible)}편`;
       visible += groupVisible;
     }
-    const active = words.length || activeCategory !== 'all' || track.value !== 'all' || presentation.value !== 'all';
+    const active = words.length || activeCategory !== 'all' || track.value !== 'all' || presentationValue !== 'all';
     count.textContent = active ? `${format(visible)} / ${format(total)}편` : `전체 ${format(total)}편`;
     reset.hidden = !active;
     document.getElementById('empty').hidden = visible !== 0;
@@ -46,7 +47,7 @@
     clearTimeout(timer);
     search.value = '';
     track.value = 'all';
-    presentation.value = 'all';
+    if (presentation) presentation.value = 'all';
     activeCategory = 'all';
     filter();
   }
@@ -56,7 +57,7 @@
     timer = setTimeout(filter, 100);
   });
   track.addEventListener('change', filter);
-  presentation.addEventListener('change', filter);
+  presentation?.addEventListener('change', filter);
   for (const button of buttons) button.addEventListener('click', () => {
     activeCategory = button.dataset.category;
     filter();
