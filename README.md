@@ -9,6 +9,7 @@
 - **웹사이트:** HTML, CSS, JavaScript (데이터가 포함된 단일 정적 페이지)
 - **데이터 수집·가공:** Python 3 스크립트, OpenAlex API
 - **배포:** GitHub Pages (GitHub Actions 자동 배포)
+- **공통 디자인:** `site/assets/design.css`와 `scripts/site_design.py`에서 모든 페이지의 색상·Geist/Pretendard 글꼴·메뉴를 관리합니다. 테마 설정은 전체 페이지에서 공유합니다. 페이지 추가·수정 후 `python3 scripts/check_site_design.py`로 공통 메뉴와 자산 경로를 검사합니다.
 
 ## 3. 이용 방법
 

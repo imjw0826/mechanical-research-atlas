@@ -57,6 +57,7 @@ function renderLatest() {
   $('#q').addEventListener('input', e => {state.q=e.target.value.trim();state.shown=16;sync();renderList();});
 }
 function renderPaper(paper) {
+  $('#page-title').closest('.page-heading').hidden = true;
   document.title = `${title(paper)} — forfuturescientist`;
   $('#page-title').textContent = '요즘, 어떤 논문이 재밌을까?';
   const e = paper.explainer;
@@ -81,6 +82,7 @@ async function readJSON(url) {
 }
 async function show() {
   const version = ++loadVersion;
+  $('#page-title').closest('.page-heading').hidden = false;
   movePill();sync();
   try {
     if (state.view === 'classics') {
@@ -105,9 +107,4 @@ $('.seg').addEventListener('click', e => {
 document.addEventListener('click', e => {if(e.target.id==='morebtn'){state.shown+=16;renderList();}});
 addEventListener('hashchange',()=>{state.view='latest';scrollTo(0,0);show();});
 document.addEventListener('keydown',e=>{const q=$('#q');if(e.key==='/'&&q&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();q.focus();}});
-$('#theme').addEventListener('click',()=>{
-  const root=document.documentElement;const dark=root.dataset.theme ? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('ffs-theme',root.dataset.theme);}catch{}
-});
-try{const theme=localStorage.getItem('ffs-theme');if(theme)document.documentElement.dataset.theme=theme;}catch{}
 addEventListener('resize',movePill);document.fonts?.ready.then(movePill);show();

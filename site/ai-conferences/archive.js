@@ -80,22 +80,6 @@
   window.addEventListener('hashchange', revealHash);
   if (location.hash) requestAnimationFrame(revealHash);
 
-  const theme = document.getElementById('theme');
-  const media = window.matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => document.documentElement.dataset.theme
-    ? document.documentElement.dataset.theme === 'dark' : media.matches;
-  function themeLabel() {
-    theme.setAttribute('aria-label', `${isDark() ? '밝은' : '어두운'} 화면으로 전환`);
-    theme.setAttribute('aria-pressed', String(isDark()));
-  }
-  theme.addEventListener('click', () => {
-    const value = isDark() ? 'light' : 'dark';
-    document.documentElement.dataset.theme = value;
-    try { localStorage.setItem('atlas-ai-theme', value); } catch (_) { /* storage is optional */ }
-    themeLabel();
-  });
-  media.addEventListener('change', themeLabel);
-  themeLabel();
   // The complete list is already in HTML. Never fetch a truncated first page.
   document.body.dataset.ready = 'true';
 })();

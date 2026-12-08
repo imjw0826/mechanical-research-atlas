@@ -9,6 +9,7 @@ import re
 from urllib.parse import urlparse
 
 from ai_conferences import CATEGORIES, TRACKS
+from site_design import head as design_head, header as design_header
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'site/ai-conferences'
@@ -97,13 +98,11 @@ def render(data, manifest):
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{name} {year} 전체 논문 {count:,}편 · AI 논문 아카이브</title>
 <meta name="description" content="{name} {year} 공식 공개 논문 목록 전체 {count:,}편. 주제별 분류, 영어 한 줄 요약과 원문 링크를 제공합니다.">
-<meta name="color-scheme" content="light dark"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preload" href="{base}fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{base}archive.css"><script>try{{const t=localStorage.getItem('atlas-ai-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}}catch(e){{}}</script>
+{design_head(atlas)}
+<link rel="stylesheet" href="{base}archive.css">
 </head><body data-conference="{slug}" data-total="{count}">
 <a class="skip" href="#papers">논문 목록으로 건너뛰기</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="{base}">AI 논문</a><nav aria-label="사이트 메뉴"><a href="{atlas}">Lab Atlas</a><button type="button" id="theme" aria-label="어두운 화면으로 전환" title="화면 테마 전환"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button></nav></div></header>
+{design_header(atlas, 'ai')}
 <main class="wrap"><nav class="conference-tabs" aria-label="학회 선택">{tabs}</nav>
 <section class="masthead" aria-label="학회"><h1>{name}<span>{year}</span></h1></section>
 <div class="archive-layout"><aside class="topic-nav" aria-label="주제 필터"><div class="topic-buttons">{category_buttons}</div></aside>

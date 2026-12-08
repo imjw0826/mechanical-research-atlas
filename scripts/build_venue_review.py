@@ -11,6 +11,7 @@ from html import escape
 import json
 from pathlib import Path
 from urllib.parse import urlparse
+from site_design import head as design_head, header as design_header
 
 ROOT = Path(__file__).resolve().parents[1]
 AREA = {
@@ -126,16 +127,15 @@ def render(data, inventory):
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>학회·저널별 최신 논문 읽기 · Lab Atlas</title>
 <meta name="description" content="대표 학회·저널 40곳의 최신 공개판과 중요 논문. 선정 근거, 원문 열람 범위와 한계를 함께 공개합니다.">
-<link rel="stylesheet" href="review.css"></head><body>
-<header><nav><a href="../">Lab Atlas</a><a href="../forfuturescientist/">논문 해설</a><a href="#method">조사 기준</a></nav></header>
-<main><div class="intro"><p class="eyebrow">VENUE READING NOTES · {e(data['as_of'])} 기준</p>
-<h1>학회와 저널에서<br>지금 읽을 논문</h1>
-<p class="lede">로봇부터 열·에너지, 설계와 AI까지. 최신 공개판을 확인하고, 주목 근거와 연구 내용을 함께 읽습니다.</p>
+{design_head('../')}<link rel="stylesheet" href="review.css"></head><body>
+{design_header('../', 'venues')}
+<main class="wrap review-page"><div class="intro"><p class="eyebrow">VENUE READING NOTES · {e(data['as_of'])} 기준</p>
+<h1>학회·저널별 논문</h1>
+</div>
+<details id="method" class="method"><summary>조사 기준</summary>
 <div class="stats"><span><b>{len(venues)}</b>곳 조사 시도</span><span><b>{with_papers}</b>곳 논문·후보 선정</span><span><b>{len(papers)}</b>편 논문·후보</span></div>
 <p class="note">대표 40곳에 대한 1차 선별 조사입니다. 모든 학회·저널의 모든 논문을 정독한 결과가 아닙니다. 논문·후보 {len(papers)}편 중 본문 일부 확인 {depths['fulltext']}편, 초록 확인 {depths['abstract']}편, 서지 확인·내용 평가 보류 {depths['metadata']}편입니다.{f' 이전 회차 참고 {old}편은 별도로 표시합니다.' if old else ''}</p>
-<p class="meta">선정 근거: 공식 주관기관 수상 기록 {signals['official_organizer']}편 · 소속기관 수상 기록 {signals['author_institution']}편 · 편집부 강조 {signals['publisher']}편 · 연구적 중요성에 따른 편집 판단 {signals['editorial_judgment']}편.</p></div>
-<details id="method" class="method"><summary>어디서 가져왔고, 어떤 기준으로 골랐나</summary>
-<ol><li>모집단: Lab Atlas의 학회·저널 {inventory['catalog_total']:,}곳. 이 중 핵심 269곳·주요 302곳이라는 표시는 참여 대학·연구실 수로 계산한 이용 지표이며 명성 순위가 아닙니다. 9개 분야를 아우르는 학회 17곳·저널 23곳을 먼저 선정했습니다.</li>
+<p class="meta">선정 근거: 공식 주관기관 수상 기록 {signals['official_organizer']}편 · 소속기관 수상 기록 {signals['author_institution']}편 · 편집부 강조 {signals['publisher']}편 · 연구적 중요성에 따른 편집 판단 {signals['editorial_judgment']}편.</p><ol><li>모집단: Lab Atlas의 학회·저널 {inventory['catalog_total']:,}곳. 이 중 핵심 269곳·주요 302곳이라는 표시는 참여 대학·연구실 수로 계산한 이용 지표이며 명성 순위가 아닙니다. 9개 분야를 아우르는 학회 17곳·저널 23곳을 먼저 선정했습니다.</li>
 <li>최신판: 조사일 이전 실제 공개된 공식 논문집·최신 호를 확인합니다. 호 구분이 없는 연속 출판 저널은 최신 공개 논문 묶음을 명시합니다. 최신 회차 확인에 실패하면 그 사실을 표시하며 이전 호를 최신이라고 부르지 않습니다.</li>
 <li>선정: 공식 수상·후보, 편집자 하이라이트, 날짜가 명시된 주목 지표를 우선합니다. 해당 근거가 없으면 문제의 중요성·방법의 새로움·검증 범위·기계공학 연관성에 따른 편집 판단이라고 표시합니다. 모든 선정 논문이 객관적으로 유명하다는 뜻은 아닙니다.</li>
 <li>읽기: 목차·초록·본문을 구분합니다. 본문 일부 확인은 연구 논문의 방법·주요 결과 또는 서술형 리뷰의 선정 논리·주제 종합·결론 등 근거에 명시한 절을 읽었다는 뜻이며 논문 전체의 완독이나 부록의 독립 재현을 뜻하지 않습니다. 공개 초록만 확인한 논문에는 초록에서 확인한 범위만 설명합니다. 열람 기록은 실제 검토한 수이고, 논문집 전체 규모나 전수 검토율이 아닙니다.</li>

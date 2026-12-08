@@ -5,34 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>기계공학 연구 아틀라스</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
-/* Layout: an instrument-panel directory. One sticky bar, dense tables, details open in a side sheet. */
-:root{
-  --bg:#f7f8f7;--surface:#fff;--muted:#eef0ee;--line:#dfe3df;--fg:#171b19;--fg2:#5c6661;--accent:#0b6e5f;--accent-soft:#dcefe9;--warn:#8a5a00;--warn-soft:#f8ecd2;--heat:11,110,95;--scrim:rgba(20,26,23,.42);
-  --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-  --ease:cubic-bezier(.22,1,.36,1);--r:8px;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111513;--surface:#181d1a;--muted:#222825;--line:#2d3430;--fg:#e8ece9;--fg2:#9aa59f;--accent:#5fcdb7;--accent-soft:#1c3a33;--warn:#e9bd68;--warn-soft:#3b2f17;--heat:95,205,183;--scrim:rgba(0,0,0,.6);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#111513;--surface:#181d1a;--muted:#222825;--line:#2d3430;--fg:#e8ece9;--fg2:#9aa59f;--accent:#5fcdb7;--accent-soft:#1c3a33;--warn:#e9bd68;--warn-soft:#3b2f17;--heat:95,205,183;--scrim:rgba(0,0,0,.6);color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 var(--sans);word-break:keep-all;overflow-wrap:anywhere}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+
+<link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/design.css">
+<script src="assets/site.js" defer></script>
+<style>*{box-sizing:border-box}
+body{--muted:var(--ui-surface);--surface:var(--ui-card);margin:0;background:var(--bg);color:var(--fg);word-break:keep-all;overflow-wrap:anywhere}
+
 a{color:var(--accent);text-underline-offset:2px}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
-.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-block:10px}
-.brand{font-weight:600;font-size:15px}
-.tabs{position:relative;display:flex;gap:3px;padding:3px;background:var(--muted);border-radius:9px;max-width:100%;overflow-x:auto;scrollbar-width:none}
-.tabs button{position:relative;z-index:1;height:30px;padding:0 12px;border:0;background:none;border-radius:6px;color:var(--fg2);cursor:pointer;white-space:nowrap;transition:color 250ms var(--ease)}
-.tabs button[aria-selected="true"]{color:var(--fg);font-weight:500}
-.pill{position:absolute;top:3px;left:0;height:30px;border-radius:6px;background:var(--surface);box-shadow:0 0 0 .5px var(--line);transition:transform 250ms var(--ease),width 250ms var(--ease)}
+
+
+
+
+
+
+
+
 main{padding-block:28px 64px}
 section[data-view]{display:grid;gap:20px;animation:rise 300ms var(--ease)}
 @keyframes rise{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
-h1{font-size:clamp(23px,3.4vw,30px);line-height:1.3;font-weight:600;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{line-height:1.3;font-weight:600;margin:0;letter-spacing:-.035em;text-wrap:balance}
 h2{font-size:16px;font-weight:600;margin:0}
 p{margin:0;max-width:68ch}
 .lede{color:var(--fg2)}
@@ -55,7 +52,7 @@ tr.click:hover{background:var(--muted)}
 .ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{height:28px;padding:0 10px;border:1px solid var(--line);background:var(--surface);border-radius:14px;cursor:pointer;color:var(--fg2);font-size:12.5px;transition:background 150ms var(--ease),color 150ms var(--ease),border-color 150ms var(--ease)}
 .chip[aria-pressed="true"]{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:500}
-.field{height:32px;border:1px solid var(--line);border-radius:7px;background:var(--surface);padding:0 10px;max-width:100%}
+.field{height:36px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:0 10px;max-width:100%}
 input.field{flex:1 1 220px;min-width:0}
 .check{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--fg2)}
 .count{margin-left:auto;font-size:12.5px;color:var(--fg2);font-family:var(--mono)}
@@ -68,26 +65,31 @@ input.field{flex:1 1 220px;min-width:0}
 .expand>div{overflow:hidden;color:var(--fg2);font-size:12.5px}
 .expand.open>div{padding-top:6px}
 .pager{display:flex;gap:8px;align-items:center;justify-content:flex-end}
-.pager button{height:30px;padding:0 12px;border:1px solid var(--line);background:var(--surface);border-radius:7px;cursor:pointer}
+.pager button{height:30px;padding:0 12px;border:1px solid var(--line);background:var(--surface);border-radius:999px;cursor:pointer}
 .pager button:disabled{opacity:.45;cursor:default}
 .scrim{position:fixed;inset:0;z-index:20;background:var(--scrim);opacity:0;pointer-events:none;transition:opacity 250ms var(--ease)}
 .scrim.on{opacity:1;pointer-events:auto}
 aside{position:fixed;z-index:21;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--surface);border-left:1px solid var(--line);transform:translateX(102%);transition:transform 350ms var(--ease);overflow-y:auto;padding:calc(18px + env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) calc(18px + env(safe-area-inset-bottom,0px)) 18px;display:grid;gap:14px;align-content:start}
 aside.on{transform:none}
-.close{justify-self:end;height:28px;padding:0 10px;border:1px solid var(--line);border-radius:7px;background:none;cursor:pointer}
+.close{justify-self:end;height:28px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:none;cursor:pointer}
 .paper{display:grid;gap:2px;padding-block:9px;border-top:1px solid var(--line)}
 .paper small{color:var(--fg2)}
 .tags{display:flex;flex-wrap:wrap;gap:5px}
-.tag{font-size:12px;padding:1px 8px;background:var(--muted);border-radius:6px;color:var(--fg2)}
+.tag{font-size:12px;padding:1px 8px;background:var(--muted);border-radius:999px;color:var(--fg2)}
 .cite{font-size:12.5px;color:var(--fg2);overflow-wrap:anywhere}
-.dpbtn{height:30px;padding:0 12px;border:1px solid var(--line);background:var(--surface);border-radius:7px;cursor:pointer;justify-self:start}
+.dpbtn{height:30px;padding:0 12px;border:1px solid var(--line);background:var(--surface);border-radius:999px;cursor:pointer;justify-self:start}
 .tier.ok{background:var(--accent-soft);color:var(--accent)}
 .bar2{height:8px;border-radius:4px;background:var(--muted);overflow:hidden;display:flex;min-width:120px}.bar2 i{display:block;height:100%}
 ul.notes{margin:0;padding-left:18px;display:grid;gap:7px;max-width:72ch}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:620px){.hide-sm{display:none}.count{margin-left:0}}
 </style>
-<header><div class="wrap bar"><div class="brand">기계공학 연구 아틀라스</div><a href="forfuturescientist/" style="font-size:13px;font-weight:500;text-decoration:none">forfuturescientist</a><a href="ai-conferences/" style="font-size:13px;font-weight:500;text-decoration:none">AI 3대 학회</a><a href="venue-review/" style="font-size:13px;font-weight:500;text-decoration:none">학회·저널별 논문 읽기</a><div class="tabs" role="tablist" id="tabs"><span class="pill" id="pill"></span></div></div></header>
+</head><body data-page="atlas"><header class="atlas-header"><div class="atlas-shell">
+<a class="atlas-brand" href="./">Lab Atlas</a>
+<nav class="atlas-nav" aria-label="주 메뉴"><a href="./" aria-current=page>연구 아틀라스</a><a href="forfuturescientist/">논문 읽기</a><a href="ai-conferences/">AI 학회</a><a href="venue-review/">학회·저널</a><a href="trend.html">연구 트렌드</a></nav>
+<button class="atlas-theme" id="site-theme" type="button" aria-label="화면 테마 전환"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button>
+</div></header>
+<div class="wrap section-nav"><div class="tabs" role="tablist" id="tabs"><span class="pill" id="pill"></span></div></div>
 <main class="wrap" id="app"></main>
 <div class="scrim" id="scrim"></div>
 <aside id="sheet" aria-label="연구실 상세" aria-hidden="true"></aside>
@@ -119,8 +121,8 @@ function overview(){
   const heat=D.unis.map(u=>{const s=Object.values(u.areas).reduce((a,b)=>a+b,0)||1;
     return `<tr><td class="name">${esc(u.name)}</td>`+D.areas.map(a=>{const p=(u.areas[a.id]||0)/s,alpha=(p/heatMax*.85).toFixed(2);return `<td style="background:rgba(var(--heat),${alpha})"><span class="cell" style="color:${p/heatMax>.55?'var(--surface)':'var(--fg)'}">${Math.round(p*100)}</span></td>`}).join('')+'</tr>'}).join('');
   return `<section data-view="overview">
-  <div class="lead"><h1>세계 상위 10개 대학과 서울대·KAIST·POSTECH의 기계공학 연구는 9개 분야로 나뉘고, 분야마다 모이는 학회가 다릅니다</h1>
-  <p class="lede">QS ${D.qsYear} 기계·항공·제조공학 순위 기준이며, ${D.since}년 이후 논문을 집계했습니다. 표의 학회는 가장 많은 연구실이 논문을 낸 곳입니다.</p></div>
+  <div class="lead"><h1>기계공학 연구 아틀라스</h1>
+  <p class="lede">13개 대학의 연구실과 분야별 학회·저널</p></div>
   <div class="stats"><div><b>13</b>대학</div><div><b>${fmt(t.labs)}</b>교수·연구실 조사</div><div><b>${fmt(t.scoped)}</b>기계공학 범위로 집계</div><div><b>${fmt(t.papers)}</b>논문 (OpenAlex)</div><div><b>${fmt(t.dpPapers)}</b>연구실 사이트 게시 논문 (${fmt(t.dpLabs)}개 연구실)</div></div>
   <div class="block"><h2>분야별 대표 학회와 저널</h2><div class="table-box"><table><thead><tr><th>분야</th><th class="num">연구실</th><th>학술대회 (많이 참여한 순)</th><th>저널 (많이 참여한 순)</th></tr></thead><tbody>${rows}</tbody></table></div></div>
   <div class="block"><h2>대학별 연구 비중</h2><p class="sub">각 대학의 집계 논문 중 분야별 비율(%)입니다. 진할수록 비중이 큽니다.</p><div class="table-box"><table class="heat"><thead><tr><th>대학</th>${D.areas.map(a=>`<th>${esc(a.name)}</th>`).join('')}</tr></thead><tbody>${heat}</tbody></table></div></div>
@@ -206,3 +208,5 @@ addEventListener('hashchange',route);addEventListener('resize',movePill);route()
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(movePill);
 })();
 </script>
+
+</body></html>
