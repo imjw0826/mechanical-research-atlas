@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import re
 
-from build_ai_conferences import ARCHIVE_VERSION, e, paper_html, safe_url
+from build_ai_conferences import ARCHIVE_VERSION, e, highlight_filter, paper_html, safe_url
 from mechanical_conferences import CATEGORIES
 from site_design import head, header
 
@@ -60,13 +60,16 @@ def render(data, manifest):
     count = len(data['papers'])
     tabs = ''.join(f'<a href="{base}{"" if v["conference"] == "idetc" else v["conference"] + "/"}" {"aria-current=page" if v["conference"] == slug else ""}>{e(v["name"])}</a>' for v in manifest['conferences'])
     buttons = f'<button type="button" data-category="all" aria-pressed="true"><span>전체 주제</span><span>{count:,}</span></button>'
+    highlight_button, highlights = highlight_filter(data)
+    buttons += highlight_button
     sections = []
     for key, label in CATEGORIES:
         papers = [p for p in data['papers'] if p['category'] == key]
         if not papers:
             continue
         buttons += f'<button type="button" data-category="{key}" aria-pressed="false"><span>{label}</span><span>{len(papers):,}</span></button>'
-        sections.append(f'<section class="topic-group" id="topic-{key}" data-category="{key}"><div class="topic-heading"><h2>{label}</h2><span class="topic-count">{len(papers):,}편</span></div><ul class="paper-list">{"".join(paper_html(p) for p in papers)}</ul></section>')
+        rows = ''.join(paper_html(p, highlights.get(str(p['id']))) for p in papers)
+        sections.append(f'<section class="topic-group" id="topic-{key}" data-category="{key}"><div class="topic-heading"><h2>{label}</h2><span class="topic-count">{len(papers):,}편</span></div><ul class="paper-list">{rows}</ul></section>')
     volumes = sorted(data['volumes'], key=lambda v: (int(re.search(r'Volume (\d+)', v['title'])[1]), v['title']))
     options = ''.join(f'<option value="{v["id"]}" title="{e(v["title"])}">{e(v["title"].split(":", 1)[0])} ({len(v["paper_dois"]):,})</option>' for v in volumes)
     return f'''<!doctype html>

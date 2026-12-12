@@ -13,7 +13,8 @@ from site_design import head as design_head, header as design_header
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'site/ai-conferences'
-ARCHIVE_VERSION = '20261208-mechanical'
+ARCHIVE_VERSION = '20261212-highlights'
+HIGHLIGHTS = json.loads((ROOT / 'data/conference-highlights.json').read_text())
 
 
 def e(value):
@@ -69,11 +70,29 @@ def validate(data):
         safe_url(p['program_url'])
 
 
-def paper_html(p):
+def highlight_filter(data):
+    edition = f'{data["conference"]}-{data["year"]}'
+    highlights = HIGHLIGHTS.get(edition, {})
+    assert highlights.keys() <= {str(p['id']) for p in data['papers']}, data['conference']
+    if not highlights:
+        return '', highlights
+    button = f'<button type="button" data-category="highlights" aria-pressed="false"><span>주목 논문</span><span>{len(highlights):,}</span></button>'
+    return button, highlights
+
+
+def paper_html(p, highlight=None):
     authors = ', '.join(p['authors'])
     short_authors = ', '.join(p['authors'][:3]) + (' 외' if len(p['authors']) > 3 else '')
-    return f'''<li class="paper" id="paper-{e(p['id'])}" data-tracks="{e(' '.join(p['tracks']))}" data-presentations="{e(' '.join(p['presentations']))}">
-<h3><a href="{safe_url(p['program_url'])}" target="_blank" rel="noopener noreferrer" lang="en">{e(display_text(p['title']))}<span class="external" aria-hidden="true">↗</span></a></h3>
+    marker = ' data-highlight' if highlight else ''
+    citation = ''
+    if highlight:
+        reason = highlight.get('reason')
+        citation = f'<div class="paper-highlight"><a class="highlight-label" href="{safe_url(highlight["url"])}" target="_blank" rel="noopener noreferrer">{e(highlight["label"])} ↗</a>'
+        if reason:
+            citation += f'<span>{e(reason)}</span>'
+        citation += '</div>\n'
+    return f'''<li class="paper" id="paper-{e(p['id'])}" data-tracks="{e(' '.join(p['tracks']))}" data-presentations="{e(' '.join(p['presentations']))}"{marker}>
+{citation}<h3><a href="{safe_url(p['program_url'])}" target="_blank" rel="noopener noreferrer" lang="en">{e(display_text(p['title']))}<span class="external" aria-hidden="true">↗</span></a></h3>
 <p class="summary" lang="en">{e(display_text(p['summary']))}</p>
 <div class="paper-meta"><span class="authors" title="{e(authors)}">{e(short_authors)}</span><a href="{safe_url(p['paper_url'])}" target="_blank" rel="noopener noreferrer">원문 ↗</a></div>
 <span class="search-authors" hidden>{e(authors)} {e(p['title'])} {e(p.get('original_topic') or '')}</span></li>'''
@@ -87,13 +106,16 @@ def render(data, manifest):
     count = c['unique_papers']
     tabs = ''.join(f'<a href="{base}{"" if v["conference"] == "neurips" else v["conference"] + "/"}" {"aria-current=page" if v["conference"] == slug else ""}>{e(v["name"])}</a>' for v in manifest['conferences'])
     category_buttons = f'<button type="button" data-category="all" aria-pressed="true"><span>전체 주제</span><span>{count:,}</span></button>'
+    highlight_button, highlights = highlight_filter(data)
+    category_buttons += highlight_button
     sections = []
     for cat, label in CATEGORIES:
         papers = [p for p in data['papers'] if p['category'] == cat]
         if not papers:
             continue
         category_buttons += f'<button type="button" data-category="{cat}" aria-pressed="false"><span>{label}</span><span>{len(papers):,}</span></button>'
-        sections.append(f'<section class="topic-group" id="topic-{cat}" data-category="{cat}"><div class="topic-heading"><h2>{label}</h2><span class="topic-count">{len(papers):,}편</span></div><ul class="paper-list">{"".join(paper_html(p) for p in papers)}</ul></section>')
+        rows = ''.join(paper_html(p, highlights.get(str(p['id']))) for p in papers)
+        sections.append(f'<section class="topic-group" id="topic-{cat}" data-category="{cat}"><div class="topic-heading"><h2>{label}</h2><span class="topic-count">{len(papers):,}편</span></div><ul class="paper-list">{rows}</ul></section>')
     options = ''.join(f'<option value="{t}">{label} ({c["tracks"][t]:,})</option>' for t, label in TRACKS.items() if t in c['tracks'])
     return f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

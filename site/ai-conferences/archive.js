@@ -25,7 +25,10 @@
     for (const group of groups) {
       let groupVisible = 0;
       for (const paper of group.papers) {
-        const show = (activeCategory === 'all' || activeCategory === group.category)
+        const matchesCategory = activeCategory === 'highlights'
+          ? paper.row.hasAttribute('data-highlight')
+          : activeCategory === 'all' || activeCategory === group.category;
+        const show = matchesCategory
           && (track.value === 'all' || paper.tracks.includes(track.value))
           && (presentationValue === 'all' || paper.presentations.includes(presentationValue))
           && words.every(word => paper.text.includes(word));
