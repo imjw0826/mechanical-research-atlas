@@ -1,0 +1,59 @@
+.snu-page{padding-top:28px;padding-bottom:48px}
+.intro h1{margin:0 0 12px}
+.lede{font-size:15px;line-height:1.6;color:var(--ui-muted);margin:0 0 4px;max-width:70ch}
+.stats{display:flex;flex-wrap:wrap;gap:16px 32px;margin:20px 0;font-size:12px;color:var(--ui-muted)}
+.stats b{font-size:22px;font-weight:500;color:var(--ui-fg);display:block;font-variant-numeric:tabular-nums}
+.meta{color:var(--ui-muted);font-size:12px;line-height:1.7;font-weight:400}
+.eyebrow{color:var(--ui-muted);font-size:11px;font-weight:500;letter-spacing:.02em;margin:0 0 8px}
+.method{margin:8px 0 24px;padding:12px 0;border-block:1px solid var(--ui-line);font-size:13px;line-height:1.8}
+.method summary{font-weight:500}
+.method ol{padding-left:20px}
+.method li{margin:10px 0}
+.method a{text-decoration:underline;text-underline-offset:3px}
+.filters{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:24px 0 8px}
+.filters label{display:grid;gap:8px;font-size:12px;color:var(--ui-muted)}
+.filters label:first-child{flex:1 1 300px}
+.filters input{height:36px;padding:0 12px;min-width:0;width:100%;color:var(--ui-fg)}
+.filters select{height:36px;color:var(--ui-fg)}
+#count{font-size:12px;color:var(--ui-muted);margin:8px 0}
+.contents{margin:0 0 28px;font-size:12px;color:var(--ui-muted)}
+.contents summary{font-weight:500}
+.contents>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 24px;padding:16px 0}
+.contents a{color:var(--ui-fg)}
+.lab{padding:24px 0 16px;border-top:1px solid var(--ui-line);content-visibility:auto;contain-intrinsic-size:auto 1200px;animation:lab-in 350ms cubic-bezier(.22,1,.36,1) both}
+.lab-head h2{font-size:20px;line-height:1.35;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.lab-head .meta{margin:2px 0 0}
+.pi{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:10px 0 0;font-size:13px}
+.pi b{font-weight:500}
+.pi a{color:var(--ui-muted);text-decoration:underline;text-underline-offset:3px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.badge{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:var(--ui-hover);color:var(--ui-muted);font-size:11px;font-weight:500;white-space:nowrap}
+.lab dl{display:grid;gap:12px;margin:20px 0}
+.lab dl>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px}
+.lab dt{font-size:13px;font-weight:500}
+.lab dd{margin:0;font-size:14px;line-height:1.75;max-width:80ch}
+.lab h3{font-size:13px;font-weight:600;margin:24px 0 4px;display:flex;gap:8px;align-items:baseline}
+.papers,.industry{list-style:none;margin:0;padding:0}
+.papers li,.industry li{padding:12px 0;border-bottom:1px solid var(--ui-line)}
+.papers li:last-child,.industry li:last-child{border-bottom:0}
+.papers p,.industry p{margin:0}
+.paper-title{font-size:13px;line-height:1.55;font-weight:500;word-break:normal}
+.paper-title a{text-decoration:underline;text-decoration-color:var(--ui-line-strong);text-underline-offset:3px}
+.papers li>p:last-child,.industry li>p:nth-child(2){font-size:13px;line-height:1.7;margin-top:4px;max-width:80ch}
+.company{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.company b{font-weight:500;font-size:14px}
+.src{font-size:12px;color:var(--ui-muted);margin-top:4px!important;display:flex;flex-wrap:wrap;gap:4px 10px}
+.src a{text-decoration:underline;text-underline-offset:3px}
+.empty{color:var(--ui-muted);font-size:13px;padding:8px 0;margin:0}
+.memo{margin:16px 0 0;font-size:12px;color:var(--ui-muted);line-height:1.8}
+.memo summary{font-weight:500}
+.memo p{margin:8px 0;max-width:90ch}
+.memo b{font-weight:500;color:var(--ui-fg)}
+.memo ul{padding-left:20px;margin:8px 0}
+.memo a{word-break:break-all}
+footer{padding:24px 0;border-top:1px solid var(--ui-line);font-size:12px;color:var(--ui-muted)}
+footer a{text-decoration:underline;text-underline-offset:3px}
+@keyframes lab-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:900px){.contents>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.snu-page{padding-top:24px}.lab dl>div{grid-template-columns:1fr;gap:4px}.contents>div{grid-template-columns:1fr}.filters label{flex:1 1 140px}}
+@media(prefers-reduced-motion:reduce){.lab{animation:none}}

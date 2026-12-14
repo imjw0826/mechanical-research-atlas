@@ -32,6 +32,7 @@ def main():
                   'ai' if rel.startswith('ai-conferences/') else
                   'mechanical' if rel.startswith('mechanical-conferences/') else
                   'venues' if rel.startswith('venue-review/') else
+                  'snu' if rel.startswith('snu-labs/') else
                   'trend' if rel == 'trend.html' else 'atlas')
         assert head(prefix) in text, f'Stale or missing shared styles: {rel}'
         assert header(prefix, active) in text, f'Stale or missing shared navigation: {rel}'

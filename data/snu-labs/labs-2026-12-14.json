@@ -1,0 +1,2955 @@
+{
+ "title": "서울대 기계공학부 연구실 조사",
+ "collected_at": "2026-12-14",
+ "scope": "서울대학교 기계공학부 전임교수 34명(학과 공식 교수진 페이지 기준)과 그 연구실",
+ "roster_source": "https://me.snu.ac.kr/en/faculty/",
+ "labs": [
+  {
+   "pi": "강연준",
+   "pi_en": "Kang, Yeon June",
+   "lab_ko": "음향 및 진동 연구실",
+   "lab_en": "Acoustics and Vibration Laboratory",
+   "field": "음향공학",
+   "url": "https://acustica.snu.ac.kr/",
+   "area": "자동차·모빌리티",
+   "keywords": [
+    "로드노이즈",
+    "전달경로해석(TPA)",
+    "동적 부분구조합성",
+    "능동 소음 제어",
+    "흡음재",
+    "물리 기반 신경망"
+   ],
+   "summary": "자동차 실내로 들어오는 로드노이즈를 전달경로해석(TPA)과 동적 부분구조합성으로 예측·저감하는 연구가 중심이다. 흡음재(폴리우레탄 폼 등)의 음향 특성 예측, 능동 소음 제어, 음질, 고장 진단, 한국 범종 음향도 다룬다.",
+   "direction": "최근 논문은 기존 TPA·부분구조 기법에 물리 기반 신경망과 딥러닝을 결합하는 쪽으로 옮겨 가고 있다. 능동 로드노이즈 제어에서는 머리 위치를 추적해 가상 센싱을 신경망으로 처리하는 방향이 두드러지고, 흡음재도 미세구조와 거시 음향 특성을 딥러닝으로 잇는 연구로 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "End-to-end virtual sensing with head tracking using a temporal convolutional network for active road noise control",
+     "year": 2026,
+     "venue": "Mechanical Systems and Signal Processing",
+     "url": "https://doi.org/10.1016/j.ymssp.2026.114940",
+     "about": "운전자 머리 위치를 추적하면서 시간 합성곱 신경망으로 귀 위치의 소음을 가상으로 추정해 능동 로드노이즈 제어에 쓰는 방법을 제안한다."
+    },
+    {
+     "title": "Deep learning-based approach for linking microstructural and macroscopic acoustic properties of sound-absorbing polyurethane foam",
+     "year": 2026,
+     "venue": "The Journal of the Acoustical Society of America",
+     "url": "https://doi.org/10.1121/10.0043476",
+     "about": "흡음용 폴리우레탄 폼의 미세구조와 거시적 음향 특성 사이의 관계를 딥러닝으로 연결해 예측한다."
+    },
+    {
+     "title": "Head-tracking active road noise control by real-time path adaptation using neural networks",
+     "year": 2026,
+     "venue": "Mechanical Systems and Signal Processing",
+     "url": "https://doi.org/10.1016/j.ymssp.2026.114106",
+     "about": "탑승자 머리가 움직여도 신경망으로 음향 전달 경로를 실시간 갱신해 로드노이즈 능동 제어 성능을 유지하는 기법이다."
+    },
+    {
+     "title": "Physics-guided neural network for force identification in component-based transfer path analysis",
+     "year": 2026,
+     "venue": "Mechanical Systems and Signal Processing",
+     "url": "https://doi.org/10.1016/j.ymssp.2026.114112",
+     "about": "부품 단위 전달경로해석에서 가진력을 물리 법칙을 반영한 신경망으로 식별하는 방법을 다룬다."
+    },
+    {
+     "title": "Physics-guided neural network-based operational transfer path analysis",
+     "year": 2026,
+     "venue": "Journal of Sound and Vibration",
+     "url": "https://doi.org/10.1016/j.jsv.2025.119491",
+     "about": "운전 중 측정 데이터만으로 하는 운용 전달경로해석(OTPA)에 물리 기반 신경망을 적용해 정확도를 높인다."
+    },
+    {
+     "title": "Prediction of road noise reduction using transfer path analysis with virtual spring",
+     "year": 2025,
+     "venue": "Applied Acoustics",
+     "url": "https://doi.org/10.1016/j.apacoust.2025.110879",
+     "about": "가상 스프링을 넣은 전달경로해석으로 부품 변경에 따른 로드노이즈 저감량을 미리 예측한다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인·Research·논문·특허)에 후원 기업이나 기업 공동출원 특허는 없었다. 교수 프로필(acustica.snu.ac.kr/members/professor)에는 2010년 현대·기아자동차 연구개발 우수상 수상, 한국항공우주산업(KAI) 자문위원, 오스템임플란트 사외이사 경력이 적혀 있으나 특정 공동연구 과제로 확인되지는 않아 industry 항목에서는 뺐다(출처: https://acustica.snu.ac.kr/members/professor). 현대차 로드노이즈 ANC 개발 기사(현대차그룹, 2020)와 현대차·Siemens 로드노이즈 프로젝트 기사는 각각 KAIST·Siemens만 언급하고 서울대는 언급하지 않았다. 로드노이즈 논문 공저자의 소속은 Elsevier 페이지가 열리지 않아 확인하지 못했다.",
+   "sources": [
+    "https://acustica.snu.ac.kr/",
+    "https://acustica.snu.ac.kr/research/",
+    "https://acustica.snu.ac.kr/%eb%85%bc%eb%ac%b8/",
+    "https://acustica.snu.ac.kr/patents/",
+    "https://acustica.snu.ac.kr/members/professor",
+    "https://www.hyundaimotorgroup.com/ko/story/CONT0000000000090019",
+    "https://blogs.sw.siemens.com/simcenter/4-steps-to-predict-road-noise-a-project-with-hyundai-motor-group/"
+   ],
+   "notes": "논문 6편은 모두 연구실 논문 페이지에서 확인했다(JSV 논문은 연구실 페이지에 2026으로 표기, DOI는 2025 번호). OpenAlex 목록의 공작기계 공구-스핀들 FRF, 기어 강성, 고무부싱 논문도 이 교수 분야와 맞아 동명이인 문제는 보이지 않는다. 2026년 특허(회전형 음향센서 음원 위치 추정)에 같은 학부 안성훈 교수가 공동 발명자로 올라 있다."
+  },
+  {
+   "pi": "강준호",
+   "pi_en": "Kang, Joon Ho",
+   "lab_ko": "정밀 생체계측 연구실",
+   "lab_en": "Precision Bioinstrumentation Lab (KANG LAB)",
+   "field": "바이오공학 (세포 생물물리 계측)",
+   "url": "https://kanglab.snu.ac.kr/",
+   "area": "바이오·의공학",
+   "keywords": [
+    "단일세포 질량 측정",
+    "현가 마이크로채널 공진기(SMR)",
+    "미세유체 바이오칩",
+    "3D 세포 형상 이미징",
+    "세포 이질성",
+    "머신러닝 세포 분석"
+   ],
+   "summary": "미세유체 채널이 내장된 공진기(SMR)로 단일 세포의 부력 질량·부피·강성 같은 물리량을 정밀하게 재는 기계식 바이오센서를 연구한다. 형광 이미징 기반 미세유체 칩으로 살아 있는 세포·조직의 3D 형상을 비표지로 오래 관찰하고, 머신러닝과 물리 모델로 세포 운명과 조직 거동을 해석한다.",
+   "direction": "2023년 9월 서울대에서 출범한 신생 연구실로, 측정 장비 개발에서 출발해 세포 성장의 확률적 변동, 분열 단위의 계보 추적 같은 데이터 해석·모델링으로 넓히는 중이다. 최근 제출 논문들(진동 신호로 단일세포 상태 판별, 딥러닝 기반 미세아교세포 이질성 분석)을 보면 계측 신호에 AI를 결합해 '물리적 바이오마커'를 찾는 쪽으로 가고 있다.",
+   "recent_papers": [
+    {
+     "title": "Stochasticity in mammalian cell growth rates drives cell-to-cell variability independently of cell size and divisions",
+     "year": 2026,
+     "venue": "Proceedings of the National Academy of Sciences",
+     "url": "https://doi.org/10.1073/pnas.2516372123",
+     "about": "포유류 세포의 성장 속도 자체에 무작위 변동이 있어, 세포 크기나 분열과 무관하게 세포 간 차이가 생긴다는 것을 단일세포 정밀 측정으로 보인 연구다."
+    },
+    {
+     "title": "Self-calibrating fluorescence-exclusion microfluidic platform for 3D topographic profiling of living cell monolayers",
+     "year": 2026,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.75801",
+     "about": "형광 배제 원리를 이용해 스스로 보정되는 미세유체 플랫폼으로 살아 있는 단층 세포의 3D 표면 형상을 연속적으로 재는 기술이다."
+    },
+    {
+     "title": "Division-resolved inference of flow and trajectories in proliferating cell populations",
+     "year": 2026,
+     "venue": "bioRxiv (제출)",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.09.03.747958v2.abstract",
+     "about": "증식하는 세포 집단에서 분열 단위로 세포 상태의 흐름과 궤적을 추론하는 계산 방법을 제안한다."
+    },
+    {
+     "title": "Cellular nanointerface of vertical nanostructures: impact of size-modulated nanopillar arrays on neuronal morphology, maturation, and synapse formation",
+     "year": 2025,
+     "venue": "Small Structures",
+     "url": "https://doi.org/10.1002/sstr.202400314",
+     "about": "크기를 조절한 수직 나노기둥 배열이 신경세포의 형태·성숙·시냅스 형성에 어떤 영향을 주는지 분석한 공동 연구다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인, Research, Publications, 홈 News)에는 후원사·기업 과제 표기가 없다. '강준호 교수 서울대 기계 산학/창업/기업' 웹검색에서도 이 교수와 연결된 기업 공동연구·기술이전·창업 기사를 찾지 못했다. 논문 목록에도 기업 소속 공저자 표기가 없다(Publications 페이지는 소속을 표시하지 않음).",
+   "sources": [
+    "https://kanglab.snu.ac.kr/",
+    "https://kanglab.snu.ac.kr/home",
+    "https://kanglab.snu.ac.kr/research",
+    "https://kanglab.snu.ac.kr/publications"
+   ],
+   "notes": "OpenAlex 목록의 2023년 'YAP Enhances Tumor Cell Dissemination' 항목들은 보충자료(그림·동영상) 레코드라 제외했다. 2024·2025년 Small Structures 두 건은 같은 논문의 표지/본문 중복이다. 연구실 Publications 페이지에 2026년 제출 논문 3편(진동 신호 기반 단일세포 상태, 세포쌍 식별, HMC3 세포 딥러닝)이 더 있으나 링크가 없어 목록에서 뺐다."
+  },
+  {
+   "pi": "고승환",
+   "pi_en": "Ko, Seung Hwan",
+   "lab_ko": "웨어러블 소프트 전자소자 연구실",
+   "lab_en": "Wearable Soft Electronics Lab (WSE Lab)",
+   "field": "열공학",
+   "url": "https://ants.snu.ac.kr/",
+   "area": "고체·설계·생산",
+   "keywords": [
+    "신축성·웨어러블 전자소자",
+    "레이저 나노가공",
+    "복사냉각",
+    "소프트 로봇·인공근육",
+    "인공피부 센서",
+    "이식형 바이오 전자소자"
+   ],
+   "summary": "레이저 기반 마이크로·나노 가공과 나노와이어 같은 나노소재를 바탕으로 신축성·웨어러블 전자소자를 만든다. 이를 인공피부 센서, 소프트 로봇, 이식형 바이오센서, 전력 없이 열을 내보내는 복사냉각 소재 등에 응용한다.",
+   "direction": "2026년 논문을 보면 웨어러블 소자를 AI와 결합하는 '피지컬 AI' 쪽(다중감각 인공피부, 소프트 전자소자와 AI 융합 리뷰)과, 차량·건물용 투명 복사냉각처럼 에너지 절감 응용으로 넓히고 있다. 몸에 삽입하는 전기화학 바이오센서와 레이저-고분자 상호작용 같은 공정 기초 연구도 이어 간다.",
+   "recent_papers": [
+    {
+     "title": "Unisensory Processing of Interleaving Memristive Nanowires Enabling Multimodal Sensing at Human-scale Resolution",
+     "year": 2026,
+     "venue": "Nature Materials",
+     "url": "https://www.nature.com/articles/s41563-025-02373-w",
+     "about": "은-산화구리 코어-쉘 나노와이어 센서 하나가 온도와 압력을 번갈아 감지해 사람 피부 수준 해상도의 다중감각 인공피부를 구현한다."
+    },
+    {
+     "title": "Towards decarbonization in transportation: scalable transparent radiative cooling for enhanced vehicle energy efficiency",
+     "year": 2026,
+     "venue": "Energy & Environmental Science",
+     "url": "https://doi.org/10.1039/d5ee06609c",
+     "about": "가시광은 통과시키고 열은 내보내는 대면적 투명 복사냉각 필름을 차량 유리에 적용해 실차에서 실내 온도와 냉방 에너지를 줄인다."
+    },
+    {
+     "title": "Convergence of Soft Electronics and Artificial Intelligence: From Materials to Intelligent Systems",
+     "year": 2026,
+     "venue": "Nano-Micro Letters",
+     "url": "https://doi.org/10.1007/s40820-026-02265-x",
+     "about": "소프트 전자소자와 인공지능의 결합을 소재부터 지능형 시스템까지 정리한 리뷰다."
+    },
+    {
+     "title": "Ultrathin Multi-Gate Organic Electrochemical Transistors for Insertable Multianalyte Biochemical Sensing",
+     "year": 2026,
+     "venue": "npj Flexible Electronics",
+     "url": "https://www.nature.com/articles/s41528-026-00624-7",
+     "about": "몸에 삽입할 수 있는 초박형 다중 게이트 유기 전기화학 트랜지스터로 여러 생화학 물질을 동시에 측정한다."
+    },
+    {
+     "title": "Laser-induced polymer dynamics and applications",
+     "year": 2026,
+     "venue": "Chemical Society Reviews",
+     "url": "https://doi.org/10.1039/d5cs00047e",
+     "about": "레이저가 고분자에 일으키는 변화와 이를 활용한 가공·응용을 정리한 리뷰다."
+    },
+    {
+     "title": "Carbon Nanomaterials for Soft Robotics",
+     "year": 2026,
+     "venue": "Chemical Engineering Journal",
+     "url": "https://doi.org/10.1016/j.cej.2026.173860",
+     "about": "탄소 나노소재를 소프트 로봇의 구동기·센서에 쓰는 연구를 정리한 리뷰다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "현대자동차·기아",
+     "kind": "공동연구",
+     "detail": "차량 유리용 투명 복사냉각 필름을 현대차·기아 기초소재연구센터·열에너지통합개발팀과 함께 개발하고 실차로 평가했다(1저자가 서울대·현대차·기아 소속, 현대차가 연구비 지원 기관으로 표기, 관련 국내 특허 출원).",
+     "year": "2026",
+     "sources": [
+      "https://www.eurekalert.org/news-releases/1124670"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·News)와 SNU 연구성과 페이지(snurnd), 웹 검색(삼성·LG·SK·현대 공동연구)을 확인했다. 연구실 메인에 삼성·LG·현대자동차·SK하이닉스가 '기업 지원 학위과정'으로 나오지만 연구 협력이라는 설명은 없어 목록에서 뺐다. 2026년 인공피부 연구는 과기정통부·한국연구재단 글로벌리더연구 지원이며 기업 참여는 없다.",
+   "sources": [
+    "https://ants.snu.ac.kr/",
+    "https://ants.snu.ac.kr/international-journal/",
+    "https://ants.snu.ac.kr/news/",
+    "https://snurnd.snu.ac.kr/node/2232",
+    "https://snurnd.snu.ac.kr/node/2257",
+    "https://www.eurekalert.org/news-releases/1124670"
+   ],
+   "notes": "OpenAlex 목록은 연구실 논문 목록과 대체로 일치한다(matched_by_field). 'A conformable multimodal imaging marker...'는 한경원 교수 연구실과 공저 논문이다. 연구실 News 페이지에는 2024년 항목 하나뿐이다."
+  },
+  {
+   "pi": "김도년",
+   "pi_en": "Kim, Do-Nyun",
+   "lab_ko": "AI주도 시뮬레이션 및 설계 연구실",
+   "lab_en": "AI-driven Simulation and Design Lab (AiSDL)",
+   "field": "전산역학",
+   "url": "https://aisdl.snu.ac.kr/",
+   "area": "AI·시뮬레이션",
+   "keywords": [
+    "DNA/RNA 오리가미",
+    "전산역학",
+    "과학적 머신러닝",
+    "위상 최적화",
+    "전산 리소그래피",
+    "반도체 결함 검사 AI",
+    "기계적 메타물질"
+   ],
+   "summary": "DNA·RNA 오리가미 같은 핵산 나노구조체의 설계와 형상·물성 예측을 전산역학(분자동역학·유한요소)과 머신러닝으로 연구한다. 이와 함께 위상 최적화, 기계적 메타물질, 반도체 공정용 산업 AI(전산 리소그래피, SEM 영상·결함 합성)를 다룬다.",
+   "direction": "DNA 오리가미 형상 예측(그래프 신경망)에서 생성형 확산 모델로 구조를 처음부터 설계하는 쪽으로 넘어가고 있고, mRNA–DNA 하이브리드 구조처럼 바이오 응용으로도 넓히고 있다. 동시에 뉴럴 오퍼레이터 기반 리소그래피 시뮬레이션, 결함 영상 생성 등 반도체 제조 AI와 다중소재·열-기계 위상 최적화 논문이 2026년에 크게 늘었다.",
+   "recent_papers": [
+    {
+     "title": "De novo design of DNA origami with a generative diffusion model",
+     "year": 2026,
+     "venue": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-026-73578-z",
+     "about": "원하는 모양을 입력하면 확산 생성 모델이 DNA 오리가미의 염기 배치와 가닥 결합 경로를 자동으로 설계하는 도구(Generative SNUPI)를 제시한다."
+    },
+    {
+     "title": "Uncovering Design and Assembly Rules for mRNA–DNA Origami",
+     "year": 2026,
+     "venue": "Nano Letters",
+     "url": "https://doi.org/10.1021/acs.nanolett.5c05607",
+     "about": "mRNA를 뼈대로 쓰는 mRNA–DNA 하이브리드 오리가미가 잘 조립되기 위한 설계 규칙을 규명한다."
+    },
+    {
+     "title": "High-Fidelity Synthesis of Slender Defects via Single-Image-Based Latent Blending for Data-driven Defect Inspection",
+     "year": 2026,
+     "venue": "IEEE Transactions on Semiconductor Manufacturing",
+     "url": "https://doi.org/10.1109/tsm.2026.3720410",
+     "about": "한 장의 이미지로 가늘고 긴 결함 영상을 사실적으로 합성해, 데이터가 부족한 반도체 결함 검사 모델의 학습 데이터를 늘리는 방법을 다룬다."
+    },
+    {
+     "title": "Fast and scalable computational lithography using neural operators",
+     "year": 2026,
+     "venue": "DTCO and Computational Patterning (SPIE)",
+     "url": "https://doi.org/10.1117/12.3090019",
+     "about": "뉴럴 오퍼레이터로 반도체 리소그래피 시뮬레이션을 빠르고 큰 영역까지 확장 가능하게 대체하는 방법을 다룬다."
+    },
+    {
+     "title": "Density-based topology optimization on a deformable unstructured mesh with enriched finite elements",
+     "year": 2026,
+     "venue": "Computers & Structures",
+     "url": "https://doi.org/10.1016/j.compstruc.2026.108403",
+     "about": "변형 가능한 비정렬 격자와 보강 유한요소를 써서 밀도 기반 위상 최적화의 경계 표현 정확도를 높이는 기법을 제안한다."
+    },
+    {
+     "title": "Coupled thermo-mechanical design optimization of multi-materials under material-specific stress constraints",
+     "year": 2026,
+     "venue": "Finite Elements in Analysis and Design",
+     "url": "https://doi.org/10.1016/j.finel.2026.104661",
+     "about": "재료마다 다른 응력 한계를 지키면서 열-기계 연성 하중을 받는 다중소재 구조를 최적 설계하는 방법을 다룬다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "삼성전자",
+     "kind": "공동연구",
+     "detail": "김도년 교수가 첫 발명자로 참여한 반도체 소자 제조 관련 미국 특허(US 12,254,621 B2)를 삼성전자와 서울대 산학협력단이 공동 소유한다.",
+     "year": "2025",
+     "sources": [
+      "https://patentsgazette.uspto.gov/week11/OG/html/1532-3/US12254621-20250318.html"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publications·News 1쪽)에는 기업 후원·과제 정보가 없다. 서울대 연구성과 보도(Nature Materials 2024, Nature Communications 2024·2026)의 사사는 과기정통부·율촌재단(농심 계열 재단)·국가슈퍼컴퓨팅센터뿐이다. 반도체 리소그래피·결함 논문이 많고 2024 IEEE TSM 최우수논문상을 받았지만 공저자 소속은 출판사 페이지가 막혀 확인하지 못했다.",
+   "sources": [
+    "https://aisdl.snu.ac.kr/",
+    "https://aisdl.snu.ac.kr/bbs/board.php?bo_table=sub4_1",
+    "https://aisdl.snu.ac.kr/bbs/board.php?bo_table=sub3_1_a",
+    "https://aisdl.snu.ac.kr/bbs/board.php?bo_table=sub5_1",
+    "https://snurnd.snu.ac.kr/node/2218",
+    "https://www.snu.ac.kr/research/highlights?bbsidx=146468&md=v",
+    "https://www.snu.ac.kr/research/highlights?bbsidx=148530&md=v",
+    "https://me.snu.ac.kr/en/research-news/document/20464",
+    "https://patentsgazette.uspto.gov/week11/OG/html/1532-3/US12254621-20250318.html"
+   ],
+   "notes": "OpenAlex matched_by_field였으나 논문 주제가 연구실 4개 분야와 일치하고, 일부는 연구실 Publications·서울대 보도로 확인했다. 연구실 Publications 최신 항목은 대부분 투고/심사 중이라 OpenAlex의 출판 DOI를 썼다. Zenodo 소스코드 항목은 논문이 아니라 제외했다. 삼성 특허 연도는 미국 특허공보 URL(2025-03-18 주차) 기준이다."
+  },
+  {
+   "pi": "김민수",
+   "pi_en": "Kim, Min Soo",
+   "lab_ko": "냉동시스템 및 컨트롤 연구실 / 연료전지시스템 연구실",
+   "lab_en": "Refrigeration System & Control Laboratory / Fuel Cell System Laboratory",
+   "field": "열공학",
+   "url": "https://reflab.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "히트펌프",
+    "혼합냉매",
+    "냉동·공조 시스템",
+    "PEM 연료전지",
+    "가역 연료전지",
+    "수소 생산",
+    "LNG 운반선 열유입",
+    "전기차 열관리"
+   ],
+   "summary": "냉동·히트펌프 시스템의 성능과 에너지 효율을 높이는 연구와, 수소 연료전지 시스템의 설계·성능 개선·고장 진단·제어를 함께 다룬다. 전기차 열관리에서 부품 간 에너지 흐름을 추적해 보조 전력 소모를 줄이고 주행거리를 늘리는 연구도 한다.",
+   "direction": "최근 논문은 혼합냉매의 조성 변화가 히트펌프 성능에 미치는 영향 같은 냉동 분야 기초 연구와, PEM 연료전지 운전 전략·가역 연료전지·암모니아 전기분해·고체 수소화물 수소 발생 같은 수소 에너지 연구가 두 축을 이룬다. 2026년 연료전지 퍼지 전략 논문처럼 머신러닝으로 운전 조건을 최적화하는 방향과, LNG 운반선 화물창 열유입 모델 같은 극저온 저장 응용으로 넓혀 가고 있다.",
+   "recent_papers": [
+    {
+     "title": "Liquid-Recirculation-Assisted Anion exchange membrane ammonia Electrolysis: Simultaneous Closed-Loop NH3 recovery and improved H2 purity",
+     "year": 2026,
+     "venue": "Energy Conversion and Management",
+     "url": "https://doi.org/10.1016/j.enconman.2026.122275",
+     "about": "음이온 교환막 암모니아 전기분해에서 액체 재순환으로 미반응 암모니아를 회수하면서 생산 수소의 순도를 높이는 방법을 다룬다."
+    },
+    {
+     "title": "Machine learning-based optimization of purging strategies for dead-ended anode PEM fuel cells",
+     "year": 2026,
+     "venue": "International Journal of Hydrogen Energy",
+     "url": "https://doi.org/10.1016/j.ijhydene.2026.156388",
+     "about": "양극 출구를 막은 PEM 연료전지에서 퍼지 주기와 시간을 머신러닝으로 최적화해 성능과 수소 이용률을 높이는 연구다."
+    },
+    {
+     "title": "Estimation of local composition in zeotropic mixtures and its application to heat pump system modeling",
+     "year": 2025,
+     "venue": "Applied Thermal Engineering",
+     "url": "https://reflab.snu.ac.kr/publications/journals",
+     "about": "비공비 혼합냉매가 시스템 안에서 위치마다 조성이 달라지는 현상을 추정하고 이를 히트펌프 모델에 반영한다."
+    },
+    {
+     "title": "Local composition shift of refrigerant mixtures and its effect on cooling performance in a heat pump system",
+     "year": 2025,
+     "venue": "Energy Conversion and Management",
+     "url": "https://reflab.snu.ac.kr/publications/journals",
+     "about": "혼합냉매의 국부 조성 변화가 히트펌프 냉방 성능에 어떤 영향을 주는지 분석한다."
+    },
+    {
+     "title": "Development and validation of a real-time heat ingress model for LNG carrier cargo tanks",
+     "year": 2025,
+     "venue": "Energy",
+     "url": "https://reflab.snu.ac.kr/publications/journals",
+     "about": "LNG 운반선 화물창으로 들어오는 열을 실시간으로 계산하는 모델을 만들고 검증한다."
+    },
+    {
+     "title": "Performance of hydrogen generation system with acid accelerated hydrolysis of solid-state sodium borohydride",
+     "year": 2025,
+     "venue": "International Journal of Hydrogen Energy",
+     "url": "https://reflab.snu.ac.kr/publications/journals",
+     "about": "고체 수소화붕소나트륨을 산으로 가수분해를 촉진해 수소를 발생시키는 시스템의 성능을 평가한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "현대자동차·기아",
+     "kind": "공동연구센터",
+     "detail": "현대차·기아가 설립한 '전기차 에너지 관리 공동연구실'의 열에너지 그룹에 참여해 고효율 냉매 기반 히트펌프 시스템과 물리 기반 히트펌프 모델을 연구한다.",
+     "year": "2023",
+     "sources": [
+      "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000081754"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publications·News/Articles·교수 소개)에는 후원·기업 과제 메뉴가 없고 기업명도 나오지 않는다. 교수 소개에 서울대 공대 산학협력 우수상(2015), 산학기술인력 관련 직책(UNITEF 원장 2013–2014)이 있으나 특정 기업과의 과제는 아니다. 뉴스 기사 목록의 현대차 언급은 포럼·인터뷰 수준이라 제외했다. 웹검색(김민수 교수 산학/공동연구/액화수소/히트펌프)에서 추가 기업 과제는 확인하지 못했다. 논문 공저자 소속은 Elsevier 페이지 접근이 막혀 확인하지 못했다.",
+   "sources": [
+    "https://reflab.snu.ac.kr/",
+    "https://reflab.snu.ac.kr/research",
+    "https://reflab.snu.ac.kr/publications/journals",
+    "https://reflab.snu.ac.kr/news/articles",
+    "https://reflab.snu.ac.kr/people/professor",
+    "https://me.snu.ac.kr/en/?p=7214",
+    "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000081754"
+   ],
+   "notes": "OpenAlex 매칭(matched_by_field)에 동명이인 논문이 섞여 있다: Physical Review E(랑주뱅 동역학), 석탄-암모니아 혼소, 신경외과 트로카, CMOS 신경 프로브 논문은 이 교수 분야가 아니다. OpenAlex에 있는 2026년 자동차 R744 냉방 사이클, 다중 증발기 공조 최적화, 액화수소 충전, LNG 운반선 가스관리 스케줄링 논문은 분야상 이 연구실 것으로 보이지만 연구실 페이지(2026-10 저장본)에는 아직 없어 목록에서 뺐다. 2025년 논문 일부는 페이지에 DOI가 없어 연구실 논문 목록 URL을 링크로 넣었다."
+  },
+  {
+   "pi": "김수용",
+   "pi_en": "Kim, Suyong",
+   "lab_ko": "열 및 반응성 시스템 설계 연구실 (TRS-DLab)",
+   "lab_en": "Thermal and Reactive Systems Design Laboratory",
+   "field": "열공학 (에너지 물질·연소, 과학 머신러닝)",
+   "url": "https://thermal.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "에너지 물질 연소",
+    "나노복합 추진제",
+    "연소파 역문제·불확실성 정량화",
+    "과학 머신러닝(KAN)",
+    "화학반응 모델 가속",
+    "열관리"
+   ],
+   "summary": "우주·국방용 에너지 물질과 연소 시스템, 청정 에너지 변환·저장, 열관리를 연구한다. 열전달과 화학반응 지식을 바탕으로 실험과 시뮬레이션에서 얻은 물리적 이해를 재료·시스템 설계 원리로 옮기는 것을 목표로 한다. 과학·공학용 머신러닝(scientific ML)도 핵심 축으로 둔다.",
+   "direction": "최근 논문은 Al/CuO 같은 나노복합 에너지 물질의 연소파·화염 안정성 실험·해석과, 연소 실험 데이터로부터 반응 속도·열물성을 역추정하고 불확실성을 정량화하는 쪽에 몰려 있다. 동시에 Kolmogorov-Arnold 네트워크(KAN)를 연소 화학 모델링에 적용하는 등 물리 기반 AI로 넓히는 중이다. 2026년 3월 부임해 새 연구실 홈페이지는 자율 시스템·피지컬 AI까지 AI for Science 범위를 넓혀 적고 있다.",
+   "recent_papers": [
+    {
+     "title": "Transition of combustion pattern of energetic thin film through controlled composition",
+     "year": 2026,
+     "venue": "Combustion and Flame",
+     "url": "https://doi.org/10.1016/j.combustflame.2026.115273",
+     "about": "조성을 조절한 에너지 물질 박막에서 연소 패턴이 어떻게 바뀌는지 분석한다."
+    },
+    {
+     "title": "Competing mechanisms governing combustion behavior in carbon-additive energetic materials",
+     "year": 2026,
+     "venue": "Proceedings of the Combustion Institute",
+     "url": "https://doi.org/10.1016/j.proci.2026.106245",
+     "about": "탄소 첨가제가 들어간 에너지 물질의 연소 거동을 좌우하는 상충 메커니즘을 규명한다."
+    },
+    {
+     "title": "Model inversion and uncertainty quantification for chemical kinetics and thermal properties from combustion waves",
+     "year": 2026,
+     "venue": "Journal of Computational Physics",
+     "url": "https://doi.org/10.1016/j.jcp.2026.115016",
+     "about": "연소파 관측으로부터 반응 속도와 열물성을 역추정하고 그 불확실성을 정량화하는 방법을 제시한다."
+    },
+    {
+     "title": "Combustion waves and flame stability in nanocomposites",
+     "year": 2025,
+     "venue": "ACS Nano",
+     "url": "https://doi.org/10.1021/acsnano.5c10174",
+     "about": "나노복합 에너지 물질에서 연소파 전파와 화염 안정성을 다룬다."
+    },
+    {
+     "title": "LeanKAN: a parameter-lean Kolmogorov-Arnold network layer with improved memory efficiency and convergence behavior",
+     "year": 2025,
+     "venue": "Neural Networks",
+     "url": "https://doi.org/10.1016/j.neunet.2025.107883",
+     "about": "메모리 효율과 수렴성을 개선한 경량 KAN 신경망 층을 제안한다."
+    },
+    {
+     "title": "ChemKANs for combustion chemistry modeling and acceleration",
+     "year": 2025,
+     "venue": "Physical Chemistry Chemical Physics",
+     "url": "https://doi.org/10.1039/D5CP02009C",
+     "about": "KAN 기반 모델로 연소 화학 반응을 모델링하고 계산을 가속한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "삼성E&A",
+     "kind": "후원",
+     "detail": "CFD와 AI로 실제 설계 문제를 다루는 석사과정 학생 연구를 삼성E&A가 지원한다고 연구실 뉴스에 적혀 있다.",
+     "year": "2026",
+     "sources": [
+      "https://thermal.snu.ac.kr/news/"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publications·News·People), 학과 교수 프로필, 웹 검색(교수 이름+서울대 기계/연소)을 확인했다. 2026년 3월 부임한 신임 교수라 산학 뉴스·공동연구 기사는 찾지 못했다. 논문 공저자 소속에서 기업은 확인되지 않았다(목록 페이지에 소속 표기 없음).",
+   "sources": [
+    "https://suyongk.github.io/",
+    "https://thermal.snu.ac.kr/",
+    "https://thermal.snu.ac.kr/research/",
+    "https://thermal.snu.ac.kr/publications/",
+    "https://thermal.snu.ac.kr/news/",
+    "https://thermal.snu.ac.kr/people/",
+    "https://me.snu.ac.kr/en/?p=23306"
+   ],
+   "notes": "OpenAlex 매칭(ambiguous)은 햅틱·전류센서 등 다른 동명이인 논문이라 전부 버렸고, 연구실 Publications 페이지 기준으로 다시 골랐다. 최근 논문 대부분은 MIT 박사후(2024~2026, Sili Deng 교수 그룹) 시절 공동연구다. 2026년 3월 부임."
+  },
+  {
+   "pi": "김아영",
+   "pi_en": "Kim, Ayoung",
+   "lab_ko": "로봇 인식 및 공간 지능 연구실",
+   "lab_en": "RPM Robotics Lab (Robust Perception and Mobile Robotics Lab)",
+   "field": "로보틱스",
+   "url": "https://ayoungk.github.io/",
+   "area": "로보틱스·제어",
+   "keywords": [
+    "SLAM",
+    "공간 AI",
+    "레이더·열화상 센서",
+    "LiDAR 위치 추정",
+    "멀티모달 오도메트리",
+    "3D 장면 이해"
+   ],
+   "summary": "로봇이 낯선 환경에서 지도를 만들며 자기 위치를 추정하는 SLAM과 공간 AI를 연구한다. 안개·어둠·먼지처럼 카메라와 LiDAR가 약한 조건에서 레이더와 열화상 카메라 같은 비전통 센서를 쓰는 인식 기술이 특징이다.",
+   "direction": "최근에는 레이더·IMU·LiDAR·다리 관절 정보를 함께 쓰는 강건한 오도메트리를 계속 내면서, 숲 같은 비정형 환경의 위치 추정으로 영역을 넓히고 있다. 동시에 3D 장면 그래프, 가우시안 스플래팅, 언어 지시 기반 파지처럼 지도 작성을 넘어 장면 이해와 조작(피지컬 AI)으로 확장하는 흐름이 보인다.",
+   "recent_papers": [
+    {
+     "title": "GaRLILEO: Gravity-aligned radar-leg-inertial enhanced odometry",
+     "year": 2026,
+     "venue": "The International Journal of Robotics Research",
+     "url": "https://doi.org/10.1177/02783649261457941",
+     "about": "보행 로봇에서 레이더·다리 관절·관성 센서를 중력 방향에 맞춰 결합해 위치를 추정하는 오도메트리를 제안한다."
+    },
+    {
+     "title": "TreeLoc++: Robust Six-DoF LiDAR Localization in Forests With a Compact Digital Forest Inventory",
+     "year": 2026,
+     "venue": "IEEE Transactions on Field Robotics",
+     "url": "https://doi.org/10.1109/tfr.2026.3710448",
+     "about": "나무 배치 정보를 압축한 디지털 산림 지도를 이용해 숲 속에서 LiDAR로 6자유도 위치를 찾는 기술이다."
+    },
+    {
+     "title": "RoEL: Robust Event-Based 3-D Line Reconstruction",
+     "year": 2026,
+     "venue": "IEEE Transactions on Robotics",
+     "url": "https://doi.org/10.1109/tro.2026.3672540",
+     "about": "이벤트 카메라 데이터로 3차원 직선 구조를 강건하게 복원하는 방법을 다룬다."
+    },
+    {
+     "title": "LEXI-SG: Monocular 3D Scene Graph Mapping With Room-Guided Feed-Forward Reconstruction",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2026.3717257",
+     "about": "단안 카메라만으로 방 단위 정보를 길잡이 삼아 실내 3D 장면 그래프 지도를 만드는 기법이다."
+    },
+    {
+     "title": "Clutt3R-Seg: Sparse-view 3D Instance Segmentation for Language-grounded Grasping in Cluttered Scenes",
+     "year": 2026,
+     "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+     "url": "https://doi.org/10.1109/icra57385.2026.11697532",
+     "about": "물건이 어지럽게 쌓인 장면에서 적은 시점 영상으로 3D 객체를 분할하고 언어 지시에 맞는 물체를 집는 방법이다."
+    },
+    {
+     "title": "TherA: Thermal-Aware Visual-Language Prompting for Controllable RGB-to-Thermal Infrared Translation",
+     "year": 2026,
+     "venue": "arXiv",
+     "url": "https://doi.org/10.48550/arxiv.2602.19430",
+     "about": "시각-언어 프롬프트로 일반 RGB 영상을 열화상 영상으로 제어 가능하게 변환해 열화상 데이터 부족을 메우려는 연구다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "LG전자",
+     "kind": "공동연구",
+     "detail": "LG전자가 주관연구개발기관인 정부 과제 '센서 인프라 협조 기반 자율주행 커넥티비티 기술 개발'(악천후 자율주행·레이더 융합 인식·적외선 카메라 측위 등)에 연구실이 참여한다.",
+     "year": "2023–2026",
+     "sources": [
+      "https://app.rndcircle.io/lab/f3170cb1-852c-4676-81c3-0551a3d6ab5b"
+     ]
+    }
+   ],
+   "industry_note": "개인 홈페이지(ayoungk.github.io)에 후원·파트너 목록은 없고, NAVER×서울대 행사 발표 이력과 Robotics and AI Institute(RAI) 방문연구 이력만 있다(연구 계약으로 확인되지 않아 제외). 연구실 사이트 rpm.snu.ac.kr은 접근이 차단돼 읽지 못했다. 현대차·기아의 서울대 로보틱스 공동연구실(2024) 기사에 '초광각 카메라 정밀 공간 인식' 과제가 있으나 담당 교수가 명시되지 않아 넣지 않았다. RnDCircle의 LG전자 항목은 과제 주관기관 정보이며 연구실의 세부 역할은 나와 있지 않다.",
+   "sources": [
+    "https://ayoungk.github.io/",
+    "https://webzine-eng.snu.ac.kr/web/snu_en/vol.06/snu_04.html",
+    "https://app.rndcircle.io/lab/f3170cb1-852c-4676-81c3-0551a3d6ab5b",
+    "https://www.kedglobal.com/automobiles/newsView/ked202410230009",
+    "https://sepri.snu.ac.kr/?p=4043"
+   ],
+   "notes": "연구실 한국어 이름은 홈페이지에 없어 입력값을 그대로 썼다. 논문은 OpenAlex 목록에서 골랐고, GaRLILEO·TherA는 교수 홈페이지 프로젝트 링크로 확인했다. 나머지도 주제(SLAM·레이더·LiDAR)가 교수 분야와 일치해 동명이인 가능성은 낮지만 연구실 논문 목록으로 직접 대조하지는 못했다."
+  },
+  {
+   "pi": "김태용",
+   "pi_en": "Kim, Taeyong",
+   "lab_ko": "나노 에너지 전달 공학 연구실",
+   "lab_en": "Nano Energy Transport and Engineering (NETE) Laboratory",
+   "field": "열공학 (나노스케일 열·에너지 전달)",
+   "url": "https://nanoheat.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "포논 열전도",
+    "방열 소재",
+    "분자동역학",
+    "초고속 분광·전자현미경",
+    "유기 골격체(COF·ZIF)",
+    "복사 냉각"
+   ],
+   "summary": "포논·전자·폴라론·엑시톤 같은 에너지 운반자가 나노 스케일에서 어떻게 이동하는지를 원자 시뮬레이션, 펌프-프로브 광분광, 초고속 전자현미경으로 연구한다. 전자기기·배터리용 방열 소재, 광전 에너지 변환 소재, 가스 저장용 유기 골격체 등 응용도 다룬다.",
+   "direction": "최근 논문은 분자동역학과 머신러닝 포텐셜을 이용해 COF·ZIF 같은 다공성 골격체와 고분자의 열전도 메커니즘을 계산으로 밝히는 쪽이 중심이다. 동시에 비탄성 광산란 분광으로 집단 음향 들뜸을 측정하는 실험 기법을 정리하며, 계산과 초고속 측정을 함께 키우고 있다.",
+   "recent_papers": [
+    {
+     "title": "A perspective on inelastic light scattering spectroscopy for probing transport of collective acoustic excitations",
+     "year": 2025,
+     "venue": "Applied Physics Letters",
+     "url": "https://doi.org/10.1063/5.0299612",
+     "about": "비탄성 광산란 분광법으로 고체 속 집단 음향 들뜸(포논)의 전달을 측정하는 방법과 전망을 정리한 관점 논문이다."
+    },
+    {
+     "title": "Thermal Transport and the Impact of Hydrogen Adsorption in Linde Type-A Zeolitic Imidazolate Frameworks",
+     "year": 2025,
+     "venue": "The Journal of Physical Chemistry C",
+     "url": "https://doi.org/10.1021/acs.jpcc.5c05421",
+     "about": "ZIF 골격체의 열전도 특성과 수소가 흡착될 때 열전달이 어떻게 바뀌는지 계산으로 분석했다."
+    },
+    {
+     "title": "High Thermal Conductivity Dominated by Thermal Phonons with Mean Free Paths Exceeding Hundred Nanometers in Three-Dimensional Covalent Organic Framework Derivatives: A Molecular Dynamics Study",
+     "year": 2025,
+     "venue": "The Journal of Physical Chemistry C",
+     "url": "https://doi.org/10.1021/acs.jpcc.5c04180",
+     "about": "3차원 COF 유도체에서 평균자유행로가 수백 nm인 포논이 높은 열전도를 주도한다는 것을 분자동역학으로 보였다."
+    },
+    {
+     "title": "Fabrication strategies for 2D halide perovskite towards next-generation optoelectronic applications",
+     "year": 2025,
+     "venue": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+     "url": "https://doi.org/10.1007/s40684-024-00663-3",
+     "about": "차세대 광전자 소자를 위한 2차원 할라이드 페로브스카이트 제작 전략을 정리한 공동 리뷰다."
+    },
+    {
+     "title": "A coarse-grained modeling scheme to characterize thermal transport properties in thermoplastic polymers",
+     "year": 2024,
+     "venue": "International Communications in Heat and Mass Transfer",
+     "url": "https://doi.org/10.1016/j.icheatmasstransfer.2024.107908",
+     "about": "열가소성 고분자의 열전달 특성을 효율적으로 예측하는 조대입자(coarse-grained) 모델링 기법을 제안했다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인, Research, Publications, News)와 학과 교수 프로필에 기업 과제·후원사·기업 경력 표기가 없다. '김태용 교수 서울대 기계 산학', '방열 소재 삼성/LG/SK/현대 과제' 웹검색에서도 이 교수와 연결된 기업 연구를 찾지 못했다(검색에 나온 현대차·기아 복사냉각 공동연구는 같은 학부 고승환 교수팀 건이라 제외).",
+   "sources": [
+    "https://nanoheat.snu.ac.kr/",
+    "https://nanoheat.snu.ac.kr/research",
+    "https://nanoheat.snu.ac.kr/publications",
+    "https://nanoheat.snu.ac.kr/news",
+    "https://me.snu.ac.kr/snu__professor/%EA%B9%80%ED%83%9C%EC%9A%A9-kim-taeyong/"
+   ],
+   "notes": "OpenAlex 매칭(ambiguous)에 동명이인이 많이 섞여 있다. 수소취성 스테인리스강, HELB 폭발파, 원자력 합금 산화, 박막 트랜지스터, 강유전체 메모리, 광배선, 냉각탑 커플링 논문은 이 교수 것이 아니어서 제외했다. 연구실 Publications 페이지에 실린 2024~2025 논문 5편만 사용했다. 2022년 9월 부임(학과 프로필)."
+  },
+  {
+   "pi": "김호영",
+   "pi_en": "Kim, Ho-Young",
+   "lab_ko": "마이크로유체 및 소프트물질 연구실",
+   "lab_en": "Microfluids & Soft Matter Laboratory",
+   "field": "마이크로유체 및 소프트물질",
+   "url": "https://fluids.snu.ac.kr/",
+   "area": "유체",
+   "keywords": [
+    "마이크로유체",
+    "소프트물질",
+    "생체모사",
+    "소프트 로봇",
+    "액체 로봇",
+    "군집 로봇",
+    "인공근육"
+   ],
+   "summary": "마이크로·나노 스케일 유체, 생체 유체, 젤·입자·껍질 같은 소프트물질의 역학을 고속 가시화와 스케일링 분석, 수치해석으로 연구한다. 동식물의 메커니즘을 규명해 형태가 바뀌는 기계, 생체모사 시스템, 제조 공정에 응용한다.",
+   "direction": "최근에는 자연 현상 규명(제비꽃 씨앗 발사, 사막뿔도마뱀의 물 수집)과 함께 이를 로봇·장치로 옮기는 연구가 많다. 액체 로봇, 링크봇 군집, 자기·유전 엘라스토머 인공근육처럼 소프트 로봇·구동기 쪽 비중이 커지고 있고, 신경망으로 군집 거동을 제어하는 등 AI 활용도 시작했다.",
+   "recent_papers": [
+    {
+     "title": "Soil water harvest inspired by desert horned lizards, Phrynosoma platyrhinos",
+     "year": 2026,
+     "venue": "Proceedings of the National Academy of Sciences",
+     "url": "https://doi.org/10.1073/pnas.2609344123",
+     "about": "사막뿔도마뱀이 피부 모세관으로 흙 속 물을 모으는 원리를 밝혀 오염된 흙에서 물을 얻는 장치로 옮긴다."
+    },
+    {
+     "title": "Viola seed pod architecture shapes sequential, force-augmented pinching",
+     "year": 2026,
+     "venue": "Science",
+     "url": "https://doi.org/10.1126/science.aed2953",
+     "about": "제비꽃 씨앗 꼬투리가 지퍼처럼 닫히며 씨앗을 하나씩 힘을 키워 튕겨 내는 구조 원리를 규명한다."
+    },
+    {
+     "title": "A reconfigurable dielectric elastomer actuator via phase-transitional ferrofluid enables sustainable operation",
+     "year": 2026,
+     "venue": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.aeb7409",
+     "about": "상변화 자성유체를 써서 형태를 바꾸고 손상돼도 복구되는 유전 엘라스토머 인공근육을 만든다."
+    },
+    {
+     "title": "Elasto-magnetic instabilities for amplified actuation and mechanical memory",
+     "year": 2026,
+     "venue": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-025-68225-y",
+     "about": "탄성-자기 불안정성을 이용해 구동을 증폭하고 기계적 기억 기능을 구현한다."
+    },
+    {
+     "title": "Particle-armored liquid robots",
+     "year": 2025,
+     "venue": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.adt5888",
+     "about": "입자 껍질을 두른 물방울 로봇이 좁은 틈을 통과하고 분리·합체하는 액체 로봇을 구현한다."
+    },
+    {
+     "title": "Emergent functional dynamics of link-bots",
+     "year": 2025,
+     "venue": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.adu8326",
+     "about": "센서나 연산 없이 연결된 단순 로봇들이 집단으로 이동·탐색하는 창발적 거동을 보인다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "코스맥스",
+     "kind": "공동연구",
+     "detail": "서울대-코스맥스 TIC를 통해 김호영 교수와 협업해 맞춤형 화장품을 즉석 제조하는 디바이스 '맥스페이스(maXpace)'를 개발했고, CES 2026 혁신상을 받았다.",
+     "year": "2025",
+     "sources": [
+      "https://www.cosmorning.com/mobile/article.html?no=51571"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Publications·Press)와 웹 검색(산학·공동개발)을 확인했다. Press 페이지에 코스맥스 CES 2026 혁신상 기사가 있어 기사 원문에서 협업을 확인했다. 그 밖의 기업 과제·창업은 찾지 못했다.",
+   "sources": [
+    "https://fluids.snu.ac.kr/",
+    "https://fluids.snu.ac.kr/publication.html",
+    "https://fluids.snu.ac.kr/press.html",
+    "https://www.cosmorning.com/mobile/article.html?no=51571"
+   ],
+   "notes": "OpenAlex 목록에 동명이인 논문이 섞여 있다(GaN HEMT 오믹 접촉, 몰리브덴 CMP, 악교정 수술 후 과두 흡수 등은 이 교수 분야가 아님). 논문은 연구실 Publications 페이지 기준으로 골랐다."
+  },
+  {
+   "pi": "도형록",
+   "pi_en": "Do, Hyungrok",
+   "lab_ko": "반응성 유동 실험실",
+   "lab_en": "Reacting Flow Laboratory",
+   "field": "기계공학(연소·추진)",
+   "url": "https://rfl.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "레이저 진단",
+    "레이저 유도 플라즈마 분광(LIBS)",
+    "가스터빈 연소기",
+    "연소 불안정",
+    "수소 연소",
+    "극초음속 흡입구",
+    "램제트/스크램제트"
+   ],
+   "summary": "레이저 흡수·레이저 유도 플라즈마 분광 같은 레이저 진단 기법으로 연소장과 유동을 계측하는 연구를 한다. 가스터빈 모델 연소기의 연소 불안정과 화염 특성, 그리고 스크램제트·램제트용 극초음속 흡입구 설계와 불시동 제어를 함께 다룬다.",
+   "direction": "수소 혼소 선회화염의 열음향 불안정, 액체·기체 연료 연소기의 복사 특성처럼 탈탄소 가스터빈 연소 쪽 실험이 늘고 있다. 극초음속 분야에서는 대리 모델·전역 최적화로 흡입구를 역설계하는 데이터 기반 설계로 넓히고 있고, 레이저 분광 신호에도 물리 기반 머신러닝을 접목하고 있다.",
+   "recent_papers": [
+    {
+     "title": "Design and optimization of a fuselage-integrated diverterless supersonic intake for ramjet vehicles",
+     "year": 2026,
+     "venue": "Aerospace Science and Technology",
+     "url": "https://doi.org/10.1016/j.ast.2026.113190",
+     "about": "램제트 비행체 동체와 일체화한 다이버터리스 초음속 흡입구(DSI)를 설계하고 최적화한다."
+    },
+    {
+     "title": "Thermoacoustic instability analysis using spectral proper orthogonal decomposition for hydrogen-enriched swirl flames at elevated pressures",
+     "year": 2026,
+     "venue": "Applied Thermal Engineering",
+     "url": "https://doi.org/10.1016/j.applthermaleng.2026.132810",
+     "about": "고압에서 수소를 섞은 선회화염의 열음향 불안정을 스펙트럼 POD로 분해해 분석한다."
+    },
+    {
+     "title": "Spectrally resolved visible–near-infrared radiation in gas-fueled and liquid-fueled swirl combustors",
+     "year": 2026,
+     "venue": "Fuel",
+     "url": "https://doi.org/10.1016/j.fuel.2026.140182",
+     "about": "기체·액체 연료 선회 연소기에서 나오는 가시광–근적외선 복사를 파장별로 측정해 비교한다."
+    },
+    {
+     "title": "Measurement of reaction progress variable in a low-swirl combustor using oxygen absorption lines in early-stage broadband emission spectra of laser-induced plasmas",
+     "year": 2026,
+     "venue": "Combustion and Flame",
+     "url": "https://doi.org/10.1016/j.combustflame.2025.114532",
+     "about": "레이저 유도 플라즈마 초기 광대역 방출광의 산소 흡수선을 이용해 저선회 연소기의 반응 진행도를 측정한다."
+    },
+    {
+     "title": "Physics-informed data-driven species classification and gas density estimation using spectrally dispersed Spontaneous Rayleigh-Brillouin scattering",
+     "year": 2025,
+     "venue": "Optics & Laser Technology",
+     "url": "https://doi.org/10.1016/j.optlastec.2025.112651",
+     "about": "자발 레일리-브릴루앙 산란 스펙트럼에 물리 기반 데이터 기법을 적용해 기체 종류를 분류하고 밀도를 추정한다."
+    },
+    {
+     "title": "Identification of hydrocarbon molecules using emission spectra of femtosecond laser-induced plasma",
+     "year": 2025,
+     "venue": "Optics Express",
+     "url": "https://doi.org/10.1364/oe.558919",
+     "about": "펨토초 레이저 유도 플라즈마의 방출 스펙트럼으로 탄화수소 분자를 구별하는 방법을 다룬다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "한화에어로스페이스",
+     "kind": "공동저자",
+     "detail": "적층제조로 만든 신형 수소 버너 개발 논문을 한화에어로스페이스 연구진 7명과 함께 ASME Turbo Expo에서 발표했다.",
+     "year": "",
+     "sources": [
+      "https://asme-turboexpo.secure-platform.com/a/solicitations/223/sessiongallery/15401/application/123608"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Publications)에는 후원·프로젝트 페이지가 없다. 학과 교수 프로필에는 한국전력공사 감사패(2019)와 초장사정 화력체계 과학기술그룹 자문위원(2020~2022) 이력만 있어 산학과제로 보지 않았다. 한국어 뉴스 검색에서 기업 과제 기사는 찾지 못했다. 한화에어로스페이스 공동 발표의 개최 연도는 페이지에 나오지 않아 비워 뒀다.",
+   "sources": [
+    "https://rfl.snu.ac.kr/",
+    "https://rfl.snu.ac.kr/publication/",
+    "https://me.snu.ac.kr/?p=3397",
+    "https://asme-turboexpo.secure-platform.com/a/solicitations/223/sessiongallery/15401/application/123608"
+   ],
+   "notes": "OpenAlex 매칭 논문은 연구실 Publications 목록과 일치한다. Combustion and Flame 논문은 OpenAlex에 2025, 연구실 목록에 2026(283권)으로 적혀 있어 권호 기준 2026으로 적었다. 정정문(Corrigendum)은 제외했다."
+  },
+  {
+   "pi": "민경덕",
+   "pi_en": "Min, Kyoungdoug",
+   "lab_ko": "동력공학 연구실",
+   "lab_en": "SNU Automotive Laboratory (SNUAL)",
+   "field": "자동차 동력원",
+   "url": "http://snual.snu.ac.kr/",
+   "area": "자동차·모빌리티",
+   "keywords": [
+    "수소 엔진",
+    "PEM 연료전지 모델링",
+    "연료전지 전기차",
+    "배터리 열관리",
+    "LES 연소 해석",
+    "저탄소 연료"
+   ],
+   "summary": "자동차 동력원의 탈탄소화를 목표로 수소 내연기관 연소, 전기차 배터리 열관리, 연료전지 시스템 모델링과 내구성을 연구한다. 단기통 수소 직분사 엔진 실험과 대와류모사(LES) 같은 수치해석, 차량 단위 시스템 모델링을 함께 쓴다.",
+   "direction": "최근 논문은 수소 직분사 엔진의 NOx 저감과 희박연소 엔진의 사이클 변동 해석 같은 엔진 연구를 이어가면서, 대형 연료전지 트럭 전체를 묶는 다중 스케일 모델과 보조기기 최적화처럼 차량 시스템 수준 연료전지 연구 비중이 커지고 있다. 메탄올 혼합 연료의 온실가스 배출 평가처럼 연료 측면의 탈탄소 연구도 한다.",
+   "recent_papers": [
+    {
+     "title": "Integrated multiscale modeling and coordinated balance-of-plant optimization to maximize vehicle system efficiency in a heavy-duty fuel cell electric vehicle",
+     "year": 2026,
+     "venue": "Applied Energy",
+     "url": "https://doi.org/10.1016/j.apenergy.2026.128258",
+     "about": "대형 연료전지 트럭의 공기 공급·열관리·스택을 하나로 묶은 모델을 만들고, 보조기기 제어를 최적화해 차량 시스템 효율을 약 4% 높인다."
+    },
+    {
+     "title": "Curl turbulent kinetic energy as a flame-surface-related Indicator for cycle-to-cycle variation in LES of lean-burn spark-ignition engines",
+     "year": 2026,
+     "venue": "Applied Thermal Engineering",
+     "url": "https://doi.org/10.1016/j.applthermaleng.2026.131711",
+     "about": "희박연소 가솔린 엔진 LES에서 화염 신장과 연관된 새 난류 지표(Curl TKE)로 사이클 간 연소 변동을 설명한다."
+    },
+    {
+     "title": "Tank-to-Wheel Greenhouse Gas Emissions of Methanol–Gasoline Blends: Vehicle Emissions and Fuel-Based Emission Factors",
+     "year": 2026,
+     "venue": "Energies",
+     "url": "https://doi.org/10.3390/en19194657",
+     "about": "메탄올-가솔린 혼합 연료를 여러 차량에 넣고 주행 중 CO2·메탄·아산화질소 배출을 측정해 배출계수를 산정한다."
+    },
+    {
+     "title": "NOx reduction in hydrogen-fueled direct-injected spark ignition (DISI) engine using post-injection strategy: Experimental and chemical kinetics approaches",
+     "year": 2025,
+     "venue": "Energy",
+     "url": "https://doi.org/10.1016/j.energy.2025.136085",
+     "about": "수소 직분사 엔진에서 팽창 행정 중 수소를 추가 분사하는 후분사 전략으로 NOx를 줄이는 방법을 실험과 화학반응 해석으로 검증한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "현대자동차·기아",
+     "kind": "공동연구센터",
+     "detail": "현대차·기아 '전기차 에너지 관리 공동연구실'의 eP(전동 파워트레인) 그룹을 맡아 배터리 열관리 개발 프로세스와 배터리 액침 냉각 시스템을 연구한다.",
+     "year": "2023",
+     "sources": [
+      "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000081754"
+     ]
+    },
+    {
+     "company": "현대자동차그룹",
+     "kind": "공동연구",
+     "detail": "서울대 웹진 소개에 따르면 현대차그룹과 전기차 에너지·열관리 공동연구실로 오랜 협력을 이어 오며 배터리 셀·팩 냉각 최적화와 열폭주 모델을 연구한다.",
+     "year": "",
+     "sources": [
+      "https://webzine-eng.snu.ac.kr/web/snu_en/vol.06/snu_05.html"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(snual.snu.ac.kr)가 http·https 모두 열리지 않아 후원·프로젝트 페이지는 확인하지 못했다. 서울대 웹진, 기계공학부 열공학 페이지, 현대차그룹 보도자료, 웹검색(민경덕 교수 산학협력/현대자동차 공동연구)을 확인했다. 2026년 메탄올 논문 공저자 소속은 한국석유관리원(공공기관)으로 기업이 아니다. Elsevier 논문 페이지는 접근이 막혀 다른 논문의 공저자 소속·사사는 확인하지 못했다.",
+   "sources": [
+    "https://webzine-eng.snu.ac.kr/web/snu_en/vol.06/snu_05.html",
+    "https://me.snu.ac.kr/en/?p=7214",
+    "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000081754",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6452524",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6025679",
+    "https://www.mdpi.com/1996-1073/19/19/4657",
+    "https://ideas.repec.org/a/eee/energy/v324y2025ics036054422501727x.html"
+   ],
+   "notes": "연구실 홈페이지 접속 실패(robots.txt 확인 불가). 영문 연구실명 SNU Automotive Laboratory는 기계공학부 열공학 페이지 기준이고 한국어명은 입력 자료 기준이다. 논문은 SSRN·MDPI·RePEc에서 저자(Kyoungdoug Min, 서울대)를 확인한 4편만 넣었다. OpenAlex 목록의 다른 연료전지 모델링·버스 열관리·수소 DISI MBT·고니켈 배터리 열화 논문도 분야상 이 연구실 것으로 보이지만 저자를 직접 확인하지 못해 뺐다."
+  },
+  {
+   "pi": "박상욱",
+   "pi_en": "Park, Sangwook",
+   "lab_ko": "친환경 에너지 및 나노열 연구실",
+   "lab_en": "CLean Energy & Nanoheat (CLEAN) Laboratory",
+   "field": "열 및 에너지 공학 (청정수소, 온실가스 업사이클링, AI 기반 에너지 시스템)",
+   "url": "https://www.hydrogen.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "수전해 그린수소",
+    "메탄 열분해(청록수소)",
+    "CO2 전기환원·건식개질",
+    "촉매 설계",
+    "AI 이상탐지",
+    "기술경제성 분석(TEA)·디지털트윈"
+   ],
+   "summary": "수전해와 메탄 열분해로 청정 수소를 만들고 저장하는 기술, CO2·메탄 같은 온실가스와 폐기물을 유용한 연료·화학물질로 바꾸는 업사이클링을 연구한다. 나노·마이크로 촉매를 합성하고 실험실 규모 모듈로 성능을 검증한 뒤, 기술경제성 분석과 디지털트윈으로 스케일업 공정을 제안한다. AI를 이용한 열공정 예측·최적화도 한 축이다.",
+   "direction": "2026년 논문은 초저백금 수전해 촉매, 용융 GaBi 메탄 열분해 촉매, 해수 기반 CO2 메탄화, 건식개질 등 촉매·전기화학 쪽 성과가 중심이다. 동시에 반도체 제조장비 이상탐지, 지문방지 성능 정량화 같은 산업용 AI 논문이 늘고 있어, 에너지 실험 연구에 AI·데이터 기반 산업 응용을 붙여 넓히는 흐름이다. 특허 출원(국내·미국·EU·일본)도 활발하다.",
+   "recent_papers": [
+    {
+     "title": "Facile Sprayed and Electro-Activated Ultra-Low Pt Loading Catalyst for Hydrogen Evolution Reaction and PEM Water Electrolysis",
+     "year": 2026,
+     "venue": "Small",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.74847",
+     "about": "스프레이와 전기 활성화로 백금 사용량을 크게 줄인 수소발생 촉매를 만들어 PEM 수전해에 적용한다."
+    },
+    {
+     "title": "Molten GaBi Catalyst for Low-Carbon, Cost-Effective Hydrogen via Moderate-Temperature Methane Pyrolysis",
+     "year": 2026,
+     "venue": "Chemical Engineering Journal",
+     "url": "https://www.sciencedirect.com/science/article/pii/S1385894726048060",
+     "about": "용융 GaBi 금속 촉매로 비교적 낮은 온도에서 메탄을 열분해해 저탄소·저비용 수소를 만든다."
+    },
+    {
+     "title": "Step-Aware Cross-View Transformer for Unsupervised Semiconductor Manufacturing Equipment Anomaly Detection",
+     "year": 2026,
+     "venue": "IEEE Internet of Things Journal",
+     "url": "https://ieeexplore.ieee.org/document/11456978",
+     "about": "반도체 제조장비 센서 데이터에서 공정 단계를 고려한 트랜스포머로 비지도 이상탐지를 한다."
+    },
+    {
+     "title": "Artificial Intelligence Framework for Universal Quantification of Surficial Anti-fingerprint Performance",
+     "year": 2026,
+     "venue": "International Journal of Intelligent Systems",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1155/int/3069561",
+     "about": "표면의 지문방지 성능을 AI로 일관되게 정량 평가하는 프레임워크를 제안한다."
+    },
+    {
+     "title": "Chelation-enabled efficient CO2 electroreduction to methane in natural seawater using low-coordinated Cu catalyst",
+     "year": 2026,
+     "venue": "Applied Catalysis B: Environment and Energy",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0926337326000809",
+     "about": "저배위 구리 촉매와 킬레이트 전략으로 천연 해수에서 CO2를 메탄으로 전기환원한다."
+    },
+    {
+     "title": "Thermodynamically Balanced Conversions of CH4 and CO2 by Dual-phase NiFe on Al2O3 Catalysts for Highly Efficient Dry Reforming",
+     "year": 2026,
+     "venue": "Chemical Engineering Journal",
+     "url": "https://www.sciencedirect.com/science/article/pii/S1385894726004699",
+     "about": "이중상 NiFe/Al2O3 촉매로 메탄과 CO2 전환을 열역학적으로 균형 맞춰 건식개질 효율을 높인다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "두산에너빌리티",
+     "kind": "공동연구",
+     "detail": "연구실 뉴스에 두산에너빌리티와의 연구 협력이 적혀 있다(세부 과제 내용은 미공개).",
+     "year": "2026",
+     "sources": [
+      "https://www.hydrogen.snu.ac.kr/news"
+     ]
+    },
+    {
+     "company": "LG전자",
+     "kind": "공동연구",
+     "detail": "연구실 뉴스에 LG전자와의 연구 협력이 2023년 7월, 2024년 8월, 2026년 6월 세 차례 적혀 있다.",
+     "year": "2023, 2024, 2026",
+     "sources": [
+      "https://www.hydrogen.snu.ac.kr/news"
+     ]
+    },
+    {
+     "company": "삼성전자",
+     "kind": "공동연구",
+     "detail": "연구실 뉴스에 삼성전자와의 연구 협력이 2022년 3월과 2025년 10월에 적혀 있다.",
+     "year": "2022, 2025",
+     "sources": [
+      "https://www.hydrogen.snu.ac.kr/news"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publications·News), 학과 교수 프로필, 웹 검색(교수 이름+서울대 기계 수소 공동연구/산학)을 확인했다. 기업 협력은 모두 연구실 뉴스의 한 줄 기록이라 과제명·규모는 알 수 없다. 이 밖에 태재연구재단(재단) 협력(2022), 졸업생 삼성SDI 입사 기록이 있다. 반도체 장비 이상탐지 논문은 기업 과제와의 연관이 의심되지만 출처로 확인되지 않아 넣지 않았다. 뉴스 검색에서는 다른 교수(한정우, 이원영 등) 기사만 나왔다.",
+   "sources": [
+    "https://www.hydrogen.snu.ac.kr/",
+    "https://www.hydrogen.snu.ac.kr/research",
+    "https://www.hydrogen.snu.ac.kr/publications",
+    "https://www.hydrogen.snu.ac.kr/news",
+    "https://me.snu.ac.kr/en/?p=7727"
+   ],
+   "notes": "OpenAlex 매칭(ambiguous, Sang-Wook Park)은 무선전력전송·OLED·딱정벌레 분류 등 동명이인 논문이 섞인 완전한 오매칭이라 전부 버리고 연구실 Publications 페이지 기준으로 다시 골랐다. 2026년 9월 부교수 승진."
+  },
+  {
+   "pi": "박용래",
+   "pi_en": "Park, Yong-Lae",
+   "lab_ko": "소프트 로봇 및 바이오닉스 연구실",
+   "lab_en": "Soft Robotics and Bionics Lab (SRBL)",
+   "field": "로봇공학",
+   "url": "https://softrobotics.snu.ac.kr/",
+   "area": "로보틱스·제어",
+   "keywords": [
+    "소프트 로봇",
+    "인공근육",
+    "소프트 센서",
+    "웨어러블 로봇",
+    "가변 강성 구조",
+    "햅틱"
+   ],
+   "summary": "생체에서 영감을 받은 소프트 로봇, 소프트 센서·구동기 소재, 유연 전자소자를 연구한다. 이를 재활·보조용 소프트 웨어러블 기기, 능동 의수·보조기, 수술 도구, 햅틱 장치에 적용한다.",
+   "direction": "최근에는 액정 탄성체·액체금속·갈륨 같은 기능성 소재로 감지와 구동을 한 몸에 담는 '지능형' 인공근육과 구동기 쪽으로 무게가 실리고 있다. 동시에 들기 보조 슈트, 잼밍 기반 가변 강성 웨어러블처럼 사람 몸에 입히는 응용과 햅틱 피드백 장치로 넓히는 중이다.",
+   "recent_papers": [
+    {
+     "title": "TESCLA: A Fully Soft Electromagnetic Linear Actuator With Continuous Bending Enabled by Liquid‐Metal Solenoids",
+     "year": 2026,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.74642",
+     "about": "액체금속 솔레노이드로 만든 완전 연성 전자기 선형 구동기로, 휘어진 상태에서도 연속적으로 구동된다."
+    },
+    {
+     "title": "Bio‐Inspired Artificial Muscle‐Tendon Complex of Liquid Crystal Elastomer for Bidirectional Afferent‐Efferent Signal Transmission",
+     "year": 2026,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.71898",
+     "about": "근육-힘줄 구조를 본떠 액정 탄성체에 액체금속 채널을 넣어 움직이면서 자기 힘과 길이를 감지하는 인공근육을 만들었다."
+    },
+    {
+     "title": "Sandwich Jamming-Based Variable Stiffness Structures With User-Defined Degrees of Freedom for Soft Wearable Devices",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2026.3668999",
+     "about": "샌드위치 잼밍 방식으로 원하는 자유도만 남기고 굳힐 수 있는 가변 강성 구조를 소프트 웨어러블 기기에 적용한다."
+    },
+    {
+     "title": "Compact Vibrotactile Impact Actuator With Compliant Structures and Magnetic Springs for Directional Haptic Feedback",
+     "year": 2026,
+     "venue": "IEEE/ASME Transactions on Mechatronics",
+     "url": "https://doi.org/10.1109/tmech.2026.3722170",
+     "about": "유연 구조와 자석 스프링으로 방향성 있는 촉각 자극을 주는 소형 충격형 진동 구동기를 개발했다."
+    },
+    {
+     "title": "All‐3D‐Printed Multi‐Environment Modular Microrobots Powered by Large‐Displacement Dielectric Elastomer Microactuators",
+     "year": 2025,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.202507503",
+     "about": "큰 변위를 내는 유전 탄성체 마이크로 구동기를 써서 전부 3D 프린팅으로 만든 다환경 모듈형 마이크로 로봇이다."
+    },
+    {
+     "title": "Design of a Fully-Soft Lift-Assist Wearable Suit Powered by Flat Inflatable Artificial Muscles",
+     "year": 2025,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2025.3541377",
+     "about": "납작한 공압 인공근육으로 구동되는 완전 연성 들기 보조 웨어러블 슈트를 설계했다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "네오펙트(Neofect)",
+     "kind": "공동연구센터",
+     "detail": "박용래 교수가 부센터장인 서울대 소프트로봇 연구센터(SRRC, 공학연구센터)의 참여기업으로 올라 있다(센터 단위 연계).",
+     "year": "2016–2022",
+     "sources": [
+      "https://www.srrc.snu.ac.kr/about-srrc"
+     ]
+    },
+    {
+     "company": "큐렉소(Curexo)",
+     "kind": "공동연구센터",
+     "detail": "서울대 소프트로봇 연구센터(SRRC)의 참여기업으로, 박용래 교수는 센터 부센터장이다(센터 단위 연계).",
+     "year": "2016–2022",
+     "sources": [
+      "https://www.srrc.snu.ac.kr/about-srrc"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지에는 후원 기업 목록이 없고 Okawa Foundation 연구비 수상만 언급된다. 최근 서울대 보도자료 2건(인공근육 2026, 허리 보조 슈트 2024)은 과기정통부·산업부·한국연구재단 지원만 밝혔고 기업 공동연구는 없었다(허리 슈트 논문 제1저자가 현재 삼성전자 재직 중이라는 소속 정보만 있음). SRRC 참여기업은 센터 전체 기준이라 이 연구실과의 직접 과제인지는 확인하지 못했다. 웨어러블 스타트업 리보디스 기사는 조규진 교수 연구실 기반으로, 이 연구실과 무관했다.",
+   "sources": [
+    "https://softrobotics.snu.ac.kr/",
+    "https://snurnd.snu.ac.kr/node/2244",
+    "https://snurnd.snu.ac.kr/node/1895",
+    "https://www.srrc.snu.ac.kr/about-srrc",
+    "https://m.etnews.com/20260226000146"
+   ],
+   "notes": "홈페이지에 Korean 연구실명과 논문 링크가 없어 한국어 이름은 입력값을 썼다. 인공근육 논문은 서울대 보도자료(2026.4)로 확인했고, 나머지 논문은 OpenAlex 목록에서 골랐으며 주제가 연구실 분야와 일치한다. OpenAlex에 같은 논문(TESCLA, 인공근육)이 DOI 두 개로 중복돼 있다."
+  },
+  {
+   "pi": "박종우",
+   "pi_en": "Park, Frank Chongwoo",
+   "lab_ko": "로봇 자동화 연구실",
+   "lab_en": "Robotics Laboratory, Seoul National University",
+   "field": "로보틱스",
+   "url": "https://sites.google.com/robotics.snu.ac.kr/fcp/",
+   "area": "로보틱스·제어",
+   "keywords": [
+    "로봇 조작",
+    "로봇 학습",
+    "생성 모델·확산 모델",
+    "임피던스 제어",
+    "관절형 물체 인식",
+    "기하학적 기계학습"
+   ],
+   "summary": "로봇의 모델링·식별·제어와 파지·조작·운동 계획을 리 군(Lie group) 같은 기하학적 수학 위에서 연구한다. 최근에는 로봇 학습과 기계학습·수학적 데이터 과학을 결합해 조작 정책과 동역학 모델을 학습하는 연구가 중심이다.",
+   "direction": "최근 논문은 확산·흐름 기반 생성 모델과 VLA(비전-언어-행동) 모델을 로봇 조작에 쓰되, 임피던스 제어나 리만 다양체 위 안정 동역학 같은 고전 제어·기하 이론을 붙여 접촉이 많은 작업을 안정적으로 하려는 방향이다. 부분 시야 이미지로 장면 형상과 관절형 물체를 인식하는 3D 인식 연구도 늘고 있다.",
+   "recent_papers": [
+    {
+     "title": "Constraint-Decomposed Impedance Control from Generative Policy for Articulated Object Manipulation",
+     "year": 2026,
+     "venue": "Conference on Robot Learning (CoRL) 2026",
+     "url": "https://doi.org/10.48550/arxiv.2610.16316",
+     "about": "생성형 정책이 낸 동작을 구속 방향별로 나눠 임피던스 제어로 실행해 문·서랍 같은 관절형 물체를 다루는 방법이다."
+    },
+    {
+     "title": "CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation",
+     "year": 2026,
+     "venue": "Conference on Robot Learning (CoRL) 2026",
+     "url": "https://compvla.github.io/",
+     "about": "VLA 모델이 동작과 함께 시간에 따라 변하는 강성까지 예측하게 해 접촉이 많은 조작 성공률을 높였다."
+    },
+    {
+     "title": "Zero-Shot Scene Geometry Recognition From Sparse Partial-View Images: Leveraging Generative Diffusion Models for Robotic Manipulation Tasks",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2026.3732999",
+     "about": "적은 수의 부분 시야 이미지만으로 확산 모델을 활용해 장면의 3D 형상을 추가 학습 없이 복원하고 조작에 쓰는 연구다."
+    },
+    {
+     "title": "Value Gradient Sampler: Learning Invariant Value Functions for Equivariant Diffusion Sampling",
+     "year": 2026,
+     "venue": "AISTATS 2026",
+     "url": "https://arxiv.org/abs/2502.13280",
+     "about": "대칭성을 지키는 가치 함수를 학습해 확산 기반 샘플링을 효율화하는 기계학습 방법이다."
+    },
+    {
+     "title": "Behavior-Controllable Stable Dynamics Models on Riemannian Configuration Manifolds",
+     "year": 2025,
+     "venue": "IEEE Transactions on Robotics",
+     "url": "https://ieeexplore.ieee.org/document/11314787",
+     "about": "리만 다양체 위에서 안정성이 보장되고 거동을 조절할 수 있는 로봇 동역학 모델을 학습하는 방법이다."
+    },
+    {
+     "title": "ScrewSplat: An End-to-End Method for Articulated Object Recognition",
+     "year": 2025,
+     "venue": "Conference on Robot Learning (CoRL) 2025",
+     "url": "https://doi.org/10.48550/arxiv.2508.02146",
+     "about": "가우시안 스플래팅과 스크류 축 표현을 결합해 관절형 물체의 형상과 관절 구조를 한 번에 인식한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "세이지(SAIGE)",
+     "kind": "창업",
+     "detail": "박종우 교수가 공동대표로 있는 AI 머신비전(딥러닝 외관검사 소프트웨어 SAIGE Vision) 기업으로, 교수 연구실 출신과 함께 2017년 설립했고 주요 고객으로 삼성SDI가 언급된다.",
+     "year": "2017",
+     "sources": [
+      "https://thevc.kr/saige",
+      "https://kast.or.kr/kr/member/member_view.php?idx=6325"
+     ]
+    },
+    {
+     "company": "Microsoft Research Asia",
+     "kind": "공동저자",
+     "detail": "CompVLA(CoRL 2026) 논문에 Microsoft Research Asia 소속 연구자가 공저자로 참여했다.",
+     "year": "2026",
+     "sources": [
+      "https://compvla.github.io/"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지에는 Sponsors/Projects 페이지가 없다. 세이지 관련 내용은 더브이씨(공동대표 박종우·홍영석, 2017년 1월 설립), 한림원 회원 정보, 잡플래닛 창립멤버 인터뷰(https://www.jobplanet.co.kr/contents/news-2203/세이지의-창립멤버를-만나다: 교수 제안으로 연구실 학생들과 창업, 삼성SDI 고객)로 확인했다. '박종우 교수 서울대 로봇 산학/삼성 공동연구' 검색의 한경 기사 두 건은 다른 교수 이야기라 제외했다.",
+   "sources": [
+    "https://sites.google.com/robotics.snu.ac.kr/fcp/",
+    "https://sites.google.com/robotics.snu.ac.kr/fcp/publications/articles",
+    "https://kast.or.kr/kr/member/member_view.php?idx=6325",
+    "https://thevc.kr/saige",
+    "https://www.jobplanet.co.kr/contents/news-2203/세이지의-창립멤버를-만나다",
+    "https://compvla.github.io/"
+   ],
+   "notes": "OpenAlex 목록의 IEEE RAM 편집자 글·추모 기사, Science Robotics 토론 글은 연구 논문이 아니어서 제외했다. 홈페이지에 한국어 연구실 이름이 없어 입력값(로봇 자동화 연구실)을 썼다. CompVLA는 DOI가 없어 프로젝트 페이지 링크를 넣었다."
+  },
+  {
+   "pi": "박형민",
+   "pi_en": "Park, Hyungmin",
+   "lab_ko": "다상 유동 및 유동 가시화 연구실",
+   "lab_en": "Multiphase Flow & Flow Visualization Laboratory (MFFV)",
+   "field": "유체역학",
+   "url": "https://mffv.snu.ac.kr/",
+   "area": "유체",
+   "keywords": [
+    "다상유동",
+    "기포류",
+    "액적 충돌",
+    "입자 부유 유동",
+    "유동 가시화",
+    "해양 기름 유출",
+    "딥러닝 유동 계측"
+   ],
+   "summary": "기포·액적·입자가 섞인 다상유동을 실험과 유동 가시화로 연구한다. 기포 플룸, 액적 충돌, 기능성 표면, 유체역학 기반 로봇, 딥러닝을 이용한 유동 계측을 다룬다.",
+   "direction": "최근 논문은 기포 커튼·플룸의 형태와 표면 확산, 젖음성이 다른 벽에 부딪히는 기포, 비혼합 액적 충돌처럼 기포·액적 기초 현상에 집중한다. 해양 기름 유출 대응, 세탁기 드럼 내부 유동, 웨이퍼 액적 충돌처럼 산업 응용 주제도 함께 다루며, 이벤트 카메라 3D 입자추적 같은 새 계측 기법을 쓰고 있다. 2026년에는 한경원 교수팀과 키리가미 호흡 센서도 공동 연구했다.",
+   "recent_papers": [
+    {
+     "title": "Experimental study on the impacts of a single rising bubble on inclined walls with different wettability",
+     "year": 2026,
+     "venue": "Experiments in Fluids",
+     "url": "https://doi.org/10.1007/s00348-026-04343-7",
+     "about": "떠오르는 기포 하나가 젖음성이 다른 경사 벽에 부딪힐 때의 거동을 실험으로 분석한다."
+    },
+    {
+     "title": "Analysis of near-surface spreading and fountain formation in bubble plumes and curtains",
+     "year": 2026,
+     "venue": "Physics of Fluids",
+     "url": "https://doi.org/10.1063/5.0347593",
+     "about": "기포 플룸과 기포 커튼이 수면 근처에서 퍼지고 분수처럼 솟는 현상을 분석한다."
+    },
+    {
+     "title": "Challenges of fluid mechanics in dealing with marine oil spills",
+     "year": 2026,
+     "venue": "Physical Review Fluids",
+     "url": "https://doi.org/10.1103/tmdb-6s2p",
+     "about": "해양 기름 유출 대응에서 유체역학이 풀어야 할 과제를 정리한 초청 논문이다."
+    },
+    {
+     "title": "Comparative morphological analysis between bubble curtains and bubble plumes",
+     "year": 2026,
+     "venue": "International Journal of Multiphase Flow",
+     "url": "https://doi.org/10.1016/j.ijmultiphaseflow.2026.105734",
+     "about": "기포 커튼과 기포 플룸의 형태 차이를 비교 분석한다."
+    },
+    {
+     "title": "From singular jets to compound droplets: viscosity and inertia control of immiscible drop-pool impact dynamics",
+     "year": 2026,
+     "venue": "Journal of Colloid and Interface Science",
+     "url": "https://doi.org/10.1016/j.jcis.2026.141762",
+     "about": "섞이지 않는 액체 풀에 액적이 떨어질 때 점성과 관성이 제트·복합 액적 형성을 어떻게 결정하는지 밝힌다."
+    },
+    {
+     "title": "Liquid flows induced in a rotating drum with different fill ratios",
+     "year": 2025,
+     "venue": "Scientific Reports",
+     "url": "https://www.nature.com/articles/s41598-024-84579-7",
+     "about": "채움 비율이 다른 회전 드럼 안에서 생기는 액체 유동을 분석한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "LG전자 H&M사업본부",
+     "kind": "공동연구",
+     "detail": "연구실과 LG전자 H&M이 공동 연구한 텀블러 세척기가 서울대 301동에 설치됐다(일회용 컵 사용 줄이기 목적).",
+     "year": "2023",
+     "sources": [
+      "https://mffv.snu.ac.kr/"
+     ]
+    },
+    {
+     "company": "세메스(SEMES)",
+     "kind": "후원",
+     "detail": "세메스가 후원하는 제10회 KSME-SEMES 오픈이노베이션 챌린지에서 회전 웨이퍼 가장자리 액적 충돌을 이벤트 카메라 3D 입자추적으로 연구한 과제로 대상을 받았다.",
+     "year": "2025",
+     "sources": [
+      "https://mffv.snu.ac.kr/"
+     ]
+    },
+    {
+     "company": "LG",
+     "kind": "후원",
+     "detail": "제5회 KSME-LG 퓨처 홈테크 챌린지에서 유연한 수동 유동 가이드를 이용한 저소음·고효율 기류 제어 아이디어로 은상을 받았다.",
+     "year": "2026",
+     "sources": [
+      "https://mffv.snu.ac.kr/"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인 Latest news·Journal), 학과 교수 프로필, 웹 검색(LG전자 공동연구)을 확인했다. 학과 프로필에 삼성전자 기술자문(2016~2018, 2022)과 LG연암 연구지원(2019)이 있으나 구체적 연구 협력 설명이 없어 목록에서 뺐다. 2025년 회전 드럼 논문은 세탁기 관련 주제로 보이지만 공저자 소속을 확인하지 못했다(논문 페이지 접속 실패).",
+   "sources": [
+    "https://mffv.snu.ac.kr/",
+    "https://mffv.snu.ac.kr/journal/",
+    "https://me.snu.ac.kr/en/?p=7694"
+   ],
+   "notes": "OpenAlex 목록의 플라즈마 합성·리튬/아연 이온 배터리·배터리 재활용 논문은 동명이인으로 보이며 연구실 논문 목록에 없다. 'Squid funnels...', 'shear-thickening suspensions', 'viscous drop into a well', 'turbulent round jets' 논문도 연구실 목록에 없어 본인 논문인지 확인하지 못했다. 논문은 연구실 Journal 페이지 기준으로 골랐다."
+  },
+  {
+   "pi": "송성진",
+   "pi_en": "Song, Seung Jin",
+   "lab_ko": "터보기계 연구실",
+   "lab_en": "Turbomachinery Laboratory (TML)",
+   "field": "유체공학",
+   "url": "https://www.tml.snu.ac.kr/",
+   "area": "유체",
+   "keywords": [
+    "가스터빈",
+    "축류 압축기·터빈",
+    "림 실·퍼지 유동",
+    "터보펌프 인듀서 캐비테이션",
+    "혼류 펌프 로터다이나믹스",
+    "초임계 CO2 압축기"
+   ],
+   "summary": "추진·발전용 가스터빈의 압축기·터빈 공력 성능과 손실, 디스크 캐비티 퍼지 유동과 림 실링을 실험 위주로 연구한다. 로켓 터보펌프 인듀서의 캐비테이션 불안정, 산업용 원심·혼류 터보기계의 로터다이나믹 힘과 초임계 CO2 압축기 응축 문제도 다룬다.",
+   "direction": "고속카메라 가시화 데이터를 딥러닝으로 바로 분류하는 캐비테이션 불안정 판별, 다중 센서의 베이지안 융합 기반 측정 불확도 평가처럼 기존 실험 연구에 데이터 기반 기법을 더하고 있다. 터빈 림 실의 스월러 설계, 혼류 펌프 로터다이나믹 강성·감쇠력 등 실제 기계 설계와 맞닿은 주제가 꾸준하다.",
+   "recent_papers": [
+    {
+     "title": "Deep Learning-Based Identification of Cavitation Instabilities in Turbopump Inducers Using Raw Visualization Data",
+     "year": 2026,
+     "venue": "Journal of Fluids Engineering",
+     "url": "https://doi.org/10.1115/1.4071348",
+     "about": "터보펌프 인듀서 가시화 원본 영상을 딥러닝으로 분석해 캐비테이션 불안정 유형을 자동 판별한다."
+    },
+    {
+     "title": "Effect of the outer stator swirler on wheel space sealing performance",
+     "year": 2026,
+     "venue": "Journal of Mechanical Science and Technology",
+     "url": "https://doi.org/10.1007/s12206-026-0622-1",
+     "about": "정익 쪽 외측 스월러가 터빈 휠 스페이스의 고온가스 유입 차단(실링) 성능에 주는 영향을 분석한다."
+    },
+    {
+     "title": "Uncertainty Evaluation in sCO2 Compressor Performance Measurement via Bayesian Fusion of Multiple Sensors",
+     "year": 2026,
+     "venue": "ASME Turbo Expo 2026",
+     "url": "https://doi.org/10.1115/gt2026-176956",
+     "about": "여러 센서 측정값을 베이지안으로 융합해 초임계 CO2 압축기 성능 측정의 불확도를 평가한다."
+    },
+    {
+     "title": "Rotordynamic Damping Forces in a Mixed-Flow Pump With a Shrouded Impeller",
+     "year": 2026,
+     "venue": "ASME Turbo Expo 2026",
+     "url": "https://doi.org/10.1115/gt2026-178024",
+     "about": "슈라우드 임펠러를 가진 혼류 펌프에서 발생하는 로터다이나믹 감쇠력을 분석한다."
+    },
+    {
+     "title": "Analysis of Rotordynamic Stiffness Forces in a Mixed-Flow Pump With a Shrouded Impeller",
+     "year": 2025,
+     "venue": "Journal of Fluids Engineering",
+     "url": "https://doi.org/10.1115/1.4069436",
+     "about": "같은 혼류 펌프에서 누설 유동이 만드는 로터다이나믹 강성력을 분석한다."
+    },
+    {
+     "title": "Impact of Flow Rate on Turbopump Inducer Blade-to-Blade Interaction During Local Cavitation Instability",
+     "year": 2025,
+     "venue": "Journal of Fluids Engineering",
+     "url": "https://doi.org/10.1115/1.4068040",
+     "about": "국부 캐비테이션 불안정이 생길 때 유량에 따라 인듀서 블레이드 사이 상호작용이 어떻게 달라지는지 실험으로 분석한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "한화테크윈(현 한화에어로스페이스)",
+     "kind": "공동연구센터",
+     "detail": "한화테크윈과 서울대가 '한화테크윈-서울대 가스터빈 및 동력시스템 연구센터'를 세우고 송성진 교수가 서울대 측 센터장을 맡아 가스터빈·압축기·sCO2 엔진 기술을 개발하기로 했다.",
+     "year": "2016",
+     "sources": [
+      "https://newspim.com/news/view/20160525000367"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Journal·Faculty·Purge flow 페이지)는 '산업계와 긴밀히 협력'한다고만 하고 기업명은 없다. 2024~2026년 기업 과제·공저 기사는 검색에서 찾지 못했다. 공동연구센터는 2016년 설립 기사라 현재 운영 여부는 확인하지 못했다. 최근 논문 출판사 페이지(ASME)는 요청 제한으로 공저자 소속을 확인하지 못했다.",
+   "sources": [
+    "https://www.tml.snu.ac.kr/",
+    "https://tml.snu.ac.kr/research",
+    "https://tml.snu.ac.kr/journal",
+    "https://tml.snu.ac.kr/faculty",
+    "https://gt.snu.ac.kr/seungjin-song",
+    "https://www.tml.snu.ac.kr/purge-flow",
+    "https://newspim.com/news/view/20160525000367"
+   ],
+   "notes": "OpenAlex matched_by_field지만 논문 주제(인듀서 캐비테이션, 림 실, 혼류 펌프)가 연구실 연구 분야·Journal 목록과 일치한다. 연구실 Journal 목록은 2025년까지만 올라와 있어 2026년 논문은 OpenAlex 기준이다. 홈페이지에 한국어 연구실 이름이 없어 입력값을 썼다."
+  },
+  {
+   "pi": "송한호",
+   "pi_en": "Song, Han Ho",
+   "lab_ko": "어드밴스드 에너지 시스템 연구실",
+   "lab_en": "Advanced Energy System Laboratory (AESLab)",
+   "field": "열공학",
+   "url": "https://aesl.co.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "연료전지 하이브리드 시스템",
+    "전과정평가(LCA)",
+    "수소 정책",
+    "전기차 에너지 관리",
+    "수전해",
+    "희박연소 점화"
+   ],
+   "summary": "연료전지·하이브리드 동력 시스템, 전기차 에너지 관리, 수소 생산, 연료 분무와 점화 같은 에너지 변환 기술을 열역학 모델링과 실험으로 연구한다. 운송 연료와 차량의 전과정평가(LCA)와 청정수소 인센티브 같은 에너지 정책 분석도 함께 한다.",
+   "direction": "최근에는 엔진 점화·연소 실험(2024–2025)을 이어가면서도 강화학습·시퀀스 모델·물리 기반 제어 같은 데이터 기반 차량 에너지 제어와, 청정수소 인센티브·전력망 한계배출 분석 같은 정책·시스템 분석 비중이 커지고 있다. 항공기용 연료전지 시스템과 투명 셀을 쓴 수전해 유동 실험처럼 수소 응용 분야도 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "Improving NOx emission prediction in ICEVs by recovering aftertreatment-induced time-delayed OBD correlations via sequence-to-sequence approach",
+     "year": 2026,
+     "venue": "International Journal of Engine Research",
+     "url": "https://doi.org/10.1177/14680874261419159",
+     "about": "후처리 장치 때문에 생기는 시간 지연을 시퀀스-투-시퀀스 모델로 반영해 내연기관차 OBD 데이터로 NOx 배출을 더 정확히 예측한다."
+    },
+    {
+     "title": "Improving the efficiency of fuel cell systems for aircraft propulsion: A comparative study of turbo-compressor and conventional systems",
+     "year": 2026,
+     "venue": "Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering",
+     "url": "https://doi.org/10.1177/09544100261419895",
+     "about": "항공기 추진용 연료전지 시스템에서 터보 압축기 방식과 기존 방식을 비교해 효율을 높이는 구성을 찾는다."
+    },
+    {
+     "title": "Empirically observed structural change in marginal emission response of a nuclear-constrained power system under rising solar penetration",
+     "year": 2026,
+     "venue": "International Journal of Electrical Power & Energy Systems",
+     "url": "https://doi.org/10.1016/j.ijepes.2026.112068",
+     "about": "원전 비중이 큰 전력망에서 태양광 보급이 늘면서 전력 수요 변화에 따른 한계 배출량이 어떻게 달라졌는지 실측 자료로 분석한다."
+    },
+    {
+     "title": "Influence of titanium wire flow channel on two-phase flow characteristics in a proton exchange membrane water electrolyzer employing a transparent cell",
+     "year": 2026,
+     "venue": "International Journal of Hydrogen Energy",
+     "url": "https://doi.org/10.1016/j.ijhydene.2025.152540",
+     "about": "투명 셀로 PEM 수전해 내부를 관찰해 티타늄 와이어 유로가 기액 이상유동에 주는 영향을 분석한다."
+    },
+    {
+     "title": "Novel physics-informed approach controller for adaptive battery thermal management in electric vehicles",
+     "year": 2025,
+     "venue": "Applied Thermal Engineering",
+     "url": "https://doi.org/10.1016/j.applthermaleng.2025.128555",
+     "about": "물리 정보를 반영한 제어기로 전기차 배터리 열관리를 운전 상황에 맞게 조절한다."
+    },
+    {
+     "title": "Optimization of emission-based sliding-premium incentive policy for clean energy market: A case study of clean hydrogen producers and importers",
+     "year": 2025,
+     "venue": "Applied Energy",
+     "url": "https://doi.org/10.1016/j.apenergy.2025.125710",
+     "about": "청정수소 생산자와 수입자를 대상으로 배출량에 따라 지원금이 달라지는 인센티브 정책을 최적화한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "현대자동차·기아",
+     "kind": "공동연구센터",
+     "detail": "현대차·기아 '전기차 에너지 관리 공동연구실'의 에너지 흐름 분석 그룹을 맡아 시뮬레이션 기반 최적 에너지 제어 전략을 연구한다.",
+     "year": "2023",
+     "sources": [
+      "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000081754"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publications·News)에는 후원·프로젝트 메뉴와 기업명이 없다. 교수 개인 프로필(gt.snu.ac.kr)에 보쉬 북미 연구소 연구원(2009–2010)·자문(2012) 경력이 있으나 교수 임용 전후 개인 경력이라 연구실 산학 항목에서는 뺐다. 웹검색(송한호 교수 산학/공동연구/현대·SK·LG)에서 위 공동연구실 외 기업 과제는 찾지 못했다. 논문 공저자 소속은 연구실 목록에 나오지 않아 확인하지 못했다.",
+   "sources": [
+    "https://aesl.co.kr/",
+    "https://aesl.co.kr/research/intro",
+    "https://aesl.co.kr/goods/goods_list?cate=001",
+    "https://aesl.co.kr/board/board_list?code=notice",
+    "https://gt.snu.ac.kr/hanho-song",
+    "https://me.snu.ac.kr/en/?p=7214",
+    "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000081754"
+   ],
+   "notes": "연구실 홈페이지에 공식 한국어 이름은 'AESLab'으로만 나와 있어 한국어명은 입력 자료를 따랐다. 수전해 논문은 연구실 목록에 2026년, OpenAlex에 2025년으로 다르게 표기되어 연구실 표기를 따랐다. OpenAlex의 미국 45V 수소 세액공제, 수소 선박 추진 LCA, 전기차 선호도 선택실험 논문은 분야상 이 연구실 것으로 보이지만 연구실 목록에서 직접 확인하지 못해 뺐다."
+  },
+  {
+   "pi": "신용대",
+   "pi_en": "Shin, Yongdae",
+   "lab_ko": "생체 시스템 공학 연구실",
+   "lab_en": "The Shin Lab (Exploring and Engineering Cellular Machines)",
+   "field": "바이오공학 (세포 상분리·메카노바이올로지)",
+   "url": "https://sites.google.com/view/shinlab/home",
+   "area": "바이오·의공학",
+   "keywords": [
+    "액체-액체 상분리",
+    "생체분자 응집체(condensate)",
+    "광유전학",
+    "염색질·핵 메카노바이올로지",
+    "단일분자 이미징",
+    "합성 응집체 공학"
+   ],
+   "summary": "세포와 조직을 능동적인 연성 물질로 보고, 생체분자들이 상분리로 만드는 응집체(condensate)가 세포 조직화와 기능을 어떻게 만드는지 물리적으로 연구한다. 빛으로 응집체를 켜고 끄는 광유전학 도구, 고해상도 측정·조작 기술, 나노-바이오 인터페이스 플랫폼을 개발한다. 이를 바탕으로 세포를 설계해 새로운 치료법으로 잇는 것을 목표로 한다.",
+   "direction": "최근 논문은 응집체의 물성(점성·고체화 정도)이 mRNA 번역 억제, 시냅스 단백질 조직, 텔로미어 복제, 암유전자 발현 같은 생리 기능과 어떻게 연결되는지를 밝히는 쪽으로 가고 있다. 생물학·의대 그룹과의 공동연구가 많고, 기계적 자극에 대한 핵·염색질 반응(메카노센싱)으로도 범위를 넓히고 있다. 질병(유잉육종 등) 표적화 가능성까지 언급하는 응용 지향이 늘고 있다.",
+   "recent_papers": [
+    {
+     "title": "Temporal Stretch-Induced Nuclear Mechanosensing Coordinates Early Chromatin Accessibility and Genome Protection",
+     "year": 2025,
+     "venue": "Advanced Science",
+     "url": "https://doi.org/10.1002/advs.202510554",
+     "about": "섬유아세포를 짧게 반복 인장하면 핵이 부드러워지고 염색질 접근성이 바뀌어 DNA 손상을 막는다는 것을 보인다(공저자 참여)."
+    },
+    {
+     "title": "Enhancement of CEP215 dynamics for spindle pole assembly during mitosis",
+     "year": 2025,
+     "venue": "Journal of Cell Science",
+     "url": "https://doi.org/10.1242/jcs.263542",
+     "about": "세포분열 때 중심체 단백질 CEP215의 이동성이 커져야 방추체 극이 제대로 조립된다는 것을 밝힌다."
+    },
+    {
+     "title": "Prion-like domain mediated phase separation of ARID1A promotes oncogenic potential of Ewing's sarcoma",
+     "year": 2024,
+     "venue": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-024-51050-0",
+     "about": "염색질 리모델링 인자 ARID1A의 상분리 응집체가 유잉육종의 암 유전자 발현을 키운다는 것을 보인다."
+    },
+    {
+     "title": "Optogenetic control of mRNA condensation reveals an intimate link between condensate material properties and functions",
+     "year": 2024,
+     "venue": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-024-47442-x",
+     "about": "빛으로 특정 mRNA를 응집체에 가두는 기술을 만들고, 응집체가 단단할수록 단백질 발현이 더 억제됨을 보인다."
+    },
+    {
+     "title": "Thermodynamic modulation of gephyrin condensation by inhibitory synapse components",
+     "year": 2024,
+     "venue": "Proceedings of the National Academy of Sciences",
+     "url": "https://doi.org/10.1073/pnas.2313236121",
+     "about": "억제성 시냅스 구성 요소들이 게피린 단백질의 상분리를 열역학적으로 조절하는 원리를 밝힌다."
+    },
+    {
+     "title": "Disruption of G-quadruplex dynamicity by BRCA2 abrogation instigates phase separation and break-induced replication at telomeres",
+     "year": 2024,
+     "venue": "Nucleic Acids Research",
+     "url": "https://doi.org/10.1093/nar/gkae251",
+     "about": "BRCA2가 없으면 텔로미어의 G-사중나선 구조가 굳어 상분리와 절단유도 복제가 일어남을 보인다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "Cell & Matter Corporation(셀앤매터)",
+     "kind": "공동저자",
+     "detail": "2025년 Advanced Science 인장 메카노센싱 논문의 공저자 2명(단국대 그룹)이 이 회사 소속을 함께 표기했다. 신용대 교수 본인의 기업 과제는 아니다.",
+     "year": "2025",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12850466"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publication), 서울대 연구성과 뉴스(snurnd, snu.ac.kr highlights), 웹 검색(교수 이름+산학/공동연구/창업), 논문 PMC 페이지의 소속·이해상충·연구비를 확인했다. 연구비는 한국연구재단·서울대 과제로만 확인되고, 교수 연구실 차원의 기업 공동연구·기술이전·창업은 찾지 못했다.",
+   "sources": [
+    "https://sites.google.com/view/shinlab/home",
+    "https://sites.google.com/view/shinlab/research",
+    "https://sites.google.com/view/shinlab/publication",
+    "https://snurnd.snu.ac.kr/node/1936",
+    "https://www.snu.ac.kr/research/highlights?bbsidx=147072&md=v",
+    "https://journals.biologists.com/jcs/article/138/10/jcs263542/368042/Enhancement-of-CEP215-dynamics-for-spindle-pole",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11297139/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12850466"
+   ],
+   "notes": "홈페이지 Publication 페이지에는 2024년 논문 3편까지만 있어, 2025년 논문은 저널/PMC 페이지에서 저자 확인 후 넣었다. Advanced Science 2025 논문에서는 교수 소속이 '서울대 바이오엔지니어링 협동과정'으로 표기되어 있고 교신저자는 아니다. OpenAlex의 Holotomography(2024) 리뷰는 저자 참여를 확인하지 못해 뺐다."
+  },
+  {
+   "pi": "안성훈",
+   "pi_en": "Ahn, Sung-Hoon",
+   "lab_ko": "혁신설계 및 통합생산 연구실",
+   "lab_en": "Innovative Design & Integrated Manufacturing Lab",
+   "field": "설계 생산",
+   "url": "https://fab.snu.ac.kr/",
+   "area": "고체·설계·생산",
+   "keywords": [
+    "연속섬유 복합재 격자",
+    "소프트 로봇",
+    "인공근육(IPMC)",
+    "정밀·지속가능 생산",
+    "음향 메타구조",
+    "LLM 기반 로봇"
+   ],
+   "summary": "복합재 구조물 설계·제조, 소프트 재료와 인공근육 구동기, 정밀가공·지속가능 생산을 함께 다루는 설계·생산 연구실이다. 스마트 재료를 이용한 구조 건전성 모니터링과 적정기술·저가 로봇 연구도 한다.",
+   "direction": "최근에는 연속 탄소섬유로 만든 초경량 격자 구조와 금속-복합재 접합처럼 경량 구조 제조 쪽 성과가 두드러진다. 동시에 LLM 기반 음성 명령 로봇, 생성형 역설계, 소리로 기계 고장을 진단하는 음향 필터처럼 AI와 로봇을 생산 현장에 접목하는 방향으로 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "Mesoscale carbon fiber lattices with foam-like weight and bulk strength",
+     "year": 2026,
+     "venue": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-026-72105-4",
+     "about": "연속 탄소섬유 한 가닥을 3차원으로 감아 이음매 없는 격자를 만들어 폼처럼 가벼우면서 콘크리트 수준 강도를 내는 복합재를 개발했다."
+    },
+    {
+     "title": "Flexural performance of all-composite sandwich beams with modular continuous-fiber lattice cores",
+     "year": 2026,
+     "venue": "Composites Part A: Applied Science and Manufacturing",
+     "url": "https://doi.org/10.1016/j.compositesa.2026.109988",
+     "about": "모듈형 연속섬유 격자 코어를 쓴 전(全)복합재 샌드위치 보의 굽힘 성능을 분석한다."
+    },
+    {
+     "title": "Practical Human–Robot Interaction (HRI) through Large Language Model (LLM)-based Voice-to-Action Systems",
+     "year": 2026,
+     "venue": "International Journal of Precision Engineering and Manufacturing",
+     "url": "https://doi.org/10.1007/s12541-026-01573-x",
+     "about": "대형 언어 모델로 음성 명령을 로봇 동작으로 바꾸는 실용적인 인간-로봇 상호작용 시스템을 다룬다."
+    },
+    {
+     "title": "Three-Finger Borescope-Mounted IPMC Gripper",
+     "year": 2026,
+     "venue": "Soft Robotics",
+     "url": "https://doi.org/10.1177/21695172261441906",
+     "about": "내시경(보어스코프) 끝에 다는 이온성 고분자-금속 복합체(IPMC) 기반 세 손가락 그리퍼를 개발했다."
+    },
+    {
+     "title": "Continuum Arm With a Gear-Synchronized Backbone for Repeatable and Load-Bearing Grasp-and-Store Manipulation",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2026.3663818",
+     "about": "기어로 동기화한 척추 구조로 하중을 견디며 반복적으로 물체를 잡아 보관하는 연속체 로봇 팔이다."
+    },
+    {
+     "title": "소리로 기계 고장 진단하는 하드웨어 음향 필터 (Mechanical Systems and Signal Processing 게재 연구)",
+     "year": 2025,
+     "venue": "Mechanical Systems and Signal Processing",
+     "url": "https://snurnd.snu.ac.kr/node/2326",
+     "about": "회로 없이 특정 주파수만 증폭하는 파이프형 간섭 메타구조로 소음 속 기계 고장 신호를 잡아내는 음향 센서를 제안한다(원제목은 확인하지 못해 보도자료 제목을 적음)."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지에 Sponsors/Projects 페이지와 기업명이 없었다. 최근 보도자료 2건(탄소섬유 격자 2026: 한국연구재단 중견연구, 음향 필터 2025: 산업부·KIAT 인재양성 사업)은 정부 지원만 밝혔다. RnDCircle에는 '철강 공정 AI 예지보전·이동형 자율로봇'(2024–2027), '제조 파운데이션 모델'(2025–2028) 과제가 있으나 주관·참여 기업이 나와 있지 않다. 포스코 M.AX 철강 AI 기사(뉴시스 2026.6)에는 안성훈 교수가 언급되지 않아 연결하지 않았다.",
+   "sources": [
+    "https://fab.snu.ac.kr/",
+    "https://snurnd.snu.ac.kr/node/2243",
+    "https://snurnd.snu.ac.kr/node/2326",
+    "https://app.rndcircle.io/lab/b3d9f4bb-fca3-46a6-9ad6-45090c90b01a",
+    "https://www.newsis.com/view/NISX20260613_0003668023"
+   ],
+   "notes": "홈페이지에 한국어 연구실명과 논문 목록이 없어 한국어 이름은 입력값을 썼다. 탄소섬유 격자·음향 필터 논문은 서울대 보도자료로 확인, 나머지는 OpenAlex 목록에서 골랐고 주제가 연구실 분야와 일치한다. 음향 필터 논문은 DOI를 확인하지 못해 보도자료 링크를 넣었다."
+  },
+  {
+   "pi": "양진규",
+   "pi_en": "Yang, Jinkyu",
+   "lab_ko": "트랜스포머티브 아키텍쳐 연구실 (STAR Lab)",
+   "lab_en": "SNU Transformative ARchitecture Laboratory (STAR Lab)",
+   "field": "기계/항공우주공학 (구조역학·메타물질)",
+   "url": "https://starlab.snu.ac.kr/",
+   "area": "고체·설계·생산",
+   "keywords": [
+    "종이접기(오리가미) 구조",
+    "기계적 메타물질",
+    "비선형 파동·솔리톤",
+    "전개형 구조",
+    "진동 절연",
+    "위상학적 격자"
+   ],
+   "summary": "종이접기·키리가미에서 영감을 얻은 경량·전개형 구조와 기계적 메타물질을 연구한다. 비선형 파동(솔리톤, 로그 웨이브)과 위상학적 현상 같은 구조 속 에너지 전달을 이론·실험으로 다루고, 우주·항공 구조물과 진동·충격 완화에 응용한다.",
+   "direction": "2025~2026년 논문을 보면 메타물질 속 비선형 파동 물리를 깊게 파는 동시에, 강체 종이접기 기구학 시뮬레이션 프레임워크와 상태공간 제어 모델 같은 계산·설계 도구를 정비하고 있다. 물리 정보 신경망(PINN)으로 종이접기 메타물질 전개를 설계하는 등 AI 기반 설계로도 넓히는 중이다.",
+   "recent_papers": [
+    {
+     "title": "Unveiling solitonic collisions in mechanical metamaterials",
+     "year": 2026,
+     "venue": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.aeb0489",
+     "about": "기계적 메타물질에서 솔리톤 파동끼리 충돌할 때 일어나는 현상을 실험과 모델로 밝혔다."
+    },
+    {
+     "title": "Mechanical metamaterials with penetrating struts for tunable low-frequency bandgaps",
+     "year": 2026,
+     "venue": "npj Metamaterials",
+     "url": "https://doi.org/10.1038/s44455-026-00031-y",
+     "about": "서로 관통하는 지지대 구조로 저주파 대역에서 진동을 막는 밴드갭을 조절할 수 있는 메타물질을 만들었다(이호원 교수와 공동)."
+    },
+    {
+     "title": "A unified framework for kinematic simulation of rigid-foldable structures",
+     "year": 2026,
+     "venue": "Journal of Computational Design and Engineering",
+     "url": "https://doi.org/10.1093/jcde/qwag053",
+     "about": "강체로 접히는 종이접기 구조의 움직임을 통일된 방식으로 시뮬레이션하는 계산 프레임워크를 제시했다."
+    },
+    {
+     "title": "Topological edge states and amplitude-dependent delocalization in quasiperiodic elliptically geared lattices",
+     "year": 2026,
+     "venue": "Physical Review Applied",
+     "url": "https://doi.org/10.1103/z7hy-sgwj",
+     "about": "타원 기어로 만든 준주기 격자에서 위상학적 경계 상태와 진폭에 따른 파동 비국소화를 분석했다."
+    },
+    {
+     "title": "Physics-informed neural networks for programmable origami metamaterials with controlled deployment",
+     "year": 2025,
+     "venue": "Materials Horizons",
+     "url": "https://doi.org/10.1039/D5MH01607J",
+     "about": "물리 정보 신경망으로 원하는 전개 거동을 갖는 종이접기 메타물질을 설계하는 방법이다."
+    },
+    {
+     "title": "Controllability analysis of origami dynamics via state-space modeling",
+     "year": 2025,
+     "venue": "Materials & Design",
+     "url": "https://doi.org/10.1016/j.matdes.2025.114771",
+     "about": "종이접기 구조의 동역학을 상태공간 모델로 표현해 제어 가능성을 분석했다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인, Research, Journal, Patent, Media Coverage, International Collaboration)에 국내 기업 후원·과제 표기가 없다. Patent 목록 4건에도 기업 출원인 표기가 없다. Media Coverage에 'A&A partners with Chomarat, JCATI ...'(워싱턴대 항공우주학과 기사 제목)가 있으나 교수 연구실과의 관계가 페이지에서 확인되지 않아 넣지 않았다. International Collaboration은 이미지만 있어 읽지 못했다. '양진규 교수 서울대 산학/기업/현대/삼성' 검색에서 관련 기사를 찾지 못했다.",
+   "sources": [
+    "https://starlab.snu.ac.kr/",
+    "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub3_1",
+    "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub3_2",
+    "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub5_1",
+    "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub5_2"
+   ],
+   "notes": "OpenAlex 목록(Nature Communications 삼진 컴퓨팅, 로그 웨이브, AIAA 전개형 날개 등)은 분야가 맞지만 연구실 Journal 페이지(저장본)에서 직접 확인한 논문만 넣었다. Journal 페이지 상위 3건은 연도 표시가 없어 DOI·OpenAlex 기준 2026으로 적었다."
+  },
+  {
+   "pi": "오주환",
+   "pi_en": "Oh, Joo Hwan",
+   "lab_ko": "인공구조 기반 혁신 연구실",
+   "lab_en": "MetaStructure based Innovation Laboratory (MetaStructure Lab.)",
+   "field": "고체역학 및 설계",
+   "url": "https://metastruct.snu.ac.kr/",
+   "area": "고체·설계·생산",
+   "keywords": [
+    "탄성 메타물질",
+    "음향 메타물질",
+    "Willis 메타물질",
+    "밴드갭·진동 제어",
+    "수중 음향",
+    "강화학습 위상최적화"
+   ],
+   "summary": "자연에 없는 성질을 갖도록 미세 구조를 설계한 탄성·음향 메타물질과 메타구조를 연구한다. 극한 메타물질, 다중물리 메타구조, 메타구조 설계 방법을 세 축으로 진동과 파동을 제어한다.",
+   "direction": "최근에는 Willis 메타물질과 비국소 메타물질(Metaspire)처럼 파동을 더 정밀하게 다루는 새 플랫폼을 제시하는 한편, 강화학습 기반 위상최적화로 머플러·수중 흡음 코팅을 설계하는 쪽으로 넓히고 있다. 수중 방음 패널, 저주파 굽힘파 밴드갭 등 실용 소음·진동 저감 응용도 늘고 있다.",
+   "recent_papers": [
+    {
+     "title": "Nonlocal Metaspire: A Scalable Elastic Material Platform With Decoupled Mechanical Modes",
+     "year": 2026,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.73822",
+     "about": "단위 셀을 규칙적으로 회전시켜 장거리 상호작용 구조를 넣은, 확장 가능한 비국소 탄성 메타물질 플랫폼을 제시한다."
+    },
+    {
+     "title": "An efficient reinforcement learning action strategy for topology optimization: application to muffler design",
+     "year": 2026,
+     "venue": "Structural and Multidisciplinary Optimization",
+     "url": "https://doi.org/10.1007/s00158-025-04244-z",
+     "about": "요소별 Q값 순서로 재료를 채우는 강화학습 전략으로 머플러의 투과 손실을 최대화하는 위상최적화를 효율화한다."
+    },
+    {
+     "title": "Continuous action reinforcement learning for topology optimization via capped-simplex projection",
+     "year": 2026,
+     "venue": "Computer Methods in Applied Mechanics and Engineering",
+     "url": "https://doi.org/10.1016/j.cma.2026.119446",
+     "about": "연속 행동 강화학습을 위상최적화에 적용하는 투영 기법을 제안한다."
+    },
+    {
+     "title": "Design of underwater coatings for broadband acoustic absorption using reinforcement learning-based topology optimization",
+     "year": 2026,
+     "venue": "The Journal of the Acoustical Society of America",
+     "url": "https://doi.org/10.1121/10.0042389",
+     "about": "강화학습 기반 위상최적화로 넓은 대역에서 소리를 흡수하는 수중 코팅을 설계한다."
+    },
+    {
+     "title": "Phase-controllable elastic impedance matching via Willis metamaterials",
+     "year": 2026,
+     "venue": "Physical Review Applied",
+     "url": "https://doi.org/10.1103/6622-xpm5",
+     "about": "Willis 메타물질로 위상까지 조절하며 서로 다른 매질 간 탄성파 임피던스를 맞춘다."
+    },
+    {
+     "title": "Tailoring low-frequency complete flexural bandgap with rotation-stiffening meta-plate",
+     "year": 2026,
+     "venue": "International Journal of Mechanical Sciences",
+     "url": "https://doi.org/10.1016/j.ijmecsci.2026.112121",
+     "about": "회전 강성을 이용한 메타 판으로 저주파 굽힘파를 완전히 막는 밴드갭을 만든다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인·Publications·Announcements)와 웹 검색(산학·공동연구·현대/삼성/국방)을 확인했으나 기업 협력 근거를 찾지 못했다. 2026년 Metaspire 연구는 한국연구재단 과제와 한국표준과학연구원 장비 지원으로 수행됐고 기업 참여는 없다.",
+   "sources": [
+    "https://metastruct.snu.ac.kr/",
+    "https://metastruct.snu.ac.kr/publications/international-journals",
+    "https://www.newswire.co.kr/newsRead.php?no=1038616",
+    "https://scholarworks.sookmyung.ac.kr/item/2f8e59b0-25df-4b86-bdf0-98bc73660293"
+   ],
+   "notes": "연구실 Publications 페이지가 2023년까지만 갱신돼 있어 최근 논문은 OpenAlex(matched) 목록에서 골랐다. Metaspire(보도자료)와 머플러 강화학습 논문(기관 저장소)은 본인 논문으로 확인했고, 나머지 4편은 OpenAlex 매칭과 연구 분야 일치로만 판단했다."
+  },
+  {
+   "pi": "윤병동",
+   "pi_en": "Youn, Byeng Dong",
+   "lab_ko": "초자율화 인공지능 연구실",
+   "lab_en": "Hyperautonomy Artificial Intelligence Lab (HAI Lab)",
+   "field": "기계공학(PHM·산업 AI)",
+   "url": "http://hai.snu.ac.kr/",
+   "area": "AI·시뮬레이션",
+   "keywords": [
+    "고장 진단·예지보전(PHM)",
+    "회전기계 진동 신호",
+    "제조 파운데이션 모델",
+    "Physical AI",
+    "딥 오퍼레이터 네트워크",
+    "메타표면 생성 설계"
+   ],
+   "summary": "회전기계·모터·배터리 등 산업 설비의 고장 진단과 예지보전(PHM)을 신호처리와 딥러닝으로 연구한다. 최근에는 제조 데이터를 학습한 제조 파운데이션 모델(MFM), 설계 자동화(DFM), Physical AI를 연구실의 세 축으로 내세운다.",
+   "direction": "개별 고장 진단 모델에서 다양한 제조 업무에 쓰는 파운데이션 모델(MxFM, 2026년 리더연구 선정)과 LLM 기반 시뮬레이션 자동화로 넓어지고 있다. 설명 가능한 어텐션·센서 중요도 해석, 처음 보는 고장 식별 같은 신뢰성 측면을 강화하고, 생성형 트랜스포머로 메타표면·금형을 설계하는 연구도 늘고 있다.",
+   "recent_papers": [
+    {
+     "title": "Multi-scale signal transformer with signal processing-based attention interpretation for fault diagnosis of rotating machinery under variable speed conditions",
+     "year": 2026,
+     "venue": "Reliability Engineering & System Safety",
+     "url": "https://doi.org/10.1016/j.ress.2026.112243",
+     "about": "속도가 변하는 회전기계의 고장을 다중 스케일 트랜스포머로 진단하고 어텐션을 신호처리 관점에서 해석한다."
+    },
+    {
+     "title": "An adapter-enhanced, Fourier feature deep operator network for fault severity estimation of stator inter-turn short circuits in induction motors",
+     "year": 2026,
+     "venue": "Engineering Applications of Artificial Intelligence",
+     "url": "https://doi.org/10.1016/j.engappai.2026.114197",
+     "about": "어댑터와 푸리에 특징을 더한 DeepONet으로 유도전동기 고정자 층간 단락의 심각도를 추정한다."
+    },
+    {
+     "title": "Frequency-band graph-based sensor fusion with sensitivity-aware energy assist network for machinery system fault diagnosis",
+     "year": 2026,
+     "venue": "Engineering Applications of Artificial Intelligence",
+     "url": "https://doi.org/10.1016/j.engappai.2026.115273",
+     "about": "주파수 대역별 그래프로 여러 센서 신호를 융합해 기계 시스템 고장을 진단한다."
+    },
+    {
+     "title": "Structural dependency-aware generative design of elastic metasurfaces via pseudo-supervised attention-based transformer",
+     "year": 2026,
+     "venue": "Computer Methods in Applied Mechanics and Engineering",
+     "url": "https://doi.org/10.1016/j.cma.2026.119041",
+     "about": "구조 간 의존성을 반영하는 어텐션 트랜스포머로 탄성파 메타표면을 생성 설계한다."
+    },
+    {
+     "title": "Deep learning-based rapid and precise die design to compensate springback in metallic bipolar plate stamping for proton exchange membrane fuel cells",
+     "year": 2026,
+     "venue": "Measurement",
+     "url": "https://doi.org/10.1016/j.measurement.2026.122923",
+     "about": "연료전지 금속 분리판 프레스 성형의 스프링백을 보상하는 금형을 딥러닝으로 빠르게 설계한다."
+    },
+    {
+     "title": "Non-stationary Compensated Multi-current Pattern (NCMP): A novel image-based motor fault diagnosis framework",
+     "year": 2026,
+     "venue": "Advanced Engineering Informatics",
+     "url": "https://doi.org/10.1016/j.aei.2026.105283",
+     "about": "비정상 운전 조건을 보정한 다중 전류 패턴 이미지로 모터 고장을 진단하는 프레임워크를 제안한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "원프레딕트",
+     "kind": "창업",
+     "detail": "윤병동 교수와 제자 4명이 2016년 10월 AI 예지보전 기업 원프레딕트를 창업했다.",
+     "year": "2016",
+     "sources": [
+      "https://www.dt.co.kr/article/11177814"
+     ]
+    },
+    {
+     "company": "원프레딕트",
+     "kind": "산학과제",
+     "detail": "고정익 항공기 PHM, 철도차량 CBM+ 이상탐지·열화예측, OHT 경로 AI, 전기차 배터리 케이스 공정 예지보전 등 여러 과제를 수행 중이다.",
+     "year": "2025~2029",
+     "sources": [
+      "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub5_1"
+     ]
+    },
+    {
+     "company": "삼성전자",
+     "kind": "산학과제",
+     "detail": "물리 기반 AI·생성모델로 2.xD/3D 반도체 패키지의 열-기계 신뢰성을 높이는 과제(2025~2030)와 무챔버 소음 진단 알고리즘 과제(2025~2026)를 수행한다.",
+     "year": "2025~2030",
+     "sources": [
+      "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub5_1"
+     ]
+    },
+    {
+     "company": "HL로보틱스",
+     "kind": "산학과제",
+     "detail": "로봇 주차 서비스의 도착 예정 시간(ETA) 예측 모델·프레임워크를 개발한다.",
+     "year": "2026~2027",
+     "sources": [
+      "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub5_1"
+     ]
+    },
+    {
+     "company": "한국서부발전",
+     "kind": "산학과제",
+     "detail": "디지털 트윈 구축을 위한 운전 데이터 기반 가상 공정 제어 시스템을 개발한다.",
+     "year": "2025~2027",
+     "sources": [
+      "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub5_1"
+     ]
+    },
+    {
+     "company": "농심",
+     "kind": "공동연구",
+     "detail": "과기정통부 리더연구 '풀스택 AI 팩토리를 위한 제조 업무 특화형 파운데이션 모델(MxFM)'의 현장 실증 파트너로 참여한다(시너스텍, 대구기계부품연구원도 함께).",
+     "year": "2026",
+     "sources": [
+      "https://www.newswire.co.kr/newsRead.php?no=1041618"
+     ]
+    }
+   ],
+   "industry_note": "연구실 Projects 페이지 1쪽(전체 106건 중 16건)만 확인했다. 리더연구 기사에는 원프레딕트 솔루션이 LG에너지솔루션·GS칼텍스·KAI·한전에 적용됐다는 언급이 있으나 이는 회사 고객이지 연구실 과제가 아니어서 넣지 않았다.",
+   "sources": [
+    "https://hai.snu.ac.kr/",
+    "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub5_1",
+    "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub4_1_a",
+    "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub6_1",
+    "https://www.dt.co.kr/article/11177814",
+    "https://www.mt.co.kr/future/2026/04/07/2026032411170057332",
+    "https://www.newswire.co.kr/newsRead.php?no=1041618"
+   ],
+   "notes": "OpenAlex matched_by_field지만 논문 주제(고장 진단·PHM)가 연구실 분야와 일치하고, NCMP 논문은 연구실 Journal 목록에도 있다(연구실 목록은 2027로 표기). 연구실 Journal 최신 항목 상당수는 심사 중이라 출판 DOI가 있는 OpenAlex 논문을 골랐다."
+  },
+  {
+   "pi": "이동준",
+   "pi_en": "Lee, Dongjun",
+   "lab_ko": "인터랙티브/네트워크 로보틱스 연구실",
+   "lab_en": "Interactive & Networked Robotics Laboratory (INRoL)",
+   "field": "로봇공학, 제어",
+   "url": "https://www.inrol.snu.ac.kr/",
+   "area": "로보틱스·제어",
+   "keywords": [
+    "원격조작·햅틱",
+    "접촉 시뮬레이션",
+    "공중 매니퓰레이션",
+    "손 추적(VR)",
+    "경로 계획",
+    "건설기계 자율화"
+   ],
+   "summary": "로봇 역학과 제어를 바탕으로 원격조작·햅틱/VR, 공중 매니퓰레이션, 자율 모빌리티, 산업 제어 응용을 연구한다. 다중 접촉 시뮬레이션, 충돌 검출, 손 추적처럼 사람과 로봇이 상호작용하는 데 필요한 기반 기술을 만든다.",
+   "direction": "최근 논문은 증강 라그랑지안·GPU 가속·신경망 SDF 같은 고속·고정밀 접촉 시뮬레이션과 미분 가능 최적화 기반 계획으로 모이고 있다. 가우시안 스플래팅을 쓴 원격조작, 시각-관성 융합 손 추적, 굴삭기 궤적 제어처럼 학습·비전 기법을 결합해 실제 산업 현장 문제로 넓히는 흐름이 보인다.",
+   "recent_papers": [
+    {
+     "title": "Finger-based 3D Human-Swarm Interaction Interface: Design and Human-Subject Evaluation",
+     "year": 2026,
+     "venue": "Expert Systems With Applications",
+     "url": "https://doi.org/10.1016/j.eswa.2026.132234",
+     "about": "손가락 움직임으로 다수의 로봇(군집)을 3차원에서 조종하는 인터페이스를 설계하고 사용자 실험으로 평가한다."
+    },
+    {
+     "title": "Fast and Robust Online Initialization of Monocular Visual-Inertial Odometry via One-Dimensional Cost Approximation",
+     "year": 2026,
+     "venue": "IEEE Transactions on Robotics",
+     "url": "https://ieeexplore.ieee.org/document/11488893",
+     "about": "단안 카메라-관성 센서 기반 위치추정을 시작할 때 초기값을 1차원 비용 근사로 빠르고 안정적으로 구한다."
+    },
+    {
+     "title": "Real-Time Constraint-Aware Inverse Kinematics via Passivity-Based Dynamics Simulation",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://ieeexplore.ieee.org/abstract/document/11403979",
+     "about": "수동성 기반 동역학 시뮬레이션을 이용해 제약 조건을 지키면서 실시간으로 역기구학을 푼다."
+    },
+    {
+     "title": "Narrow Passage Path Planning via Homotopy-Preserving Collision Constraint Interpolation",
+     "year": 2025,
+     "venue": "IEEE Transactions on Robotics",
+     "url": "https://ieeexplore.ieee.org/document/11288094",
+     "about": "좁은 통로를 지나야 하는 로봇 경로 계획을 충돌 제약을 점진적으로 보간하는 방식으로 푼다."
+    },
+    {
+     "title": "Human-in-the-Loop Gaussian Splatting for Robotic Teleoperation",
+     "year": 2025,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2025.3632755",
+     "about": "가우시안 스플래팅으로 만든 3D 장면을 사람이 함께 보정하며 로봇을 원격조작하는 방법을 제안한다."
+    },
+    {
+     "title": "Real-time Excavation Trajectory Modulation for Slip and Rollover Prevention",
+     "year": 2025,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://doi.org/10.1109/lra.2025.3540389",
+     "about": "굴삭기 작업 중 미끄러짐과 전복을 막도록 굴착 궤적을 실시간으로 조정한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "삼성전자",
+     "kind": "후원",
+     "detail": "이동준 교수가 서울대-삼성전자 로봇 교육 트랙(SSRT) 코디네이터를 맡고 있다(연구 과제가 아닌 교육 프로그램).",
+     "year": "",
+     "sources": [
+      "https://www.inrol.snu.ac.kr/dongjun-lee"
+     ]
+    },
+    {
+     "company": "삼성리서치",
+     "kind": "공동연구",
+     "detail": "이동준 교수가 삼성리서치 방문교수로 활동했다(2022.8–2023.1, 구체적 과제 내용은 공개되지 않음).",
+     "year": "2022",
+     "sources": [
+      "https://www.inrol.snu.ac.kr/dongjun-lee"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Journal·Conference·News/Blog·교수 소개)에는 후원·프로젝트 메뉴가 없고 기업 과제는 나오지 않는다. 2025 T-RO 양팔 로봇 렌치 제어 논문 PDF의 사사는 산업통상자원부 산업기술혁신사업과 한국연구재단으로, 공저자 소속은 한국원자력연구원(정부출연연)이라 기업이 아니다. 현대차·기아-서울대 로보틱스 공동연구실(2024) 기사에는 참여 교수 이름이 없어 넣지 않았다. 굴삭기 논문 공저자 소속은 확인하지 못했다. 교수 소개의 기아자동차 엔진 개발 연구원(1997–1999) 경력은 개인 경력이라 제외했다.",
+   "sources": [
+    "https://www.inrol.snu.ac.kr/",
+    "https://www.inrol.snu.ac.kr/journal",
+    "https://www.inrol.snu.ac.kr/conference",
+    "https://www.inrol.snu.ac.kr/news-blog",
+    "https://www.inrol.snu.ac.kr/dongjun-lee",
+    "https://me.snu.ac.kr/en/?p=7586",
+    "https://inrol.snu.ac.kr/_files/ugd/0c0760_2f979848a8a04ca8beefdbf3da35445a.pdf",
+    "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000163000"
+   ],
+   "notes": "OpenAlex 매칭이 ambiguous로 동명이인 논문이 많이 섞여 있다: 치과 영상 분할, 무역 신용, 리튬전지 양극재(LiFePO4, LiMn0.6Fe0.4PO4), 유역 탄소 관리, 임플란트 표면 논문은 이 교수 것이 아니다. 논문 목록은 연구실 Journal 페이지 기준으로 다시 골랐다. 연구실 홈페이지에는 한국어 이름이 없어 한국어명은 입력 자료를 따랐다. 서울대 미래모빌리티기술센터(FMTC) 센터장도 맡고 있다(교수 소개 페이지)."
+  },
+  {
+   "pi": "이승아",
+   "pi_en": "Lee, Seung Ah",
+   "lab_ko": "지능형 이미징 연구실",
+   "lab_en": "Imaging Intelligence Laboratory (IIL)",
+   "field": "광학 (계산 이미징·바이오포토닉스)",
+   "url": "https://imaging.snu.ac.kr/",
+   "area": "광학·센서",
+   "keywords": [
+    "푸리에 타이코그래피 현미경",
+    "렌즈리스 카메라",
+    "가상 염색(virtual staining)",
+    "물리 기반 신경망 영상 복원",
+    "스페클 이미징",
+    "초분광·편광 이미징"
+   ],
+   "summary": "광학 하드웨어와 계산 알고리즘을 함께 설계하는 계산 이미징을 연구한다. 푸리에 타이코그래피 같은 계산 현미경, 위상 마스크로 렌즈를 없앤 초소형 렌즈리스 카메라(편광·초분광 포함), 무염색 위상 영상을 염색 영상처럼 바꾸는 가상 염색이 주요 주제다. 미생물과 상호작용하는 인터랙티브 바이오 프로젝트도 진행한다.",
+   "direction": "최근에는 영상 복원에 물리 모델과 딥러닝을 결합한 신경망(forward-inverse 통합 네트워크, 확산모델)을 쓰는 비중이 커져 ECCV 같은 컴퓨터비전 학회까지 진출했다. 동시에 푸리에 타이코그래피를 단일 촬영·편광 다중화로 빠르게 만들고, 무염색 병리 진단·내시경 등 의료 현장 응용으로 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "Integrated Forward–Inverse Network for Lensless Image Reconstruction",
+     "year": 2026,
+     "venue": "European Conference on Computer Vision (ECCV) 2026",
+     "url": "https://iilab.io/IFIN/",
+     "about": "렌즈리스 카메라 영상 복원에 순방향 광학 모델과 역문제 신경망을 하나로 묶은 네트워크를 제안한다."
+    },
+    {
+     "title": "Disposable Endoscope Cap Maintaining Clear Surgical Visualization under Fogging and Fouling",
+     "year": 2026,
+     "venue": "ACS Applied Materials & Interfaces",
+     "url": "https://pubs.acs.org/doi/10.1021/acsami.6c04312",
+     "about": "김서림과 오염에도 수술 시야를 깨끗하게 유지하는 일회용 내시경 캡을 개발한다(공저자 참여)."
+    },
+    {
+     "title": "Geometry-aware phase compensation for sampling-efficient angular spectrum method",
+     "year": 2026,
+     "venue": "Optics Express",
+     "url": "https://doi.org/10.1364/OE.586512",
+     "about": "각스펙트럼법 광전파 계산에서 기하를 고려한 위상 보정으로 필요한 샘플링을 줄인다."
+    },
+    {
+     "title": "Pupil Plane Multiplexing for Vectorial Fourier Ptychography",
+     "year": 2025,
+     "venue": "Laser & Photonics Reviews",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1002/lpor.202502183",
+     "about": "동공면 다중화로 편광(벡터) 정보까지 얻는 푸리에 타이코그래피 현미경을 구현한다."
+    },
+    {
+     "title": "Semi-supervised virtual staining using learned-illumination Fourier ptychography for high-speed label-free histopathology",
+     "year": 2025,
+     "venue": "Journal of Physics: Photonics",
+     "url": "https://iopscience.iop.org/article/10.1088/2515-7647/ae270f/meta",
+     "about": "학습된 조명 패턴의 푸리에 타이코그래피와 준지도 학습으로 무염색 조직을 빠르게 가상 염색한다."
+    },
+    {
+     "title": "Single-shot Fourier ptychography using polarization-encoded illumination",
+     "year": 2025,
+     "venue": "Applied Physics Letters",
+     "url": "https://pubs.aip.org/aip/apl/article/126/12/123702/3340890/Single-shot-Fourier-ptychography-using",
+     "about": "편광으로 부호화한 조명으로 한 번 촬영만으로 푸리에 타이코그래피 영상을 얻는다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "LG전자",
+     "kind": "산학과제",
+     "detail": "연구실 뉴스에 LG전자 'Target Lab'으로 선정된 기록이 있다(연세대 재직 시절).",
+     "year": "2023",
+     "sources": [
+      "https://imaging.snu.ac.kr/"
+     ]
+    },
+    {
+     "company": "LG디스플레이",
+     "kind": "후원",
+     "detail": "연구실 뉴스에 LG디스플레이 인큐베이션 연구비 수혜 기록이 있다(연세대 재직 시절).",
+     "year": "2019",
+     "sources": [
+      "https://imaging.snu.ac.kr/"
+     ]
+    },
+    {
+     "company": "Microsoft Research Asia",
+     "kind": "산학과제",
+     "detail": "연구실 뉴스에 MSRA 공동연구 연구비(collaborative research grant) 수혜 기록이 있다(연세대 재직 시절).",
+     "year": "2019",
+     "sources": [
+      "https://imaging.snu.ac.kr/"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인 뉴스·Research·Publications·Team), 학과 교수 프로필, 웹 검색(교수 이름+렌즈리스/LG/삼성/기술이전/창업)을 확인했다. 기업 연계는 모두 연세대 시절(2019~2023) 기록이며, 2025년 3월 서울대 이동 후 기업 과제는 찾지 못했다. 교수 본인은 Google X(박사후), Verily Life Sciences(연구원, 2016~2018) 경력이 있다. 삼성 휴먼테크·삼성전기 논문상은 학생 수상이라 기업 연구로 넣지 않았다.",
+   "sources": [
+    "https://imaging.snu.ac.kr/",
+    "https://imaging.snu.ac.kr/research",
+    "https://imaging.snu.ac.kr/publications",
+    "https://imaging.snu.ac.kr/team",
+    "https://me.snu.ac.kr/en/?p=18457"
+   ],
+   "notes": "OpenAlex(matched_by_field) 목록과 연구실 Publications 페이지가 대체로 일치한다. 다만 OpenAlex의 2D 광검출기(Advanced Science) 등 일부는 주변 공동연구다. 2025년 3월 연세대에서 서울대 기계공학부로 이동."
+  },
+  {
+   "pi": "이윤석",
+   "pi_en": "Lee, Yun Seog",
+   "lab_ko": "에너지 디바이스 및 나노공학 연구실",
+   "lab_en": "Energy Device and Nano-Engineering Laboratory (EDNEL)",
+   "field": "에너지공학",
+   "url": "https://energy.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "전고체 배터리",
+    "페로브스카이트 태양전지",
+    "마이크로 LED",
+    "ECRAM 뉴로모픽 소자",
+    "건식 전극 공정",
+    "고체역학-전기화학 연계"
+   ],
+   "summary": "소자의 층을 얼마나 정밀하게 형성하고 접합하느냐를 고체역학·에너지 전달·공정 설계 관점에서 다루며, 전고체 배터리, 마이크로 LED 디스플레이, 2D 소재 소자, 차세대 반도체를 연구한다. 페로브스카이트 태양전지 논문도 꾸준히 낸다.",
+   "direction": "최근 논문은 전고체 배터리에서 응력과 리튬 이동의 결합, 고체전해질 필름의 기계적 파손처럼 역학을 전기화학과 묶는 방향이 두드러진다. 건식 전극 제조 같은 공정 연구와 함께, 마이크로 LED 디스플레이와 ECRAM 기반 뉴로모픽 소자로 반도체 쪽 영역을 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "Stress-coupled lithium transport in all-solid-state batteries",
+     "year": 2026,
+     "venue": "Joule",
+     "url": "https://doi.org/10.1016/j.joule.2026.102680",
+     "about": "전고체 배터리 안에서 기계적 응력이 리튬 이동에 어떻게 영향을 주는지 분석한다."
+    },
+    {
+     "title": "Chemo‐Mechanical Failure and Reinforcement of Solid Electrolyte Films for Practical All‐Solid‐State Li Metal Pouch Cells",
+     "year": 2026,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.202518655",
+     "about": "실용 파우치형 리튬금속 전고체 전지에서 고체전해질 필름이 화학·기계적으로 파손되는 원리와 보강법을 다룬다."
+    },
+    {
+     "title": "Dry Process for Green Manufacturing of Battery Electrodes: Structural Evolution of Freestanding Film During Roll Processing",
+     "year": 2026,
+     "venue": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+     "url": "https://doi.org/10.1007/s40684-026-00885-7",
+     "about": "용매 없는 건식 공정으로 배터리 전극을 만들 때 롤 가공 중 자립막 구조가 어떻게 변하는지 분석한다."
+    },
+    {
+     "title": "Maximum Stability Point Tracking Stabilizes Wide‐Bandgap Mixed‐Halide Perovskite Solar Cells",
+     "year": 2026,
+     "venue": "Advanced Energy Materials",
+     "url": "https://doi.org/10.1002/aenm.71358",
+     "about": "최대 안정점 추적 운전으로 넓은 밴드갭 혼합 할라이드 페로브스카이트 태양전지의 열화를 줄이는 방법을 제시한다."
+    },
+    {
+     "title": "28‐5: Late‐News Paper: Quantized RC‐LED Matrix Platform for Advanced LEDoS Microdisplay",
+     "year": 2026,
+     "venue": "SID Symposium Digest of Technical Papers",
+     "url": "https://doi.org/10.1002/sdtp.70001_108",
+     "about": "실리콘 위 LED(LEDoS) 마이크로디스플레이용 양자화 RC-LED 매트릭스 플랫폼을 발표했다."
+    },
+    {
+     "title": "Defect-Engineered TiO₂₋ₓ Channels for Vertically Stacked ECRAM Synaptic Arrays via In-Situ Atomic Layer Reduction",
+     "year": 2026,
+     "venue": "Neuronics Conference",
+     "url": "https://doi.org/10.29363/nanoge.neuronics.2026.030",
+     "about": "원자층 환원으로 결함을 조절한 TiO2-x 채널로 수직 적층형 ECRAM 시냅스 소자 배열을 구현한다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인·Publications 섹션)에는 후원 기업이 없고 논문 목록은 비어 있다. LG에너지솔루션-서울대 차세대 배터리 산학협력센터(2023.1) 보도자료는 공대 학장단만 언급하고 이윤석 교수는 나오지 않아 넣지 않았다. 서울대 전고체 배터리 관련 기사(재료공학부 강기석 교수, KAIST 등)도 이 교수와 무관했다. Google Scholar는 접근이 차단돼 공저자 소속을 확인하지 못했다.",
+   "sources": [
+    "https://energy.snu.ac.kr/",
+    "https://lg.co.kr/media/release/25841"
+   ],
+   "notes": "홈페이지 Publications 섹션이 비어 있고 Google Scholar가 차단돼 논문은 OpenAlex(matched) 목록에서 골랐다. 주제(전고체 배터리·마이크로 LED·뉴로모픽 소자)가 홈페이지 설명과 일치한다. 홈페이지에 한국어 연구실명이 없어 입력값을 썼다. 2026 Sn-Pb 페로브스카이트, 형상기억 고분자 복합재 모델링 논문은 연구실 분야와 연결이 약해 고르지 않았다."
+  },
+  {
+   "pi": "이호원",
+   "pi_en": "Lee, Howon",
+   "lab_ko": "첨단생산기술 및 스마트소재 연구실",
+   "lab_en": "Advanced Manufacturing and Programmable Matter Laboratory",
+   "field": "생산공학, 3D 프린팅",
+   "url": "https://3dprinting.snu.ac.kr/",
+   "area": "고체·설계·생산",
+   "keywords": [
+    "3D·4D 프린팅",
+    "광중합",
+    "프로그래머블 소재",
+    "형상기억고분자",
+    "액정 탄성체",
+    "기계적 메타물질"
+   ],
+   "summary": "빠르고 확장 가능한 마이크로·나노 적층 제조(3D 프린팅) 공정과 스스로 모양이 변하는 소프트 능동 소재의 물리·역학을 연구한다. 아키텍처드 메타물질과 생체 모사 설계를 통해 프린팅으로 기능을 '프로그래밍'하는 것이 핵심이다.",
+   "direction": "최근 논문은 가시광 광중합 기반 3D/4D 프린팅, 금속 LPBF, DLP 세라믹처럼 공정 범위를 넓히는 한편 액정 탄성체·상분리 소프트 소재의 점탄성과 수명 같은 역학 기초를 다지는 쪽이다. 진단 칩, 종양 미세환경 플랫폼, 신발 프린팅 리뷰처럼 바이오·의료 응용 공동연구도 늘고 있다.",
+   "recent_papers": [
+    {
+     "title": "Process–defect–property relationships in LPBF-fabricated AlSi10Mg thin-walled honeycomb structures under compression",
+     "year": 2026,
+     "venue": "Journal of Materials Research and Technology",
+     "url": "https://doi.org/10.1016/j.jmrt.2026.10.036",
+     "about": "금속 3D 프린팅(LPBF)으로 만든 알루미늄 얇은 벽 허니콤 구조에서 공정 조건·결함·압축 특성의 관계를 분석했다."
+    },
+    {
+     "title": "Visible light-driven photopolymerization for 3D and 4D printing: mechanisms, materials, and programmable manufacturing",
+     "year": 2026,
+     "venue": "Chemical Society Reviews",
+     "url": "https://doi.org/10.1039/d5cs00097a",
+     "about": "가시광으로 경화하는 광중합 3D·4D 프린팅의 원리, 소재, 프로그래머블 제조를 정리한 리뷰다."
+    },
+    {
+     "title": "Tunable viscoelasticity in phase-separated soft materials",
+     "year": 2026,
+     "venue": "International Journal of Solids and Structures",
+     "url": "https://doi.org/10.1016/j.ijsolstr.2026.114177",
+     "about": "상분리된 소프트 소재의 점탄성을 조절하는 원리를 역학적으로 분석했다."
+    },
+    {
+     "title": "Mechanical metamaterials with penetrating struts for tunable low-frequency bandgaps",
+     "year": 2026,
+     "venue": "npj Metamaterials",
+     "url": "https://doi.org/10.1038/s44455-026-00031-y",
+     "about": "관통 지지대 구조로 저주파 진동 밴드갭을 조절하는 메타물질을 3D 프린팅으로 구현했다(양진규 교수와 공동)."
+    },
+    {
+     "title": "Bio-Inspired Artificial Muscle-Tendon Complex of Liquid Crystal Elastomer for Bidirectional Afferent-Efferent Signaling",
+     "year": 2025,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.202503094",
+     "about": "액정 탄성체로 근육-힘줄 복합체를 모사해 움직임과 감각 신호를 함께 주고받는 인공근육을 만들었다(박용래 교수팀 주도 공동연구)."
+    },
+    {
+     "title": "Shape Memory Polymer-Based Hook-and-Loop Fastener for Robust Bonding and on-Demand Easy Separation",
+     "year": 2025,
+     "venue": "Advanced Engineering Materials",
+     "url": "https://doi.org/10.1002/adem.202500114",
+     "about": "형상기억고분자로 만든 벨크로형 체결구로, 평소엔 강하게 붙고 필요할 때 쉽게 떨어지게 했다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인, Research, International Journal, Group News, Press)에 기업 후원·과제 표기가 없다(Group News의 자금 관련 항목은 한국연구재단 장학금뿐). '이호원 교수 서울대 3D프린팅 산학/기업 공동연구' 검색에서도 기업 연계 기사를 찾지 못했다. 2024년 혼합 필라멘트 보도자료(조규진·이호원 공동)에도 기업·연구비 표기가 없다.",
+   "sources": [
+    "https://3dprinting.snu.ac.kr/",
+    "https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1",
+    "https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub5_1",
+    "https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub5_2",
+    "https://www.snu.ac.kr/research/highlights?bbsidx=147336&md=v",
+    "https://snurnd.snu.ac.kr/node/2244"
+   ],
+   "notes": "홈페이지에 한국어 연구실 이름이 없어 입력값을 썼다. 인공근육 논문은 서울대 보도자료(박용래 교수팀) 저자 목록에 이호원 교수 이름이 없지만, 연구실 Publications와 OpenAlex에는 공저자로 올라 있다."
+  },
+  {
+   "pi": "임종우",
+   "pi_en": "Lim, Jongwoo",
+   "lab_ko": "로봇비전 연구실",
+   "lab_en": "SNU Robot Vision Lab",
+   "field": "컴퓨터비전",
+   "url": "https://sites.google.com/view/snu-rvlab/people/jwlim",
+   "area": "로보틱스·제어",
+   "keywords": [
+    "전방위(어안) 스테레오·깊이 추정",
+    "Visual-Inertial 초기화",
+    "3D 차선 검출",
+    "VLM 기반 3D 시각 그라운딩",
+    "로봇 내비게이션",
+    "센서 융합"
+   ],
+   "summary": "영상으로 3차원 환경을 인식하고 로봇이 주행하도록 하는 컴퓨터비전을 연구한다. 어안 카메라 기반 전방위 깊이 추정, 카메라·IMU·라이다·이벤트 카메라 센서 융합, 물체 추적이 주요 주제다.",
+   "direction": "2025~2026년 논문은 자율주행용 3D 차선 검출과 노면 높이 추정, 어안 카메라 전방위 깊이 추정을 이어 가면서, 비전-언어 모델(VLM)을 이용한 3D 시각 그라운딩과 내비게이션 사전지식 학습(CoRL)으로 넓히고 있다. 단안 Visual-Inertial 초기화 같은 SLAM 기초 연구도 함께 한다.",
+   "recent_papers": [
+    {
+     "title": "LiRS: Linear Relative Scale Constraints for Compact Parameterization of Monocular Visual-Inertial Initialization",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://ieeexplore.ieee.org/document/11594926",
+     "about": "선형 상대 스케일 제약으로 단안 카메라-IMU 초기화를 간결하게 매개변수화한다."
+    },
+    {
+     "title": "PathLift: Depth-Conditioned Metric Lifting for Visual-Navigation Priors",
+     "year": 2026,
+     "venue": "CoRL 2026",
+     "url": "https://doi.org/10.48550/arxiv.2610.16103",
+     "about": "깊이 정보를 조건으로 시각 내비게이션 사전지식을 실제 거리 척도로 끌어올리는 방법을 제안한다."
+    },
+    {
+     "title": "PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding",
+     "year": 2026,
+     "venue": "ECCV 2026",
+     "url": "https://arxiv.org/abs/2512.20907",
+     "about": "파노라마 장면 표현으로 2D와 3D를 이어 VLM이 3D 공간에서 언어가 가리키는 물체를 찾도록 한다."
+    },
+    {
+     "title": "OmniDS: Dual-Stream Context Fusion for Omnidirectional Depth from Fisheye Cameras",
+     "year": 2026,
+     "venue": "ECCV 2026",
+     "url": "https://arxiv.org/abs/2607.03038",
+     "about": "어안 카메라 영상에서 두 갈래 문맥 정보를 융합해 전방위 깊이를 추정한다."
+    },
+    {
+     "title": "Sc-lane: Slope-aware and consistent road height estimation framework for 3d lane detection",
+     "year": 2025,
+     "venue": "ICCV 2025",
+     "url": "https://arxiv.org/abs/2508.10411",
+     "about": "경사를 고려한 일관된 노면 높이 추정으로 3D 차선 검출 정확도를 높인다."
+    },
+    {
+     "title": "HeightLane: BEV heightmap guided 3D lane detection",
+     "year": 2025,
+     "venue": "WACV 2025",
+     "url": "https://arxiv.org/abs/2408.08270",
+     "about": "조감도(BEV) 높이 지도를 이용해 3D 차선을 검출한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "멀티플아이(MultiplEYE)",
+     "kind": "창업",
+     "detail": "임종우 교수가 2020년 3월 창업해 대표를 맡은 회사로, 어안 카메라 4대로 360도 거리를 측정·인식하는 센서를 개발했고 2024년 악천후 자율주행 등 국가 R&D 과제에 참여했다.",
+     "year": "2020",
+     "sources": [
+      "https://thevc.kr/multipleye"
+     ]
+    }
+   ],
+   "industry_note": "교수 개인 페이지, 연구실 Publications, 학과 교수 페이지, THE VC, 웹 검색을 확인했다. THE VC에는 멀티플아이가 2025년 11월 폐업한 것으로 나오고, 교수 페이지에는 '2020~현재 CEO'로 남아 있어 현재 상태는 엇갈린다. 과거 경력으로 Honda Research Institute USA, Google, Microsoft(방문연구원)가 있다. 최근 논문에서 기업 소속 공저자는 확인되지 않았다.",
+   "sources": [
+    "https://sites.google.com/view/snu-rvlab/people/jwlim",
+    "https://sites.google.com/view/snu-rvlab/publications",
+    "https://me.snu.ac.kr/?p=3266",
+    "https://thevc.kr/multipleye"
+   ],
+   "notes": "OpenAlex 목록에 동명이인 논문이 많이 섞여 있다(LiFePO4 재활용, 진드기 바이러스, 수질 데이터셋, eVTOL, 양자 오류정정, 돼지 엔테로바이러스, 냉간성형 강재, 종양 스페로이드 등). 논문은 연구실 Publications 페이지 기준으로 골랐다. 'LC-Flow'(이벤트 카메라 광류)와 광기선 전방위 스테레오 arXiv 논문은 분야는 맞지만 연구실 목록에 없어 넣지 않았다."
+  },
+  {
+   "pi": "전누리",
+   "pi_en": "Jeon, Noo Li",
+   "lab_ko": "멀티스케일 의기계공학 연구실",
+   "lab_en": "Multiscale Biomedical Engineering Laboratory (MBEL)",
+   "field": "의공학(바이오MEMS)",
+   "url": "http://mbel.snu.ac.kr/",
+   "area": "바이오·의공학",
+   "keywords": [
+    "장기칩(organ-on-a-chip)",
+    "미세유체",
+    "혈관화 3D 세포배양",
+    "종양 미세환경",
+    "면역 미세생리시스템",
+    "오가노이드"
+   ],
+   "summary": "미세유체 칩 위에서 혈관·신경·종양 미세환경 같은 인체 조직을 3차원으로 재현하는 장기칩(미세생리시스템)을 연구한다. 미세가공으로 플랫폼을 만들고, 이를 약물·면역치료 평가와 질환 모델링에 쓴다.",
+   "direction": "NK세포·수지상세포 등 면역세포가 종양으로 이동·작용하는 과정을 칩에서 재현하는 면역-종양 모델과 환자 맞춤형 종양 혈관 분석으로 무게가 옮겨 가고 있다. 고처리량 디지털 분석, 전극 통합 혈관칩, 오가노이드 성숙 제어처럼 임상 예측과 신약 평가에 바로 쓰이는 플랫폼화가 두드러진다.",
+   "recent_papers": [
+    {
+     "title": "From flow to form: structuring and patterning hydrogels using microfluidic approaches",
+     "year": 2026,
+     "venue": "Lab on a Chip",
+     "url": "https://doi.org/10.1039/d6lc00386a",
+     "about": "미세유체 기법으로 하이드로겔을 구조화·패터닝하는 방법들을 정리한 리뷰이다."
+    },
+    {
+     "title": "Engineering Pluripotent Stem Cells-Derived Inner Ear Organoids With Enhanced Maturation and Reproducibility by Micro-Topographical Cues",
+     "year": 2026,
+     "venue": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.74560",
+     "about": "미세 표면 패턴으로 줄기세포 유래 내이(속귀) 오가노이드의 성숙도와 재현성을 높인다."
+    },
+    {
+     "title": "High-Throughput Digital Decoding of Vascular Heterogeneity in Patient-Specific Tumor Microenvironments",
+     "year": 2026,
+     "venue": "Advanced Healthcare Materials",
+     "url": "https://doi.org/10.1002/adhm.202505866",
+     "about": "환자별 종양 미세환경 칩에서 혈관의 이질성을 고처리량으로 디지털 분석한다."
+    },
+    {
+     "title": "Immune Microphysiological Systems for Human Innate Immunity",
+     "year": 2026,
+     "venue": "Advanced Materials Technologies",
+     "url": "https://doi.org/10.1002/admt.71051",
+     "about": "인체 선천면역을 재현하는 면역 미세생리시스템(장기칩)을 정리한다."
+    },
+    {
+     "title": "A Microfluidic Cell Culture Platform for Modeling Aligned Peripheral Nerve Bundle, Connection, and Myelination",
+     "year": 2026,
+     "venue": "Advanced Healthcare Materials",
+     "url": "https://doi.org/10.1002/adhm.202504121",
+     "about": "정렬된 말초신경 다발과 연결, 수초화를 재현하는 미세유체 배양 플랫폼을 만든다."
+    },
+    {
+     "title": "Cytotoxic Chemotherapy in a 3D Microfluidic Device Induces Dendritic Cell Recruitment and Trogocytosis of Cancer Cells",
+     "year": 2025,
+     "venue": "Cancer Immunology Research",
+     "url": "https://doi.org/10.1158/2326-6066.cir-24-0263",
+     "about": "3D 미세유체 칩에서 항암화학요법이 수지상세포를 끌어들이고 암세포 막을 갉아먹는(trogocytosis) 현상을 보인다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "큐리에이터(옛 큐리오칩스)",
+     "kind": "창업",
+     "detail": "전누리 교수가 2017년 '큐리오칩스'로 창업한 인체 장기칩 기반 신약 스크리닝 기업으로, 2025년 동물실험 없이 FDA IND 승인을 받았다고 보도됐다.",
+     "year": "2017",
+     "sources": [
+      "https://newstomato.com/ReadNews.aspx?no=1284324"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Publications)에는 후원·프로젝트 페이지와 기업명이 없다. 논문 목록은 저자 소속을 표시하지 않아 기업 소속 공저자는 확인하지 못했다. 기업 과제 기사는 검색에서 찾지 못했다.",
+   "sources": [
+    "https://mbel.snu.ac.kr/",
+    "https://mbel.snu.ac.kr/%eb%85%bc%eb%ac%b8/",
+    "https://newstomato.com/ReadNews.aspx?no=1284324",
+    "https://www.unicornfactory.co.kr/datalab/startup/company/큐리오칩스/110111-6204963"
+   ],
+   "notes": "OpenAlex matched_by_field였으나 고른 6편 모두 연구실 Publications 목록에서 확인했다. 연구실 한국어 이름은 홈페이지에 'MBEL'로만 나와 입력값을 썼다."
+  },
+  {
+   "pi": "조규진",
+   "pi_en": "Cho, Kyu-Jin",
+   "lab_ko": "비아이로보틱스 실험실",
+   "lab_en": "Bioinspired Embodied Intelligence Robotics Laboratory (SNU Biorobotics Lab)",
+   "field": "로봇공학",
+   "url": "http://biorobotics.snu.ac.kr/",
+   "area": "로보틱스·제어",
+   "keywords": [
+    "소프트 로봇",
+    "웨어러블 로봇",
+    "종이접기(오리가미) 구조",
+    "전개형 로봇",
+    "생체모방 로봇",
+    "재활 보조"
+   ],
+   "summary": "생물에서 영감을 얻은 소프트 로봇, 종이접기 구조를 이용한 전개형 로봇, 손·호흡·보행을 돕는 웨어러블 로봇과 보조기를 연구한다. 단순한 구동기와 기계 구조로 복잡한 움직임과 강성 변화를 만들어 내는 설계가 특징이다.",
+   "direction": "최근 논문은 Science Robotics의 접고 말 수 있는 인터레이싱 구조처럼 전개형·오리가미 구조를 미터급 크기와 하중을 버티는 로봇으로 키우는 방향과, 뇌성마비 보행용 수동 외골격·호흡 보조 복부 압박 로봇처럼 임상 환자를 대상으로 한 웨어러블 로봇 검증 쪽으로 나아가고 있다. 2026년부터는 서울대 로봇 국가연구소 초대 소장을 맡아 돌봄·웨어러블·수술 로봇 등 피지컬 AI 생태계 구축으로 활동을 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "3D Printed Meter-Scale Soft Origami Robots Capable of Load-Bearing Actuation Via Crease Stiffness Modulation",
+     "year": 2026,
+     "venue": "Advanced Science",
+     "url": "https://doi.org/10.1002/advs.77127",
+     "about": "접는 선의 강성을 조절해 하중을 버티며 움직이는 미터급 소프트 오리가미 로봇을 3D 프린팅으로 만든다."
+    },
+    {
+     "title": "A Passive Clamping Capstan Brake for Strap-Based Wearable Robots",
+     "year": 2026,
+     "venue": "IEEE Robotics and Automation Letters",
+     "url": "https://ieeexplore.ieee.org/abstract/document/11576579",
+     "about": "끈으로 힘을 전달하는 웨어러블 로봇에 쓸 수동식 캡스턴 브레이크를 개발한다."
+    },
+    {
+     "title": "A Lightweight Multi-Articular Passive Exoskeleton Using a Single Elastic Band to Improve Crouch Gait Pattern: A Pilot Study",
+     "year": 2026,
+     "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+     "url": "https://doi.org/10.1109/tnsre.2026.3687896",
+     "about": "탄성 밴드 하나로 여러 관절을 지지하는 가벼운 수동 외골격으로 웅크린 보행을 개선하는지 예비 임상으로 확인한다."
+    },
+    {
+     "title": "Exhalation-Synchronous Robotic Abdominal Compression for User-Centered Respiratory Assistance and Training in Neurological Patients",
+     "year": 2026,
+     "venue": "Journal of NeuroEngineering and Rehabilitation",
+     "url": "https://link.springer.com/article/10.1186/s12984-025-01798-3",
+     "about": "신경계 환자의 날숨에 맞춰 복부를 눌러 주는 로봇으로 호흡을 보조하고 훈련한다."
+    },
+    {
+     "title": "Double-Layer Self-Locking Origami Based on Opposite Folding Motion",
+     "year": 2025,
+     "venue": "Soft Robotics",
+     "url": "https://journals.sagepub.com/doi/full/10.1177/21695172251401337",
+     "about": "반대 방향으로 접히는 두 겹 구조로 펼쳤을 때 스스로 잠기는 오리가미 구조를 설계한다."
+    },
+    {
+     "title": "Foldable and rollable interlaced structure for deployable robotic systems",
+     "year": 2025,
+     "venue": "Science Robotics",
+     "url": "https://doi.org/10.1126/scirobotics.adv4696",
+     "about": "금속 패널을 리본으로 엮어 접고 말아 보관하다가 펼치면 단단해지는 구조를 만들고 이동 로봇 팔과 3D 프린팅 로봇에 적용한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "리보디스(Rebodis)",
+     "kind": "창업",
+     "detail": "서울대 바이오로보틱스 연구실의 소프트·웨어러블 로봇 성과를 바탕으로 이 연구실 박사 출신이 세운 의복형 웨어러블 로봇 스타트업으로, 삼성전자 C랩 아웃사이드에 선정됐다.",
+     "year": "2026",
+     "sources": [
+      "https://www.mt.co.kr/future/2026/03/18/2026031610124328546"
+     ]
+    },
+    {
+     "company": "네오펙트",
+     "kind": "공동연구센터",
+     "detail": "조규진 교수가 센터장인 서울대 소프트로봇 연구센터(SRRC, 공학연구센터)에 참여 기업으로 올라 있다.",
+     "year": "",
+     "sources": [
+      "https://www.srrc.snu.ac.kr/about-srrc"
+     ]
+    },
+    {
+     "company": "큐렉소",
+     "kind": "공동연구센터",
+     "detail": "서울대 소프트로봇 연구센터(SRRC)에 참여 기업으로 올라 있다.",
+     "year": "",
+     "sources": [
+      "https://www.srrc.snu.ac.kr/about-srrc"
+     ]
+    },
+    {
+     "company": "HD한국조선해양",
+     "kind": "공동저자",
+     "detail": "Science Robotics 인터레이싱 구조 논문의 공저자 송재영이 현재 HD한국조선해양에 재직 중이라고 서울대 보도자료에 나온다(연구 수행 당시 소속은 확인 못 함).",
+     "year": "2025",
+     "sources": [
+      "https://snurnd.snu.ac.kr/node/2295"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Journal·News)에는 후원·프로젝트 메뉴가 없고, 뉴스에는 졸업생의 삼성전자 입사(2024) 정도만 있어 산학 항목에서 뺐다. RnDCircle에는 정부 과제(인간중심 소프트로봇기술 연구센터 등)만 나온다. 서울대 공대 H-PAIR 국가연구소와 서울시의 피지컬 AI 협약(2026.10) 기사는 기업명이 없고 교수 이름도 나오지 않아 넣지 않았다. 웹검색(조규진 교수 산학/공동연구/창업/기술이전)도 확인했다.",
+   "sources": [
+    "https://www.biorobotics.snu.ac.kr/",
+    "https://www.biorobotics.snu.ac.kr/journal-articles",
+    "https://www.biorobotics.snu.ac.kr/news",
+    "https://www.srrc.snu.ac.kr/about-srrc",
+    "https://snurnd.snu.ac.kr/node/2295",
+    "https://www.mt.co.kr/future/2026/03/18/2026031610124328546",
+    "https://www.etnews.com/20260914000313",
+    "https://app.rndcircle.io/lab/a88f0454-6f16-4000-bf94-78e0a322f324",
+    "https://www.tech42.co.kr/?p=114623"
+   ],
+   "notes": "OpenAlex 매칭은 맞지만 학회 소식(IEEE RAS 회장 선출, 신규 저널, 부고)과 데이터셋·정정 기사 같은 비논문 항목이 섞여 있어 연구실 Journal 페이지 기준으로 다시 골랐다. 연구실 홈페이지에는 한국어 이름이 없어 한국어명은 입력 자료를 따랐다. 리보디스 기사는 조규진 교수 이름을 직접 언급하지 않고 '서울대 바이오로보틱스 연구실 성과 기반'이라고만 쓴다. 조규진 교수는 2026년 8월 문을 연 서울대 로봇 국가연구소 초대 소장이다(전자신문)."
+  },
+  {
+   "pi": "좌은혁",
+   "pi_en": "Joa, Eunhyek",
+   "lab_ko": "자율주행 및 차량 지능 연구실",
+   "lab_en": "Vehicle Autonomy and Intelligence Lab (VAIL)",
+   "field": "자율주행, 제어공학, 차량동역학",
+   "url": "https://sites.google.com/view/snu-vail",
+   "area": "자동차·모빌리티",
+   "keywords": [
+    "모델예측제어(MPC)",
+    "확률적·학습 기반 MPC",
+    "친환경 주행(eco-driving)·V2X",
+    "자율 레이싱",
+    "한계 주행 차량동역학",
+    "VLA(비전-언어-행동) 모델"
+   ],
+   "summary": "자율주행차의 행동 계획과 제어를 실차로 검증하는 연구와, 미끄러운 노면 같은 한계 상황에서의 차량동역학·섀시 제어를 연구한다. 확률적 MPC, 학습 기반 MPC 같은 제어 이론과 이를 자율 레이싱·커넥티드 차량에 적용하는 응용을 함께 다룬다. 최근에는 VLA 모델을 이용한 의사결정과 모바일 로보틱스도 주제로 내걸었다.",
+   "direction": "UC버클리 시절에는 V2X 기반 에너지 효율 속도·차선 계획과 불확실성 하 예측 제어가 중심이었다. 2026년 서울대 부임 후에는 학습된 멀티모달 주행 정책에 안전 필터를 씌우는 연구, VLA 기반 의사결정, Waymo 비전 end-to-end 챌린지 참가 등 학습 기반 자율주행 쪽으로 옮겨 가고 있다. 고(故) 이경수 교수 연구실 박사과정생이 합류해 차량동역학·실차 실험 기반도 이어받았다.",
+   "recent_papers": [
+    {
+     "title": "Predictive Safety Filter for Multi-Modal Learned Policies",
+     "year": 2026,
+     "venue": "IEEE Conference on Decision and Control (CDC) 2026 (accepted)",
+     "url": "https://sites.google.com/view/snu-vail/publications",
+     "about": "학습된 멀티모달 주행 정책이 안전 제약을 지키도록 예측 기반 안전 필터를 씌운다."
+    },
+    {
+     "title": "Approximate Solution of Stochastic Infinite Horizon Optimal Control Problems for Constrained Linear Uncertain Systems",
+     "year": 2025,
+     "venue": "IEEE Transactions on Automatic Control",
+     "url": "https://doi.org/10.1109/tac.2025.3560212",
+     "about": "제약이 있는 불확실 선형 시스템의 확률적 무한 구간 최적제어 문제를 근사적으로 푸는 방법을 제시한다."
+    },
+    {
+     "title": "Energy-Aware Lane Planning for Connected Electric Vehicles in Urban Traffic: Design and Vehicle-in-the-Loop Validation",
+     "year": 2025,
+     "venue": "IEEE Conference on Decision and Control (CDC)",
+     "url": "https://doi.org/10.1109/cdc57313.2025.11312248",
+     "about": "V2I 통신으로 도심 전기차의 속도와 차선 변경을 함께 최적화해 에너지를 줄이고 실차 연동 실험으로 검증한다."
+    },
+    {
+     "title": "A Simple Approach to Constraint-Aware Imitation Learning with Application to Autonomous Racing",
+     "year": 2025,
+     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+     "url": "https://doi.org/10.1109/iros60139.2025.11247769",
+     "about": "제약 조건을 지키는 모방학습 방법을 제안하고 자율 레이싱에 적용한다."
+    },
+    {
+     "title": "Predictive Control for Autonomous Driving With Uncertain, Multimodal Predictions",
+     "year": 2024,
+     "venue": "IEEE Transactions on Control Systems Technology",
+     "url": "https://doi.org/10.1109/tcst.2024.3451370",
+     "about": "주변 차량의 불확실하고 여러 갈래인 미래 예측을 반영하는 자율주행 예측 제어기를 설계한다."
+    },
+    {
+     "title": "Energy-efficient Predictive Control for Connected, Automated Driving under Localization Uncertainty",
+     "year": 2024,
+     "venue": "IEEE Transactions on Intelligent Vehicles",
+     "url": "https://doi.org/10.1109/tiv.2024.3442670",
+     "about": "측위 불확실성이 있는 커넥티드 자율주행차의 에너지 효율 예측 제어를 다룬다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "현대자동차",
+     "kind": "후원",
+     "detail": "연구실 홈페이지에 후원·파트너 기관으로 현대자동차가 표시되어 있다(과제 내용은 미기재).",
+     "year": "2026",
+     "sources": [
+      "https://sites.google.com/view/snu-vail"
+     ]
+    },
+    {
+     "company": "카카오모빌리티",
+     "kind": "후원",
+     "detail": "연구실 홈페이지에 후원·파트너 기관으로 카카오모빌리티가 표시되어 있다.",
+     "year": "2026",
+     "sources": [
+      "https://sites.google.com/view/snu-vail"
+     ]
+    },
+    {
+     "company": "SUM(에스유엠)",
+     "kind": "후원",
+     "detail": "연구실 홈페이지에 후원·파트너 기관으로 SUM이 표시되어 있다.",
+     "year": "2026",
+     "sources": [
+      "https://sites.google.com/view/snu-vail"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인·Research·Publications·People), 버클리 ITS 논문 페이지, 웹 검색(교수 이름+현대/자율주행 산학/인터뷰)을 확인했다. 홈페이지 파트너 목록에는 한국교통안전공단·경기도(공공기관)도 있다. 교수 본인은 2026년 7월부터 현대모비스 자율주행 기술자문을 맡고 있고 현대모비스에서 강연했으며, 서울대 부임 전 Zoox(아마존 로보택시) 소프트웨어 엔지니어(2025.1~2026.2)였다. 후원 기관별 과제명·기간은 공개 자료에서 확인하지 못했다.",
+   "sources": [
+    "https://sites.google.com/view/snu-vail",
+    "https://sites.google.com/view/snu-vail/research",
+    "https://sites.google.com/view/snu-vail/publications",
+    "https://sites.google.com/view/snu-vail/people",
+    "https://its.berkeley.edu/publications/energy-aware-lane-planning-connected-electric-vehicles-urban-traffic-design-and-vehicle"
+   ],
+   "notes": "연구실 Publications 페이지에는 CDC 2026 1편만 있어, 2024~2025년 논문은 Research 페이지에 열거된 제목과 OpenAlex(matched) DOI를 맞춰 넣었다. OpenAlex의 VLA arXiv(2026) 논문은 arXiv 페이지 조회가 막혀 저자 확인을 못 해 뺐다. 2026년 3월 부임."
+  },
+  {
+   "pi": "차석원",
+   "pi_en": "Cha, Suk Won",
+   "lab_ko": "재생에너지변환연구실",
+   "lab_en": "Renewable Energy Conversion Laboratory",
+   "field": "기계공학",
+   "url": "https://recl.snu.ac.kr/",
+   "area": "열·에너지",
+   "keywords": [
+    "박막 고체산화물 연료전지(SOFC)",
+    "스퍼터링 나노공정",
+    "PEMFC 분리판",
+    "수소 생산",
+    "하이브리드·전기차 에너지 관리",
+    "선박 추진 효율"
+   ],
+   "summary": "박막 고체산화물 연료전지(SOFC)와 PEM 연료전지의 소재·전극을 스퍼터링·원자층 증착 같은 나노공정으로 만드는 연구가 중심이다. 이와 함께 연료전지·하이브리드 차량 파워트레인 모델링과 에너지 관리 전략도 연구한다.",
+   "direction": "SOFC 쪽은 저온 작동을 위해 스퍼터링으로 전극 조성과 나노구조를 정밀 제어하고, 합성가스 같은 탄소 연료에 견디는 음극으로 넓히는 중이다. 시스템 쪽은 강화학습을 전기차 에너지 관리와 능동 서스펜션 제어에 적용하고, LNG 이중연료 전기추진 선박의 효율 평가까지 다루며 수송 분야로 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "Enhancing Active Surface Area and Gas Diffusion Properties of Low‐Temperature Solid Oxide Fuel Cell Cathodes by …",
+     "year": 2026,
+     "venue": "Small",
+     "url": "https://doi.org/10.1002/smll.202509753",
+     "about": "저온 SOFC 공기극의 활성 표면적과 기체 확산 특성을 높이는 전극 구조 설계를 다룬다(제목 뒷부분은 입력 자료에서 잘려 확인하지 못함)."
+    },
+    {
+     "title": "Bottom-up redox state engineering of Ni/GDC thin-film anodes for carbon tolerant syngas-fueled SOFCs",
+     "year": 2026,
+     "venue": "Journal of Materials Chemistry A",
+     "url": "https://doi.org/10.1039/d5ta10015a",
+     "about": "Ni/GDC 박막 연료극의 산화·환원 상태를 조절해 합성가스 연료에서도 탄소 침착에 견디는 SOFC를 만든다."
+    },
+    {
+     "title": "Compositionally graded Ni–YDC thin-film anodes via oblique angle sputtering for low-temperature SOFC",
+     "year": 2026,
+     "venue": "Journal of Materials Chemistry A",
+     "url": "https://doi.org/10.1039/d6ta02789j",
+     "about": "경사각 스퍼터링으로 조성이 점진적으로 변하는 Ni–YDC 박막 연료극을 만들어 저온 SOFC 성능을 높인다."
+    },
+    {
+     "title": "Toward Real-Time Energy Management: A Comparative Study of DP, PMP, and RL for AWD Electric Vehicles",
+     "year": 2026,
+     "venue": "IEEE Transactions on Intelligent Vehicles",
+     "url": "https://doi.org/10.1109/tiv.2026.3733892",
+     "about": "사륜구동 전기차 에너지 관리에서 동적계획법, 최소원리(PMP), 강화학습을 비교해 실시간 적용 가능성을 따진다."
+    },
+    {
+     "title": "PMP-based active suspension control with CFG actuator",
+     "year": 2026,
+     "venue": "Vehicle System Dynamics",
+     "url": "https://doi.org/10.1080/00423114.2026.2747882",
+     "about": "최소원리(PMP) 기반 최적제어로 CFG 구동기를 쓰는 능동 서스펜션을 제어한다."
+    },
+    {
+     "title": "Energy efficiency assessment based on IMO indices for LNG dual-fuel engine based electric propulsion coastal p…",
+     "year": 2026,
+     "venue": "Energy Conversion and Management: X",
+     "url": "https://doi.org/10.1016/j.ecmx.2026.101646",
+     "about": "LNG 이중연료 엔진 기반 전기추진 연안 선박의 에너지 효율을 국제해사기구(IMO) 지표로 평가한다(제목 끝부분은 입력 자료에서 잘림)."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인·프로젝트·논문 페이지)에 후원 기업이나 과제 기관이 없었다. 학과 교수 프로필에도 기업 경력은 없고 산업부 대학산업기술지원단장(2019–2021, 정부 직책)만 있다. '차석원 교수 산학/공동연구 현대/HD현대' 검색에서 나온 기사(현대차-HD한국조선해양 선박용 연료전지, 서울대 해수 수전해, Ag 나노촉매 SOFC 등)는 모두 다른 교수 또는 다른 대학 연구로 이 교수와 연결되지 않았다.",
+   "sources": [
+    "https://recl.snu.ac.kr/",
+    "https://recl.snu.ac.kr/%eb%85%bc%eb%ac%b8/",
+    "https://recl.snu.ac.kr/%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8/",
+    "https://me.snu.ac.kr/en/?p=7497",
+    "https://snurnd.snu.ac.kr/node/2300",
+    "https://www.newswire.co.kr/newsRead.php?no=1039918"
+   ],
+   "notes": "연구실 논문 페이지는 2024년 논문까지만 올라와 있어 2026 논문은 OpenAlex(matched, 표시명 'Suk Won') 목록에서 골랐다. SOFC 박막·스퍼터링과 차량 에너지 관리 주제가 홈페이지 연구 분야와 일치한다. 일부 제목은 입력 자료에서 잘려 있어 원문 전체를 확인하지 못했다."
+  },
+  {
+   "pi": "최해천",
+   "pi_en": "Choi, Haecheon",
+   "lab_ko": "난류, 유동제어 및 CFD/생체모방공학 실험실 (난류제어연구실)",
+   "lab_en": "Turbulence, Flow Control & CFD Laboratory / Bio-Mimetic Engineering Laboratory (TFC & BME)",
+   "field": "유체역학",
+   "url": "http://tfc.snu.ac.kr/",
+   "area": "유체",
+   "keywords": [
+    "난류",
+    "유동 제어",
+    "대와류모사(LES)",
+    "신경망 아격자 모델",
+    "생체모방 유체공학",
+    "혈류역학"
+   ],
+   "summary": "난류와 유동 제어를 전산유체역학(CFD), 특히 대와류모사(LES)와 직접수치모사로 연구한다. 동물 비행·수영을 모사한 생체모방 유동, 혈관·기도 같은 의공학 유동, 차량 항력·팬·펌프 같은 산업 유동에 응용한다.",
+   "direction": "2024~2026년 논문 다수가 신경망 기반 아격자(SGS) 모델로 LES를 하는 연구로, 학습하지 않은 유동에도 일반화하는 머신러닝 난류 모델 쪽으로 무게가 옮겨 가고 있다. 평판·실린더 후류, 기포 군집 같은 기초 유동과 관상동맥 FFR 재정식화 같은 의공학 연구도 이어진다.",
+   "recent_papers": [
+    {
+     "title": "Flow characteristics past a normal flat plate at Re = 5–10 000",
+     "year": 2026,
+     "venue": "Physics of Fluids",
+     "url": "https://doi.org/10.1063/5.0335953",
+     "about": "흐름에 수직으로 놓인 평판 뒤 유동이 레이놀즈 수 5~10,000 범위에서 어떻게 변하는지 정리했다."
+    },
+    {
+     "title": "On the assumption of conventional FFR: A modified formulation",
+     "year": 2026,
+     "venue": "Journal of Biomechanics",
+     "url": "https://doi.org/10.1016/j.jbiomech.2026.113381",
+     "about": "관상동맥 협착 평가 지표(FFR)의 기존 가정을 점검하고 수정된 식을 제안한 혈류역학 연구다."
+    },
+    {
+     "title": "Large eddy simulation of turbulent flow over a backward-facing step with a neural-network-based subgrid-scale model",
+     "year": 2025,
+     "venue": "Physics of Fluids",
+     "url": "https://doi.org/10.1063/5.0303085",
+     "about": "신경망 아격자 모델로 후향 계단 난류 유동을 LES로 계산해 성능을 검증했다."
+    },
+    {
+     "title": "Perspective on machine-learning-based large-eddy simulation",
+     "year": 2025,
+     "venue": "Physical Review Fluids",
+     "url": "https://doi.org/10.1103/bxcn-rmdv",
+     "about": "머신러닝 기반 LES의 현황과 과제를 정리한 관점 논문이다."
+    },
+    {
+     "title": "Neural-network-based optimization of the wing kinematics and geometry of a hovering flapping flight",
+     "year": 2025,
+     "venue": "Physics of Fluids",
+     "url": "https://doi.org/10.1063/5.0256748",
+     "about": "신경망을 써서 제자리 날갯짓 비행의 날개 운동과 형상을 최적화했다."
+    },
+    {
+     "title": "A numerical study on the clustering characteristics of rising air bubbles in stagnant water",
+     "year": 2025,
+     "venue": "International Journal of Multiphase Flow",
+     "url": "https://doi.org/10.1016/j.ijmultiphaseflow.2025.105419",
+     "about": "정지한 물에서 떠오르는 공기 기포들이 무리를 이루는 특성을 수치해석으로 분석했다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "LG전자",
+     "kind": "공동연구",
+     "detail": "서울대 공대와 LG전자 공동연구팀이 혹등고래 지느러미·조개껍데기 홈을 모사한 저소음·고효율 에어컨 실외기 팬을 개발했다(소음 2dBA 감소, 소비전력 10% 절감).",
+     "year": "2015",
+     "sources": [
+      "https://www.inews24.com/view/927507"
+     ]
+    },
+    {
+     "company": "LG",
+     "kind": "산학과제",
+     "detail": "LG연구개발상 산학협동상을 받았다(서울대 수상자 소개 페이지 기재).",
+     "year": "2016",
+     "sources": [
+      "https://www.snu.ac.kr/about/winners/research/2016/238"
+     ]
+    }
+   ],
+   "industry_note": "연구실 홈페이지(메인, Research 하위 페이지, Journal 목록)에는 기업명이 없고, Engineering Application 페이지에 골프공 개발·차량 항력 저감·팬·펌프 연구가 나오지만 협력 기업은 적혀 있지 않다. 기업 연계는 뉴스(아이뉴스24)와 서울대 수상자 페이지에서만 확인했고, 둘 다 2015~2016년으로 오래됐다. 최근(2024~) 기업 과제는 찾지 못했다.",
+   "sources": [
+    "https://tfc.snu.ac.kr/",
+    "https://tfc.snu.ac.kr/index.php?hCode=PAPER_LIST&publication_name=inter_paper",
+    "https://tfc.snu.ac.kr/index.php?hCode=INTRO_01_04",
+    "https://www.snu.ac.kr/about/winners/research/2016/238",
+    "https://www.inews24.com/view/927507"
+   ],
+   "notes": "연구실 Journal 목록에는 DOI가 없어 OpenAlex DOI를 대조해 넣었다. OpenAlex의 Burgers 방정식(CRC 책 장)과 원심펌프 LES 논문은 연구실 목록 상위에서 확인되지 않아 제외했다. 가장 최근 논문(Phys. Fluids 2026, 후향 계단 유동으로 학습한 신경망 SGS 모델)은 DOI를 확인하지 못해 넣지 않았다."
+  },
+  {
+   "pi": "한경원",
+   "pi_en": "Han, Amy Kyungwon",
+   "lab_ko": "헬스케어 로보틱스 연구실",
+   "lab_en": "Healthcare Robotics Lab @SNU (HeRo Lab)",
+   "field": "로봇공학",
+   "url": "https://hero.snu.ac.kr/",
+   "area": "바이오·의공학",
+   "keywords": [
+    "수술 로봇",
+    "이식형 의료기기",
+    "심부전 보조장치",
+    "햅틱 피드백",
+    "인공근육",
+    "소프트 그리퍼"
+   ],
+   "summary": "수술 로봇, 이식형 의료기기, 햅틱 피드백, 인공근육을 연구한다. 심부전 환자용 이식형 보조장치, 수술 도구의 촉각 센싱, 정전기·유전 엘라스토머 기반 인공근육과 소프트 그리퍼를 개발한다.",
+   "direction": "최근 논문은 상대정맥을 주기적으로 압박하는 형상기억합금·전기활성고분자 기반 심부전 보조장치처럼 이식형 심장 기기에 집중하고 있다. 동시에 X선·초음파·영상 마커를 이용한 수술 내비게이션, 머신러닝으로 설계한 마이크로니들과 조직 판별 센서 등 데이터 기반 의료기기 설계로 넓히고 있다.",
+   "recent_papers": [
+    {
+     "title": "3D Pose Estimation of Epidural Catheter Markers based on a Single-View 2D X-ray Fluoroscopy",
+     "year": 2026,
+     "venue": "Journal of Computational Design and Engineering",
+     "url": "https://doi.org/10.1093/jcde/qwag045",
+     "about": "한 방향 2D X선 투시 영상만으로 경막외 카테터 마커의 3D 자세를 추정한다."
+    },
+    {
+     "title": "FlexSeal: Passive Pinhole Valve Suction for PneuNet Gripper with One-way Flow Object Attachment and Release",
+     "year": 2026,
+     "venue": "IEEE International Conference on Soft Robotics (RoboSoft 2026)",
+     "url": "https://ieeexplore.ieee.org/abstract/document/11522913",
+     "about": "수동 핀홀 밸브 흡착을 공압 소프트 그리퍼에 넣어 물체를 붙였다 떼는 기능을 구현한다."
+    },
+    {
+     "title": "A conformable multimodal imaging marker for surgical navigation systems",
+     "year": 2026,
+     "venue": "npj Flexible Electronics",
+     "url": "https://doi.org/10.1038/s41528-025-00525-1",
+     "about": "여러 영상 장비에서 함께 보이는 유연한 피부 부착형 마커로 수술 내비게이션 정합을 돕는다."
+    },
+    {
+     "title": "Machine Learning-Based Design of 3D-Printable Microneedles for Enhanced Tissue Anchoring with Reduced Tissue Damage",
+     "year": 2025,
+     "venue": "Advanced Engineering Materials",
+     "url": "https://doi.org/10.1002/adem.202501165",
+     "about": "머신러닝으로 조직 손상은 줄이고 고정력은 높인 3D 프린팅 마이크로니들 형상을 설계한다."
+    },
+    {
+     "title": "Reliable Tissue Grasping in Robotic Minimally Invasive Surgery Enabled by Optical-Based Slip Sensing",
+     "year": 2025,
+     "venue": "Advanced Engineering Materials",
+     "url": "https://doi.org/10.1002/adem.202500910",
+     "about": "광학식 미끄럼 감지로 최소침습 수술 로봇이 조직을 안정적으로 잡게 한다."
+    },
+    {
+     "title": "E-CAD: Electroactive Polymer-Based Cardiac Assist Device with Low Power Consumption",
+     "year": 2025,
+     "venue": "Advanced Intelligent Systems",
+     "url": "https://doi.org/10.1002/aisy.202500076",
+     "about": "전기활성고분자로 전력 소모가 적은 심장 보조장치를 만든다."
+    }
+   ],
+   "industry": [],
+   "industry_note": "연구실 홈페이지(메인·Publications·Past Lab News), 교수 프로필, 웹 검색(산학·창업·기업)을 확인했으나 기업과의 공동연구·과제·기술이전은 찾지 못했다. 뉴스에 NVIDIA 관계자 방문 시 연구 발표(2026.4), 삼성-서울대 생활가전 아이디어 공모전 학부 인턴 수상(2022), Nokov 후원 ICRA 2024 New Generation Star 선정이 있으나 연구 협력은 아니다. 협력 기관은 주로 병원·의대 연구진이다.",
+   "sources": [
+    "https://hero.snu.ac.kr/",
+    "https://hero.snu.ac.kr/publications",
+    "https://hero.snu.ac.kr/past-news",
+    "https://hero.snu.ac.kr/people/amyhan"
+   ],
+   "notes": "OpenAlex 목록이 연구실 Publications와 일치한다(matched). 연구실 한국어 이름은 홈페이지에 없어 입력 파일의 이름을 썼다. 심부전 상대정맥 압박 Scientific Reports(2026) 논문은 전체 제목을 확인하지 못해 목록에서 뺐다."
+  },
+  {
+   "pi": "황원태",
+   "pi_en": "Hwang, Wontae",
+   "lab_ko": "에너지 및 환경유동 연구실",
+   "lab_en": "Energy and Environmental Flow Laboratory (EEFL)",
+   "field": "유체역학",
+   "url": "http://eeflow.snu.ac.kr/",
+   "area": "유체",
+   "keywords": [
+    "가스터빈 냉각",
+    "MRI 유속계(MRV)",
+    "실시간 열화상",
+    "다상유동",
+    "희박 초음속 제트",
+    "반도체 장비 유동",
+    "메타물질 유동 제어"
+   ],
+   "summary": "가스터빈 블레이드 내부 냉각과 터빈 공력, 연소기-터빈 상호작용을 MRI 유속계(MRV)·적외선 열화상 같은 정량 가시화 기법으로 연구한다. 액적·입자 다상유동, 희박 초음속 자유제트, 반도체 장비 내부 유동, 호흡기 유동도 다룬다.",
+   "direction": "적층제조 표면 거칠기와 격자형 냉각 채널 등 차세대 터빈 냉각 구조로 실험을 넓히고 있고, 모핑 메타구조를 이용한 유동 제어(메타물질과 유동 관점 논문 공저)로 새 방향을 열고 있다. 반도체 장비(FOUP 등) 유동 가시화와 진공에 가까운 희박 초음속 제트 연구가 함께 늘고 있다.",
+   "recent_papers": [
+    {
+     "title": "Metamaterials and Fluid Flows",
+     "year": 2026,
+     "venue": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-70163-2",
+     "about": "메타물질을 유동 제어에 쓰는 연구 현황과 과제를 여러 연구자가 함께 정리한 관점 논문이다."
+    },
+    {
+     "title": "Investigation of 3D flow interaction between intersecting lattice channels within a trapezoidal duct",
+     "year": 2026,
+     "venue": "International Journal of Heat and Mass Transfer",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0017931026003959",
+     "about": "사다리꼴 덕트 안 교차 격자 채널 사이의 3차원 유동 상호작용을 측정해 터빈 냉각 구조를 분석한다."
+    },
+    {
+     "title": "Equilibrium shapes and dynamics of pendant drops within a uniform vertical flow",
+     "year": 2025,
+     "venue": "Journal of Fluid Mechanics",
+     "url": "https://doi.org/10.1017/jfm.2025.10682",
+     "about": "균일한 수직 유동 속에 매달린 액적의 평형 형상과 동역학을 분석한다."
+    },
+    {
+     "title": "Experimental investigation of turbulent and laminar flow regimes in a supersonic free jet under near-vacuum conditions",
+     "year": 2025,
+     "venue": "Journal of Fluid Mechanics",
+     "url": "https://doi.org/10.1017/jfm.2025.10269",
+     "about": "진공에 가까운 조건의 초음속 자유제트에서 난류와 층류 영역을 실험으로 구분·분석한다."
+    },
+    {
+     "title": "Flow in ribbed cooling channels with additive manufacturing-induced surface roughness",
+     "year": 2025,
+     "venue": "Physics of Fluids",
+     "url": "https://doi.org/10.1063/5.0268180",
+     "about": "적층제조로 생긴 표면 거칠기가 리브가 있는 냉각 채널 유동에 미치는 영향을 연구한다."
+    },
+    {
+     "title": "Quantitative 3-D Flow Visualization of Conventional Purge Flow Within a Front Opening Unified Pod (FOUP)",
+     "year": 2024,
+     "venue": "IEEE Transactions on Semiconductor Manufacturing",
+     "url": "https://ieeexplore.ieee.org/document/10705909",
+     "about": "반도체 웨이퍼 운반 용기(FOUP) 내부의 퍼지 유동을 3차원으로 정량 가시화한다."
+    }
+   ],
+   "industry": [
+    {
+     "company": "한화에어로스페이스",
+     "kind": "산학과제",
+     "detail": "항공기 가스터빈 엔진 고압터빈의 냉각 유동과 열전달 과제를 연구책임자로 수행한다.",
+     "year": "2024~2027",
+     "sources": [
+      "https://eeflow.snu.ac.kr/research/projects"
+     ]
+    },
+    {
+     "company": "삼성전자",
+     "kind": "산학과제",
+     "detail": "반도체 장비 인터페이스 모듈 사이의 유동 제어·가시화 과제를 수행한다(2021년에는 반도체 진공장비 내부 기류 가시화 과제도 수행).",
+     "year": "2023~2026",
+     "sources": [
+      "https://eeflow.snu.ac.kr/research/projects"
+     ]
+    },
+    {
+     "company": "한국서부발전",
+     "kind": "산학과제",
+     "detail": "자원순환 발전소 환경설비 내부 유동 균일화 과제를 수행했다.",
+     "year": "2021~2023",
+     "sources": [
+      "https://eeflow.snu.ac.kr/research/projects"
+     ]
+    },
+    {
+     "company": "한국중부발전",
+     "kind": "산학과제",
+     "detail": "가스터빈 블레이드 수명 평가 기법 과제에 공동연구로 참여했다.",
+     "year": "2021~2023",
+     "sources": [
+      "https://eeflow.snu.ac.kr/research/projects"
+     ]
+    },
+    {
+     "company": "두산중공업(현 두산에너빌리티)",
+     "kind": "산학과제",
+     "detail": "적외선 카메라 기반 대형 가스터빈 블레이드·고온 터빈 시험장치 온도 계측 시스템, MRI 기반 내부 냉각 유동 가시화 과제를 수행했다.",
+     "year": "2017~2021",
+     "sources": [
+      "https://eeflow.snu.ac.kr/research/projects"
+     ]
+    },
+    {
+     "company": "한전 전력연구원",
+     "kind": "산학과제",
+     "detail": "MRV를 이용한 가스터빈 블레이드 내부 냉각 유동 가시화와 RANS 검증 과제를 수행했다.",
+     "year": "2018~2020",
+     "sources": [
+      "https://eeflow.snu.ac.kr/research/projects"
+     ]
+    }
+   ],
+   "industry_note": "연구실 Projects 페이지(19건)에서 확인했다. 국방과학연구소·NRF·KBSI 과제는 기업이 아니어서 넣지 않았다. 뉴스 검색에서는 추가 기업 연계를 찾지 못했다.",
+   "sources": [
+    "https://eeflow.snu.ac.kr/",
+    "https://eeflow.snu.ac.kr/research/projects",
+    "https://eeflow.snu.ac.kr/publication/journals"
+   ],
+   "notes": "OpenAlex 매칭 논문이 연구실 Journal 목록과 일치한다. Journal 페이지 1쪽(7편)만 확인했다."
+  }
+ ]
+}

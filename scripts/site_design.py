@@ -14,6 +14,7 @@ def header(root='', active='atlas'):
     links = [('atlas', '', '연구 아틀라스'), ('papers', 'forfuturescientist/', '논문 읽기'),
              ('ai', 'ai-conferences/', 'AI 학회'),
              ('mechanical', 'mechanical-conferences/', '기계공학 학회'), ('venues', 'venue-review/', '학회·저널'),
+             ('snu', 'snu-labs/', '서울대 연구실'),
              ('trend', 'trend.html', '연구 트렌드')]
     nav = ''.join(f'<a href="{root}{path or "./"}"{" aria-current=page" if key == active else ""}>{label}</a>'
                   for key, path, label in links)
