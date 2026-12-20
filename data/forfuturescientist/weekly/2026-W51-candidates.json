@@ -1,0 +1,850 @@
+{
+ "week": "2026-W51",
+ "from": "2026-12-14",
+ "to": "2026-12-20",
+ "generated": "2026-12-20T22:03:54+00:00",
+ "scoring": "HF 12+7·log2(1+추천) + HN 8·log2(1+points)+2·log2(1+댓글) + 이번 주 게재 학술지 가중치; 시간 감쇠 없음",
+ "count": 40,
+ "candidates": [
+  {
+   "key": "arxiv:2612.23815",
+   "url": "https://arxiv.org/abs/2612.23815",
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "heat": 76.8,
+   "signals": [
+    {
+     "source": "Hacker News",
+     "value": 247,
+     "detail": "247 points · 96 comments",
+     "url": "https://news.ycombinator.com/item?id=50919789"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-15T06:05:52Z",
+   "abstract": "The loader, or dynamic linker, builds a process's memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-like systems, the loader is tightly coupled with the C library. A program that uses a loader of its own must therefore also bring its own libc in place of the system's, which is too great a maintenance burden for most developers. This holds back innovation in the loader. This paper shows that the loader and libc can be separated. We define a small public interface between them. In it, the loader owns loading, linking and thread-local storage, and libc owns everything else. We reorganize glibc, musl and FreeBSD's libc around the interface without changing their ABIs and validate them with their own test suites. To demonstrate what the separation enables, we write a loader from scratch that works with all three C libraries. We add three features to it, such as performing a whole-program analysis at load time to strengthen control-flow protection. Each needs only a small change to the loader and none to libc. With this separation, loader ideas that required changing libc for everyone can now be explored by anyone in their own programs.",
+   "authors": "Rui Ueyama, Takahiro Shinagawa",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.26424",
+   "url": "https://arxiv.org/abs/2612.26424",
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "heat": 73.9,
+   "signals": [
+    {
+     "source": "Hacker News",
+     "value": 210,
+     "detail": "210 points · 67 comments",
+     "url": "https://news.ycombinator.com/item?id=50946331"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-16T11:51:54Z",
+   "abstract": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
+   "authors": "Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.22573",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "heat": 68.9,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 278,
+     "detail": "추천 278",
+     "url": "https://huggingface.co/papers/2612.22573"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T16:04:32Z",
+   "abstract": "Can plain pretrained visual encoders master $360^\\circ$ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, $360^\\circ$-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+   "authors": "Yao Zhang, Shijie Lian, Bin Yu 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.18501",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "heat": 63.1,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 157,
+     "detail": "추천 157",
+     "url": "https://huggingface.co/papers/2612.18501"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T13:36:29Z",
+   "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+   "authors": "Yixiong Chen, Yue Ma, Shujia Liang 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.28930",
+   "url": "https://arxiv.org/abs/2612.28930",
+   "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
+   "heat": 62.1,
+   "signals": [
+    {
+     "source": "Hacker News",
+     "value": 111,
+     "detail": "111 points · 13 comments",
+     "url": "https://news.ycombinator.com/item?id=50958326"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T15:31:15Z",
+   "abstract": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network. The first memory is a decision tree over the four preceding tokens. The second is a nearest-neighbour search over 83.7 million hidden states of a frozen 14-million-parameter transformer, each stored with the token that followed it. The transformer's output layer is applied only to the few dozen candidate tokens that the memories propose. Timed end to end on one core, the hybrid predicts the next token with an accuracy of 0.333 at 0.76 ms and 48 mJ per token. The same transformer run as a plain language model reaches 0.251 at 1.19 ms and 74 mJ; a model five times its size reaches 0.295 at 7.8 ms. Restricting that transformer's output layer with a trained screening model is faster still, 0.42 ms, but cannot be more accurate than the plain model (0.247). Dropping the millisecond bar, hybrids around larger encoders reach 0.351 at 1.6 ms and 0.366 at 4.5 ms, each more accurate, faster and cheaper in energy than its own encoder. Accuracy grows steadily with the amount of text in the memories while time per token stays flat. The gain does not carry over to benchmarks of grammatical knowledge or text inference, where the hybrid follows its encoder; we report these limits alongside the gains.",
+   "authors": "Antal van den Bosch",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.28743",
+   "url": "https://arxiv.org/abs/2612.28743",
+   "title": "What Should Students of Machine Learning Still Learn?",
+   "heat": 60.7,
+   "signals": [
+    {
+     "source": "Hacker News",
+     "value": 67,
+     "detail": "67 points · 62 comments",
+     "url": "https://news.ycombinator.com/item?id=50948271"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T14:12:56Z",
+   "abstract": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
+   "authors": "Jörg Frochte",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.16318",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "heat": 59.8,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 113,
+     "detail": "추천 113",
+     "url": "https://huggingface.co/papers/2612.16318"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-10T08:12:49Z",
+   "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
+   "authors": " LingSante Team",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.11568",
+   "url": "https://arxiv.org/abs/2612.11568",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "heat": 59.4,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 108,
+     "detail": "추천 108",
+     "url": "https://huggingface.co/papers/2612.11568"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-07T17:49:32Z",
+   "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+   "authors": "Yang Liu, Bo Wang, Enxi Wang 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.20313",
+   "url": "https://arxiv.org/abs/2612.20313",
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+   "heat": 59.4,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 108,
+     "detail": "추천 108",
+     "url": "https://huggingface.co/papers/2612.20313"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-12T23:48:12Z",
+   "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+   "authors": "Zhengqing Yuan, Jiahao Li, Qin Zhang",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.22396",
+   "url": "https://arxiv.org/abs/2612.22396",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "heat": 59.2,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 106,
+     "detail": "추천 106",
+     "url": "https://huggingface.co/papers/2612.22396"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T14:53:51Z",
+   "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new \\textbf{API World Bench} to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+   "authors": "Hao Ai, Qi Cai, Jingwen Chen 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.23279",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "heat": 58.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 97,
+     "detail": "추천 97",
+     "url": "https://huggingface.co/papers/2612.23279"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T20:15:31Z",
+   "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+   "authors": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.28817",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "heat": 57.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 88,
+     "detail": "추천 88",
+     "url": "https://huggingface.co/papers/2612.28817"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T14:40:56Z",
+   "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+   "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.17072",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "heat": 56.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 79,
+     "detail": "추천 79",
+     "url": "https://huggingface.co/papers/2612.17072"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-10T16:48:52Z",
+   "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+   "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.22951",
+   "url": "https://arxiv.org/abs/2612.22951",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "heat": 55.9,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 76,
+     "detail": "추천 76",
+     "url": "https://huggingface.co/papers/2612.22951"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T18:59:05Z",
+   "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+   "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.19038",
+   "url": "https://arxiv.org/abs/2612.19038",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+   "heat": 55.5,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 73,
+     "detail": "추천 73",
+     "url": "https://huggingface.co/papers/2612.19038"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T18:59:59Z",
+   "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+   "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.29160",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "heat": 54.8,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 68,
+     "detail": "추천 68",
+     "url": "https://huggingface.co/papers/2612.29160"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T17:08:15Z",
+   "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1$\\times$ and 16$\\times$ larger than prior local systems, respectively. It achieves up to 15$\\times$ faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3$\\times$. These results show that large-scale personal AI can run locally while users retain control of their data.",
+   "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.29238",
+   "url": "https://arxiv.org/abs/2612.29238",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "heat": 53.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 59,
+     "detail": "추천 59",
+     "url": "https://huggingface.co/papers/2612.29238"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T17:43:42Z",
+   "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+   "authors": "Juanxi Tian, Jiadong Hou, Xin Lin 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.25958",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "heat": 53.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 59,
+     "detail": "추천 59",
+     "url": "https://huggingface.co/papers/2612.25958"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-16T06:01:25Z",
+   "abstract": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards, PixVerse-Omni, listed as PixVerse V7, ranks first in both text-to-video tracks and in the top two across all four video tracks. We introduce V-Pitfalls to evaluate physical plausibility and causal event progression. PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.",
+   "authors": "Lionel Deng, Muyuan Lin, Jason Chen 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.18627",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "heat": 53.2,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 58,
+     "detail": "추천 58",
+     "url": "https://huggingface.co/papers/2612.18627"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T14:56:37Z",
+   "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+   "authors": "Yixian Zhang, Yi Nie, Zuojun Li 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.21487",
+   "url": "https://arxiv.org/abs/2612.21487",
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "heat": 53.0,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 57,
+     "detail": "추천 57",
+     "url": "https://huggingface.co/papers/2612.21487"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T04:53:26Z",
+   "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+   "authors": "Zirui Wang, Shishir G. Patil, Han Zhang 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.25628",
+   "url": "https://arxiv.org/abs/2612.25628",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "heat": 52.1,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 52,
+     "detail": "추천 52",
+     "url": "https://huggingface.co/papers/2612.25628"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-15T23:35:13Z",
+   "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.",
+   "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.29132",
+   "url": "https://arxiv.org/abs/2612.29132",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "heat": 51.9,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 51,
+     "detail": "추천 51",
+     "url": "https://huggingface.co/papers/2612.29132"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T16:56:37Z",
+   "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness$^2$, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.",
+   "authors": "Yilong Xu, Zilin Wang, Hangyu Ran 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.27404",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "heat": 51.7,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 50,
+     "detail": "추천 50",
+     "url": "https://huggingface.co/papers/2612.27404"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-16T19:04:53Z",
+   "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+   "authors": "Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.29072",
+   "url": "https://arxiv.org/abs/2612.29072",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "heat": 51.5,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 49,
+     "detail": "추천 49",
+     "url": "https://huggingface.co/papers/2612.29072"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T16:26:37Z",
+   "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+   "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.29408",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "heat": 51.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 48,
+     "detail": "추천 48",
+     "url": "https://huggingface.co/papers/2612.29408"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T18:54:49Z",
+   "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+   "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.21728",
+   "url": "https://arxiv.org/abs/2612.21728",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "heat": 51.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 48,
+     "detail": "추천 48",
+     "url": "https://huggingface.co/papers/2612.21728"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T08:15:50Z",
+   "abstract": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.",
+   "authors": "ZhiYuan Feng, Zhenhua Liu, Yu Deng 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.19018",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "heat": 51.1,
+   "signals": [
+    {
+     "source": "Hacker News",
+     "value": 58,
+     "detail": "58 points · 3 comments",
+     "url": "https://news.ycombinator.com/item?id=50906326"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T18:56:09Z",
+   "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+   "authors": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.17541",
+   "url": "https://arxiv.org/abs/2612.17541",
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "heat": 50.9,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 46,
+     "detail": "추천 46",
+     "url": "https://huggingface.co/papers/2612.17541"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-10T19:00:04Z",
+   "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of $π_{0.5}$ falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of $π_{0.5}$ under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.",
+   "authors": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.29005",
+   "url": "https://arxiv.org/abs/2612.29005",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "heat": 50.2,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 43,
+     "detail": "추천 43",
+     "url": "https://huggingface.co/papers/2612.29005"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-17T15:58:28Z",
+   "abstract": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.",
+   "authors": "Junjie Chen, Yanbin Hao, Pengyu Liu 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.21769",
+   "url": "https://arxiv.org/abs/2612.21769",
+   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+   "heat": 50.2,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 43,
+     "detail": "추천 43",
+     "url": "https://huggingface.co/papers/2612.21769"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T08:42:22Z",
+   "abstract": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, while the commitment loss gradient opposes it for most encoder features. We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. The gradient pulls a code toward the encoder feature when selecting that code would lower the loss and pushes it away otherwise. This pull-push gradient replaces the auxiliary losses, so PPVQ trains the whole tokenizer with the reconstruction loss alone and keeps every code in use. On ImageNet $256\\times256$, replacing only the quantizer of FVQ and IBQ with PPVQ lowers rFID at every codebook size we test, and class-conditional AR models trained on PPVQ tokens reach lower gFID. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ. Overall, PPVQ offers a way to train VQ tokenizers in which the reconstruction loss is the only training signal for every code.",
+   "authors": "Joowon Kim, Jung Hyun Lee, Joonsuk Park 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.26075",
+   "url": "https://arxiv.org/abs/2612.26075",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "heat": 50.2,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 43,
+     "detail": "추천 43",
+     "url": "https://huggingface.co/papers/2612.26075"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-16T07:46:03Z",
+   "abstract": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+   "authors": "Junwei Chen, Jinrui Zhang, Zhiyuan Qi 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.21936",
+   "url": "https://arxiv.org/abs/2612.21936",
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "heat": 50.0,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 42,
+     "detail": "추천 42",
+     "url": "https://huggingface.co/papers/2612.21936"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T10:36:39Z",
+   "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \\textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose \\textbf{Embodied-SafeWorld}, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct \\textbf{ESW-Vista} for behavior generation and \\textbf{ESW-Arena} for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+   "authors": "Chaozhuo Li, Xin Yao, Yuhui Wang 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.19433",
+   "url": "https://arxiv.org/abs/2612.19433",
+   "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+   "heat": 50.0,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 42,
+     "detail": "추천 42",
+     "url": "https://huggingface.co/papers/2612.19433"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T21:57:13Z",
+   "abstract": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with text localization, and are difficult to deploy on edge devices. Dedicated OCR systems such as the first-generation OpenOCR read text more efficiently but remain limited by their model capabilities. General OCR should support multiple recognition paradigms, cover more languages, and maintain high accuracy and fast inference. Achieving these goals requires scalable data construction and efficient task-specific models to advance together. We develop OpenOCRv2, which combines advances in text detection and recognition with a large-scale automated data engine based on heterogeneous model predictions. The data engine aligns the predictions of three heterogeneous annotators at the text-instance level, selects consensus transcriptions while retaining valid text regions, and turns 12M+ diverse images into 60M+ recognition crops and 8M+ detection images. Adding existing open-source data brings the totals to 9M+ detection images and 90M+ recognition crops. OpenOCRv2 pairs a compact 9M-parameter low-rank contour detector with a 37M-parameter autoregressive (AR) recognizer or a 22M-parameter connectionist temporal classification (CTC) recognizer, both based on a strong visual encoder. We compare OpenOCRv2 with eight dedicated OCR systems and seven VLMs on 35 tasks covering end-to-end text spotting, multilingual text reading, short-text and full-page OCR, text grounding, and counting. The AR pipeline ranks among the top three on 29 tasks in the dedicated OCR comparison. With fewer than 50M parameters per pipeline, OpenOCRv2 achieves state-of-the-art general OCR performance while maintaining inference speed comparable to leading systems.",
+   "authors": "Xingsong Ye, Yongkun Du, Yuchen Su 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.11004",
+   "url": "https://arxiv.org/abs/2612.11004",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "heat": 49.7,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 41,
+     "detail": "추천 41",
+     "url": "https://huggingface.co/papers/2612.11004"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-07T13:00:19Z",
+   "abstract": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
+   "authors": "Yijing Chen, Shaojie Zhang, Kaipeng Huang 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.18082",
+   "url": "https://arxiv.org/abs/2612.18082",
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+   "heat": 49.7,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 41,
+     "detail": "추천 41",
+     "url": "https://huggingface.co/papers/2612.18082"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T07:21:42Z",
+   "abstract": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite of plug-and-play modular components, with interfaces designed for both autonomous coding agents and human developers. We empirically evaluate the framework on 30+ benchmarks and applications across several domains, demonstrating its generality and effectiveness. CAMEL is open-sourced under the Apache-2.0 license and has received over 18,000 stars and 2,200 forks.",
+   "authors": "CAMEL-AI. org, Guohao Li, Wendong Fan 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.21257",
+   "url": "https://arxiv.org/abs/2612.21257",
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "heat": 49.5,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 40,
+     "detail": "추천 40",
+     "url": "https://huggingface.co/papers/2612.21257"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-14T00:10:08Z",
+   "abstract": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+   "authors": "Tianle Niu, Junjie Chen, Yuhang Han 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.26709",
+   "url": "https://arxiv.org/abs/2612.26709",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+   "heat": 49.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 39,
+     "detail": "추천 39",
+     "url": "https://huggingface.co/papers/2612.26709"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-16T14:52:08Z",
+   "abstract": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
+   "authors": "Yaqi Zhao, Zeyue Tian, Lin Wang 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.18985",
+   "url": "https://arxiv.org/abs/2612.18985",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "heat": 49.3,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 39,
+     "detail": "추천 39",
+     "url": "https://huggingface.co/papers/2612.18985"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-11T18:42:05Z",
+   "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+   "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang 외",
+   "already_explained": false,
+   "published_before_week": true
+  },
+  {
+   "key": "arxiv:2612.23913",
+   "url": "https://arxiv.org/abs/2612.23913",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+   "heat": 48.7,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 37,
+     "detail": "추천 37",
+     "url": "https://huggingface.co/papers/2612.23913"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-15T07:23:44Z",
+   "abstract": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
+   "authors": "Ziyu Shan, Xiao Ma, Gaoyuan Wu 외",
+   "already_explained": false,
+   "published_before_week": false
+  },
+  {
+   "key": "arxiv:2612.24800",
+   "url": "https://arxiv.org/abs/2612.24800",
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "heat": 48.7,
+   "signals": [
+    {
+     "source": "HF Papers",
+     "value": 37,
+     "detail": "추천 37",
+     "url": "https://huggingface.co/papers/2612.24800"
+    }
+   ],
+   "kind": "preprint",
+   "venue": "arXiv",
+   "published": "2026-12-15T16:22:24Z",
+   "abstract": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, \\projectname{} turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+   "authors": "Guangran Cheng, Youqing Fang, Xincong Hu 외",
+   "already_explained": false,
+   "published_before_week": false
+  }
+ ]
+}
