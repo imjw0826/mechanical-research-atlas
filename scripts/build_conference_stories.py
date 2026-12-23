@@ -1,0 +1,81 @@
+"""Build plain-language reading guides from the same selection as the archives."""
+import argparse
+import json
+from build_ai_conferences import ROOT, HIGHLIGHTS, STORIES, display_text, e, safe_url
+from site_design import head, header
+
+
+def page(field, title, description, content):
+    return f'''<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)} · Lab Atlas</title>
+<meta name="description" content="{e(description)}">
+{head('../../')}
+<link rel="stylesheet" href="../../assets/stories.css">
+</head><body>{header('../../', field)}
+<main class="reading">{content}</main>
+</body></html>
+'''
+
+
+def build(field, label, first, check):
+    archive = ROOT / 'site' / f'{field}-conferences'
+    directory = archive / 'stories'
+    manifest = json.loads((archive / 'data/manifest.json').read_text())
+    other, other_label = ('mechanical', '기계공학') if field == 'ai' else ('ai', 'AI')
+    title = f'{label} 주목 논문'
+    index = f'<nav class="trail"><a href="../">← {label} 학회</a><a href="../../{other}-conferences/stories/">{other_label} 주목 논문 →</a></nav><h1>{title}</h1>'
+    pages = {}
+    for venue in manifest['conferences']:
+        slug = venue['conference']
+        edition = f'{slug}-{venue["year"]}'
+        name = e(f'{venue["name"]} {venue["year"]}')
+        papers = json.loads((archive / 'data' / f'{edition}.json').read_text())['papers']
+        lookup = {str(p['id']): p for p in papers}
+        path = '../' if slug == first else f'../{slug}/'
+        picks = HIGHLIGHTS[edition]
+        ids = list(picks)
+        index += f'<section id="{slug}"><h2><a href="{path}">{name}</a></h2>'
+        for position, key in enumerate(ids):
+            p, badge, story = lookup[key], picks[key], STORIES[key]
+            assert all(story[k].strip() for k in ('title', 'lead', 'method', 'result'))
+            index += f'<a class="entry" href="{key}.html">{e(story["title"])}<span aria-hidden="true">→</span></a>'
+            following = ids[(position + 1) % len(ids)]
+            content = f'''<nav class="trail"><a href="./#{slug}">← {title}</a><a href="{path}#paper-{key}">{name}</a></nav>
+<article>
+<h1>{e(story["title"])}</h1>
+<p class="lead">{e(story["lead"])}</p>
+<p>{e(story["method"])}</p>
+<p>{e(story["result"])}</p>
+<aside aria-label="논문 정보">
+<a class="badge" href="{safe_url(badge["url"])}">{e(badge["label"])} ↗</a>
+<h2 lang="en"><a href="{safe_url(p["paper_url"])}">{e(display_text(p["title"]))} ↗</a></h2>
+<div>{e(", ".join(p["authors"]))}</div>
+</aside></article>
+<a class="next" href="{following}.html"><span>다음 글 →</span>{e(STORIES[following]["title"])}</a>'''
+            pages[key + '.html'] = page(field, story['title'], story['lead'], content)
+        index += '</section>'
+    pages['index.html'] = page(field, title, f'{label} 학회의 주요 연구를 쉬운 한국어로 소개합니다.', index)
+    if check:
+        assert {p.name for p in directory.glob('*.html')} == set(pages)
+    else:
+        directory.mkdir(exist_ok=True)
+    for filename, html in pages.items():
+        target = directory / filename
+        if check:
+            assert target.read_text() == html, target
+        else:
+            target.write_text(html)
+    print(f'{label}: {len(pages)-1} stories')
+    return len(pages)-1
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--check', action='store_true')
+    check = parser.parse_args().check
+    selected = [key for picks in HIGHLIGHTS.values() for key in picks]
+    assert len(selected) == len(set(selected)) and set(selected) == set(STORIES)
+    count = build('ai', 'AI', 'neurips', check)
+    count += build('mechanical', '기계공학', 'idetc', check)
+    assert count == len(selected)

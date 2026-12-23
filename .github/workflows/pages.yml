@@ -32,6 +32,7 @@ jobs:
           python3 scripts/build_ai_conferences.py --check
           python3 scripts/build_mechanical_conferences.py --check
           python3 scripts/build_snu_labs.py --check
+          python3 scripts/build_conference_stories.py --check
           python3 scripts/check_site_design.py
           mkdir -p _site
           cp site/index.html _site/index.html

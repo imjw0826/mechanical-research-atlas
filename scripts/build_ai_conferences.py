@@ -13,7 +13,8 @@ from site_design import head as design_head, header as design_header
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'site/ai-conferences'
-ARCHIVE_VERSION = '20261212-highlights'
+ARCHIVE_VERSION = '20261224-stories'
+STORIES = json.loads((ROOT / 'data/conference-stories.json').read_text())
 HIGHLIGHTS = json.loads((ROOT / 'data/conference-highlights.json').read_text())
 
 
@@ -80,7 +81,7 @@ def highlight_filter(data):
     return button, highlights
 
 
-def paper_html(p, highlight=None):
+def paper_html(p, highlight=None, base="./"):
     authors = ', '.join(p['authors'])
     short_authors = ', '.join(p['authors'][:3]) + (' 외' if len(p['authors']) > 3 else '')
     marker = ' data-highlight' if highlight else ''
@@ -90,7 +91,7 @@ def paper_html(p, highlight=None):
         citation = f'<div class="paper-highlight"><a class="highlight-label" href="{safe_url(highlight["url"])}" target="_blank" rel="noopener noreferrer">{e(highlight["label"])} ↗</a>'
         if reason:
             citation += f'<span>{e(reason)}</span>'
-        citation += '</div>\n'
+        citation += f'</div><a class="story-link" href="{base}stories/{e(p["id"])}.html">{e(STORIES[str(p["id"])]["title"])} →</a>\n'
     return f'''<li class="paper" id="paper-{e(p['id'])}" data-tracks="{e(' '.join(p['tracks']))}" data-presentations="{e(' '.join(p['presentations']))}"{marker}>
 {citation}<h3><a href="{safe_url(p['program_url'])}" target="_blank" rel="noopener noreferrer" lang="en">{e(display_text(p['title']))}<span class="external" aria-hidden="true">↗</span></a></h3>
 <p class="summary" lang="en">{e(display_text(p['summary']))}</p>
@@ -114,7 +115,7 @@ def render(data, manifest):
         if not papers:
             continue
         category_buttons += f'<button type="button" data-category="{cat}" aria-pressed="false"><span>{label}</span><span>{len(papers):,}</span></button>'
-        rows = ''.join(paper_html(p, highlights.get(str(p['id']))) for p in papers)
+        rows = ''.join(paper_html(p, highlights.get(str(p['id'])), base) for p in papers)
         sections.append(f'<section class="topic-group" id="topic-{cat}" data-category="{cat}"><div class="topic-heading"><h2>{label}</h2><span class="topic-count">{len(papers):,}편</span></div><ul class="paper-list">{rows}</ul></section>')
     options = ''.join(f'<option value="{t}">{label} ({c["tracks"][t]:,})</option>' for t, label in TRACKS.items() if t in c['tracks'])
     return f'''<!doctype html>
@@ -127,7 +128,7 @@ def render(data, manifest):
 <a class="skip" href="#papers">논문 목록으로 건너뛰기</a>
 {design_header(atlas, 'ai')}
 <main class="wrap"><nav class="conference-tabs" aria-label="학회 선택">{tabs}</nav>
-<section class="masthead" aria-label="학회"><h1>{name}<span>{year}</span></h1></section>
+<section class="masthead" aria-label="학회"><h1>{name}<span>{year}</span></h1><a class="story-index" href="{base}stories/#{slug}">주목 논문 읽기 →</a></section>
 <div class="archive-layout"><aside class="topic-nav" aria-label="주제 필터"><div class="topic-buttons">{category_buttons}</div></aside>
 <div class="results"><form class="toolbar" role="search" onsubmit="return false"><div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="search">논문·저자·요약 검색</label><input id="search" type="search" placeholder="논문 검색" autocomplete="off"></div><label class="sr-only" for="track">트랙 선택</label><select id="track"><option value="all">모든 트랙</option>{options}</select><label class="sr-only" for="presentation">발표 유형</label><select id="presentation"><option value="all">모든 발표</option><option value="Oral">Oral</option><option value="Poster">Poster</option></select></form>
 <div class="results-info"><p id="result-count" role="status" aria-live="polite">전체 {count:,}편</p><button id="reset" type="button" hidden>초기화</button></div>

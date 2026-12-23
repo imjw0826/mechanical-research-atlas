@@ -68,7 +68,7 @@ def render(data, manifest):
         if not papers:
             continue
         buttons += f'<button type="button" data-category="{key}" aria-pressed="false"><span>{label}</span><span>{len(papers):,}</span></button>'
-        rows = ''.join(paper_html(p, highlights.get(str(p['id']))) for p in papers)
+        rows = ''.join(paper_html(p, highlights.get(str(p['id'])), base) for p in papers)
         sections.append(f'<section class="topic-group" id="topic-{key}" data-category="{key}"><div class="topic-heading"><h2>{label}</h2><span class="topic-count">{len(papers):,}편</span></div><ul class="paper-list">{rows}</ul></section>')
     volumes = sorted(data['volumes'], key=lambda v: (int(re.search(r'Volume (\d+)', v['title'])[1]), v['title']))
     options = ''.join(f'<option value="{v["id"]}" title="{e(v["title"])}">{e(v["title"].split(":", 1)[0])} ({len(v["paper_dois"]):,})</option>' for v in volumes)
@@ -83,7 +83,7 @@ def render(data, manifest):
 <a class="skip" href="#papers">논문 목록으로 건너뛰기</a>
 {header(root, 'mechanical')}
 <main class="wrap"><nav class="conference-tabs" aria-label="학회 선택">{tabs}</nav>
-<section class="masthead" aria-label="학회"><h1>{e(name)}<span>{year}</span></h1></section>
+<section class="masthead" aria-label="학회"><h1>{e(name)}<span>{year}</span></h1><a class="story-index" href="{base}stories/#{slug}">주목 논문 읽기 →</a></section>
 <div class="archive-layout"><aside class="topic-nav" aria-label="주제 필터"><div class="topic-buttons">{buttons}</div></aside>
 <div class="results"><form class="toolbar" role="search" onsubmit="return false"><div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="search">논문·저자·요약 검색</label><input id="search" type="search" placeholder="논문 검색" autocomplete="off"></div><label class="sr-only" for="track">논문집 권 선택</label><select id="track"><option value="all">모든 논문집</option>{options}</select></form>
 <div class="results-info"><p id="result-count" role="status" aria-live="polite">전체 {count:,}편</p><button id="reset" type="button" hidden>초기화</button></div>
