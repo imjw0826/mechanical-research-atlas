@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>어제 지나간 방지턱이 다음 차의 승차감을 바꿀까?</h1>
 <p class="lead">자동차가 방지턱을 넘을 때 차체가 얼마나 흔들릴지는 충격을 받는 장치와 그 장치를 조절하는 프로그램에 함께 달려 있다.</p>
-<p>연구진은 실제 노면과 주행 속도 자료로 컴퓨터 속 가상 자동차를 갱신했다. 이전 세대의 경험을 다음 설계에 넘겨주면서 충격을 줄이는 장치의 구조와 순간마다 힘을 조절하는 방법을 함께 바꿨다.</p>
-<p>이렇게 설계한 능동형 서스펜션은 연구진이 시험한 조건에서 더 부드럽고 안정적으로 반응했다. 자주 다니는 도로의 특성이 달라져도 다음 설계에 그 변화를 반영할 길이 생긴다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2510.10694">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 실제 노면과 주행 속도 자료로 컴퓨터 속 가상 자동차를 갱신했다. 이전 세대의 경험을 다음 설계에 넘겨주면서 충격을 줄이는 장치의 구조와 순간마다 힘을 조절하는 방법을 함께 바꿨다.</p><p>이렇게 설계한 능동형 서스펜션은 연구진이 시험한 조건에서 더 부드럽고 안정적으로 반응했다. 자주 다니는 도로의 특성이 달라져도 다음 설계에 그 변화를 반영할 길이 생긴다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 자동차가 바뀌면 운전법도 바뀐다</a><a href="#part-2">3절 · 첫 세대가 모은 자료를 다음 세대로</a><a href="#part-3">3절 · 평균 속도 하나로 충분하지 않은 이유</a><a href="#part-4">4~5절 · 승차감의 변화를 읽는 순서</a></nav>
+<section id="part-1"><h2>1~2절 · 자동차가 바뀌면 운전법도 바뀐다</h2><p>주행 중 충격을 줄이는 장치에는 스프링처럼 힘을 받는 부품과 순간마다 힘을 가하는 제어기가 있다. 단단한 스프링에 맞춰 배운 제어를 부드러운 스프링에 옮기면 같은 명령으로도 움직임이 달라진다. 논문은 부품 설계와 제어 규칙을 함께 고르는 문제로 시작한다.</p></section>
+<section id="part-2"><h2>3절 · 첫 세대가 모은 자료를 다음 세대로</h2><p>먼저 예상한 노면과 속도 범위에서 가상 차량을 달리며 어떤 설계와 행동이 좋은 결과를 내는지 익힌다. 첫 세대의 실제 운행 조건에 해당하는 자료를 얻으면 이를 가상 모형에 되돌린다. 두 번째 세대는 갱신한 환경에서 다시 설계와 제어를 찾는다.</p></section>
+<section id="part-3"><h2>3절 · 평균 속도 하나로 충분하지 않은 이유</h2><p>같은 노면에서도 속도에 따라 충격이 전해지는 간격이 다르다. 연구진은 조건에 따른 분포의 아래쪽과 중앙, 위쪽을 별도로 추정하는 분위수 회귀를 쓴다. 전형적인 조건과 드물지만 거친 조건을 나누어 다음 설계에 반영할 수 있다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>평균 시속 50㎞인 한 차량은 늘 50으로 달리고 다른 차량은 절반을 20, 나머지를 80으로 달린다고 하자. 시간 평균은 같아도 10m 간격의 요철을 만나는 주기는 두 번째 차량에서 네 배까지 차이가 난다.</p></div></section>
+<section id="part-4"><h2>4~5절 · 승차감의 변화를 읽는 순서</h2><p>능동형 서스펜션 실험에서는 초기 설계, 첫 적용, 두 번째 최적화 과정을 따른다. 충격 직후 차체의 흔들림이 얼마나 오래가는지와 제어 명령 자체가 매끄러운지는 서로 다른 질문이다. 결과를 새 차량에 적용하려면 관측한 도로의 범위와 장치가 낼 수 있는 힘의 한계도 함께 봐야 한다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-CIE-Conference-Program.pdf#page=17">DAC 우수 선정 논문 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-168726">Multi-Generation Control Co-Design for Digital Twin-Enabled Systems With Deep Reinforcement Learning ↗</a></h2>

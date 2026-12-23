@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>로봇에게도 ‘잠깐 비켜주기’를 가르칠 수 있을까?</h1>
 <p class="lead">혼자 식탁을 치울 때와 옆 사람이 컵을 집으려 할 때 로봇 팔이 움직여야 하는 길은 다르다. 혼자 일하는 장면만 보고 배운 로봇은 이런 순간을 만나기 어렵다.</p>
-<p>연구진은 사람이 로봇과 함께 일하거나, 옆에서 따로 일하거나, 지시하는 세 상황을 구분했다. 60가지 과제를 수행하는 시범을 1만 건 넘게 모았다.</p>
-<p>이 자료로 배운 로봇은 공간을 양보하거나 손짓이 가리키는 대상을 파악하는 행동을 보였다. 사람과의 관계를 바꿔가며 연습한 경험이 새 협업 과제에 적응할 때도 도움이 됐다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2606.31682">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 사람이 로봇과 함께 일하거나, 옆에서 따로 일하거나, 지시하는 세 상황을 구분했다. 60가지 과제를 수행하는 시범을 1만 건 넘게 모았다.</p><p>이 자료로 배운 로봇은 공간을 양보하거나 손짓이 가리키는 대상을 파악하는 행동을 보였다. 사람과의 관계를 바꿔가며 연습한 경험이 새 협업 과제에 적응할 때도 도움이 됐다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 사람이 있는 장면을 어떻게 설계했나</a><a href="#part-2">3절 · 좋은 로봇을 어떻게 채점할까</a><a href="#part-3">4절 · 어디서 도움이 됐나</a><a href="#part-4">그림 9와 5~7절 · 새 일을 배울 때 드는 시범 횟수</a></nav>
+<section id="part-1"><h2>1~2절 · 사람이 있는 장면을 어떻게 설계했나</h2><p>로봇이 접시를 옮길 때 사람은 함께 접시를 받치는 동료일 수도, 옆에서 다른 일을 하는 사람일 수도, 특정 접시를 손으로 가리키는 지시자일 수도 있다. 첫 상황에서는 타이밍을 맞춰야 하고 두 번째에서는 충돌을 피해야 하며 세 번째에서는 손짓 전까지 기다려야 한다.</p><p>연구진은 역할마다 20개씩 총 60개 과제를 설계했다. 두 팔로 물체를 조작하는 시범 10,563회, 164시간 분량을 모았다. 지시 장면이라면 시범을 보이는 사람이 손짓이 나오기도 전에 목표물을 향해 움직이지 않도록 해야 한다. 그런 지름길까지 모델이 배울 수 있기 때문이다.</p></section>
+<section id="part-2"><h2>3절 · 좋은 로봇을 어떻게 채점할까</h2><p>사람이 어떤 물체를 가리켰는지 알기 전에 먼저 집어도 우연히 정답일 수 있다. 그래서 같은 장면에서 사람의 행동을 달리하고 로봇이 상황에 맞춰 반응하는지 살핀다. 훈련에 쓰는 영상도 로봇 쪽 카메라로 한정해 실제 실행 시 볼 수 있는 단서에 맞췄다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>도넛 네 개 중 매번 무작위로 하나를 가리킨다고 하자. 로봇이 늘 왼쪽 첫 도넛만 집어도 평균 네 번에 한 번은 성공한다. 지시를 따르는지 알아보려면 도넛 위치와 손짓을 여러 번 바꾸어야 한다.</p></div></section>
+<section id="part-3"><h2>4절 · 어디서 도움이 됐나</h2><p>두 종류의 공개 로봇 모델을 각각 사람이 없는 시범과 HABIT 시범으로 추가 훈련해 비교했다. 두 모델 모두 사람이 있는 과제에서 성공률이 올랐다. 연구진은 실패 장면을 분석하고 새 과제를 적은 시범으로 익히는 시험도 했다. 한 사람과 로봇 하나가 상호작용하는 조건이어서 여러 사람이 동시에 다른 지시를 내리는 상황은 여전히 열려 있다.</p></section>
+<section id="part-4"><h2>그림 9와 5~7절 · 새 일을 배울 때 드는 시범 횟수</h2><p>연구진은 평가 과제 여섯 개를 미리 연습할 목록에서 뺐다. 그런 다음 선반 청소와 쓰레기 분류를 새로 가르치며 시범을 50회, 100회, 200회로 늘렸다. 쓰레기 분류에서 HABIT으로 미리 연습한 모델은 새 시범 50회로, 그 과정 없이 200회를 본 모델의 수준에 도달했다.</p><p>여기서 절약한 것은 새 작업을 위해 추가로 준비하는 시범이다. HABIT을 만드는 데 든 기존 시범까지 포함해 로봇의 전체 훈련 비용이 4분의 1이 됐다고 말할 수는 없다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">최우수 논문상 준우승 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=2MmzwEyeO2">HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation ↗</a></h2>

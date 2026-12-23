@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,17 @@
 <article>
 <h1>사진 한 장으로 수정 가능한 3D 설계도를 만든다면?</h1>
 <p class="lead">선반 받침대를 찍은 사진에서 두께만 바꾸고 싶다. 그러려면 사진 속 모양을 ‘판을 만들고 여기에 구멍을 뚫으라’는 명령으로 옮겨야 한다.</p>
-<p>연구진은 설계 모형 이미지와 그 모형을 만드는 코드 16만 3천 쌍 이상을 이용해 AI를 가르쳤다. 결과로 나온 파이썬 코드는 설계자가 열어 숫자와 작업 순서를 바꿀 수 있다.</p>
-<p>논문 평가에서 생성한 코드의 문법은 100% 유효했다. 문법이 맞아도 사진 뒤쪽에 가려진 홈이나 실제 치수까지 정확하다는 보장은 없으므로 제작 전에는 설계 검토가 필요하다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2505.14646">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 설계 모형 이미지와 그 모형을 만드는 코드 16만 3천 쌍 이상을 이용해 AI를 가르쳤다. 결과로 나온 파이썬 코드는 설계자가 열어 숫자와 작업 순서를 바꿀 수 있다.</p><p>논문 평가에서 생성한 코드의 문법은 100% 유효했다. 문법이 맞아도 사진 뒤쪽에 가려진 홈이나 실제 치수까지 정확하다는 보장은 없으므로 제작 전에는 설계 검토가 필요하다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 3D 파일도 수정하기 나름이다</a><a href="#part-2">3.1절 · 입력과 정답의 짝을 만드는 법</a><a href="#part-3">3.2절 · 사진을 프로그램의 문맥으로 읽기</a><a href="#part-4">3.3~4절 · 문법 시험 다음에는 겹쳐 본다</a><a href="#part-5">4절 · 실제 숫자로 돌아가기</a><a href="#part-6">5절 · 한 장의 사진이 숨기는 치수</a></nav>
+<section id="part-1"><h2>1~2절 · 3D 파일도 수정하기 나름이다</h2><p>삼각형 수천 개로 원판을 나타내면 화면에서는 매끈해 보인다. 하지만 구멍의 반지름을 바꿀 때 어느 꼭짓점을 얼마나 옮겨야 할지 찾기가 어렵다. ‘원을 그려 두께를 주고 중심에 구멍을 뚫는다’는 프로그램에서는 해당 명령의 숫자를 바꾸면 된다. 연구진이 출력으로 CadQuery 코드를 택한 이유다.</p></section>
+<section id="part-2"><h2>3.1절 · 입력과 정답의 짝을 만드는 법</h2><p>기존 설계의 작업 순서를 코드로 표현하고 완성된 입체를 특정 시점에서 바라본 이미지를 만든다. 이렇게 만든 짝에는 사진에는 보이지 않는 생성 순서도 들어 있다. 같은 모양을 만드는 코드가 여러 개일 수 있어 정답 문장과 철자까지 일치하는지만 봐서는 안 된다.</p></section>
+<section id="part-3"><h2>3.2절 · 사진을 프로그램의 문맥으로 읽기</h2><p>이미지 처리 부분은 윤곽과 구멍 같은 시각 정보를 숫자 묶음으로 바꾼다. 연결망은 이 숫자를 언어 모델이 읽는 형식에 맞춘다. 이어 앞에서 생성한 명령과 그림 정보를 보고 다음 코드 조각을 예측한다. 앞에서 만든 면을 선택해야 다음 구멍을 뚫을 수 있으므로 명령 사이의 의존관계도 배워야 한다.</p></section>
+<section id="part-4"><h2>3.3~4절 · 문법 시험 다음에는 겹쳐 본다</h2><p>표 2의 첫 지표는 문법이 올바른 출력의 비율이다. 두 번째는 후보 입체와 정답 입체의 위치 등을 맞춘 뒤 두 물체가 공통으로 차지하는 부피를 두 물체의 합집합 부피로 나눈 값이다. 1이면 완전히 겹치고 0이면 공통 부피가 없다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>부피가 각각 100인 두 물체가 80만큼 겹치면 합집합은 100+100−80=120이다. 겹침 점수는 80÷120, 약 0.667이다. 같은 크기의 물체라도 구멍이 다른 곳에 뚫리면 점수가 낮아진다.</p></div></section>
+<section id="part-5"><h2>4절 · 실제 숫자로 돌아가기</h2><p>공개본 표 2에서 CAD-Coder는 문법 유효율 100%와 겹침 점수 0.675를 기록했다. 같은 표에서 GPT-4.5는 84%와 0.524였다. 그림에서 잘 안 보이는 뒷면이나 얇은 틈은 전체 부피 점수에 적게 반영돼도 조립에는 치명적일 수 있다. 제작자는 그 부분의 치수를 따로 확인해야 한다.</p></section>
+<section id="part-6"><h2>5절 · 한 장의 사진이 숨기는 치수</h2><p>카메라에서 멀어질수록 같은 길이도 짧아 보인다. 비스듬히 찍은 원은 타원처럼 보이기도 한다. 저자들은 시점이 바뀐 사진에서 정확한 비율과 치수를 추론하기 어려웠다고 밝힌다. 여러 방향에서 본 그림을 함께 학습시키는 방안은 이 문제를 줄이기 위해 제안한 후속 연구다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-CIE-Conference-Program.pdf#page=18">DAC 우수 선정 논문 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-169758">CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation ↗</a></h2>

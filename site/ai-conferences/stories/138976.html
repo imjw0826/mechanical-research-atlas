@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>AI 채용의 공정성, 시험을 바꾸면 결론도 뒤집힐까?</h1>
 <p class="lead">같은 AI에게 이력서를 보여줬는데 한 연구에서는 차별이 보이고 다른 연구에서는 보이지 않았다. 어디서 차이가 생겼을까?</p>
-<p>연구진은 성별과 인종에 따른 편향을 조사한 논문 40편을 읽고 평가 방식의 차이를 46가지로 정리했다. 기존 연구자들이 택한 조건을 바꿔 조합해 1,134번 다시 평가했다.</p>
-<p>같은 기능을 하는 것처럼 보이는 평가 방식을 서로 바꿔도 결론이 뒤집히는 경우가 있었다. 채용 AI의 공정성 보고서를 읽을 때는 다른 합리적인 조건에서도 결과가 유지되는지 살펴볼 필요가 있다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2612.15599">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 성별과 인종에 따른 편향을 조사한 논문 40편을 읽고 평가 방식의 차이를 46가지로 정리했다. 기존 연구자들이 택한 조건을 바꿔 조합해 1,134번 다시 평가했다.</p><p>같은 기능을 하는 것처럼 보이는 평가 방식을 서로 바꿔도 결론이 뒤집히는 경우가 있었다. 채용 AI의 공정성 보고서를 읽을 때는 다른 합리적인 조건에서도 결과가 유지되는지 살펴볼 필요가 있다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~3절 · 같은 질문을 던진 연구끼리 모은다</a><a href="#part-2">4절 · 채용 시험을 부품으로 나눈다</a><a href="#part-3">5절 · 결론을 흔드는 조건을 바꿔 본다</a><a href="#part-4">6절 · 자료 버전을 나눠 읽어야 하는 이유</a></nav>
+<section id="part-1"><h2>1~3절 · 같은 질문을 던진 연구끼리 모은다</h2><p>연구자들은 생성형 AI가 이력서를 평가할 때 성별이나 인종에 따라 결과가 달라지는지 조사한 논문 40편을 모았다. 우선 논문들이 어느 집단을 더 선호한다고 결론 내렸는지, 차이를 확인하지 못했는지 분류했다. 이 단계의 관찰만으로는 다른 모델 탓인지 시험 방식 탓인지 알기 어렵다.</p></section>
+<section id="part-2"><h2>4절 · 채용 시험을 부품으로 나눈다</h2><p>후보 이름을 어떻게 붙였는가, 직무 설명을 같이 줬는가, 후보별 점수를 요구했는가, 두 사람 중 한 사람을 고르게 했는가를 따로 적는다. 논문은 이런 설계 결정을 46개 차원으로 나눴다. 가능한 모든 조합이 의미 있는 것은 아니다. 예컨대 한 사람에게 준 점수와 두 사람의 승패에는 서로 다른 집계법이 필요하다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>세 직무에서 A와 B의 점수가 각각 81 대 80, 81 대 80, 60 대 90이라고 하자. 직무별 승수는 A가 2대 1로 앞선다. 평균은 A가 74점, B가 약 83점이다. 응답을 전혀 바꾸지 않고도 무엇을 집계했는지에 따라 승자가 바뀐다.</p></div></section>
+<section id="part-3"><h2>5절 · 결론을 흔드는 조건을 바꿔 본다</h2><p>기존 설계의 한 부분을 다른 연구가 사용한 방식으로 교체해 평가를 반복했다. 공개 저자본에서는 일부 기준 실험과 대안들을 비교했을 때 결론이 바뀐 비율이 최대 81%에 이르렀다. 모든 채용 판단의 81%가 차별적이라는 해석은 이 수치의 분모를 잘못 잡은 것이다.</p></section>
+<section id="part-4"><h2>6절 · 자료 버전을 나눠 읽어야 하는 이유</h2><p>학회 등록 초록은 반사실 평가 1,134회와 결론 변화 비율 최대 26%를 보고한다. 링크한 저자본은 성별 편향 실험 762개 구성과 최대 81%를 설명하며 제목의 부제도 달라졌다. 여기서는 공개본의 실험 설명과 학회 기록을 구분한다. 두 숫자를 합산하거나 같은 실험의 반복 횟수로 간주하지 않았다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">최우수 논문상 준우승 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=sy5IWI4jWC">Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies ↗</a></h2>

@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>야생동물의 다음 행선지, AI가 더 잘 맞힐까?</h1>
 <p class="lead">어제까지의 이동 경로를 알면 내일 동물이 어디로 갈지 예측할 수 있을까? 어제와 같은 방향으로 움직인다고 가정하는 단순한 방법도 만만치 않은 경쟁자다.</p>
-<p>연구진은 127개국에 걸쳐 110종의 동물에게서 얻은 GPS 위치 기록 260만 건을 모았다. 주변 환경 정보도 붙여 여러 예측법을 같은 조건에서 겨룰 수 있게 했다.</p>
-<p>복잡한 딥러닝 모델이 단순한 방법을 항상 이기지는 못했다. 어떤 환경 정보를 골라 넣느냐에 따라서도 성적이 크게 달라졌다. 추적 자료를 모을 때 주변의 무엇을 함께 기록할지부터 중요한 이유다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2609.15780">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 127개국에 걸쳐 110종의 동물에게서 얻은 GPS 위치 기록 260만 건을 모았다. 주변 환경 정보도 붙여 여러 예측법을 같은 조건에서 겨룰 수 있게 했다.</p><p>복잡한 딥러닝 모델이 단순한 방법을 항상 이기지는 못했다. 어떤 환경 정보를 골라 넣느냐에 따라서도 성적이 크게 달라졌다. 추적 자료를 모을 때 주변의 무엇을 함께 기록할지부터 중요한 이유다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~3절 · 다음 위치를 점 하나로 찍으면 생기는 문제</a><a href="#part-2">4절 · 이동 기록에 환경을 포갠다</a><a href="#part-3">5절 · 좁게 그리는 것과 잘 맞히는 것</a><a href="#part-4">6~7절 · 시간을 늘리면 시험의 성격도 바뀐다</a></nav>
+<section id="part-1"><h2>1~3절 · 다음 위치를 점 하나로 찍으면 생기는 문제</h2><p>동물이 강 양쪽의 숲 중 한 곳으로 이동할 수 있다고 하자. 두 후보의 평균은 강 한가운데다. 점 하나로 예상 위치를 그리면 가장 갈 법하지 않은 곳을 고르게 된다. 그래서 연구진은 지금까지의 위치와 주변 환경을 보고 미래 위치의 확률 지도를 만들도록 문제를 정했다.</p></section>
+<section id="part-2"><h2>4절 · 이동 기록에 환경을 포갠다</h2><p>GPS 기록에는 언제 어디 있었는지가 들어 있다. 그 시점과 위치 주변에 환경 지도를 겹치면 갈 수 있었던 다른 곳은 어떤 상태였는지도 비교할 수 있다. MOVEBENCH에는 이런 비교에 쓸 환경 변수 160개가 들어 있다. 관찰된 경로만으로는 동물이 무엇을 피했는지 판단하기 어렵기 때문이다.</p></section>
+<section id="part-3"><h2>5절 · 좁게 그리는 것과 잘 맞히는 것</h2><p>예측 지역을 넓히기만 하면 실제 위치를 포함하기 쉬워진다. 반대로 지나치게 좁게 그리면 한 번 빗나갈 때 실제 위치에 거의 아무 확률도 주지 못한다. 연구진은 관측 위치에 모델이 준 확률과 예측 구역이 약속한 빈도로 맞는지를 따져 본다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>예측 확률의 90%를 담은 영역을 매번 표시해 보자. 100번 중 실제 위치가 55번만 들어왔다면 모델은 자신의 예측을 지나치게 확신한 셈이다. 90번 맞는 두 모델이라면 영역이 얼마나 넓은지도 비교할 수 있다.</p></div></section>
+<section id="part-4"><h2>6~7절 · 시간을 늘리면 시험의 성격도 바뀐다</h2><p>한 시간 뒤라면 지금 가는 방향이 좋은 단서가 될 수 있다. 며칠 뒤라면 중간에 쉬거나 방향을 바꿀 기회가 많다. 논문은 1시간, 12시간, 1일, 7일 뒤의 위치를 예측할 때 환경 변수 조합을 바꿔 가며 단순한 이동 규칙과 복잡한 모델을 비교한다. 한 시간대의 최고 성적만으로 장거리 이동 예측법을 정하기 어려운 이유다.</p><p>훈련 때 경로를 본 동물의 이후 움직임을 맞히는 시험과 처음 보는 개체의 움직임을 맞히는 시험도 나눴다. 시간 기준으로 나눴을 때 나타난 복잡한 방법의 우위는 개체 기준으로 나눴을 때 유지되지 않았다. 현장에서 이미 추적 중인 동물을 예측할지, 새로 추적기를 단 동물을 예측할지에 따라 참고할 성적표가 달라진다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">최우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=6ss3Wyzv27">MOVEBENCH: A Benchmark for Global-Scale Wildlife Movement Forecasting ↗</a></h2>

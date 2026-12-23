@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,16 @@
 <article>
 <h1>코딩을 배운 AI는 전에 배운 걸 잊을까?</h1>
 <p class="lead">수학 시험을 준비하다 보니 영어 실력이 떨어졌다면 공부 순서를 바꿔볼 만하다. AI도 새 분야를 집중적으로 익히다가 이전 실력을 잃을 수 있다.</p>
-<p>연구진은 여러 분야를 차례로 가르치면서 각 단계에서 좋은 답에 보상을 줬다. 한 단계가 끝날 때마다 앞서 배운 과목을 다시 시험했다.</p>
-<p>앞 과목의 성적은 대체로 유지됐고 일부는 올랐다. 내부 조절값이 140억 개인 모델은 2025년 국제정보올림피아드 문제에서 은메달에 해당하는 점수를 냈다. 대회 문제로 실력을 비교한 결과다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2512.13607">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 여러 분야를 차례로 가르치면서 각 단계에서 좋은 답에 보상을 줬다. 한 단계가 끝날 때마다 앞서 배운 과목을 다시 시험했다.</p><p>앞 과목의 성적은 대체로 유지됐고 일부는 올랐다. 내부 조절값이 140억 개인 모델은 2025년 국제정보올림피아드 문제에서 은메달에 해당하는 점수를 냈다. 대회 문제로 실력을 비교한 결과다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 성적표에 열이 여러 개인 이유</a><a href="#part-2">3절 · 좋은 풀이를 먼저 보여준다</a><a href="#part-3">4절 · 과목이 달라지면 채점기도 바꾼다</a><a href="#part-4">표 6과 7 · 실제 점수는 어떻게 움직였나</a><a href="#part-5">5~8절 · 코딩 대회와 실제 프로그램 수리는 다르다</a></nav>
+<section id="part-1"><h2>1~2절 · 성적표에 열이 여러 개인 이유</h2><p>두 선생님을 생각해 보자. 한 명은 어떤 질문에도 길게 풀이를 쓰게 하고, 다른 한 명은 간단한 질문에는 바로 답하고 어려운 문제에서만 오래 생각하게 한다. 두 번째 방식이 편리하려면 긴 풀이가 필요할 때의 실력도 유지해야 한다. 연구진은 두 응답 방식을 지원하는 모델을 긴 추론 전용 모델과 비교했다.</p></section>
+<section id="part-2"><h2>3절 · 좋은 풀이를 먼저 보여준다</h2><p>첫 단계에서는 질문과 모범 답안을 짝지어 보여 준다. 답안의 앞부분을 읽고 다음 단어 조각을 맞히게 한 뒤, 정답에 낮은 확률을 준 만큼 내부 숫자를 고친다. 이때 어떤 풀이를 골라 보여 주는지가 중요하다. 짧은 지시 이행과 긴 추론의 출발점이 여기서 정해진다.</p></section>
+<section id="part-3"><h2>4절 · 과목이 달라지면 채점기도 바꾼다</h2><p>사람이 더 좋아하는 답을 고르는 평가, 형식 지시를 지켰는지 확인하는 평가, 수학 정답 검사, 코드 실행, 기존 소프트웨어 수정은 서로 다른 기준을 쓴다. 연구진은 이전 단계의 모델을 다음 단계의 출발점으로 넘기면서 각 과목에 맞춰 보상을 바꿨다.</p><p>이때 마지막 점수만 기록하면 어느 시점에 무엇을 잊었는지 사라진다. 논문의 단계별 비교는 수학을 마친 직후와 코딩을 마친 직후에 같은 수학 시험을 다시 치르는 식이다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>수학 점수가 60에서 80으로 올랐다가 코딩 뒤 76이 됐다고 하자. 처음과 비교하면 16점 향상됐지만 직전 단계와 비교하면 4점을 잃었다. 두 질문에는 서로 다른 기준점이 필요하다.</p></div></section>
+<section id="part-4"><h2>표 6과 7 · 실제 점수는 어떻게 움직였나</h2><p>같은 140억 매개변수 추론 모델의 열을 따라가 보자. 코딩 훈련 전후에 2024년 미국 수학 경시대회 AIME 점수는 90.4로 같았다. 2025년 문제 점수는 83.3에서 83.5로 올랐다. 반면 지시를 엄격하게 지켰는지 보는 IFEval은 84.3에서 81.8로 내려갔다.</p><p>같은 모델 안에서도 유지, 소폭 상승, 하락이 함께 나타난다. 표에 적힌 수학 수치는 64회, 지시 이행 수치는 8회 평가의 평균이다. 0.2점 차이를 실력 향상의 결정적인 증거로 읽기보다 과목별 변화의 규모를 비교하는 편이 낫다.</p></section>
+<section id="part-5"><h2>5~8절 · 코딩 대회와 실제 프로그램 수리는 다르다</h2><p>경시대회에서는 제한된 시간에 여러 풀이를 만들고 무엇을 제출할지 고른다. 실제 소프트웨어 수정에서는 기존 파일을 읽고 다른 기능이 깨지지 않았는지도 검사해야 한다. 논문은 대회 풀이, 사람의 선호를 반영하는 학습, 저장소 수정 과제를 따로 분석하고 관련 연구와 비교한다.</p><p>은메달 수준이라는 결과를 읽을 때는 답을 몇 번 만들 수 있었는지, 테스트를 얼마나 돌렸는지도 함께 봐야 한다. 첫 시도 한 번의 성공률과 여러 시도에서 골라낸 답의 성공률은 다르다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">최우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=96v36aMNTx">Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models ↗</a></h2>

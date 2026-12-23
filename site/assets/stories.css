@@ -20,3 +20,15 @@
   .reading .lead{font-size:18px}
   .reading p{font-size:16px}
 }
+.basis,.brief summary,.return{font-size:13px;color:var(--muted)}
+.basis{margin-bottom:16px}
+.brief summary{cursor:pointer;color:var(--fg);font-weight:500;padding:8px 0}
+.brief p{font-size:15px;margin:8px 0 12px}
+#contents{display:grid;gap:4px;border-block:1px solid var(--line);padding:16px 0;margin:12px 0 40px;scroll-margin-top:calc(var(--site-header-height) + 20px)}
+#contents a{padding:4px 0;width:fit-content}
+.reading article section{margin:44px 0}
+.reading article section h2{font-size:clamp(20px,3vw,23px);line-height:1.45;letter-spacing:-.025em;margin-bottom:16px}
+.example{border-left:3px solid var(--line-strong);padding:0 0 0 18px;margin:24px 0}
+.example strong{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-bottom:6px}
+.example p{font-size:16px;line-height:1.8;margin:0}
+@media print{#contents,.return,.next,.brief{display:none}.reading article section h2{break-after:avoid}.example{break-inside:avoid}}

@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>그림의 잡음을 지우는 AI, 얼마나 많이 반복해야 할까?</h1>
 <p class="lead">이미지 생성 AI 중에는 잡음으로 가득한 화면에서 조금씩 형태를 찾아가는 모델이 있다. 한 단계씩 더 잘게 나누면 정밀해지지만 계산이 길어진다.</p>
-<p>연구진은 매 순간 어느 방향으로 잡음을 줄이면 좋을지 충분히 정확하게 안다고 가정했다. 그리고 목표로 하는 그림들의 분포에 가까이 가려면 몇 단계가 필요한지 계산했다.</p>
-<p>새 방법에서는 허용 오차를 크게 줄여도 단계 수는 그보다 완만하게 증가한다는 수학적 보장을 얻었다. 방향을 알려주는 AI 자체가 부정확하면 이 보장을 그대로 적용할 수 없어 실제 생성 시간은 따로 재야 한다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2602.01338">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 매 순간 어느 방향으로 잡음을 줄이면 좋을지 충분히 정확하게 안다고 가정했다. 그리고 목표로 하는 그림들의 분포에 가까이 가려면 몇 단계가 필요한지 계산했다.</p><p>새 방법에서는 허용 오차를 크게 줄여도 단계 수는 그보다 완만하게 증가한다는 수학적 보장을 얻었다. 방향을 알려주는 AI 자체가 부정확하면 이 보장을 그대로 적용할 수 없어 실제 생성 시간은 따로 재야 한다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 한 장의 정답이 없는 문제</a><a href="#part-2">3절 · 후보를 만들고 일부만 받아들인다</a><a href="#part-3">4절 · 정밀도를 열 배 높이는 비용</a><a href="#part-4">5~6절 · 어떤 분포에서 보장되는가</a></nav>
+<section id="part-1"><h2>1~2절 · 한 장의 정답이 없는 문제</h2><p>주사위를 만드는 기계가 제대로 작동하는지 알려면 한 번 나온 눈보다 여러 번 굴린 결과의 분포를 봐야 한다. 생성 AI도 마찬가지다. 원하는 분포와 실제로 만들어 낸 분포의 차이를 δ 이내로 좁힐 때 계산을 몇 번 해야 하는지가 논문의 질문이다.</p></section>
+<section id="part-2"><h2>3절 · 후보를 만들고 일부만 받아들인다</h2><p>잡음이 섞인 자료에서 어느 방향으로 움직이면 더 그럴듯한 예가 많아지는지 알려 주는 벡터를 점수 함수라고 부른다. 연구진은 이를 활용해 가까운 영역에서 후보를 뽑고, 목표와 후보 분포 사이의 차이를 고려해 받아들이거나 다시 뽑는 과정을 구성한다.</p><p>모든 후보를 받아들이면 빠르지만 원래의 편향이 남는다. 반대로 거절이 너무 잦으면 후보를 만드는 비용이 커진다. 한 번의 변화량과 반복 횟수를 같이 제한해야 전체 계산량을 보장할 수 있다.</p></section>
+<section id="part-3"><h2>4절 · 정밀도를 열 배 높이는 비용</h2><p>논문에서 말하는 다중로그는 오차의 역수에 먼저 로그를 취한 뒤 그 값의 거듭제곱을 쓴다는 뜻이다. 이론은 단계마다 참조하는 방향 정보도 목표 오차에 맞춰 충분히 정확해진다는 조건을 둔다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>δ를 0.01에서 0.001로 줄이면 1/δ는 100에서 1,000으로 커진다. 반면 log₁₀(1/δ)의 제곱은 4에서 9가 된다. 증가 방식의 차이를 보여 주는 예이며 실제 실행 횟수에는 차원과 다른 상수도 들어간다.</p></div></section>
+<section id="part-4"><h2>5~6절 · 어떤 분포에서 보장되는가</h2><p>후반부는 확률밀도의 로그가 위로 둥글게 휘는 분포를 다룬다. 산봉우리가 여럿 떨어져 있는 경우와 달리 두 지점 사이에 깊은 골짜기가 생기지 않는 구조를 활용한다. 이 결과와 복잡한 이미지 분포에 대한 앞 절의 결과는 필요한 가정과 사용할 수 있는 정보가 다르다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=GW3umRqsZZ">High-accuracy sampling for diffusion models and log-concave distributions ↗</a></h2>

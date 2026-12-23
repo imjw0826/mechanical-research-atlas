@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>정답을 얼마나 정확히 맞혀야 ‘배웠다’고 할까?</h1>
 <p class="lead">기온을 1도 안팎으로 맞히는 일과 소수점 둘째 자리까지 맞히는 일에는 서로 다른 수준의 정보가 필요하다. 허용 오차를 정하면 무엇을 배울 수 있는지도 달라질까?</p>
-<p>연구진은 예측 규칙들이 작은 차이까지 얼마나 세밀하게 구별할 수 있는지 따졌다. 또 표본에서 측정한 성적이 전체 성적을 얼마나 잘 대변하는지 수학적으로 연결했다.</p>
-<p>일정 범위의 숫자를 예측하는 문제에서 두 오차 기준 사이의 정확한 관계를 증명했다. 1999년에 제기된 질문으로, 학습이 가능한 조건을 따질 때 어느 정도의 정밀도를 요구할 수 있는지 밝혀낸 셈이다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2605.13684">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 예측 규칙들이 작은 차이까지 얼마나 세밀하게 구별할 수 있는지 따졌다. 또 표본에서 측정한 성적이 전체 성적을 얼마나 잘 대변하는지 수학적으로 연결했다.</p><p>일정 범위의 숫자를 예측하는 문제에서 두 오차 기준 사이의 정확한 관계를 증명했다. 1999년에 제기된 질문으로, 학습이 가능한 조건을 따질 때 어느 정도의 정밀도를 요구할 수 있는지 밝혀낸 셈이다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1절 · 틀렸다는 말에도 눈금이 있다</a><a href="#part-2">2절 · 몇 곳에서 마음대로 높고 낮게 만들 수 있나</a><a href="#part-3">3~4절 · 무한히 많은 규칙을 어떻게 한꺼번에 검사할까</a><a href="#part-4">5절 · 두 분포가 얼마나 다른지 묻는다면</a></nav>
+<section id="part-1"><h2>1절 · 틀렸다는 말에도 눈금이 있다</h2><p>비가 올 확률을 50%로 예측한 사람과 50.1%로 예측한 사람을 구별할 필요가 있을까? 요구하는 정밀도가 달라지면 구별해야 하는 예측 규칙의 수도 달라진다. 이 연구는 어느 정도 작은 차이까지 구별할 수 있어야 학습 가능성을 판정할 수 있는지 묻는다.</p></section>
+<section id="part-2"><h2>2절 · 몇 곳에서 마음대로 높고 낮게 만들 수 있나</h2><p>도시마다 기준선을 하나씩 그어 둔다. 어떤 도시는 기준보다 충분히 높게, 나머지는 충분히 낮게 예측해 보라고 한다. 높고 낮은 도시를 어떻게 지정해도 그 요구를 만족하는 규칙이 후보 안에 있으면 그 도시 묶음을 자유롭게 구별할 수 있다고 센다. 이때 필요한 위아래 여유가 바로 눈금이다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>두 도시라면 높음·높음, 높음·낮음, 낮음·높음, 낮음·낮음의 네 조합이 필요하다. 세 조합만 만들 수 있으면 이 두 도시를 완전히 구별하는 시험은 통과하지 못한다. 여유를 키우면 전에는 가능하던 조합도 사라질 수 있다.</p></div></section>
+<section id="part-3"><h2>3~4절 · 무한히 많은 규칙을 어떻게 한꺼번에 검사할까</h2><p>논문은 서로 비슷한 규칙을 대표 규칙으로 덮는 방법을 쓴다. 대표만 표본에서 검사한 뒤 각 대표와 이웃의 차이를 더해 전체 오차를 제한한다. 반대로 너무 많은 지점에 임의로 값을 지정할 수 있으면 보지 못한 지점에서 전혀 다르게 행동하는 규칙을 만들 수 있다.</p><p>핵심 정리는 규칙의 값에 한계가 있을 때, γ보다 큰 모든 눈금에서 이 구별 능력이 유한하다는 조건을 표본과 전체의 균일한 오차 기준 γ, 학습의 오차 기준 γ/2와 연결한다. 두 숫자가 서로 다른 종류의 오차에 붙는다는 점이 중요하다.</p></section>
+<section id="part-4"><h2>5절 · 두 분포가 얼마나 다른지 묻는다면</h2><p>가짜 사진과 실제 사진을 여러 검사 규칙에 넣고 평균 점수 차이가 가장 큰 규칙을 찾는다고 하자. 이 차이로 두 자료의 거리를 정의할 수 있다. 저자들은 거리 자체를 정밀하게 알아내는 일과 일정 배수 안에서만 평가하는 일이 어디서 갈리는지 분석한다. 논문에서 나온 3이라는 경계는 이런 약한 평가의 배수에 관한 값이다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">최우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=qoanAQUemS">Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale ↗</a></h2>

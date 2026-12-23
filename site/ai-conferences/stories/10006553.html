@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>AI가 오답을 고치는 계산에도 지름길이 있을까?</h1>
 <p class="lead">AI는 틀린 답을 볼 때마다 내부의 수많은 숫자를 어느 방향으로 얼마나 바꿀지 계산한다. 몇몇 방향으로만 변화가 쏠리면 다른 방향으로 배울 기회가 작아진다.</p>
-<p>뮤온이라는 학습법은 숫자 표에 담긴 여러 변화 방향의 크기를 고르게 맞춘다. 연구진은 이때 같은 계산을 거듭하는 각 단계에서 오차가 작아지도록 계산식을 따로 골랐다.</p>
-<p>GPT-2 모델에 10억~100억 단위의 텍스트 조각을 학습시킨 실험에서, 여러 학습 속도 설정에 걸쳐 새 글을 예측할 때의 오차가 줄었다. 계산에 쓰는 숫자의 정밀도가 낮아도 적용할 수 있게 만들었다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2505.16932">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>뮤온이라는 학습법은 숫자 표에 담긴 여러 변화 방향의 크기를 고르게 맞춘다. 연구진은 이때 같은 계산을 거듭하는 각 단계에서 오차가 작아지도록 계산식을 따로 골랐다.</p><p>GPT-2 모델에 10억~100억 단위의 텍스트 조각을 학습시킨 실험에서, 여러 학습 속도 설정에 걸쳐 새 글을 예측할 때의 오차가 줄었다. 계산에 쓰는 숫자의 정밀도가 낮아도 적용할 수 있게 만들었다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1절 · 긴 화살표 하나가 학습을 지배한다면</a><a href="#part-2">2절 · 방향은 남기고 배율을 가깝게 만든다</a><a href="#part-3">3절 · 다음 단계에서는 문제 자체가 달라진다</a><a href="#part-4">4절 · 계산 시험과 학습 시험을 분리한다</a></nav>
+<section id="part-1"><h2>1절 · 긴 화살표 하나가 학습을 지배한다면</h2><p>언어 AI가 오답을 고칠 때 쓰는 숫자 표를 행렬이라고 한다. 이 표는 공간을 어느 방향으로 얼마나 늘이고 돌리는지로도 읽을 수 있다. 특히 서로 직각인 몇 개의 기준 방향을 잡으면 방향마다 늘어나는 배율을 하나씩 적을 수 있다. 이 숫자가 특잇값이다.</p></section>
+<section id="part-2"><h2>2절 · 방향은 남기고 배율을 가깝게 만든다</h2><p>뮤온에서 필요한 계산은 0이 아닌 특잇값을 1에 가깝게 옮기면서 기준 방향은 유지하는 것이다. 행렬을 매번 완전히 분해하면 비용이 크다. 대신 행렬 곱셈과 덧셈을 조합해 모든 특잇값에 같은 다항식을 한꺼번에 적용한다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>간단한 연습으로 f(x)=1.5x−0.5x³을 써 보자. 1은 그대로 1이고 0.5는 0.6875가 된다. 한 번 더 넣으면 약 0.869다. 작은 값이 조금씩 1에 다가간다. 이 식은 원리를 보여 주는 예로 논문의 최적 계수와는 다르다.</p></div></section>
+<section id="part-3"><h2>3절 · 다음 단계에서는 문제 자체가 달라진다</h2><p>첫 계산을 거치면 숫자가 흩어져 있던 구간이 좁아진다. Polar Express는 그 좁아진 범위에서 가장 크게 빗나가는 지점의 오차가 작도록 다음 식의 계수를 다시 정한다. 저자들은 논문이 정한 다항식 조건에서 한 단계씩 고르는 전략이 전체 오차에도 유리한 이유를 보이고 낮은 정밀도에서의 반올림 문제를 다룬다.</p></section>
+<section id="part-4"><h2>4절 · 계산 시험과 학습 시험을 분리한다</h2><p>그림 3은 같은 5차 다항식 계열에서 목표값에 다가가는 속도를 비교한다. 다음 질문은 이 차이가 실제 언어 학습에도 남는가다. 연구진은 FineWeb 자료를 사용해 서로 다른 크기의 GPT-2를 훈련하고 학습에 쓰지 않은 글의 다음 단어를 얼마나 잘 예측하는지 측정했다. 오차와 실행 시간은 따로 봐야 한다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/">우수 논문상 가작 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=yRtgZ1K8hO">The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm ↗</a></h2>

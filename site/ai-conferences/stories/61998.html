@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>쉬운 빈칸부터 채우는 AI가 수학에 약해지는 이유는?</h1>
 <p class="lead">퍼즐은 확실한 칸부터 채우는 게 유리하다. 그런데 수학 풀이의 첫 갈림길을 미루고 익숙한 문장부터 써 버리면 어떻게 될까?</p>
-<p>빈칸을 원하는 순서로 채울 수 있는 언어 AI를 살펴보니, 답이 불확실하면서도 중요한 부분을 뒤로 미루는 경향이 있었다. 그러다 보니 일찌감치 시도할 수 있는 풀이가 줄었다.</p>
-<p>연구진은 순서를 자유롭게 고르는 기능을 제한하고 여러 답을 비교해 좋은 풀이에 보상을 줬다. 여러 칸을 동시에 채우는 장점을 유지하면서 초등 수학 문장제 시험인 GSM8K에서 정답률 89.1%를 기록했다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2601.15165">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>빈칸을 원하는 순서로 채울 수 있는 언어 AI를 살펴보니, 답이 불확실하면서도 중요한 부분을 뒤로 미루는 경향이 있었다. 그러다 보니 일찌감치 시도할 수 있는 풀이가 줄었다.</p><p>연구진은 순서를 자유롭게 고르는 기능을 제한하고 여러 답을 비교해 좋은 풀이에 보상을 줬다. 여러 칸을 동시에 채우는 장점을 유지하면서 초등 수학 문장제 시험인 GSM8K에서 정답률 89.1%를 기록했다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 두 가지 자유를 분리한다</a><a href="#part-2">3절 · 자신 있는 칸을 먼저 채우면 왜 선택지가 줄까</a><a href="#part-3">4절 · 연습 순서와 답변 속도를 떼어 놓는다</a><a href="#part-4">5~7절 · 시험마다 다른 성적표</a></nav>
+<section id="part-1"><h2>1~2절 · 두 가지 자유를 분리한다</h2><p>가려진 문장을 복원할 때 여러 단어를 한꺼번에 채울 수 있다는 것과 어느 단어부터 채울지 고를 수 있다는 것은 별개다. 연구진은 같은 문제의 답을 여러 차례 만들고 그중 적어도 한 번 정답이 나오는 비율인 pass@k로 서로 다른 풀이를 찾는 능력을 봤다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>열 문제에 네 번씩 도전했다고 하자. 첫 시도에는 다섯 문제를 맞히고 나머지 시도에서 새로 세 문제를 풀었다면 pass@1의 첫 시도 관찰값은 50%, 네 번 안에 푼 비율은 80%다. 네 번 모두 같은 오답만 썼다면 기회를 더 줘도 개선은 없다.</p></div></section>
+<section id="part-2"><h2>3절 · 자신 있는 칸을 먼저 채우면 왜 선택지가 줄까</h2><p>‘합을 구해야 할까, 곱을 구해야 할까’가 핵심인 문제에서 흔한 결론 문구부터 완성했다고 하자. 이미 적어 둔 문장이 다음 단어의 문맥이 되어 새로운 계산을 시도하기 어려워진다. 논문은 가능한 다음 단어에 확률이 얼마나 고르게 퍼졌는지 나타내는 엔트로피로 이 현상을 살폈다.</p><p>그림 4는 어느 순서로든 풀 수 있었던 문제와 앞에서부터 풀 때만 성공한 문제를 구분한다. 단순 평균 점수가 같아도 한 방식으로만 풀리는 문제가 많다면 두 전략을 함께 쓸 이유가 생긴다.</p></section>
+<section id="part-3"><h2>4절 · 연습 순서와 답변 속도를 떼어 놓는다</h2><p>JustGRPO는 훈련 때 순서를 고정해 같은 문제에서 나온 답끼리 보상을 비교한다. 평균보다 좋은 풀이가 다시 나올 가능성을 높인다. 훈련이 끝나면 여러 위치를 함께 복원하는 기능으로 빠르게 출력할 수 있다.</p></section>
+<section id="part-4"><h2>5~7절 · 시험마다 다른 성적표</h2><p>공개본이 보고한 정답률은 GSM8K에서 89.1%, MATH-500에서 45.1%다. 문항의 난도와 형식이 다르므로 두 수치의 차이를 특정 훈련법의 효과로 볼 수는 없다. 저자들은 수학·코딩을 중심으로 논의하며 단서가 흩어진 퍼즐처럼 자유 순서가 유리한 경우도 구분한다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=kpgURPRMGf">The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models ↗</a></h2>

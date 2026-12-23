@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>평지와 절벽에 같은 자를 대고 높이를 예측해도 될까?</h1>
 <p class="lead">두 걸음 떨어진 곳의 높이는 평지에서는 비슷해도 절벽에서는 크게 다르다. 군데군데만 측정한 지도로 빈 곳을 채우려면 주변을 얼마나 믿을지 정해야 한다.</p>
-<p>통계 예측에 쓰는 ‘커널’은 두 관측값이 얼마나 닮았을지 정하는 규칙이다. 연구진이 만든 SEEK는 위치에 따라 이 규칙을 바꾸는 법을 자료에서 배운다.</p>
-<p>여러 비교 실험에서 기존 방법보다 값을 더 정확히 예측했고, 예측값이 얼마나 불확실한지도 더 잘 추정했다. 변화가 급한 구간과 완만한 구간이 섞인 자료에서 특히 중요한 구분이다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2503.14785">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>통계 예측에 쓰는 ‘커널’은 두 관측값이 얼마나 닮았을지 정하는 규칙이다. 연구진이 만든 SEEK는 위치에 따라 이 규칙을 바꾸는 법을 자료에서 배운다.</p><p>여러 비교 실험에서 기존 방법보다 값을 더 정확히 예측했고, 예측값이 얼마나 불확실한지도 더 잘 추정했다. 변화가 급한 구간과 완만한 구간이 섞인 자료에서 특히 중요한 구분이다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1절 · 멀리 있는 측정값을 얼마나 믿을까</a><a href="#part-2">2.1~2.3절 · 예측값과 신뢰 범위를 함께 만드는 표</a><a href="#part-3">2.4~2.5절 · 위치를 보고 비교 기준을 바꾼다</a><a href="#part-4">3~4절 · 평균만 맞히면 충분할까</a></nav>
+<section id="part-1"><h2>1절 · 멀리 있는 측정값을 얼마나 믿을까</h2><p>관측 사이 빈 곳을 채울 때 가까운 점의 높이를 더 믿는 방법을 생각해 보자. 거리가 같으면 항상 같은 정도로 영향을 주는 규칙은 평탄한 곳에서는 괜찮지만 변화가 빠른 곳에서는 서로 다른 값을 지나치게 섞을 수 있다.</p></section>
+<section id="part-2"><h2>2.1~2.3절 · 예측값과 신뢰 범위를 함께 만드는 표</h2><p>가우스 과정은 관측값에 맞는 여러 후보 곡선을 생각한다. 한 위치에서 곡선들이 비슷한 높이를 지나면 예측의 폭이 좁고 서로 갈라지면 넓어진다. 위치 두 곳이 얼마나 함께 움직이는지를 정하는 커널이 이 곡선들의 성격을 바꾼다.</p><p>두 지점의 순서를 뒤집어도 관계가 같아야 한다. 여러 지점을 섞어 계산한 값의 분산도 음수가 될 수 없다. 논문은 이런 조건을 지키며 커널을 조합하는 방법부터 정리한다.</p></section>
+<section id="part-3"><h2>2.4~2.5절 · 위치를 보고 비교 기준을 바꾼다</h2><p>SEEK는 신경망의 뉴런이 입력에 가중치를 곱하고 기준값을 더하는 방식에서 아이디어를 얻었다. 가중치와 기준값 자체가 위치에 따라 변하도록 학습한다. 학습한 함수가 어디서 급히 달라지는지 보면 같은 간격인데도 영향력이 달라지는 구간을 해석할 수 있다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>한 구간에서 1㎝가 떨어질 때 높이가 1㎜, 다른 구간에서는 10㎜씩 달라진다면 같은 1㎝라도 두 번째 구간에서 훨씬 큰 예측 오차가 날 수 있다. 가까움의 기준을 지역마다 다시 정할 동기가 된다.</p></div></section>
+<section id="part-4"><h2>3~4절 · 평균만 맞히면 충분할까</h2><p>연구진은 설계 선택을 바꿔 민감도를 조사하고 자체 공학 자료와 Elevators, Pumadyn 자료에서 기존 가우스 커널 등과 비교했다. 실제값이 예측 범위에 얼마나 자주 드는지와 범위가 지나치게 넓지 않은지도 함께 봐야 한다. 모든 값을 포괄할 만큼 크게 잡은 구간은 의사결정에 거의 도움이 되지 않는다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-CIE-Conference-Program.pdf#page=18">DAC 우수 선정 논문 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-169141">SEEK: Self-Adaptive Explainable Kernel for Nonstationary Gaussian Processes ↗</a></h2>

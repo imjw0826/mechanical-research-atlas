@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>컴퓨터로 물길을 설계할 때 어디를 더 자세히 봐야 할까?</h1>
 <p class="lead">물길 한가운데와 벽 바로 옆에서는 물이 흐르는 속도가 다르다. 벽을 조금만 옮겨도 흐름이 달라지니, 어느 곳을 얼마나 자세히 계산할지가 중요하다.</p>
-<p>연구진은 미리 촘촘한 격자를 그리지 않고도 물리 법칙에 맞춰 물길과 흐름을 함께 찾는 방법을 만들었다. 특히 벽과 물이 만나는 곳의 오차에 더 큰 비중을 주고 쉬운 단계부터 학습시켰다.</p>
-<p>흐름이 느리고 점성의 영향이 큰 조건에서 에너지 손실을 줄이는 세 가지 문제를 풀어 상용 설계 프로그램과 비교했다. 물살이 세고 소용돌이가 많은 조건은 별개의 문제로 남는다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2503.15561">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 미리 촘촘한 격자를 그리지 않고도 물리 법칙에 맞춰 물길과 흐름을 함께 찾는 방법을 만들었다. 특히 벽과 물이 만나는 곳의 오차에 더 큰 비중을 주고 쉬운 단계부터 학습시켰다.</p><p>흐름이 느리고 점성의 영향이 큰 조건에서 에너지 손실을 줄이는 세 가지 문제를 풀어 상용 설계 프로그램과 비교했다. 물살이 세고 소용돌이가 많은 조건은 별개의 문제로 남는다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1절 · 벽의 위치와 물의 속도를 함께 찾는다</a><a href="#part-2">2.1~2.3절 · 정답이 없는 곳에서 오차를 재기</a><a href="#part-3">2.4절 · 단계별로 어려워지는 연습</a><a href="#part-4">3~4절 · 세 문제를 여러 번 푼 이유</a></nav>
+<section id="part-1"><h2>1절 · 벽의 위치와 물의 속도를 함께 찾는다</h2><p>보통 후보 물길을 먼저 그리고 작은 격자로 나눈 뒤 물의 속도와 압력을 계산한다. 물길을 바꾸면 다시 계산한다. 이 논문은 위치를 넣으면 재료 배치와 속도, 압력 등을 돌려주는 함수들을 함께 조정해 이 반복을 다르게 구성했다.</p></section>
+<section id="part-2"><h2>2.1~2.3절 · 정답이 없는 곳에서 오차를 재기</h2><p>물이 새지 않는다면 작은 영역으로 들어온 양과 나간 양이 같아야 한다. 이처럼 물리 법칙의 양변을 계산해 남은 차이를 잔차라고 한다. 잔차가 작도록 만들면 미리 모든 점의 정답을 알지 못해도 학습 방향이 생긴다.</p><p>물과 고체의 경계에서는 좁은 거리 안에 속도가 급격히 바뀐다. 전체의 평균 오차만 줄이다 보면 이 얇은 구간의 잘못이 묻힐 수 있다. 연구진은 주변 위치의 특징을 활용하는 함수와 경계 근처의 잔차에 더 큰 무게를 주는 방식을 결합했다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>100곳 중 99곳에서 잔차가 0이고 벽 옆 한 곳에서만 10이라면 절댓값 평균은 0.1이다. 평균만 보고 멈추기 전에 가장 큰 오차가 어디에 있는지 지도로 그려 볼 이유다.</p></div></section>
+<section id="part-3"><h2>2.4절 · 단계별로 어려워지는 연습</h2><p>처음부터 복잡한 경계까지 확정하려 하면 먼저 만들어진 통로에 갇힐 수 있다. 교육과정 학습은 풀기 쉬운 조건에서 출발해 앞 단계의 결과를 다음 단계의 초기값으로 사용한다. 계산을 반복하면서 물길의 모양이 언제 갈라지고 합쳐지는지 볼 수 있다.</p></section>
+<section id="part-4"><h2>3~4절 · 세 문제를 여러 번 푼 이유</h2><p>연구진은 럭비공 모양, 장애물, 이중 관로 문제에서 상용 해석 도구와 비교했다. 표 2에는 다섯 번 반복한 결과의 평균과 흩어짐이 담겨 있다. 최종 에너지 손실이 낮아도 계산할 때마다 다른 길이 나오거나 물리 법칙의 잔차가 크다면 설계의 신뢰도는 낮아진다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-CIE-Conference-Program.pdf#page=17">DAC 우수 선정 논문 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-168723">Localized Physics-Informed Gaussian Processes With Curriculum Training for Topology Optimization ↗</a></h2>

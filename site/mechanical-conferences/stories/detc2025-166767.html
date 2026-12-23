@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,16 @@
 <article>
 <h1>부품을 스캔하면 수정 가능한 설계도까지 나올까?</h1>
 <p class="lead">스캐너는 부품 표면의 점을 빼곡히 기록한다. 하지만 나사 구멍을 2㎜ 넓히려면 그 구멍을 만드는 설계 명령이 있는 편이 훨씬 편하다.</p>
-<p>연구진은 입체 표면과 그 모양을 만드는 설계 명령을 서로 연결하도록 AI를 훈련했다. 컴퓨터로 만든 예시가 일부 모양에 치우치지 않도록 학습 자료의 구성도 조정했다.</p>
-<p>기존 방식보다 복잡한 형상을 더 정확히 재현했고 실행되지 않는 설계 명령도 줄었다. 오래된 부품의 설계 파일이 사라졌을 때 실물에서 다시 편집 가능한 도면을 얻는 데 도움이 될 수 있다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2509.15246">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 입체 표면과 그 모양을 만드는 설계 명령을 서로 연결하도록 AI를 훈련했다. 컴퓨터로 만든 예시가 일부 모양에 치우치지 않도록 학습 자료의 구성도 조정했다.</p><p>기존 방식보다 복잡한 형상을 더 정확히 재현했고 실행되지 않는 설계 명령도 줄었다. 오래된 부품의 설계 파일이 사라졌을 때 실물에서 다시 편집 가능한 도면을 얻는 데 도움이 될 수 있다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 표면 복사와 설계 명령 복원</a><a href="#part-2">3~4절 · 다른 형식을 공통 좌표에 놓는다</a><a href="#part-3">5~6절 · 드문 긴 명령을 더 연습시킨다</a><a href="#part-4">7~8절 · 겉모양과 실행 가능성의 이중 시험</a><a href="#part-5">9절 · 설계자가 되찾는 것은 무엇인가</a></nav>
+<section id="part-1"><h2>1~2절 · 표면 복사와 설계 명령 복원</h2><p>같은 원기둥도 원을 그려 밀어 올리거나 직사각형을 축 둘레로 돌려 만들 수 있다. 따라서 표면을 정확히 복원해도 처음 설계자가 쓴 명령을 하나로 확정할 수 없다. 연구진은 여러 가능한 명령을 생성하거나 기존 설계를 검색할 수 있게 문제를 구성했다.</p></section>
+<section id="part-2"><h2>3~4절 · 다른 형식을 공통 좌표에 놓는다</h2><p>명령문을 읽는 모델과 입체 형상을 읽는 모델을 나눈다. 같은 물건을 나타내는 두 출력은 가깝게, 다른 물건의 출력은 멀어지게 훈련한다. 이를 대조 학습이라 한다. 이후 형상의 좌표를 단서로 잡음을 조금씩 제거해 설계 명령을 나타내는 좌표를 얻고 다시 명령으로 바꾼다.</p><p>점만 주면 표면이 어디 있는지 알 수 있다. 점마다 수직 방향까지 주면 표면이 어느 쪽을 향하는지도 알 수 있다. 삼각형 그물은 어떤 점들이 이웃인지도 알려 준다. 논문은 이 세 가지 입력이 복원에 미치는 영향을 구분한다.</p></section>
+<section id="part-3"><h2>5~6절 · 드문 긴 명령을 더 연습시킨다</h2><p>짧고 쉬운 도면이 대부분이면 AI는 복잡한 부품을 만날 기회가 적다. SynthBal은 합성 설계로 부족한 길이의 예시를 채워 분포를 조정한다. 실제 스캔과 깨끗한 컴퓨터 자료의 차이도 보기 위해 3D 프린터로 만들고 레이저로 스캔한 부품 51개를 별도로 다룬다.</p></section>
+<section id="part-4"><h2>7~8절 · 겉모양과 실행 가능성의 이중 시험</h2><p>표면의 각 점에서 상대 표면의 가장 가까운 점까지 거리를 구하고 반대 방향에서도 구하면 한쪽에만 있는 돌출부를 찾을 수 있다. 이 거리가 작아도 프로그램이 실행되지 않으면 설계자가 쓰기 어렵다. 공개본에서 잘못된 설계 생성 비율은 원래 자료의 3.44%에서 0.845%로 내려갔다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>두 비율을 똑같이 1만 번 생성한 경우로 환산하면 약 344건과 85건이다. 이는 비율을 읽기 위한 환산이며 실제 시험 표본 수를 뜻하지 않는다.</p></div></section>
+<section id="part-5"><h2>9절 · 설계자가 되찾는 것은 무엇인가</h2><p>원래와 비슷한 모형을 검색해 조금 고치는 길과 완전히 새로운 명령을 만드는 길이 모두 열린다. 예컨대 같은 외경의 축이라도 끼워 맞추는 부분의 오차 허용 범위는 표면 스캔에 적혀 있지 않다. 복원된 명령을 출발점으로 삼아 어떤 치수가 바뀌어도 되고 어떤 관계는 고정돼야 하는지 설계자가 지정하는 일이 남는다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-CIE-Conference-Program.pdf#page=17">DAC 우수 선정 논문 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-166767">GenCAD-3D: CAD Program Generation Using Multimodal Latent Space Alignment and Synthetic Dataset Balancing ↗</a></h2>

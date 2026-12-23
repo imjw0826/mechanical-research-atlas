@@ -11,11 +11,36 @@ def page(field, title, description, content):
 <title>{e(title)} · Lab Atlas</title>
 <meta name="description" content="{e(description)}">
 {head('../../')}
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body>{header('../../', field)}
 <main class="reading">{content}</main>
 </body></html>
 '''
+
+
+def walkthrough(story):
+    sections = story['sections']
+    assert len(sections) >= 4 and any(s.get('example') for s in sections)
+    pdf = story.get('pdf')
+    if pdf:
+        source = f'<a href="{safe_url(pdf)}">해설에 사용한 공개본 PDF ↗</a>'
+    else:
+        source = '공개 초록 기반 해설 · 소제목은 이해를 돕기 위해 구성했습니다.'
+    links, body = [], []
+    for number, section in enumerate(sections, 1):
+        heading = e(section['heading'])
+        assert heading and section['paragraphs'] and all(section['paragraphs'])
+        links.append(f'<a href="#part-{number}">{heading}</a>')
+        paragraphs = ''.join(f'<p>{e(p)}</p>' for p in section['paragraphs'])
+        if section.get('example'):
+            paragraphs += f'<div class="example"><strong>이해를 위한 가상 예시</strong><p>{e(section["example"])}</p></div>'
+        body.append(f'<section id="part-{number}"><h2>{heading}</h2>{paragraphs}</section>')
+    return f'''<div class="basis">{source}</div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>{e(story["method"])}</p><p>{e(story["result"])}</p></details>
+<nav id="contents" aria-label="글 목차">{''.join(links)}</nav>
+{chr(10).join(body)}
+<a class="return" href="#contents">목차로 ↑</a>'''
 
 
 def build(field, label, first, check):
@@ -45,8 +70,7 @@ def build(field, label, first, check):
 <article>
 <h1>{e(story["title"])}</h1>
 <p class="lead">{e(story["lead"])}</p>
-<p>{e(story["method"])}</p>
-<p>{e(story["result"])}</p>
+{walkthrough(story)}
 <aside aria-label="논문 정보">
 <a class="badge" href="{safe_url(badge["url"])}">{e(badge["label"])} ↗</a>
 <h2 lang="en"><a href="{safe_url(p["paper_url"])}">{e(display_text(p["title"]))} ↗</a></h2>

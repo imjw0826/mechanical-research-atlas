@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>딥페이크 판별 점수에 빠진 질문은 무엇일까?</h1>
 <p class="lead">합성된 사진임을 정확히 알아냈어도 동의 없이 사진에 등장한 사람이 겪는 피해는 계속될 수 있다. 기술의 성공을 무엇으로 평가해야 할까?</p>
-<p>저자들은 당사자 동의 없이 만들어진 사적인 합성 이미지 문제를 기존 딥페이크 연구가 어떻게 다루는지 검토했다. 특히 연구자가 어떤 피해를 예상하고 누구를 보호 대상으로 삼는지에 주목했다.</p>
-<p>이 의견 논문은 당사자의 피해를 중심에 놓고 연구 목표를 정하자고 제안한다. 자료를 다루는 과정에서 당사자와 연구자를 보호하고 성폭력 예방 전문가와 협력하는 일도 그 안에 포함된다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2607.18263">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>저자들은 당사자 동의 없이 만들어진 사적인 합성 이미지 문제를 기존 딥페이크 연구가 어떻게 다루는지 검토했다. 특히 연구자가 어떤 피해를 예상하고 누구를 보호 대상으로 삼는지에 주목했다.</p><p>이 의견 논문은 당사자의 피해를 중심에 놓고 연구 목표를 정하자고 제안한다. 자료를 다루는 과정에서 당사자와 연구자를 보호하고 성폭력 예방 전문가와 협력하는 일도 그 안에 포함된다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 피해를 겪는 사람부터 구분한다</a><a href="#part-2">2절 · 39편은 어떻게 골랐을까</a><a href="#part-3">3절 · 세 기술이 답하는 질문</a><a href="#part-4">4~7절 · 성공 기준을 다시 세운다</a></nav>
+<section id="part-1"><h2>1~2절 · 피해를 겪는 사람부터 구분한다</h2><p>한쪽에는 영상을 보고 사실로 믿게 된 사람이 있고, 다른 쪽에는 자신의 동의 없이 영상에 등장한 사람이 있다. 합성임을 큰 글씨로 밝혀 첫 번째 사람이 속지 않게 해도 두 번째 사람이 겪는 피해는 남을 수 있다. 이 차이가 문헌 검토의 출발점이다.</p></section>
+<section id="part-2"><h2>2절 · 39편은 어떻게 골랐을까</h2><p>저자들은 검색 결과 965편에서 연구 범위에 맞는 자료를 단계적으로 추려 379편을 거쳐 최종 39편을 분석했다. 문제를 아예 언급하지 않은 경우 34편, 언급만 한 경우 5편, 해당 피해를 직접 고려한 기술 구현으로 분류된 경우 0편이었다. 이 수치는 저자들의 검색과 선정 기준 안에서만 해석해야 한다.</p></section>
+<section id="part-3"><h2>3절 · 세 기술이 답하는 질문</h2><p>합성 탐지는 파일의 흔적을 분석한다. 출처 기록은 어떤 장치나 편집 과정을 거쳤는지 추적한다. 워터마크는 제작 시 심은 표시를 확인한다. 셋 모두 자료를 판별하는 유용한 단서를 주지만 당사자가 특정한 용도의 공개에 동의했는지 자동으로 알려 주지 않는다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>출처가 정확히 기록된 실제 사진을 생각해 보자. 사진을 찍는 데 동의한 것과 불특정 다수에게 공개하는 데 동의한 것은 다르다. 출처가 완벽해도 공개 동의에 대한 질문이 남는다.</p></div></section>
+<section id="part-4"><h2>4~7절 · 성공 기준을 다시 세운다</h2><p>저자들은 판별 정확도가 높은 시스템에서도 당사자가 보호받지 못하는 경우를 검토한다. 기존 판별 기술이 여러 용도에 필요하다는 반론도 다룬다. 제안의 핵심은 연구 초기부터 피해 예방 전문가와 협력하고 자료 수집과 평가 자체가 당사자에게 추가 피해를 만들지 않도록 보호 절차를 갖추는 것이다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">포지션 논문상 가작 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=mLhZzo7BIb">Position: AI/ML Deepfake Research is Misaligned with AI Generated Non-Consensual Intimate Imagery (AIG-NCII) ↗</a></h2>

@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/" aria-current=page>AI 학회</a><a href="../../mechanical-conferences/">기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>AI 영상 속 어색한 걸음걸이, 어디서 배웠을까?</h1>
 <p class="lead">한 장씩 보면 멀쩡한데 재생하면 발이 미끄러진다. 이런 영상을 개선하려면 학습 영상 중 어떤 장면을 다시 보여줘야 할까?</p>
-<p>연구진은 화면에서 움직임이 큰 부분에 더 무게를 두고, 각각의 훈련 영상이 모델의 움직임 표현에 얼마나 영향을 주는지 추적했다. 그 결과를 바탕으로 다시 가르칠 영상을 골랐다.</p>
-<p>움직임의 부드러움과 활발함을 재는 점수가 모두 올랐다. 사람이 두 모델의 영상을 비교한 평가에서도 새 방식으로 훈련한 쪽이 74.1%의 승률을 기록했다.</p>
+<div class="basis"><a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26aq/wu26aq.pdf">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 화면에서 움직임이 큰 부분에 더 무게를 두고, 각각의 훈련 영상이 모델의 움직임 표현에 얼마나 영향을 주는지 추적했다. 그 결과를 바탕으로 다시 가르칠 영상을 골랐다.</p><p>움직임의 부드러움과 활발함을 재는 점수가 모두 올랐다. 사람이 두 모델의 영상을 비교한 평가에서도 새 방식으로 훈련한 쪽이 74.1%의 승률을 기록했다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1~2절 · 같은 배경과 같은 움직임을 분리하기</a><a href="#part-2">3절 · 영상 한 편이 학습을 미는 방향</a><a href="#part-3">4절 · 골라낸 영상으로 다시 가르쳐 보기</a><a href="#part-4">표 2와 5절 · 무승부를 남겨 두는 이유</a></nav>
+<section id="part-1"><h2>1~2절 · 같은 배경과 같은 움직임을 분리하기</h2><p>잔디밭을 달리는 강아지와 잔디밭에 누운 강아지 중 어느 영상이 달리기를 가르쳤을까? 장면의 색과 모양을 기준으로 보면 둘은 비슷하다. 움직임이 만들어지는 과정을 알려면 한 장면 안의 변화와 장면 사이의 차이를 따로 봐야 한다.</p></section>
+<section id="part-2"><h2>3절 · 영상 한 편이 학습을 미는 방향</h2><p>모델이 틀린 만큼 내부 수치를 어느 방향으로 바꿔야 하는지 모은 표가 기울기다. 연구진은 움직이는 위치의 오차에 더 큰 비중을 두고 이 기울기를 구한다. 목표 영상의 움직임을 개선할 방향과 각 훈련 영상이 만드는 방향의 관계를 이용해 영향력을 추정한다.</p><p>긴 영상이 단순히 프레임 수가 많아 높은 점수를 얻는 문제도 보정한다. 또 수많은 숫자를 그대로 보관하기 어려워 방향 사이의 관계를 작은 공간에 옮겨 비교한다. 이 계산은 모든 영상을 하나씩 빼고 재학습하는 비용을 줄인다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>목표 방향을 (1, 0)으로 쓰자. 훈련 예 A가 (2, 1), B가 (−1, 2)라면 각 성분을 곱해 더한 값은 2와 −1이다. 두 벡터의 길이가 같아도 목표 방향과의 관계가 다르다.</p></div></section>
+<section id="part-3"><h2>4절 · 골라낸 영상으로 다시 가르쳐 보기</h2><p>그림 3에서는 물체가 구르거나 물에 떠가는 등 움직임이 중요한 장면을 나란히 비교한다. 매끄러움만 높이려면 움직임 자체를 없애도 되므로 얼마나 활발히 움직이는지도 같이 잰다. 사람의 선호 비교와 자동 지표를 함께 보고, 영향 점수를 실제 자료 선택에 썼을 때 얻은 변화를 확인한다.</p></section>
+<section id="part-4"><h2>표 2와 5절 · 무승부를 남겨 두는 이유</h2><p>사람이 원래 모델과 새 모델의 출력을 비교한 결과는 새 모델 승리 74.1%, 동점 12.3%, 패배 13.6%였다. 세 숫자를 더하면 100%다. 두 영상이 비슷해 고르기 어렵다는 판단도 결과에 들어 있다.</p><p>이 실험은 자료를 골라 훈련한 뒤의 전체 효과를 보여 준다. 특정 동작 한 번이 특정 훈련 영상 한 편에서 그대로 왔다는 증거로 쓸 수는 없다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">우수 논문상 가작 ↗</a>
 <h2 lang="en"><a href="https://openreview.net/forum?id=zAl9heLw4q">Motion Attribution for Video Generation ↗</a></h2>

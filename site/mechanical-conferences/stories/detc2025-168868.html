@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>배터리를 식히는 물길은 어떤 모양이어야 할까?</h1>
 <p class="lead">냉각수가 뜨거운 곳을 구석구석 지나면 좋겠지만 길이 너무 복잡하면 물을 밀어 넣는 데 힘이 든다. 두 조건을 함께 만족할 모양을 어떻게 찾을까?</p>
-<p>연구진은 물이 흐르는 모습과 열이 이동하는 과정을 함께 계산했다. 각 위치에 고체를 남기거나 물길을 냈을 때 목표가 얼마나 달라지는지 따져 조금씩 경계를 바꿨다.</p>
-<p>방열판과 기계를 둘러싸는 냉각 장치, 배터리 냉각판에 이 방식을 적용했다. 계산이 끝나면 고체와 액체의 경계가 설계 면으로 남아 다음 단계에서 성능을 다시 검토할 수 있다.</p>
+<div class="basis">공개 초록 기반 해설 · 소제목은 이해를 돕기 위해 구성했습니다.</div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 물이 흐르는 모습과 열이 이동하는 과정을 함께 계산했다. 각 위치에 고체를 남기거나 물길을 냈을 때 목표가 얼마나 달라지는지 따져 조금씩 경계를 바꿨다.</p><p>방열판과 기계를 둘러싸는 냉각 장치, 배터리 냉각판에 이 방식을 적용했다. 계산이 끝나면 고체와 액체의 경계가 설계 면으로 남아 다음 단계에서 성능을 다시 검토할 수 있다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">고체를 지울까, 물길을 더 낼까</a><a href="#part-2">통로를 그리기 전에 설계 영역을 칠한다</a><a href="#part-3">열과 펌프 동력을 같은 장부에 기록한다</a><a href="#part-4">한꺼번에 수정 방향을 찾는다</a></nav>
+<section id="part-1"><h2>고체를 지울까, 물길을 더 낼까</h2><p>배터리 아래 금속판이 열을 받아 옆으로 퍼뜨린다. 판 안에 길을 내면 물이 열을 실어 나르지만 그만큼 금속이 사라진다. 또 좁은 길에서는 물을 밀어 넣는 펌프의 부담이 커진다. 금속과 물이 차지할 자리를 함께 고르는 문제가 된다.</p></section>
+<section id="part-2"><h2>통로를 그리기 전에 설계 영역을 칠한다</h2><p>연구진은 AcuSolve에서 각 위치가 고체에 가까운지 유체에 가까운지 연속적인 숫자로 표현한다. 반복 계산 중에는 중간값도 가질 수 있으므로 조금씩 길을 넓히거나 줄일 수 있다. 처음부터 관을 몇 개 넣을지 고정하지 않아도 갈림길이 생길 수 있다.</p></section>
+<section id="part-3"><h2>열과 펌프 동력을 같은 장부에 기록한다</h2><p>한 후보에서는 입구와 출구의 온도 차이, 흐름에서 잃는 기계적 동력, 물이 차지하는 부피 등을 계산한다. 무엇을 최소화하고 무엇을 한도 안에 묶을지는 설계자가 정한다. 출구가 더 뜨겁다는 사실만으로는 더 많은 열을 빼냈는지 판단할 수 없다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>물의 비열을 약 4,200J/(㎏·℃)로 놓자. 초당 0.1㎏이 5℃ 데워지면 초당 2,100J를 가져간다. 초당 0.05㎏이 8℃ 데워지면 1,680J다. 온도 상승은 커졌지만 빼낸 열은 오히려 줄었다.</p></div></section>
+<section id="part-4"><h2>한꺼번에 수정 방향을 찾는다</h2><p>수천 곳을 하나씩 바꾸며 다시 계산하는 대신 수반 방정식으로 특정 목표에 각 위치가 미치는 영향을 구한다. 그 영향에 따라 재료 배치를 갱신하고 다시 흐름을 계산한다. 마지막에는 같은 설계값을 잇는 면을 뽑아 물과 고체의 경계로 쓴다. 이 형상을 실제 가공할 수 있는지는 별도의 설계 검토가 필요하다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-CIE-Conference-Program.pdf#page=17">DAC 우수 선정 논문 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-168868">Fluid-Thermal Topology Optimization With Applications to Heat Sinks, Cooling Jackets and Battery Cooling Plates ↗</a></h2>

@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>공장 기계가 갑자기 멈추면 AI가 생산 라인을 다시 짤 수 있을까?</h1>
 <p class="lead">기계 한 대가 멈추면 다른 기계에 일을 얼마나 나눠야 원래의 생산 목표에 가까워질까? 실제 공장을 여러 번 바꿔 보기는 어렵다.</p>
-<p>연구진은 공장의 구성을 그림처럼 표현하고 목표에 맞는 새 배치를 AI가 제안하게 했다. 실제 공장을 컴퓨터 안에 옮긴 가상 모형과 연결해 바꿀 수 있는 대안을 살펴보도록 했다.</p>
-<p>논문에서 설정한 생산 차질 상황에서는 목표와 실제 성과 지표 사이의 평균 차이가 기존 기계학습 방식보다 63% 줄었다. 이 숫자가 가리키는 것은 목표에 얼마나 가까워졌는지다. 생산량 자체의 증가율과는 다르다.</p>
+<div class="basis">공개 초록 기반 해설 · 소제목은 이해를 돕기 위해 구성했습니다.</div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 공장의 구성을 그림처럼 표현하고 목표에 맞는 새 배치를 AI가 제안하게 했다. 실제 공장을 컴퓨터 안에 옮긴 가상 모형과 연결해 바꿀 수 있는 대안을 살펴보도록 했다.</p><p>논문에서 설정한 생산 차질 상황에서는 목표와 실제 성과 지표 사이의 평균 차이가 기존 기계학습 방식보다 63% 줄었다. 이 숫자가 가리키는 것은 목표에 얼마나 가까워졌는지다. 생산량 자체의 증가율과는 다르다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">기존 모형에 질문을 거꾸로 던진다</a><a href="#part-2">첫 단계 · 공장의 구성을 그림으로 바꾼다</a><a href="#part-3">두 번째 단계 · 목표를 주고 후보를 만든다</a><a href="#part-4">어떤 수치와 비교했나</a></nav>
+<section id="part-1"><h2>기존 모형에 질문을 거꾸로 던진다</h2><p>가상 공장에 설비 배치와 작업 순서를 입력하면 시간당 생산량이나 대기 시간을 예상할 수 있다. 그런데 설비가 멈춘 순간에는 반대 질문이 더 급하다. 남은 장비로 대기 시간을 일정 수준 이하로 유지하려면 어떤 구성부터 시도해야 할까? 같은 목표를 만족하는 조합은 여러 개일 수 있다.</p></section>
+<section id="part-2"><h2>첫 단계 · 공장의 구성을 그림으로 바꾼다</h2><p>연구진은 서로 다른 공장 구성을 일정한 규칙이 있는 이미지 형식으로 표현했다. 여기서 이미지는 공장 내부를 찍은 사진이 아니다. 설정값들이 항상 정해진 자리에 오도록 배치해 서로 다른 구성의 패턴을 AI가 비교할 수 있게 만든 자료다.</p></section>
+<section id="part-3"><h2>두 번째 단계 · 목표를 주고 후보를 만든다</h2><p>GDAN이라는 모델은 잡음이 섞인 표현을 조금씩 정리해 구성 후보를 만드는 확산 방식과, 후보가 원하는 특성에 가까워지도록 평가 신호를 주는 방식을 결합한다. 이를 가상 공장과 연결한다. 후보를 제시하는 단계와 그 후보가 상황에 맞는지 판단하는 단계를 분리해서 보면 이해하기 쉽다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>목표가 시간당 100개인데 기존 방식이 90개를 만들었다면 차이는 10개다. 이 차이를 63% 줄이면 3.7개가 남는다. 여전히 목표 아래라면 결과는 96.3개다. 생산량 자체는 90개에서 6.3개 늘었다.</p></div></section>
+<section id="part-4"><h2>어떤 수치와 비교했나</h2><p>논문의 대표 장애 상황에서는 주요 성과 지표의 평균 편차가 기계학습 비교법보다 63%, 실험계획법을 쓴 비교법보다 75% 작았다. 두 비율은 서로 다른 기준에서 계산하므로 합쳐 읽을 수 없다. 납기나 생산량 같은 여러 목표를 어느 비중으로 반영하느냐에 따라 적합한 후보도 달라질 수 있다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://asmedigitalcollection.asme.org/MSEC/proceedings/MSEC2026/89633/V002T07A021/1237884">읽기 추천 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/msec2026-182863">Generative Digital Twinning for Reconfigurable Manufacturing ↗</a></h2>

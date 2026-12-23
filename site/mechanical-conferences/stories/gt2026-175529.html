@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>비행기 엔진은 이륙할 때만 잘 식히면 될까?</h1>
 <p class="lead">엔진이 큰 힘을 내는 이륙 순간에 맞춰 냉각 장치를 설계하면 비행 내내 충분할 것 같다. 하지만 뜨거운 가스와 회전하는 날개가 받는 힘은 비행 단계마다 달라진다.</p>
-<p>연구진은 터빈 날개 주변의 공기 흐름과 열, 날개가 견딜 수 있는 힘을 여러 운항 조건에서 함께 계산했다. 이륙 이외의 구간에서도 설계를 좌우하는 한계가 나타났다.</p>
-<p>분석한 사례에서는 안전 여유를 더하기 전 필요한 냉각량이 한 조건만 고려했을 때보다 16.2% 많았다. 여러 구간을 따져 보니 어느 정도 냉각이 필요한지 더 분명해진 것이다.</p>
+<div class="basis"><a href="https://elib.dlr.de/229344/1/v011t34a011-gt2026-175529.pdf">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 터빈 날개 주변의 공기 흐름과 열, 날개가 견딜 수 있는 힘을 여러 운항 조건에서 함께 계산했다. 이륙 이외의 구간에서도 설계를 좌우하는 한계가 나타났다.</p><p>분석한 사례에서는 안전 여유를 더하기 전 필요한 냉각량이 한 조건만 고려했을 때보다 16.2% 많았다. 여러 구간을 따져 보니 어느 정도 냉각이 필요한지 더 분명해진 것이다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1절 · 냉각 공기도 엔진이 지불하는 비용이다</a><a href="#part-2">2.1~2.3절 · 엔진에서 날개의 한 조각까지</a><a href="#part-3">식 22 · 짧고 뜨거운 순간과 긴 순항을 비교한다</a><a href="#part-4">3~4절 · 16.2%가 붙는 기준점</a></nav>
+<section id="part-1"><h2>1절 · 냉각 공기도 엔진이 지불하는 비용이다</h2><p>터빈 날개는 뜨거운 가스에서 에너지를 얻어 회전한다. 날개를 식히려면 압축기에서 공기를 빼내 내부에 보내야 한다. 이 공기는 이미 압축에 에너지를 썼고 원래 경로에서 빠져나간다. 그래서 무조건 많이 식히기보다 재료가 견딜 수 있는 범위 안에서 필요한 양을 찾는다.</p></section>
+<section id="part-2"><h2>2.1~2.3절 · 엔진에서 날개의 한 조각까지</h2><p>첫 계산은 비행 단계별로 엔진이 공급하는 온도, 압력, 유량과 회전 속도를 구한다. 다음은 터빈을 지나는 가스가 날개 각 부분에 어떤 조건으로 부딪히는지 계산한다. 마지막은 날개를 작은 구역으로 나눠 바깥에서 들어오는 열과 안쪽 공기가 가져가는 열을 맞춘다.</p><p>열만 따져서는 부족하다. 회전하는 날개는 당기는 힘을 받고 뜨거운 금속은 오래 힘을 받으면 천천히 변형된다. 이 현상이 크리프다. 같은 온도라도 그 상태로 머무는 시간이 다르면 남는 손상이 달라진다.</p></section>
+<section id="part-3"><h2>식 22 · 짧고 뜨거운 순간과 긴 순항을 비교한다</h2><p>연구진은 특정 조건에서 파손까지 걸릴 것으로 예상하는 시간으로 그 조건에 실제 머문 시간을 나누고, 여러 비행 구간의 몫을 더한다. 온도가 가장 높은 순간만 뽑는 계산으로는 장시간 노출의 영향을 놓치게 된다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>어떤 조건에서 견디는 시간이 100시간이고 노출이 0.1시간이면 수명의 0.001을 썼다고 본다. 다른 조건에서 1,000시간을 견디지만 2시간 머문다면 0.002다. 덜 가혹해도 오래 머문 쪽이 두 배의 몫을 차지한다.</p></div></section>
+<section id="part-4"><h2>3~4절 · 16.2%가 붙는 기준점</h2><p>가령 표 3에는 코팅 온도를 1,523K 미만으로 유지한다는 조건이 들어 있다. 섭씨로 바꾸면 약 1,250℃다. 이는 코팅 표면의 온도이므로 엔진을 지나는 고온 가스 자체의 온도와 구분해야 한다.</p><p>연구진은 해수면 최대 이륙 조건 하나로 정한 설계를 여러 비행 지점의 제약을 동시에 맞춘 설계와 비교했다. 표 3의 온도와 강도 등 여러 한계가 비행 내내 같은 곳에서 가장 빡빡해지지는 않았다. 이 사례에서는 단일 조건에 필요한 공기를 100으로 놓으면 다중 조건에서는 116.2였다. 별도의 안전 여유를 더하기 전 값이며 연료 소비가 그만큼 늘었다는 뜻은 아니다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://elib.dlr.de/229344/1/v011t34a011-gt2026-175529.pdf">읽기 추천 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/gt2026-175529">A Multi-Disciplinary Mission-Oriented Pre-Design Process for Turbine Blade Cooling Systems ↗</a></h2>

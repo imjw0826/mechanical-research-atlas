@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,15 @@
 <article>
 <h1>겉만 만져 보고 기계 속 뜨거운 곳을 찾을 수 있을까?</h1>
 <p class="lead">노트북 바닥이 따뜻해도 열이 어디서 시작했는지는 알기 어렵다. 열은 겉에 도달할 때까지 주변으로 퍼지고 여러 부품의 열이 겹치기도 한다.</p>
-<p>연구진은 내부의 여러 지점에서 열이 발생했다고 가정하고, 표면에 어떤 온도 무늬가 생길지 계산했다. 실제로 열을 내는 곳은 일부라는 단서를 더해 적은 측정값과 맞는 위치와 세기를 거꾸로 찾아냈다.</p>
-<p>컴퓨터 실험에서는 여러 열원이 섞인 경우에도 더 촘촘한 측정을 요구하는 기존 방법보다 잘 찾아냈다. 기계 내부에 센서를 넣기 힘든 상황에서 시험해 볼 만한 접근이다.</p>
+<div class="basis">공개 초록 기반 해설 · 소제목은 이해를 돕기 위해 구성했습니다.</div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 내부의 여러 지점에서 열이 발생했다고 가정하고, 표면에 어떤 온도 무늬가 생길지 계산했다. 실제로 열을 내는 곳은 일부라는 단서를 더해 적은 측정값과 맞는 위치와 세기를 거꾸로 찾아냈다.</p><p>컴퓨터 실험에서는 여러 열원이 섞인 경우에도 더 촘촘한 측정을 요구하는 기존 방법보다 잘 찾아냈다. 기계 내부에 센서를 넣기 힘든 상황에서 시험해 볼 만한 접근이다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">열이 나가는 길부터 계산한다</a><a href="#part-2">열원이 남기는 지문을 모은다</a><a href="#part-3">센서 두 개로 후보가 백 개라면</a><a href="#part-4">어떤 조건에서 구별이 어려울까</a></nav>
+<section id="part-1"><h2>열이 나가는 길부터 계산한다</h2><p>금속판 안의 한 지점을 가열하면 열은 온도가 낮은 쪽으로 퍼진다. 잘 퍼지는 금속인지 단열재인지, 겉면이 공기와 얼마나 열을 주고받는지에 따라 표면 무늬가 달라진다. 열원의 위치와 세기를 알고 표면 온도를 구하는 계산을 순방향 문제라고 한다.</p></section>
+<section id="part-2"><h2>열원이 남기는 지문을 모은다</h2><p>내부를 작은 후보 구역으로 나누고 각 구역에서 일정한 열을 냈을 때 바깥 센서마다 얼마씩 뜨거워지는지 적어 두자. 재료 성질이 일정한 선형 모형에서는 이 지문들을 세기에 따라 더하면 여러 열원이 만든 온도를 나타낼 수 있다. 관측한 합에서 각 몫을 거꾸로 푸는 일이 역문제다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>왼쪽 열원 1단위가 센서 두 곳을 3도와 1도, 오른쪽 열원은 1도와 3도 높인다고 하자. 관측값이 7도와 5도라면 왼쪽 2단위와 오른쪽 1단위다. 3×2+1=7, 2+3×1=5가 모두 맞는다.</p></div></section>
+<section id="part-3"><h2>센서 두 개로 후보가 백 개라면</h2><p>같은 관측값을 만드는 조합이 여럿 생긴다. 연구진은 열전달 방정식을 따르면서 열을 내는 구역이 일부에 집중된 해를 우선하는 압축 센싱을 결합했다. 적은 수의 원인으로 관측을 설명할 수 있다는 가정을 계산에 넣어 후보를 줄이는 것이다.</p></section>
+<section id="part-4"><h2>어떤 조건에서 구별이 어려울까</h2><p>서로 가까운 두 위치가 거의 같은 지문을 남기면 작은 온도 오차로도 추정 위치가 뒤바뀔 수 있다. 넓은 영역이 동시에 열을 내는 경우에도 희소하다는 가정이 약해진다. 초록에서 확인되는 검증은 위치와 세기를 아는 수치 모의실험이다. 실제 장비의 센서 배치와 재료 오차까지 검증됐다고 볼 수는 없다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://researchportal.hkust.edu.hk/en/prizes/the-asme-cie-2025-best-conference-paper-award/">CIE 최우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-168509">Inverse Heat Transfer Analysis for Locating Internal Sources With Arbitrary Geometries Using Physics-Based Compressive Sensing ↗</a></h2>

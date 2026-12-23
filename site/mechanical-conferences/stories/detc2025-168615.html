@@ -8,7 +8,7 @@
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/design.css">
 <script src="../../assets/site.js" defer></script>
-<link rel="stylesheet" href="../../assets/stories.css">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
 </head><body><header class="atlas-header"><div class="atlas-shell">
 <a class="atlas-brand" href="../../">Lab Atlas</a>
 <nav class="atlas-nav" aria-label="주 메뉴"><a href="../.././">연구 아틀라스</a><a href="../../forfuturescientist/">논문 읽기</a><a href="../../ai-conferences/">AI 학회</a><a href="../../mechanical-conferences/" aria-current=page>기계공학 학회</a><a href="../../venue-review/">학회·저널</a><a href="../../snu-labs/">서울대 연구실</a><a href="../../trend.html">연구 트렌드</a></nav>
@@ -18,8 +18,16 @@
 <article>
 <h1>금속 3D 프린터에 이상이 생기면 AI가 논문을 찾아볼까?</h1>
 <p class="lead">레이저로 금속 가루를 한 층씩 녹이는 동안 낯선 얼룩이 보인다. 같은 재료와 프린터에서 찍은 불량 사진이 충분하지 않다면 어떻게 판단할까?</p>
-<p>연구진은 AI가 관련 논문에서 사진과 설명을 찾아 눈앞의 장면과 대조하게 했다. 장비와 재료가 서로 다른 미국 오크리지 국립연구소의 자료 네 묶음으로 이 방법을 시험했다.</p>
-<p>새 자료마다 모델을 다시 훈련하지 않고도 이상 유형을 분류할 수 있었다. 같은 참고 자료를 줘도 AI 종류에 따라 성적은 달랐다. 새로 보고된 결함 사례를 참고 목록에 더할 수 있다는 점도 장점이다.</p>
+<div class="basis"><a href="https://arxiv.org/pdf/2505.13828">해설에 사용한 공개본 PDF ↗</a></div>
+<details class="brief"><summary>핵심만 보기</summary>
+<p>연구진은 AI가 관련 논문에서 사진과 설명을 찾아 눈앞의 장면과 대조하게 했다. 장비와 재료가 서로 다른 미국 오크리지 국립연구소의 자료 네 묶음으로 이 방법을 시험했다.</p><p>새 자료마다 모델을 다시 훈련하지 않고도 이상 유형을 분류할 수 있었다. 같은 참고 자료를 줘도 AI 종류에 따라 성적은 달랐다. 새로 보고된 결함 사례를 참고 목록에 더할 수 있다는 점도 장점이다.</p></details>
+<nav id="contents" aria-label="글 목차"><a href="#part-1">1절 · 한 층을 찍은 사진에서 찾는 단서</a><a href="#part-2">2절 · 논문을 검색하고 사진과 대조한다</a><a href="#part-3">3절 · 장비가 다른 네 자료로 시험한다</a><a href="#part-4">4절 · 표 3에서 가장 큰 차이는 어디일까</a><a href="#part-5">5절 · 공정에 투입하기 전에 남은 문제</a></nav>
+<section id="part-1"><h2>1절 · 한 층을 찍은 사진에서 찾는 단서</h2><p>금속 가루를 얇게 펴고 필요한 부분만 레이저로 녹이는 작업을 반복하면 입체 부품이 된다. 가루를 펼친 직후 빈 곳이나 긴 줄이 생기면 다음 층을 쌓기 전에 원인을 찾고 싶어진다. 문제는 장비가 바뀌면 조명과 금속의 반사도까지 달라진다는 점이다.</p></section>
+<section id="part-2"><h2>2절 · 논문을 검색하고 사진과 대조한다</h2><p>먼저 관련 문헌의 페이지를 그림과 글이 함께 담긴 형태로 색인한다. 검색 도구인 ColPali는 페이지의 여러 부분을 숫자 묶음으로 바꿔 질문과 관련 있는 곳을 찾는다. 사진의 설명만 따로 뽑다가 그림과 표의 배치 정보를 잃는 문제를 줄이려는 선택이다.</p><p>이후 찾아낸 자료를 관찰 사진과 함께 이미지와 문장을 읽는 모델에 전달한다. 어떤 종류의 이상인지 고르는 답과 원인이나 예방책을 설명하는 답은 구분해 읽어야 한다. 유형을 맞혔더라도 해당 장비에서 실제로 왜 발생했는지는 독립적인 확인이 필요하다.</p><div class="example"><strong>이해를 위한 가상 예시</strong><p>같은 사진에 ‘가루가 골고루 펼쳐지지 않았다’는 관찰과 ‘장비 부품이 손상됐다’는 원인 추정이 함께 달렸다고 하자. 첫 문장은 사진과 대조할 수 있다. 두 번째 문장을 검증하려면 장비 점검 기록 같은 추가 증거가 필요하다.</p></div></section>
+<section id="part-3"><h2>3절 · 장비가 다른 네 자료로 시험한다</h2><p>미국 오크리지 국립연구소의 네 자료 묶음을 이용했다. 같은 사진을 두고 문헌 검색을 켰을 때와 껐을 때를 비교하면 참고 자료의 효과를 볼 수 있다. 같은 검색 자료를 서로 다른 AI에 보여 주는 비교는 읽고 판단하는 모델 쪽의 차이를 살핀다.</p></section>
+<section id="part-4"><h2>4절 · 표 3에서 가장 큰 차이는 어디일까</h2><p>EOS M290-I 자료에서는 검색 없이 0.523이던 평균 정확도가 검색과 함께 0.738로 올랐다. 차이는 0.215, 즉 21.5%포인트다. 반면 AddUp 자료에서는 0.610에서 0.620으로 1%포인트 올랐다. 같은 검색 장치를 달아도 효과의 크기는 달랐다.</p></section>
+<section id="part-5"><h2>5절 · 공정에 투입하기 전에 남은 문제</h2><p>문헌을 갱신하면 새로운 사례를 참고할 수 있다. 다만 불량을 놓치는 비용과 멀쩡한 공정을 멈추는 비용이 다르므로 현장에서는 전체 정확도와 함께 결함별로 어떤 오판을 하는지 확인해야 한다.</p></section>
+<a class="return" href="#contents">목차로 ↑</a>
 <aside aria-label="논문 정보">
 <a class="badge" href="https://hongyixu.lab.uconn.edu/2025/05/13/2025-idetc-cie-dfmlc-best-paper-award/">DFMLC 최우수 논문상 ↗</a>
 <h2 lang="en"><a href="https://doi.org/10.1115/detc2025-168615">Multimodal Rag-Driven Anomaly Detection and Classification in Laser Powder Bed Fusion Using Large Language Models ↗</a></h2>
