@@ -34,7 +34,10 @@ def walkthrough(story, paper):
         label = 'arXiv 공개본' if 'arxiv.org' in pdf else 'DLR 공개본'
         sources.insert(0, f'<a href="{safe_url(pdf)}" target="_blank" rel="noopener noreferrer">{label} PDF ↗</a>')
     if not pdf:
+        sources.append(f'<a href="{safe_url(paper["paper_url"])}" target="_blank" rel="noopener noreferrer">출판사에서 열기 ↗</a>')
         sources.append('<span>ASME에서 기관 로그인이나 결제를 요청할 수 있습니다. 해설은 공개 초록을 바탕으로 작성했습니다.</span>')
+    elif story.get('abstract_based'):
+        sources.append('<span>공개 출판본입니다. 해설은 논문 초록을 바탕으로 작성했습니다.</span>')
     source = ''.join(sources)
     links, body = [], []
     for number, section in enumerate(sections, 1):
