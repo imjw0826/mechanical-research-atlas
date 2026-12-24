@@ -81,12 +81,25 @@ def highlight_filter(data):
     return button, highlights
 
 
+def primary_pdf(story):
+    publisher = story.get('publisher_pdf', '')
+    if publisher.startswith('https://raw.githubusercontent.com/mlresearch/'):
+        return publisher, 'ICML PDF'
+    if story.get('pdf'):
+        return story['pdf'], '공개 PDF'
+    assert publisher.startswith('https://asmedigitalcollection.asme.org/')
+    return publisher, 'ASME PDF (유료 가능)'
+
+
 def paper_html(p, highlight=None, base="./"):
     authors = ', '.join(p['authors'])
     short_authors = ', '.join(p['authors'][:3]) + (' 외' if len(p['authors']) > 3 else '')
     marker = ' data-highlight' if highlight else ''
     citation = ''
+    pdf_link = ''
     if highlight:
+        pdf_url, label = primary_pdf(STORIES[str(p['id'])])
+        pdf_link = f'<a href="{safe_url(pdf_url)}" target="_blank" rel="noopener noreferrer">{label} ↗</a>'
         reason = highlight.get('reason')
         citation = f'<div class="paper-highlight"><a class="highlight-label" href="{safe_url(highlight["url"])}" target="_blank" rel="noopener noreferrer">{e(highlight["label"])} ↗</a>'
         if reason:
@@ -95,7 +108,7 @@ def paper_html(p, highlight=None, base="./"):
     return f'''<li class="paper" id="paper-{e(p['id'])}" data-tracks="{e(' '.join(p['tracks']))}" data-presentations="{e(' '.join(p['presentations']))}"{marker}>
 {citation}<h3><a href="{safe_url(p['program_url'])}" target="_blank" rel="noopener noreferrer" lang="en">{e(display_text(p['title']))}<span class="external" aria-hidden="true">↗</span></a></h3>
 <p class="summary" lang="en">{e(display_text(p['summary']))}</p>
-<div class="paper-meta"><span class="authors" title="{e(authors)}">{e(short_authors)}</span><a href="{safe_url(p['paper_url'])}" target="_blank" rel="noopener noreferrer">원문 ↗</a></div>
+<div class="paper-meta"><span class="authors" title="{e(authors)}">{e(short_authors)}</span>{pdf_link}<a href="{safe_url(p['paper_url'])}" target="_blank" rel="noopener noreferrer">원문 ↗</a></div>
 <span class="search-authors" hidden>{e(authors)} {e(p['title'])} {e(p.get('original_topic') or '')}</span></li>'''
 
 

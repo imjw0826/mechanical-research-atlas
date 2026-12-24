@@ -1,7 +1,7 @@
 """Build plain-language reading guides from the same selection as the archives."""
 import argparse
 import json
-from build_ai_conferences import ROOT, HIGHLIGHTS, STORIES, display_text, e, safe_url
+from build_ai_conferences import ROOT, HIGHLIGHTS, STORIES, display_text, e, primary_pdf, safe_url
 from site_design import head, header
 
 
@@ -11,21 +11,31 @@ def page(field, title, description, content):
 <title>{e(title)} · Lab Atlas</title>
 <meta name="description" content="{e(description)}">
 {head('../../')}
-<link rel="stylesheet" href="../../assets/stories.css?v=20261224-sections">
+<link rel="stylesheet" href="../../assets/stories.css?v=20261225-pdf">
 </head><body>{header('../../', field)}
 <main class="reading">{content}</main>
 </body></html>
 '''
 
 
-def walkthrough(story):
+def walkthrough(story, paper):
     sections = story['sections']
     assert len(sections) >= 4 and any(s.get('example') for s in sections)
     pdf = story.get('pdf')
-    if pdf:
-        source = f'<a href="{safe_url(pdf)}">해설에 사용한 공개본 PDF ↗</a>'
-    else:
-        source = '공개 초록 기반 해설 · 소제목은 이해를 돕기 위해 구성했습니다.'
+    publisher = story.get('publisher_pdf')
+    sources = []
+    if publisher:
+        label = 'ASME 출판본 PDF' if 'asmedigitalcollection.asme.org' in publisher else 'ICML 출판본 PDF'
+        sources.append(f'<a href="{safe_url(publisher)}" target="_blank" rel="noopener noreferrer">{label} ↗</a>')
+    elif paper['paper_url'].startswith('https://openreview.net/forum?id='):
+        review_pdf = paper['paper_url'].replace('/forum?', '/pdf?')
+        sources.append(f'<a href="{safe_url(review_pdf)}" target="_blank" rel="noopener noreferrer">OpenReview PDF ↗</a>')
+    if pdf and pdf != publisher:
+        label = 'arXiv 공개본' if 'arxiv.org' in pdf else 'DLR 공개본'
+        sources.insert(0, f'<a href="{safe_url(pdf)}" target="_blank" rel="noopener noreferrer">{label} PDF ↗</a>')
+    if not pdf:
+        sources.append('<span>ASME에서 기관 로그인이나 결제를 요청할 수 있습니다. 해설은 공개 초록을 바탕으로 작성했습니다.</span>')
+    source = ''.join(sources)
     links, body = [], []
     for number, section in enumerate(sections, 1):
         heading = e(section['heading'])
@@ -64,13 +74,16 @@ def build(field, label, first, check):
         for position, key in enumerate(ids):
             p, badge, story = lookup[key], picks[key], STORIES[key]
             assert all(story[k].strip() for k in ('title', 'lead', 'method', 'result'))
-            index += f'<a class="entry" href="{key}.html">{e(story["title"])}<span aria-hidden="true">→</span></a>'
+            pdf_url, pdf_label = primary_pdf(story)
+            if field == 'mechanical':
+                assert key in story['publisher_pdf'].lower()
+            index += f'<div class="entry"><a href="{key}.html">{e(story["title"])}</a><a class="pdf" href="{safe_url(pdf_url)}" aria-label="{e(story["title"])} {pdf_label}" target="_blank" rel="noopener noreferrer">{pdf_label} ↗</a></div>'
             following = ids[(position + 1) % len(ids)]
             content = f'''<nav class="trail"><a href="./#{slug}">← {title}</a><a href="{path}#paper-{key}">{name}</a></nav>
 <article>
 <h1>{e(story["title"])}</h1>
 <p class="lead">{e(story["lead"])}</p>
-{walkthrough(story)}
+{walkthrough(story, p)}
 <aside aria-label="논문 정보">
 <a class="badge" href="{safe_url(badge["url"])}">{e(badge["label"])} ↗</a>
 <h2 lang="en"><a href="{safe_url(p["paper_url"])}">{e(display_text(p["title"]))} ↗</a></h2>

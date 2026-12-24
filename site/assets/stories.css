@@ -13,7 +13,7 @@
 .reading section{margin-top:36px;scroll-margin-top:calc(var(--site-header-height) + 24px)}
 .reading section h2{font-size:18px;margin:0 0 12px}
 .entry{padding:15px 0;border-top:1px solid var(--line)}
-.entry span{color:var(--muted)}
+.entry .pdf{flex:none;font-size:12px;color:var(--muted)}
 @media(max-width:600px){
   .reading{padding:24px 20px 56px}
   .reading h1{margin-top:24px}
@@ -32,3 +32,8 @@
 .example strong{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-bottom:6px}
 .example p{font-size:16px;line-height:1.8;margin:0}
 @media print{#contents,.return,.next,.brief{display:none}.reading article section h2{break-after:avoid}.example{break-inside:avoid}}
+.basis{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.basis a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:8px;background:var(--surface);color:var(--fg);font-weight:500}
+.basis a:first-child{background:var(--primary);color:var(--primary-fg)}
+.basis a:hover{opacity:.85;text-decoration:none}
+@media(max-width:600px){.entry{flex-direction:column;gap:6px}.entry .pdf{padding:4px 0}}
