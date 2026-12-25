@@ -37,3 +37,35 @@
 .basis a:first-child{background:var(--primary);color:var(--primary-fg)}
 .basis a:hover{opacity:.85;text-decoration:none}
 @media(max-width:600px){.entry{flex-direction:column;gap:6px}.entry .pdf{padding:4px 0}}
+/* Detailed summaries for engineering students: equations, figure notes, terms */
+.reading .paper-title{font-size:14px;line-height:1.5;color:var(--muted);margin:-12px 0 20px;letter-spacing:0}
+.read-basis{font-size:13px!important;line-height:1.7!important;color:var(--muted);margin:0 0 8px!important}
+.read-basis strong{color:var(--fg);font-weight:500}
+.reading ul,.reading ol{margin:0 0 22px;padding-left:22px}
+.reading li{font-size:16px;line-height:1.85;margin:4px 0}
+.eq{display:flex;align-items:center;gap:12px;margin:20px 0 8px;padding:14px 16px;background:var(--surface);border-radius:var(--radius);overflow-x:auto}
+.eq .tex{flex:1;min-width:0;font-size:15px}
+.eq .tex .katex-display{margin:0}
+.eq-label{flex:none;font-size:12px;color:var(--muted);font-family:var(--mono)}
+.where{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0 12px;padding:0 4px;font-size:14px;line-height:1.7}
+.where dt{text-align:right}.where dd{margin:0;color:var(--muted)}
+.reading .eq-note{font-size:15px;line-height:1.8;color:var(--muted);margin:4px 0 22px}
+.fig-note{margin:24px 0;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius)}
+.fig-note figcaption{font-size:13px;font-weight:500;margin-bottom:8px}
+.fig-note p{font-size:15px!important;line-height:1.8!important;margin:0 0 8px!important}
+.fig-note p:last-child{margin-bottom:0!important}
+.table-scroll{overflow-x:auto;margin:16px 0 24px}
+.reading table{border-collapse:collapse;font-size:13px;line-height:1.55;min-width:100%}
+.reading caption{caption-side:top;text-align:left;font-size:13px;color:var(--muted);padding-bottom:8px}
+.reading th,.reading td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.reading th{font-weight:500;border-bottom-color:var(--line-strong)}
+.terms{display:grid;gap:4px;margin:0}
+.terms dt{font-weight:500;font-size:15px;margin-top:12px}
+.terms dd{margin:0;font-size:15px;line-height:1.8;color:var(--muted)}
+.m .katex{font-size:1.02em}
+.plain{margin:48px 0 8px;border-top:1px solid var(--line);padding-top:16px}
+.plain summary{font-size:14px;font-weight:500;padding:6px 0}
+.plain section{margin:28px 0!important}
+.entry .tag{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;background:var(--surface);color:var(--muted);font-size:11px;font-weight:500;vertical-align:2px}
+@media(max-width:600px){.where{grid-template-columns:1fr;gap:0}.where dt{text-align:left;margin-top:6px}.eq{padding:12px}}
+@media print{.plain{display:none}.eq,.fig-note{break-inside:avoid}}
