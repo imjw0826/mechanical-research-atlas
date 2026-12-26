@@ -5,28 +5,180 @@
   "lab_name": null,
   "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00661",
   "publication_urls": [
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023",
+    "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022",
     "https://dr.ntu.edu.sg/cris/rp/rp00661",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00661",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Wong-Teck-Neng",
-      "identity_evidence": "Assoc Prof Wong Teck Neng",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://scholar.google.com/citations?view_op=list_works&hl=en&user=bxu175YAAAAJ"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 논문 페이지(2022–2025)에서 저자 'Wong TN'이 포함된 20건(3D 콘크리트 프린팅·금속 AM 열교환)을 추림. 이름 약칭 매칭이라 동명이인 가능성은 낮지만 완전히 배제되진 않으며, 센터 소속 논문만 포함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025",
+        "kind": "institutional_repository",
+        "total_on_page": 62,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024",
+        "kind": "institutional_repository",
+        "total_on_page": 114,
+        "copied": 10,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023",
+        "kind": "institutional_repository",
+        "total_on_page": 69,
+        "copied": 5,
+        "truncated": false
+      },
+      {
+        "url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022",
+        "kind": "institutional_repository",
+        "total_on_page": 80,
+        "copied": 4,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00661",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Investigate mechanisms of different printing parameters on the mechanical anisotropy of 3D concrete printing elements…",
+      "year": 2025,
+      "citation_raw": "Investigate mechanisms of different printing parameters on the mechanical anisotropy of 3D concrete printing elements…",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025"
+    },
+    {
+      "title": "Sustainable Support Material for Overhang Printing in 3D Concrete Printing Technology",
+      "year": 2024,
+      "citation_raw": "Sustainable Support Material for Overhang Printing in 3D Concrete Printing Technology",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Metal additively manufactured air-cooled condenser for enhanced thermohydraulic performance",
+      "year": 2024,
+      "citation_raw": "Metal additively manufactured air-cooled condenser for enhanced thermohydraulic performance",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Determine the effects of pore properties on the mechanical performances of 3D concrete printing units with experimental and numerical methods",
+      "year": 2024,
+      "citation_raw": "Determine the effects of pore properties on the mechanical performances of 3D concrete printing units with experimental and numerical methods",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties",
+      "year": 2024,
+      "citation_raw": "3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Evaluation of 3D robotic spray parameters on the performance of the developed sensing functional cementitious coating",
+      "year": 2024,
+      "citation_raw": "Evaluation of 3D robotic spray parameters on the performance of the developed sensing functional cementitious coating",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Three-dimensional topology-optimized structures for enhanced low-temperature thermal energy storage",
+      "year": 2024,
+      "citation_raw": "Three-dimensional topology-optimized structures for enhanced low-temperature thermal energy storage",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Axial performances of the steel rebar reinforced column confined by the steel cable reinforced 3D concrete printing permanent formwork",
+      "year": 2024,
+      "citation_raw": "Axial performances of the steel rebar reinforced column confined by the steel cable reinforced 3D concrete printing permanent formwork",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Development of robotic sprayable self-sensing cementitious material for smart structural health monitoring",
+      "year": 2024,
+      "citation_raw": "Development of robotic sprayable self-sensing cementitious material for smart structural health monitoring",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Substitution of cement by marine clay in spray-based 3D concrete printing",
+      "year": 2024,
+      "citation_raw": "Substitution of cement by marine clay in spray-based 3D concrete printing",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "MgO/fluid catalytic cracking (FCC) ash blends for 3D printing on vertical surfaces",
+      "year": 2024,
+      "citation_raw": "MgO/fluid catalytic cracking (FCC) ash blends for 3D printing on vertical surfaces",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Effect of Nanostructured Silica Additives on the Extrusion-Based 3D Concrete Printing Application",
+      "year": 2023,
+      "citation_raw": "Effect of Nanostructured Silica Additives on the Extrusion-Based 3D Concrete Printing Application",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Comprehensive investigations on the relationship between the 3D concrete printing failure criterion and properties of fresh-state cementitious materials",
+      "year": 2023,
+      "citation_raw": "Comprehensive investigations on the relationship between the 3D concrete printing failure criterion and properties of fresh-state cementitious materials",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Improving Homogeneity of 3D-Printed Cementitious Material Distribution for Radial Toolpath",
+      "year": 2023,
+      "citation_raw": "Improving Homogeneity of 3D-Printed Cementitious Material Distribution for Radial Toolpath",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Tailoring Light-Weight Aggregates for Concrete 3D Printing Applications",
+      "year": 2023,
+      "citation_raw": "Tailoring Light-Weight Aggregates for Concrete 3D Printing Applications",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Development of a Functional Cementitious Mixture with Expanded Graphite for Automated Spray Construction",
+      "year": 2023,
+      "citation_raw": "Development of a Functional Cementitious Mixture with Expanded Graphite for Automated Spray Construction",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Experimental investigation of a topology-optimized phase change heat sink optimized for natural convection",
+      "year": 2022,
+      "citation_raw": "Experimental investigation of a topology-optimized phase change heat sink optimized for natural convection",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Tunable and Robust Nanostructuring for Multifunctional Metal Additively Manufactured Interfaces",
+      "year": 2022,
+      "citation_raw": "Tunable and Robust Nanostructuring for Multifunctional Metal Additively Manufactured Interfaces",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Ultrascalable Surface Structuring Strategy of Metal Additively Manufactured Materials for Enhanced Condensation",
+      "year": 2022,
+      "citation_raw": "Ultrascalable Surface Structuring Strategy of Metal Additively Manufactured Materials for Enhanced Condensation",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Experimental Study of Flow Boiling and Condensation in Tubes with Pin-Fin and Metallic Foam Structures",
+      "year": 2022,
+      "citation_raw": "Experimental Study of Flow Boiling and Condensation in Tubes with Pin-Fin and Metallic Foam Structures",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    }
+  ]
 }

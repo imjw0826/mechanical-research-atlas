@@ -5,29 +5,119 @@
   "lab_name": null,
   "lab_url": "https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay",
   "publication_urls": [
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023",
+    "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021",
     "https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay",
     "https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay/selectedpublications",
     "https://dr.ntu.edu.sg/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay",
-      "identity_evidence": "Asst Prof Yi Wei Daniel Tay",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://scholar.google.com/citations?user=E6UcFIgAAAAJ&hl=en"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 학술지 논문 페이지(2021–2024)에서 저자 'Tay YWD'가 포함된 9건(3D 콘크리트 프린팅)의 제목을 추림. 2025년 페이지에는 해당 저자 논문 없음; 센터 소속 논문만 포함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024",
+        "kind": "institutional_repository",
+        "total_on_page": 114,
+        "copied": 4,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023",
+        "kind": "institutional_repository",
+        "total_on_page": 69,
+        "copied": 3,
+        "truncated": false
+      },
+      {
+        "url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022",
+        "kind": "institutional_repository",
+        "total_on_page": 80,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021",
+        "kind": "institutional_repository",
+        "total_on_page": 81,
+        "copied": 1,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay",
+        "result": "client_error (DR-NTU fetch fails)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025",
+        "result": "no entries by Y.W.D. Tay"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Potential of carbon dioxide spraying on the properties of 3D concrete printed structures",
+      "year": 2024,
+      "citation_raw": "Potential of carbon dioxide spraying on the properties of 3D concrete printed structures",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Sustainable Support Material for Overhang Printing in 3D Concrete Printing Technology",
+      "year": 2024,
+      "citation_raw": "Sustainable Support Material for Overhang Printing in 3D Concrete Printing Technology",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties",
+      "year": 2024,
+      "citation_raw": "3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Carbon capture and sequestration with in-situ CO2 and steam integrated 3D concrete printing",
+      "year": 2024,
+      "citation_raw": "Carbon capture and sequestration with in-situ CO2 and steam integrated 3D concrete printing",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Exploring carbon sequestration potential through 3D concrete printing",
+      "year": 2023,
+      "citation_raw": "Exploring carbon sequestration potential through 3D concrete printing",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Real Time Assessment of Smart Concrete Inspection with Piezoelectric Sensors",
+      "year": 2023,
+      "citation_raw": "Real Time Assessment of Smart Concrete Inspection with Piezoelectric Sensors",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Tailoring Light-Weight Aggregates for Concrete 3D Printing Applications",
+      "year": 2023,
+      "citation_raw": "Tailoring Light-Weight Aggregates for Concrete 3D Printing Applications",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Creating functionally graded concrete materials with varying 3D printing parameters",
+      "year": 2022,
+      "citation_raw": "Creating functionally graded concrete materials with varying 3D printing parameters",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Experimental measurement on the effects of recycled glass cullets as aggregates for construction 3D printing",
+      "year": 2021,
+      "citation_raw": "Experimental measurement on the effects of recycled glass cullets as aggregates for construction 3D printing",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    }
+  ]
 }

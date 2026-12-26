@@ -2,12 +2,12 @@
   "university": "POSTECH",
   "university_key": "postech",
   "pi": "유동현",
-  "lab_name": "유동 물리 및 공학 연구실",
+  "lab_name": "FPE Lab (Donghyun You)",
   "lab_url": "https://fpe.postech.ac.kr/fpe/index.do",
   "publication_urls": [
+    "https://fpe.postech.ac.kr/fpe/pub/international-journal.do",
     "https://fpe.postech.ac.kr/fpe/index.do",
-    "https://me.postech.ac.kr/ko/page/professor12",
-    "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    "https://me.postech.ac.kr/ko/page/professor12"
   ],
   "investigation_stage": "full_site_attempted",
   "source_page_manifest": [
@@ -17,14 +17,95 @@
       "characters": 6790
     }
   ],
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official POSTECH mechanical engineering profile and linked lab/publication landing page attempted. Visible text preserved. Structured extraction and all subordinate year/category/pagination pages remain pending; not complete.",
-    "Actual official lab publication page visited; visible text saved. Quoted-title subset only where available. Unquoted titles, additional categories and pagination remain incomplete.",
-    "Audit: uncertain metadata left null rather than inferred; year only populated when a single distinct year occurs in citation block. Raw source preserved for further parsing. All records remain partial."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 구성원 페이지에서 PI가 Donghyun You로 확인된 FPE Lab 사이트의 International Journal 목록(총 88건, 페이지당 10건) 중 첫 페이지 10건만 복사함. 페이지에 저널명·연도가 표시되지 않아 저자·제목만 기록함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do",
+        "kind": "lab_site",
+        "total_on_page": 88,
+        "copied": 10,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://me.postech.ac.kr/ko/page/professor12",
+        "result": "profile only (previous pass)"
+      },
+      {
+        "url": "https://fpe.postech.ac.kr/fpe/mem/member.do",
+        "result": "PI shown as Donghyun You"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "An efficient multiscale coupling method for simulations of reactor-scale chemical vapor deposition with microstructural features",
+      "year": null,
+      "citation_raw": "T. Kim, H. Ko, J. Jang, S. Park, J. M. Choe, Y. Kim, D. S. Kim, S. Lee, D. You | An efficient multiscale coupling method for simulations of reactor-scale chemical vapor deposition with microstructural features",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Shape Morphing Programmable Systems for Enhanced Control in Low-Velocity Flow Applications",
+      "year": null,
+      "citation_raw": "J. T. Kim, T. Kim, H. Jung, Y. T. Huang, Y. Jeon, F. Liu, S. Cheng, J. Park, B. Jeffery, T. Kim, X. Ni, N. Kim, D. You, L. P. Chamorro, X. Ni, J. A. Rogers | Shape Morphing Programmable Systems for Enhanced Control in Low-Velocity Flow Applications",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Deep reinforcement learning-based control algorithm for flight kinematics of insect-scale flyers",
+      "year": null,
+      "citation_raw": "S. Hong, S. Kim, I. Kim, D. You | Deep reinforcement learning-based control algorithm for flight kinematics of insect-scale flyers",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Effects of oxygen bubble formation in the porous transport layer on the performance of polymer-electrolyte-membrane water electrolyzer",
+      "year": null,
+      "citation_raw": "C. Kim, S. Seo, S. Yonn, J. Kim, Y. Park, P. Lee, D. You | Effects of oxygen bubble formation in the porous transport layer on the performance of polymer-electrolyte-membrane water electrolyzer",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Model order reduction for CAE simulation of the windbox in a 500 MW tangentially fired coal boiler",
+      "year": null,
+      "citation_raw": "H. Yu, W. Han, J. Lim, K. Y. Huh, D. You | Model order reduction for CAE simulation of the windbox in a 500 MW tangentially fired coal boiler",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Automatic mesh generation for optimal CFD of a blade passage using deep reinforcement learning",
+      "year": null,
+      "citation_raw": "I. Kim, J. Chae, D. You | Automatic mesh generation for optimal CFD of a blade passage using deep reinforcement learning",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Discovering optimal gas injection strategies for a fluidized bed system using deep reinforcement learning",
+      "year": null,
+      "citation_raw": "I. Kim, D. You | Discovering optimal gas injection strategies for a fluidized bed system using deep reinforcement learning",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Effects of wettability and pore size on the transport dynamics of multiphase flow in porous media",
+      "year": null,
+      "citation_raw": "C. Kim, S. Seo, J. Kim, Y. Park, S. Yoon, P. Lee, D. You | Effects of wettability and pore size on the transport dynamics of multiphase flow in porous media",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Numerical study on Prandtl number dependence of thermal convection in an internally heated pool",
+      "year": null,
+      "citation_raw": "D. S. Joo, S. Whang, H. S. Park, D. You | Numerical study on Prandtl number dependence of thermal convection in an internally heated pool",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    },
+    {
+      "title": "Effect of thermal fluctuations on mold coating delamination during continuous casting of high-alloy (Mn, Al) steel",
+      "year": null,
+      "citation_raw": "H. Kim, D. You | Effect of thermal fluctuations on mold coating delamination during continuous casting of high-alloy (Mn, Al) steel",
+      "source_url": "https://fpe.postech.ac.kr/fpe/pub/international-journal.do"
+    }
+  ]
 }

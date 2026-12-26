@@ -3,31 +3,213 @@
   "university_key": "ntu",
   "pi": "Zeynep Tekler",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/entities/person/Zeynep-Duygu-Tekler",
+  "lab_url": "https://zeynepduygutekler.github.io/",
   "publication_urls": [
+    "https://zeynepduygutekler.github.io/publications",
     "https://dr.ntu.edu.sg/entities/person/Zeynep-Duygu-Tekler",
     "https://zeynepduygutekler.github.io/",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/entities/person/Zeynep-Duygu-Tekler",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Zeynep-Duygu-Tekler",
-      "identity_evidence": "Asst Prof Zeynep Duygu Tekler",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://zeynepduygutekler.github.io/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). Zeynep Duygu Tekler 교수(NTU 조교수 명시)의 개인 홈페이지 Publications 하위 페이지에서 29건(2019–2026, 특허·데이터셋 별도 항목 제외)을 모두 복사함. 이전 시도는 홈페이지 첫 화면만 본 것으로 보임; 저자명은 도구 제한으로 빠짐.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://zeynepduygutekler.github.io/publications",
+        "kind": "personal_site",
+        "total_on_page": 29,
+        "copied": 29,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/entities/person/Zeynep-Duygu-Tekler",
+        "result": "client_error (DR-NTU fetch fails)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "COAST: Congestion-Aware Start-Time Recommendations for Carbon-Aware HPC Jobs",
+      "year": 2026,
+      "citation_raw": "COAST: Congestion-Aware Start-Time Recommendations for Carbon-Aware HPC Jobs | Preprint arXiv:2609.05443",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Can LLMs Replace In-domain Training Data? Cold-Start Thermal Comfort Prediction Across Unseen Building Contexts",
+      "year": 2026,
+      "citation_raw": "Can LLMs Replace In-domain Training Data? Cold-Start Thermal Comfort Prediction Across Unseen Building Contexts | Conference ACM BuildSys Sustainability Week 2026",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Comparative Assessment of Machine Learning Approaches to Predict Building Annual Cooling Load Intensity in Urban Environments",
+      "year": 2026,
+      "citation_raw": "Comparative Assessment of Machine Learning Approaches to Predict Building Annual Cooling Load Intensity in Urban Environments | Journal Advances in Building Energy Research",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Multi-Horizon Forecasting of Thermal and Ventilation Risks in Naturally Ventilated Hospitals Using Multi-Output Transformers",
+      "year": 2026,
+      "citation_raw": "Multi-Horizon Forecasting of Thermal and Ventilation Risks in Naturally Ventilated Hospitals Using Multi-Output Transformers | Conference The 46th AIVC Conference in Innovations in Smart Ventilation and IEQ for Resilient and Adaptive Buildings",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Deep Learning Based Predictive Early Warning System for Heat and Ventilation Risks in Naturally Ventilated Hospital Wards",
+      "year": 2026,
+      "citation_raw": "Deep Learning Based Predictive Early Warning System for Heat and Ventilation Risks in Naturally Ventilated Hospital Wards | Conference 19th International Conference of the International Society of Indoor Air Quality (Indoor Air 2026)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Optimising Sensor Deployment in Open-Plan Offices Using Ordinary Kriging for Spatial Indoor Temperature Mapping",
+      "year": 2026,
+      "citation_raw": "Optimising Sensor Deployment in Open-Plan Offices Using Ordinary Kriging for Spatial Indoor Temperature Mapping | Conference 19th International Conference of the International Society of Indoor Air Quality (Indoor Air 2026)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Occupancy Monitoring Approaches: Learnings from Literature and Current Research",
+      "year": 2025,
+      "citation_raw": "Occupancy Monitoring Approaches: Learnings from Literature and Current Research | Conference CIBSE Technical Symposium 2025, London, UK",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Clustering Household Electricity and Gas Load Profiles in the UK Using Smart Meter and Survey Data",
+      "year": 2025,
+      "citation_raw": "Clustering Household Electricity and Gas Load Profiles in the UK Using Smart Meter and Survey Data | Conference 4th uSim Conference of IBPSA-Scotland",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Data-Efficient Comfort Modeling: Active Transfer Learning for Personal Thermal Comfort Predictions under Limited Data",
+      "year": 2024,
+      "citation_raw": "Data-Efficient Comfort Modeling: Active Transfer Learning for Personal Thermal Comfort Predictions under Limited Data | Journal Energy and Buildings 319",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Evaluating the Sensitivity and Robustness of Occupancy Models for Building Energy Simulation during Design",
+      "year": 2024,
+      "citation_raw": "Evaluating the Sensitivity and Robustness of Occupancy Models for Building Energy Simulation during Design | Journal Building and Environment 261",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Evaluating Different Levels of Information on the Calibration of Building Energy Simulation Models",
+      "year": 2024,
+      "citation_raw": "Evaluating Different Levels of Information on the Calibration of Building Energy Simulation Models | Journal Building Simulation 17(4)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Experimental Evaluation of Thermal Adaptation and Transient Thermal Comfort in a Tropical Mixed-Mode Ventilation Context",
+      "year": 2024,
+      "citation_raw": "Experimental Evaluation of Thermal Adaptation and Transient Thermal Comfort in a Tropical Mixed-Mode Ventilation Context | Journal Building and Environment 248",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Enhancing Personalised Thermal Comfort Models with Active Learning for Improved HVAC Controls",
+      "year": 2024,
+      "citation_raw": "Enhancing Personalised Thermal Comfort Models with Active Learning for Improved HVAC Controls | Conference Journal of Physics: Conference Series 2600(13) · CISBAT",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "A Hybrid Active Learning Framework for Personal Thermal Comfort Models",
+      "year": 2023,
+      "citation_raw": "A Hybrid Active Learning Framework for Personal Thermal Comfort Models | Journal Building and Environment 234",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Data-Driven Predictive Control for Smart Facility Operations in IoT-Integrated Buildings with Time-Series Forecasting and Reinforcement Learning",
+      "year": 2023,
+      "citation_raw": "Data-Driven Predictive Control for Smart Facility Operations in IoT-Integrated Buildings with Time-Series Forecasting and Reinforcement Learning | Journal Applied Energy 338",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "ROBOD, Room-Level Occupancy and Building Operation Dataset",
+      "year": 2022,
+      "citation_raw": "ROBOD, Room-Level Occupancy and Building Operation Dataset | Journal Building Simulation 15(12)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Occupancy Prediction Using Deep Learning Approaches across Multiple Space Types: A Minimum Sensing Strategy",
+      "year": 2022,
+      "citation_raw": "Occupancy Prediction Using Deep Learning Approaches across Multiple Space Types: A Minimum Sensing Strategy | Journal Building and Environment 226",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Hybrid System Controls of Natural Ventilation and HVAC in Mixed-Mode Buildings: A Comprehensive Review",
+      "year": 2022,
+      "citation_raw": "Hybrid System Controls of Natural Ventilation and HVAC in Mixed-Mode Buildings: A Comprehensive Review | Journal Energy and Buildings 276",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Plug-Mate: An IoT-based Occupancy-Driven Plug Load Management System in Smart Buildings",
+      "year": 2022,
+      "citation_raw": "Plug-Mate: An IoT-based Occupancy-Driven Plug Load Management System in Smart Buildings | Journal Building and Environment 223 · Special Issue: AI and IoT in Smart Buildings",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "User Perceptions on the Adoption of Smart Energy Management Systems in the Workplace: Design and Policy Implications",
+      "year": 2022,
+      "citation_raw": "User Perceptions on the Adoption of Smart Energy Management Systems in the Workplace: Design and Policy Implications | Journal Energy Research & Social Science 88",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Evaluating the Effectiveness of an Augmented Reality Game Promoting Environmental Action",
+      "year": 2021,
+      "citation_raw": "Evaluating the Effectiveness of an Augmented Reality Game Promoting Environmental Action | Journal Sustainability 13(24)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "An End-to-End Point of Interest (POI) Conflation Framework",
+      "year": 2021,
+      "citation_raw": "An End-to-End Point of Interest (POI) Conflation Framework | Journal ISPRS International Journal of Geo-Information 10(11)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "User Perceptions and Adoption of Plug Load Management Systems in the Workplace",
+      "year": 2021,
+      "citation_raw": "User Perceptions and Adoption of Plug Load Management Systems in the Workplace | Conference ACM CHI Conference on Human Factors in Computing Systems 2021",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Near-Real-Time Plug Load Identification using Low-Frequency Power Data in Office Spaces: Experiments and Applications",
+      "year": 2020,
+      "citation_raw": "Near-Real-Time Plug Load Identification using Low-Frequency Power Data in Office Spaces: Experiments and Applications | Journal Applied Energy 275",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Predicting Commercial Vehicle Parking Duration using Generative Adversarial Multiple Imputation Networks",
+      "year": 2020,
+      "citation_raw": "Predicting Commercial Vehicle Parking Duration using Generative Adversarial Multiple Imputation Networks | Journal Transportation Research Record 2674(9)",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "A Scalable Bluetooth Low Energy Approach to Identify Occupancy Patterns and Profiles in Office Spaces",
+      "year": 2020,
+      "citation_raw": "A Scalable Bluetooth Low Energy Approach to Identify Occupancy Patterns and Profiles in Office Spaces | Journal Building and Environment 171",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "An Alternative Approach to Monitor Occupancy using Bluetooth Low Energy Technology in an Office Environment",
+      "year": 2019,
+      "citation_raw": "An Alternative Approach to Monitor Occupancy using Bluetooth Low Energy Technology in an Office Environment | Conference CISBAT International Scientific Conference, Lausanne, Switzerland",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "Using Smart Technologies to Identify Occupancy and Plug-in Appliance Interaction Patterns in an Office Environment",
+      "year": 2019,
+      "citation_raw": "Using Smart Technologies to Identify Occupancy and Plug-in Appliance Interaction Patterns in an Office Environment | Conference IAQVEC Conference, Bari, Italy",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    },
+    {
+      "title": "A Waste Management Behavioural Framework of Singapore's Food Manufacturing Industry using Factor Analysis",
+      "year": 2019,
+      "citation_raw": "A Waste Management Behavioural Framework of Singapore's Food Manufacturing Industry using Factor Analysis | Conference 26th CIRP Conference on Life Cycle Engineering, Purdue University, USA",
+      "source_url": "https://zeynepduygutekler.github.io/publications"
+    }
+  ]
 }

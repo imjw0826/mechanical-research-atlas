@@ -2,21 +2,80 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Jacopo Buongiorno",
-  "lab_name": null,
-  "lab_url": "https://meche.mit.edu/people/faculty/jacopo@mit.edu",
+  "lab_name": "Center for Advanced Nuclear Energy Systems (CANES) (director)",
+  "lab_url": "https://nse.mit.edu/?p=2164",
   "publication_urls": [
+    "https://nse.mit.edu/?p=2164",
     "https://meche.mit.edu/people/faculty/jacopo@mit.edu"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/jacopo@mit.edu",
   "discovered_links": [],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 6건을 옮김(화면 문구 기준, 사람 검수 전). MIT 원자력공학과(NSE) 프로필에 수상 논문 7건만 실려 있어 그중 제목·저자가 있는 6건을 기록(1건은 학회명만 있음). 전체 목록(110편 이상)은 공식 사이트에 없음; 저자는 성만 표기된 형태로 읽힘.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://nse.mit.edu/?p=2164",
+        "kind": "department_profile",
+        "total_on_page": 7,
+        "copied": 6,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/jacopo@mit.edu",
+        "result": "no list"
+      },
+      {
+        "url": "https://canes.mit.edu/",
+        "result": "center home; only a reports link, no PI publication list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "An economic analysis of the use of nuclear microreactors in hydrogen production",
+      "year": 2023,
+      "citation_raw": "Germonpré, Buongiorno, Shirvan, Lee, Macdonald; \"An economic analysis of the use of nuclear microreactors in hydrogen production\"; ICAPP 2023 (Best Paper); 2023",
+      "source_url": "https://nse.mit.edu/?p=2164"
+    },
+    {
+      "title": "Consequence-based security for microreactors",
+      "year": 2023,
+      "citation_raw": "Gateau, Todreas, Buongiorno; \"Consequence-based security for microreactors\"; ICAPP 2023 (Best Paper); 2023",
+      "source_url": "https://nse.mit.edu/?p=2164"
+    },
+    {
+      "title": "A Central Facility Concept for Nuclear Microreactor Maintenance and Fuel Cycle Management",
+      "year": 2023,
+      "citation_raw": "Fakhry, Buongiorno, Rhyne, Cross, Roege, Landrey; \"A Central Facility Concept for Nuclear Microreactor Maintenance and Fuel Cycle Management\"; ICAPP 2023 (Best Paper); 2023",
+      "source_url": "https://nse.mit.edu/?p=2164"
+    },
+    {
+      "title": "Mechanistic prediction of wickability and CHF enhancement in micro- and nano-engineered surface",
+      "year": 2017,
+      "citation_raw": "Rahman, Wang, Saccone, Bucci, Buongiorno; \"Mechanistic prediction of wickability and CHF enhancement in micro- and nano-engineered surface\"; NURETH-17 (Best Paper); 2017",
+      "source_url": "https://nse.mit.edu/?p=2164"
+    },
+    {
+      "title": "Experimental Study of Critical Heat Flux with Alumina-water Nanofluids in Downward-Facing Channels for In-Vessel Retention Applications",
+      "year": 2012,
+      "citation_raw": "DeWitt, McKrell, Buongiorno, Hu, Park; \"Experimental Study of Critical Heat Flux with Alumina-water Nanofluids in Downward-Facing Channels for In-Vessel Retention Applications\"; NUTHOS-9 (Best Paper); 2012",
+      "source_url": "https://nse.mit.edu/?p=2164"
+    },
+    {
+      "title": "Void Fraction Prediction for the Pb-Bi/Water Direct Contact Nuclear Reactor",
+      "year": 2000,
+      "citation_raw": "Buongiorno, Todreas, Kazimi; \"Void Fraction Prediction for the Pb-Bi/Water Direct Contact Nuclear Reactor\"; ICONE-8 (Best Technical Paper); 2000",
+      "source_url": "https://nse.mit.edu/?p=2164"
+    }
+  ]
 }

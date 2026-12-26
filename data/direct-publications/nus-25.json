@@ -8,14 +8,62 @@
     "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: Manoj GUPTA",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 6건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필의 'Selected Publications'에는 저널 논문 개별 목록 없이 건수(국제 저널 740+ 등)와 저서 6권만 있어 저서 6권을 옮김(필드별 인용을 쉼표로 합침). 두 번째 저서의 2011년은 페이지 텍스트 기준 추출값.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/",
+        "kind": "department_profile",
+        "total_on_page": 6,
+        "copied": 6,
+        "truncated": false
+      }
+    ],
+    "tried": [],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Microwaves and Metals",
+      "year": 2007,
+      "citation_raw": "Manoj Gupta and Wong Wai Leong, Eugene, Microwaves and Metals, John Wiley and Sons (Asia) Pte Ltd, Sept. 2007, Singapore.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
+    },
+    {
+      "title": "Magnesium, Magnesium Alloys and Magnesium Composites",
+      "year": 2011,
+      "citation_raw": "Manoj Gupta and Nai Mui Ling Sharon, Magnesium, Magnesium Alloys and Magnesium Composites, Publishers: John Wiley.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
+    },
+    {
+      "title": "Insight into Designing Biocompatible Magnesium Alloys and Composites",
+      "year": 2015,
+      "citation_raw": "M Gupta and GK Meenashsundaram, Insight into Designing Biocompatible Magnesium Alloys and Composites, SpringerBriefs in Materials, 2015",
+      "source_url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
+    },
+    {
+      "title": "Metallic Amorphous Alloy Reinforcements in Light Metal Matrices",
+      "year": 2015,
+      "citation_raw": "S. Jayalakshmi and M. Gupta, Metallic Amorphous Alloy Reinforcements in Light Metal Matrices, SpringerBriefs in Materials, 2015",
+      "source_url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
+    },
+    {
+      "title": "Aluminum and Magnesium Metal Matrix Nanocomposites",
+      "year": 2016,
+      "citation_raw": "Lorella Ceschini, Arne Dahle, Manoj Gupta, Anders Eric Wollmar Jarfors, S. Jayalakshmi, Alessandro Morri, Fabio Rotundo, Stefania Toschi, R. Arvind Singh, Aluminum and Magnesium Metal Matrix Nanocomposites, Springer, Oct. 2016.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
+    },
+    {
+      "title": "Inkjet Based 3D Additive Manufacturing of Metals",
+      "year": 2018,
+      "citation_raw": "Mojtaba Salehi, Manoj Gupta, Saeed Maleksaeedi, Nai Mui Ling Sharon, Inkjet Based 3D Additive Manufacturing of Metals, MRF- USA, 2018.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/gupta-manoj-2/"
+    }
+  ]
 }

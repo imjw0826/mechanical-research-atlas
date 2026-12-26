@@ -2,7 +2,7 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Martin Culpepper",
-  "lab_name": null,
+  "lab_name": "Culpepper Lab",
   "lab_url": "https://culpepper.mit.edu/",
   "publication_urls": [
     "https://culpepper.mit.edu/",
@@ -38,12 +38,33 @@
   "discovered_publication_links": [],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Laboratory pages and directly linked Publications/Papers pages captured as visible text. Bibliographic structuring and year/category/pagination traversal still pending; partial coverage, not complete."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Culpepper 연구실 사이트(사이트맵 전체 확인)에 논문 페이지가 없고 MIT 프로필에도 목록이 없어 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://culpepper.mit.edu/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://culpepper.mit.edu/sitemap.xml",
+        "result": "no publications page in sitemap"
+      },
+      {
+        "url": "https://culpepper.mit.edu/research",
+        "result": "research areas only, no list"
+      },
+      {
+        "url": "https://meche.mit.edu/people/faculty/mculpepp@MIT.EDU",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

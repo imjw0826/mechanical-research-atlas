@@ -3,12 +3,30 @@
   "university_key": "nus",
   "pi": "ZHOU Guangya",
   "lab_name": null,
-  "lab_url": null,
+  "lab_url": "https://cde.nus.edu.sg/me/staff/zhou-guangya/",
   "publication_urls": [],
-  "accessed_at": "2026-11-11T13:57:47.948Z",
-  "coverage_notes": [
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필에 목록 없음. 프로필이 링크한 개인 연구 사이트(Google Sites)는 구글 로그인으로 넘어가 공개 접근 불가.",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/zhou-guangya/",
+        "result": "no list (links personal site + Google Scholar)"
+      },
+      {
+        "url": "https://sites.google.com/site/zhousresearch/",
+        "result": "redirects to Google sign-in (site not public)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [],
+  "previous_coverage_notes": [
     "Official profile access failed or not found; attempted https://sites.google.com/site/zhousresearch/"
-  ],
-  "status": "blocked",
-  "papers": []
+  ]
 }

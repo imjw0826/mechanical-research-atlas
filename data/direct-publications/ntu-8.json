@@ -2,34 +2,42 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Chen I-Ming",
-  "lab_name": null,
-  "lab_url": "https://www.ntu.edu.sg/rrc",
+  "lab_name": "Robotics Research Centre (centre directed by PI); personal homepage www3.ntu.edu.sg/home/michen",
+  "lab_url": "https://www3.ntu.edu.sg/home/michen",
   "publication_urls": [
+    "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf",
     "https://www.ntu.edu.sg/rrc/publications"
   ],
-  "accessed_at": "2026-11-12T13:54:36.702Z",
-  "coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00981",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Chen-I-Ming",
-      "identity_evidence": "Prof Chen I-Ming",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported.",
-    "Actual RRC Publications navigation inspected. Lists four Chen books (including two in preparation), no journal/conference section or publication pagination available. Project collaterals excluded. Full PI history remains unresolved.",
-    {
-      "source_page_manifest": [
-        {
-          "source_url": "https://www.ntu.edu.sg/rrc/publications",
-          "captured_at": "2026-11-12T13:54:12.431Z",
-          "note": "Official centre Publications page contains collaterals and books, not journal/conference list."
-        }
-      ],
-      "visible_txt": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-8.visible.txt"
-    }
-  ],
+  "investigation_stage": "full_site_attempted",
+  "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-8.visible.txt",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 79건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(www3.ntu.edu.sg/home/michen)에 링크된 'Complete list of publications'(2012년 1월 갱신 PDF)에서 저널 79편을 모두 복사함(학회 166편은 생략, truncated). 2012년 이후 논문은 공식 목록에 없음.",
   "status": "partial",
+  "extraction": "followup_fetch_fields_v1",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf",
+        "kind": "personal_site",
+        "total_on_page": 245,
+        "truncated": true,
+        "copied": 79
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.ntu.edu.sg/rrc/publications",
+        "result": "no list (books/collaterals only, previous pass)"
+      },
+      {
+        "url": "https://www3.ntu.edu.sg/home/michen",
+        "result": "homepage; links to 'Complete list of publications (updated in Jan 2012)'"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": [
     {
       "title": "Human Motion Learning and Training: Through Wearable Sensors and Multi-Modal Feedback",
@@ -74,8 +82,501 @@
       "source_url": "https://www.ntu.edu.sg/rrc/publications",
       "publication_type": "book",
       "publication_status_raw": null
+    },
+    {
+      "title": "Finding Antipodal Point Grasps on Irregularly Shaped Objects",
+      "year": 1993,
+      "citation_raw": "Chen, I.-M., Burdick, J.W., Finding Antipodal Point Grasps on Irregularly Shaped Objects, IEEE Journal of Robotics and Automation, Vol. 9, No. 4, pp507-512, Aug. 1993",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Kinematic Calibration of Modular Reconfigurable Robots Using Product-of-Exponential Formula",
+      "year": 1997,
+      "citation_raw": "Chen, I.-M., Yang, Guilin, Kinematic Calibration of Modular Reconfigurable Robots Using Product-of-Exponential Formula, Journal of Robotics Systems, Vol. 14, No. 11, pp807-821, 1997",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Locomotion and Steering Aspects in Automation of Colonoscopy: A Literature Review",
+      "year": 1997,
+      "citation_raw": "Phee, L., Ng, W. S., Chen, I.-M., Seow, F. C., Locomotion and Steering Aspects in Automation of Colonoscopy: A Literature Review, IEEE Journal of Engineering in Medicine and Biology, Vol. 16, No. 6, pp85-96, 1997",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Automation of Colonoscopy Part II: Visual Control Aspects",
+      "year": 1998,
+      "citation_raw": "Phee, L., Ng, W. S., Chen, I.-M., Seow, F. C., Automation of Colonoscopy Part II: Visual Control Aspects, IEEE Journal of Engineering in Medicine and Biology, Vol. 17, No. 3, pp81-88, 1998",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Enumerating Non-Isomorphic Assembly Configurations of a Modular Robotic System",
+      "year": 1998,
+      "citation_raw": "Chen, I.-M., Burdick, J.W., Enumerating Non-Isomorphic Assembly Configurations of a Modular Robotic System, International Journal of Robotics Research, Vol. 17, No. 7, pp702-719, 1998",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Automatic Model Generation for Modular Reconfigurable Robot Dynamics",
+      "year": 1998,
+      "citation_raw": "Chen, I.-M., Yang Guilin, Automatic Model Generation for Modular Reconfigurable Robot Dynamics, ASME Journal of Dynamic Systems, Measurement, and Control, Vol 120, No. 3, pp346-352, 1998",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Kernel for Modular Robot Applications - Automatic Modeling Techniques",
+      "year": 1999,
+      "citation_raw": "Chen, I.-M., Yeo, S. H., Chen, G., Yang Guilin, Kernel for Modular Robot Applications - Automatic Modeling Techniques, International Journal of Robotics Research, Vol 18, No. 2, pp225-242, 1999",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Numerical Inverse Kinematics for Modular Reconfigurable Robots",
+      "year": 1999,
+      "citation_raw": "Chen, I.-M., Yang Guilin, Numerical Inverse Kinematics for Modular Reconfigurable Robots, Journal of Robotics Systems, Vol. 16, No. 4, pp213-225, 1999",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Task-Based Optimization of Modular Robot Configurations - MDOF Approach",
+      "year": 2000,
+      "citation_raw": "Yang Guilin, Chen I-M., Task-Based Optimization of Modular Robot Configurations - MDOF Approach, Mechanism and Machine Theory, Vol. 35, No. 4, pp517-540, 2000",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Decentralized Control of Nonlinear Large-Scale Systems Using Dynamic Output Feedback",
+      "year": 2000,
+      "citation_raw": "Yan, X. G., Lam, J., Li, H. S., Chen, I. M., Decentralized Control of Nonlinear Large-Scale Systems Using Dynamic Output Feedback, Journal of Optimization Theory and Applications, Vol. 104, No. 2, pp459-475, 2000",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A Direct Violation Correction Method in Numerical Simulation of Constrained Multibody Systems",
+      "year": 2000,
+      "citation_raw": "Yu, Q., Chen, I.-M., A Direct Violation Correction Method in Numerical Simulation of Constrained Multibody Systems, Computational Mechanics, Vol.26, No.1, pp 52-57, 2000",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Realization of a Rapidly Reconfigurable Robotic Workcell",
+      "year": 2000,
+      "citation_raw": "Chen, I.-M., Realization of a Rapidly Reconfigurable Robotic Workcell, Journal of Japan Society for Precision Engineering, Vol.66, No.7, pp1024-1030, 2000",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Learning Control for Nonlinear System and Its Application in Robots",
+      "year": 2000,
+      "citation_raw": "Yan, X., Chen, I.-M., Learning Control for Nonlinear System and Its Application in Robots, Control Theory and Applications, Vol. 17, No. 4, pp573-575, August, 2000",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Kinematic Design of Modular Reconfigurable In-Parallel Robots",
+      "year": 2001,
+      "citation_raw": "Yang, G., Chen, I.-M., Lim, W. K., Yeo, S. H., Kinematic Design of Modular Reconfigurable In-Parallel Robots, Autonomous Robots, Vol. 10, No. 1, pp83-89, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Self-Calibration of Three-Legged Modular Reconfigurable Parallel Robots Using Leg-End Distance Errors",
+      "year": 2001,
+      "citation_raw": "Yang, G., Chen, I.-M., Lim W. K., Yeo S. H., Self-Calibration of Three-Legged Modular Reconfigurable Parallel Robots Using Leg-End Distance Errors, Robotica, Vol. 19, No. 2, pp187-198, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Rapid Response Manufacturing Through Reconfigurable Robotic Workcells",
+      "year": 2001,
+      "citation_raw": "Chen, I.-M., Rapid Response Manufacturing Through Reconfigurable Robotic Workcells, Journal of Robotics and Computer Integrated Manufacturing, Vol. 17, No. 3, pp199-213, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "D-Type Learning Control for Nonlinear Time-Varying Systems with Unknown Initial States and Inputs",
+      "year": 2001,
+      "citation_raw": "Yan, X.G., Chen, I.-M., Lam, J., D-Type Learning Control for Nonlinear Time-Varying Systems with Unknown Initial States and Inputs, Transactions of the Institute of Measurement and Control, Vol. 23, No. 2, pp69-82, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Locomotive Gait Generation for Inchworm-Like Robots Using Finite State Approach",
+      "year": 2001,
+      "citation_raw": "Chen, I.-M., Yeo, S. H., Gao, Y., Locomotive Gait Generation for Inchworm-Like Robots Using Finite State Approach, Robotica, Vol. 19, No.5, pp535-542, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Singularity Analysis of Three-Legged Parallel Robots Based on Passive-Joint Velocities",
+      "year": 2001,
+      "citation_raw": "Yang, G., Chen, I.-M., Lin, W., Angeles, J., Singularity Analysis of Three-Legged Parallel Robots Based on Passive-Joint Velocities, IEEE Transactions Robotics and Automation, Vol. 17, No. 4, pp413-422, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A Local POE Model for Robot kinematic Calibration",
+      "year": 2001,
+      "citation_raw": "Chen, I.-M., Tan, C. T., Yang, Guilin, Yeo, S. H., A Local POE Model for Robot kinematic Calibration, Mechanism and Machine Theory, 36(11), pp1215-1239, 2001",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Nonlinear Modeling and Control Analysis for a New Kind of Underwater Vehicles – RoboGlider",
+      "year": 2002,
+      "citation_raw": "Yan, X. G., Chen, I.-M., Nonlinear Modeling and Control Analysis for a New Kind of Underwater Vehicles – RoboGlider, International Journal of Nonlinear Sciences and Numerical Simulation, Vol. 3, No. 1, pp55-64, 2002",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Robust Tracking Control for a Class of Modified Duffing Equations",
+      "year": 2002,
+      "citation_raw": "Yan, X. G., Chen, I.-M., Li, H.-S., Robust Tracking Control for a Class of Modified Duffing Equations, Transactions of the Institute of Measurement and Control, Vol. 24, No. 4, pp263-275, 2002",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Simultaneous Base and Tool Calibration for Self-Calibrated Parallel Robots",
+      "year": 2002,
+      "citation_raw": "Yang, G. L., Chen, I.-M., Yeo, S. H., Lim, W. K., Simultaneous Base and Tool Calibration for Self-Calibrated Parallel Robots, Robotica, Vol. 20, No. 4, pp367-374, 2002",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Self-Calibration of Three-Legged Modular Reconfigurable Parallel Robots Based on Measurements Residues",
+      "year": 2002,
+      "citation_raw": "Chen, I.-M., Yang, G. L., Lim, W. K., Yeo, S. H., Self-Calibration of Three-Legged Modular Reconfigurable Parallel Robots Based on Measurements Residues, Electronic Journal of Computational Kinematics, (http://www-sop.inria.fr/coprin/EJCK/Vol1-1/index.html), Vol. 1, No. 1, Feb. 2002",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A General Approach to the Dynamics of Nonholonomic Mobile Manipulator Systems",
+      "year": 2002,
+      "citation_raw": "Yu, Q., Chen I.-M., A General Approach to the Dynamics of Nonholonomic Mobile Manipulator Systems, ASME J Dynamic Systems, Measurement, and Control, Vol.124, pp512-521, Dec., 2002",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Singularity Analysis of Three-Legged, Six-DOF Platform Manipulators with RRRS Legs",
+      "year": 2003,
+      "citation_raw": "Angeles, J., Yang, G., Chen, I.-M., Singularity Analysis of Three-Legged, Six-DOF Platform Manipulators with RRRS Legs, IEEE/ASME Transactions on Mechatronics, Vol. 8, No. 4, December, 2003",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Locomotion of a 2D Walking-Climbing Robot Using Closed-Loop Mechanism: From Gait Generation to Navigation",
+      "year": 2003,
+      "citation_raw": "Chen, I.-M., Yeo, S. H., Locomotion of a 2D Walking-Climbing Robot Using Closed-Loop Mechanism: From Gait Generation to Navigation, International Journal of Robotics Research, Vol. 22, No., 1, pp21-40, 2003",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Mechatronic Design and Locomotion of Amoebot – A Metamorphic Underwater Vehicle",
+      "year": 2003,
+      "citation_raw": "Chen, I.-M., Li, H.-S., A. Cathala, Mechatronic Design and Locomotion of Amoebot – A Metamorphic Underwater Vehicle, Journal of Robotics Systems, Vol. 20, No. 6, pp307-314, 2003",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Instantaneous Kinematics and Singularity Analysis of Three-Legged Parallel Manipulators",
+      "year": 2004,
+      "citation_raw": "Dash, A. K., Chen, I.-M., Yeo, S.H., Yang, G., Instantaneous Kinematics and Singularity Analysis of Three-Legged Parallel Manipulators, Robotica, Vol. 22, No. 2, pp189-203, 2004",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Evaluation of resolution of flexure parallel mechanisms for ultra-precision manipulation",
+      "year": 2004,
+      "citation_raw": "Pham, H. H., Chen, I.-M., Evaluation of resolution of flexure parallel mechanisms for ultra-precision manipulation, Review of Scientific Instruments, Vol. 75, No. 9, pp3016-3024, 2004",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Kinematic Design of a Six-DOF Parallel-Kinematics Machine with Decoupled-Motion Architecture",
+      "year": 2004,
+      "citation_raw": "Yang, G. L., Chen, I.-M., Chen, W. H., Lin W., Kinematic Design of a Six-DOF Parallel-Kinematics Machine with Decoupled-Motion Architecture, IEEE Transaction Robotics, Vol. 20, No. 5, pp876-884, October 2004",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Marionette: From Traditional Manipulation to Robotic Manipulation",
+      "year": 2005,
+      "citation_raw": "Chen, I.-M., Tay, R., Xing, S., Yeo, S. H., Marionette: From Traditional Manipulation to Robotic Manipulation, IEEE Robotics and Automation Magazine, Vol. 12, No. 1, pp59-74, 2005",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Workspace Generation and Planning Singularity-free Path for Parallel Manipulators",
+      "year": 2005,
+      "citation_raw": "Dash, A. K., Chen, I.-M., Yeo, S.H., Yang, G., Workspace Generation and Planning Singularity-free Path for Parallel Manipulators, Mechanism and Machine Theory, Vol. 40, pp776-805, 2005",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Stiffness Modeling of Flexure Parallel Mechanism",
+      "year": 2005,
+      "citation_raw": "Pham, H. H., Chen, I.-M., Stiffness Modeling of Flexure Parallel Mechanism, Precision Engineering, Vol. 29, No. 4, pp467-478, 2005",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Selective-Actuation XYZ Flexure Parallel Mechanism: Design and Modeling",
+      "year": 2005,
+      "citation_raw": "Pham, H. H., Chen, I.-M., Yeh, H.-C., Selective-Actuation XYZ Flexure Parallel Mechanism: Design and Modeling, J. Micromechatronics, Vol. 3, No. 1, pp51-73, 2005",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Task-Oriented Configuration Design for Reconfigurable Parallel Manipulators",
+      "year": 2005,
+      "citation_raw": "Dash, A. K., Chen, I.-M., Yeo S. H., Yang, G. L., Task-Oriented Configuration Design for Reconfigurable Parallel Manipulators, International Journal of Computer Integrated Manufacturing, Vol. 18, No. 7, pp615-634, 2005",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Force-Closed Workspace Analysis of Cable-Driven Parallel Mechanisms",
+      "year": 2006,
+      "citation_raw": "Pham, C. B, Yeo, S. H., Yang, G. L., Kurbanhusen, M. S., Chen, I.-M., Force-Closed Workspace Analysis of Cable-Driven Parallel Mechanisms, Mechanism and Machine Theory, Vol. 41, pp53-69, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Micro-Manipulation System Design Based On Selective-Actuation Mechanisms",
+      "year": 2006,
+      "citation_raw": "Pham, H. H., Chen, I.-M., Yeh, H.-C., Micro-Manipulation System Design Based On Selective-Actuation Mechanisms, International Journal of Robotics Research, Vol. 25, No. 2, pp171-186, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Effects of Constraint Errors on Parallel Manipulators with Decoupled Motion",
+      "year": 2006,
+      "citation_raw": "Jin, Y., Chen, I.-M., Effects of Constraint Errors on Parallel Manipulators with Decoupled Motion, Mechanism and Machine Theory, Vol. 41, pp912-928, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Kinematic Design of a 6-DOF Parallel Manipulator with Decoupled Translation and Rotation",
+      "year": 2006,
+      "citation_raw": "Jin, Y., Chen, I.-M., Yang, G. L., Kinematic Design of a 6-DOF Parallel Manipulator with Decoupled Translation and Rotation, IEEE Transactions on Robotics, Vol. 22, No. 3, pp545-551, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Equi-volumatric Partition of Solid Spheres with Applications to Orientation Workspace Analysis of Robot Manipulators",
+      "year": 2006,
+      "citation_raw": "Yang, G. L., Chen, I.-M., Equi-volumatric Partition of Solid Spheres with Applications to Orientation Workspace Analysis of Robot Manipulators, IEEE Transactions on Robotics, Vol. 22, No. 5, pp869- 879, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Analytical and Experimental Investigation on the Magnetic Field and Torque of a Permanent Magnet Spherical Actuator",
+      "year": 2006,
+      "citation_raw": "Yan, L., Chen, I.-M., Yang, G., Lee, K.-M., Analytical and Experimental Investigation on the Magnetic Field and Torque of a Permanent Magnet Spherical Actuator, IEEE Trans. Mechatronics, Vol. 11, No. 4, pp409-419, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Design and Nonlinear Modeling of a Large-Displacement XYZ Flexure Parallel Mechanism with Decoupled Kinematics Structure",
+      "year": 2006,
+      "citation_raw": "Tang, X., Chen, I.-M., Li, Q., Design and Nonlinear Modeling of a Large-Displacement XYZ Flexure Parallel Mechanism with Decoupled Kinematics Structure, Review of Scientific Instruments, Vol. 77, 2006",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Management of Parallel-Manipulator Singularities Using Joint-Coupling",
+      "year": 2007,
+      "citation_raw": "Theingi, Chen, I.-M., Angeles, J., Li, C., Management of Parallel-Manipulator Singularities Using Joint-Coupling, Advanced Robotics, Vol. 21, No. 5-6, pp583-600, 2007",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Magnetic Field Modeling of a Dual-magnet Configuration",
+      "year": 2007,
+      "citation_raw": "Teo, T. J., Chen, I.-M., Yang, G., Lin, W., Magnetic Field Modeling of a Dual-magnet Configuration, J. Applied Physics, V.102, 074924, 2007",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Automated Generation of the D-H Parameters for Configuration Design of Modular Manipulators",
+      "year": 2007,
+      "citation_raw": "Bi, Z.M., Zhang, W.J., Chen, I.-M., Lang, S.Y.T., Automated Generation of the D-H Parameters for Configuration Design of Modular Manipulators, Journal of Robotics and Computer Integrated Manufacturing, Vol. 23, No. 5, pp553-562, 2007",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Self-Calibration of a Biologically-Inspired 7-DOFCable-Driven Robotic Arm",
+      "year": 2008,
+      "citation_raw": "Kurbanhusen, M. S., Yang G., Yeo S. H., Lin W., Chen, I.-M., Self-Calibration of a Biologically-Inspired 7-DOFCable-Driven Robotic Arm, IEEE Trans. Mechatronics, Vol. 13, No. 1, pp66-75, 2008",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Design and Analysis of a Permanent Magnet Spherical Actuator",
+      "year": 2008,
+      "citation_raw": "Yan, L., Chen, I.-M., Lim, C. K., Yang, G., Lin, W., Lee, K. M., Design and Analysis of a Permanent Magnet Spherical Actuator, IEEE Trans. Mechatronics, Vol. 13, No. 2, pp239-248, 2008",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Fiber-optic vibration measurement for low-reflective media using wavefront-splitting interferometry",
+      "year": 2008,
+      "citation_raw": "Yeh, H.-C., Goh, C. F., Kong, T. F., Chen, I-M., Fiber-optic vibration measurement for low-reflective media using wavefront-splitting interferometry, Int. J. Optomechanics, Vol. 2, pp32-41, 2008",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "On Algorithms for Planning S-Curve Motion Profiles",
+      "year": 2008,
+      "citation_raw": "Nguyen, K. D., Ng, T. C., Chen, I-M., On Algorithms for Planning S-Curve Motion Profiles, International Journal Advanced Robotic Systems, Vol. 5, No. 1, pp99-106, 2008",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A Flexure-Based Electromagnetic Linear Actuator",
+      "year": 2008,
+      "citation_raw": "Teo, T. J., Chen, I-M., Yang, G., Lin, W., A Flexure-Based Electromagnetic Linear Actuator, Nanotechnology, Vol., 19, pp315501-315510, 2008",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "High Resolution Direction-of-Arrival Estimation and Location Determination in Wireless Networks",
+      "year": 2008,
+      "citation_raw": "Li MH, Lu YL, Chen I-M, Chen HH, High Resolution Direction-of-Arrival Estimation and Location Determination in Wireless Networks, International Journal of Computer Research, vol. 16, no. 4, pp341-370, Dec. 2008",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Robust Control of XYZ Flexure Based Micromanipulator with Large Motion",
+      "year": 2009,
+      "citation_raw": "Tang, X., Chen, I-M., Robust Control of XYZ Flexure Based Micromanipulator with Large Motion, Frontiers of Mechanical Engineering, Springer-Verlag, Vol. 4, No. 1, pp25-34, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Kinematic Design of a Family of 6-DOF Partially Decoupled Parallel Manipulators",
+      "year": 2009,
+      "citation_raw": "Jin, Y., Chen, I-M., Yang, G., Kinematic Design of a Family of 6-DOF Partially Decoupled Parallel Manipulators, Mechanism and Machine Theory, Vol. 44, No. 5, pp912-922, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Electromechanical Modeling of a Permanent Magnet Spherical Actuator based on Magnetic Dipole Moment Principle",
+      "year": 2009,
+      "citation_raw": "Lim C K, Chen I-M, Yan L, Yang G L, Lin W, Lee K-M, Electromechanical Modeling of a Permanent Magnet Spherical Actuator based on Magnetic Dipole Moment Principle, IEEE Transactions on Industrial Electronics, Vol. 56, No. 5, pp 1640-1648, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Synthesis and Stiffness Modeling of XYZ Flexure Parallel Mechanisms with Large-Motion and Decoupled Kinematic Structure",
+      "year": 2009,
+      "citation_raw": "Tang, X., Chen, I-M., Synthesis and Stiffness Modeling of XYZ Flexure Parallel Mechanisms with Large-Motion and Decoupled Kinematic Structure, Frontiers of Mechanical Engineering, Springer-Verlag, Vol. 4, No. 2, pp160-172, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Integrated design of a Legged Mechatronic System",
+      "year": 2009,
+      "citation_raw": "Chen C Y, Chen I-M, Cheng C C, Integrated design of a Legged Mechatronic System, Frontiers of Mechanical Engineering, Springer-Verlag, Vol. 4, No. 3, pp264-275, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Workspace analysis of fully restrained cable-driven manipulators",
+      "year": 2009,
+      "citation_raw": "Pham C B, Yeo S H, Yang G, Chen I-M, Workspace analysis of fully restrained cable-driven manipulators, Robotics and Autonomous Systems, Vol. 57, pp901-912, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Spatial Navigation in a Virtual Multilevel Building: The Role of Exocentric View in Acquiring Survey Knowledge",
+      "year": 2009,
+      "citation_raw": "Luo Z Q, Duh B L, Chen I-M, Luo W S, Spatial Navigation in a Virtual Multilevel Building: The Role of Exocentric View in Acquiring Survey Knowledge, Proc. Virtual And Mixed Reality, Ed. R. Shumaker, Lecture Notes in Computer Science, Vol. 5622, pp60-69, Springer-Verlag, 2009",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Analysis of Pole Configurations of Permanent Magnet Spherical Actuators",
+      "year": 2010,
+      "citation_raw": "Yan L, Chen I-M, Lim C K, Yang G L, Lin W, Analysis of Pole Configurations of Permanent Magnet Spherical Actuators, IEEE/ASME Transactions on Mechatronics, Vol. 15, No. 6, pp985-989, 2010",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Generic Approximation Solution for Nonlinear Deflection Analyses of Beam-Based Flexure Joints",
+      "year": 2010,
+      "citation_raw": "Teo TJ, Yang G, Chen I-M, Lin W, Generic Approximation Solution for Nonlinear Deflection Analyses of Beam-Based Flexure Joints, Precision Engineering, Vol. 34, No. 3, pp607-618, July 2010",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A High-Dexterity Low-Degree-of-Freedom Hybrid Manipulator Structure for Robotic Lion Dance",
+      "year": 2010,
+      "citation_raw": "Yan L, Chen I-M, Yeo S H, Chen Y, Yang G, A High-Dexterity Low-Degree-of-Freedom Hybrid Manipulator Structure for Robotic Lion Dance, Journal of Zhejiang University SCIENCE A: Applied Physics & Engineering, Vol. 11, No. 4, pp240-249, 2010",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A Wearable Sensing System for Tracking and Monitoring of Functional Arm Movement",
+      "year": 2010,
+      "citation_raw": "Nguyen K D, Chen I-M, Luo Z Q, Yeo S H, Duh B L, A Wearable Sensing System for Tracking and Monitoring of Functional Arm Movement, IEEE/ASME Trans. Mechatronics, Vol. 16, No. 2, pp213-220, April 2010",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Wearable wireless sensing system for capturing human arm motion",
+      "year": 2011,
+      "citation_raw": "Lim CK, Luo ZQ, Chen IM, Yeo SH, Wearable wireless sensing system for capturing human arm motion, Sensors and Actuators A: Physical, Vol. 166, No. 1, pp125-132, March 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A Three-degree-of-freedom Non-contact Orientation Measurement Methodology with Laser Detection",
+      "year": 2011,
+      "citation_raw": "Yan L, Chen IM, Guo ZW, Lang Y, Li YH, A Three-degree-of-freedom Non-contact Orientation Measurement Methodology with Laser Detection, IEEE Transactions Automation Science Engineering, Vol. 8, No. 2, pp319-326, April 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Development of a Finger Motion Monitoring Device Based on Optical Linear Encoder",
+      "year": 2011,
+      "citation_raw": "Li K, Chen I-M, Yeo SH, Lim CK, Development of a Finger Motion Monitoring Device Based on Optical Linear Encoder, Journal of Rehabilitation Research & Development, Vol. 48, No. 1, pp69-82, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Personalized biomedical devices & systems for healthcare applications",
+      "year": 2011,
+      "citation_raw": "Chen IM, Phee SJ, Luo ZQ, Lim CK, Personalized biomedical devices & systems for healthcare applications, Frontiers of Mechanical Engineering, Springer, Vol. 6, No. 1, pp3-12, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A low cost wearable optical-based goniometer for human joint monitoring",
+      "year": 2011,
+      "citation_raw": "Lim CK, Chen IM, Luo ZQ, Yeo SH, A low cost wearable optical-based goniometer for human joint monitoring, Frontiers of Mechanical Engineering, Springer, Vol. 6, No. 1, pp13-22, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "A Virtual Reality System for Arm and Hand Rehabilitation",
+      "year": 2011,
+      "citation_raw": "Luo ZQ, Lim CK, Chen IM, Yeo SH, A Virtual Reality System for Arm and Hand Rehabilitation, Frontiers of Mechanical Engineering, Springer, Vol. 6, No. 1, pp23-32, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Hybrid torque modeling of spherical actuators with cylindrical-shaped magnet poles",
+      "year": 2011,
+      "citation_raw": "Yan L, Chen IM, Lim CK, Yang GL, Lin W, Lee KM, Hybrid torque modeling of spherical actuators with cylindrical-shaped magnet poles, Mechatronics (Elsevier Science), Vol. 21, pp85-91, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Workspace Evaluation of Parallel Manipulators through Finite-Partition of SE(3)",
+      "year": 2011,
+      "citation_raw": "Jin Y, Chen IM, Yang GL, Workspace Evaluation of Parallel Manipulators through Finite-Partition of SE(3), Robotics and Computer Integrated Manufacturing, Vol. 27. No. 4, pp850-859, August 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Introduction to the Focused Section on Electromagnetic Devices for Precision Engineering",
+      "year": 2011,
+      "citation_raw": "Chen IM, Benbouzid M, Ding H, Kim WJ, Menq JH, Introduction to the Focused Section on Electromagnetic Devices for Precision Engineering, IEEE/ASME Trans Mechatronics, Vol. 16, No. 3, pp401-410, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Puppet playing: An interactive character animation system with hand motion control",
+      "year": 2011,
+      "citation_raw": "Luo, ZQ., Lin, CC, Chen, IM, Li, TY, Yeo, SH, Lim, CK, Puppet playing: An interactive character animation system with hand motion control, Transactions on Computational Science XII, LNCS 6670, Ed. A Sourin, O Sourin, Springer, pp19-35, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Inertia Sensor-based Guidance System for Upper limb Posture Correction",
+      "year": 2011,
+      "citation_raw": "Ding ZQ, Luo ZQ, Causo A, Chen IM, Yue KX, Yeo SH, Ling KV, Inertia Sensor-based Guidance System for Upper limb Posture Correction, Medical Engineering and Physics, (http://dx.doi.org/10.1016/j.medengphy.2011.09.002), online 5 Oct 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Reference-free Shack–Hartmann Wavefront Sensor",
+      "year": 2011,
+      "citation_raw": "Zhao LP, Guo WJ, Li X, Chen IM, Reference-free Shack–Hartmann Wavefront Sensor, Optics Letters, Vol. 36, No. 15, pp2752-2754, Aug 1, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Modeling and Iron-Effect Analysis on Magnetic Field and Torque Output of Electromagnetic Spherical Actuators with Iron Stator",
+      "year": 2011,
+      "citation_raw": "Yan L, Chen IM, Lim CK, Yang GL, Lee KM, Modeling and Iron-Effect Analysis on Magnetic Field and Torque Output of Electromagnetic Spherical Actuators with Iron Stator, IEEE/ASME Trans Mechatronics, (http://dx.doi.org/10.1109/TMECH.2011.2159238), online 7 July 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Simulation of the Sensing Performance of a Shack Hartmann Wavefront Related to the Lenslet array and CCD",
+      "year": 2011,
+      "citation_raw": "Guo WJ, Zhao LP, Chen IM, Simulation of the Sensing Performance of a Shack Hartmann Wavefront Related to the Lenslet array and CCD, Physics Procedia, Vol. 19, pp.188-191, 2011",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Optimization of Scanning Strategy of Digital Shack-Hartmann Wavefront Sensing",
+      "year": 2012,
+      "citation_raw": "Guo WJ, Zhao LP, Li X, Chen IM, Optimization of Scanning Strategy of Digital Shack-Hartmann Wavefront Sensing, Applied Optics, Vol. 51, No. 1, pp.121-125, 2012",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
+    },
+    {
+      "title": "Surface-to-surface calibration of acoustic emission sensors",
+      "year": 2012,
+      "citation_raw": "Lan H, Yan L, Xiao DG, Jiao ZX, Chen IM, Surface-to-surface calibration of acoustic emission sensors, Sensors and Actuators, A: Physical, Vol. 174, pp16-23, Feb 2012",
+      "source_url": "https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf"
     }
   ],
-  "investigation_stage": "full_site_attempted",
-  "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-8.visible.txt"
+  "previous_coverage_notes": [
+    {
+      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00981",
+      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Chen-I-Ming",
+      "identity_evidence": "Prof Chen I-Ming",
+      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
+      "website_links": []
+    },
+    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported.",
+    "Actual RRC Publications navigation inspected. Lists four Chen books (including two in preparation), no journal/conference section or publication pagination available. Project collaterals excluded. Full PI history remains unresolved.",
+    {
+      "source_page_manifest": [
+        {
+          "source_url": "https://www.ntu.edu.sg/rrc/publications",
+          "captured_at": "2026-11-12T13:54:12.431Z",
+          "note": "Official centre Publications page contains collaterals and books, not journal/conference list."
+        }
+      ],
+      "visible_txt": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-8.visible.txt"
+    }
+  ]
 }

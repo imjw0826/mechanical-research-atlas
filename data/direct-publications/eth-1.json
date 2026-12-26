@@ -2,22 +2,40 @@
   "university": "ETH Zurich",
   "university_key": "eth",
   "pi": "Reza S. Abhari",
-  "lab_name": "404 Page not found",
+  "lab_name": "Laboratory for Energy Conversion (LEC)",
   "lab_url": "https://lec.ethz.ch/",
   "publication_urls": [
     "https://lec.ethz.ch/"
   ],
-  "accessed_at": "2026-11-12T13:56:03.225Z",
-  "coverage_notes": [
-    "Official lab homepage returns ETH 404 Page not found. Alternate official site identity not yet resolved."
-  ],
-  "status": "blocked",
-  "papers": [],
   "source_page_manifest": [
     {
       "url": "https://lec.ethz.ch/",
       "evidence": "Official lab homepage returns ETH Page not found 404."
     }
   ],
-  "visible_text_file": "eth-1.visible.txt"
+  "visible_text_file": "eth-1.visible.txt",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 연구실 홈페이지(lec.ethz.ch)는 404이고, 검색으로 ETH 공식 프로필이나 Research Collection 인물 페이지를 찾지 못함.",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://lec.ethz.ch/",
+        "result": "404 (이전 시도)"
+      },
+      {
+        "url": "https://www.research-collection.ethz.ch/items/5fdf1f66-e6c5-4f2d-8d34-c192ada3a526",
+        "result": "wrong person (검색 결과로 나온 다른 사람 페이지)"
+      }
+    ],
+    "identity_ok": null
+  },
+  "papers": [],
+  "previous_coverage_notes": [
+    "Official lab homepage returns ETH 404 Page not found. Alternate official site identity not yet resolved."
+  ]
 }

@@ -9,24 +9,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
-    {
-      "discovered_links": []
-    },
-    {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/sarah-thomas",
-        "visible_name_line": "Sarah Thomas",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Professor"
-        ]
-      }
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필과 Oxford Photonics 프로필 모두 논문 목록이 없음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/sarah-thomas",
+        "result": "no list"
+      },
+      {
+        "url": "https://photonics.site.ox.ac.uk/people/sarah-thomas?page=1",
+        "result": "no list (Oxford Photonics 프로필)"
+      },
+      {
+        "url": "https://www.photonics.ox.ac.uk/node/4653811",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

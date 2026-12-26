@@ -5,18 +5,55 @@
   "lab_name": null,
   "lab_url": "https://meche.mit.edu/people/faculty/DMPARKS@MIT.EDU",
   "publication_urls": [
+    "https://cmrae.mit.edu/faculty/parks-david",
     "https://meche.mit.edu/people/faculty/DMPARKS@MIT.EDU"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/DMPARKS@MIT.EDU",
   "discovered_links": [],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official profile heading records PI as David Parks; original roster PI David Moore Parks. Official source: https://meche.mit.edu/people/faculty/DMPARKS@MIT.EDU"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). MIT CMRAE(고고·민족학 재료연구센터) 교수 소개 페이지의 'Selected Publications' 3건만 확보(2004~2007). 전체 목록이나 연구실 사이트는 찾지 못함; 긴 제목 2건은 읽기 도구가 말줄임함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cmrae.mit.edu/faculty/parks-david",
+        "kind": "department_profile",
+        "total_on_page": 3,
+        "copied": 3,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/DMPARKS@MIT.EDU",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Micromechanics, Macromechanics, and Constitutive Modeling of the Elasto-viscoplastic Deformation of Rubber-toughened...",
+      "year": 2007,
+      "citation_raw": "Danielsson, M., D.M. Parks, and M.C. Boyce; \"Micromechanics, Macromechanics, and Constitutive Modeling of the Elasto-viscoplastic Deformation of Rubber-toughened...\"; Journal of the Mechanics and Physics of Solids, Vol. 55, pp. 533-561; 2007",
+      "source_url": "https://cmrae.mit.edu/faculty/parks-david"
+    },
+    {
+      "title": "Non-linear Finite Element Constitutive Modeling of Mechanical Properties of Hard and Superhard Materials...",
+      "year": 2006,
+      "citation_raw": "Veprek, R.G., D.M. Parks, A.S. Argon, and S. Veprek; \"Non-linear Finite Element Constitutive Modeling of Mechanical Properties of Hard and Superhard Materials...\"; Materials Science and Engineering A, Vol. 422, pp. 205-217; 2006",
+      "source_url": "https://cmrae.mit.edu/faculty/parks-david"
+    },
+    {
+      "title": "Mixed Finite Element-tight-binding Electromechanical Analysis of Carbon Nanotubes",
+      "year": 2004,
+      "citation_raw": "Pantano, A., D.M. Parks, M.C. Boyce, and M.B. Nardelli; \"Mixed Finite Element-tight-binding Electromechanical Analysis of Carbon Nanotubes\"; Journal of Applied Physics, Vol. 96, no. 11, pp. 6756-6760; 2004",
+      "source_url": "https://cmrae.mit.edu/faculty/parks-david"
+    }
+  ]
 }

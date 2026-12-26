@@ -10,14 +10,25 @@
   "source_page_manifest": [],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: Christina LIM Y H",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile.",
-    "Official profile lacks lab/publication link. No full lab-site investigation completed in this run."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필과 E-Scholars 프로필 모두 논문 목록·연구실 링크가 없음. 공식 출처에서 목록을 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/lim-christina-y-h/",
+        "result": "no list (no Scholar/lab link either)"
+      },
+      {
+        "url": "https://cde.nus.edu.sg/escholars/staff/lim-christina-y-h/",
+        "result": "no list (Design & Engineering Scholars profile)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

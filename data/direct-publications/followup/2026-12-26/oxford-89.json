@@ -1,0 +1,46 @@
+{
+ "id": "oxford-89",
+ "pi": "Maike Osborne",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "Machine Learning Research Group",
+ "lab_url": "http://www.robots.ox.ac.uk/~parg",
+ "sources": [
+  {
+   "url": "https://aigi.ox.ac.uk/?p=47",
+   "kind": "department_profile",
+   "total_on_page": 2,
+   "truncated": false,
+   "copied": 2
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://eng.ox.ac.uk/people/maike-osborne",
+   "result": "no list (robots.ox.ac.uk/~mosb 프로젝트 링크만)"
+  },
+  {
+   "url": "https://www.robots.ox.ac.uk/~parg/",
+   "result": "robots.txt로 읽기 도구 차단"
+  },
+  {
+   "url": "http://www.robots.ox.ac.uk/~mosb/projects/project/2009/01/01/bayesopt/",
+   "result": "robots.txt로 읽기 도구 차단"
+  }
+ ],
+ "note": "옥스퍼드 AI Governance Initiative(aigi.ox.ac.uk) 프로필에 있는 발간물 2건만 복사함. 본인 개인/연구그룹 사이트(robots.ox.ac.uk/~mosb, ~parg)는 robots.txt 때문에 읽기 도구로 열 수 없어 브라우저로 확인하면 더 많은 목록이 있을 수 있음.",
+ "papers": [
+  {
+   "citation_raw": "Insuring Emerging Risks from AI November 19, 2024",
+   "title": "Insuring Emerging Risks from AI",
+   "year": 2024,
+   "source_url": "https://aigi.ox.ac.uk/?p=47"
+  },
+  {
+   "citation_raw": "Governing Through the Cloud: The Intermediary Role of Compute Providers in AI Regulation March 13, 2024",
+   "title": "Governing Through the Cloud: The Intermediary Role of Compute Providers in AI Regulation",
+   "year": 2024,
+   "source_url": "https://aigi.ox.ac.uk/?p=47"
+  }
+ ]
+}

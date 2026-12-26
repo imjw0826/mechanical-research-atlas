@@ -3994,25 +3994,313 @@ Brain-Robot-Artificial Intelligence Intergrated System Lab · 논문·원고 15�
 
 ## POSTECH — 문원규
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 21건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 21건을 옮김(화면 문구 기준, 사람 검수 전). POSTECH 음향 트랜스듀서 연구실 사이트(vatrans.postech.ac.kr) 연구 페이지의 'Related Publications' 21건을 모두 복사함. 페이지에 PI 이름이 명시되진 않았지만 거의 모든 논문의 교신저자가 W. Moon이고 주제(파라메트릭 어레이 스피커, FET 마이크)가 문원규 교수 연구와 일치함.
+
+출처: <https://vatrans.postech.ac.kr/research>
 
 출처: <https://photonics.postech.ac.kr/publications>
 
 출처: <https://photonics.postech.ac.kr/publications-others>
 
+1. Been, K., W.-S. Ohm, and W. Moon, Computational study on prediction of electrical beam steering phenomenon of parametric array sound source. The Journal of the Acoustical Society of Korea, 2019. 38(5): p. 485-493.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Been, K. and W. Moon, Reconsideration on Helmholtz-Kirchhoff Integral Solutions for Boundary Points in Radiation Problems. Acta Acustica United with Acustica, 2019. 105(5): p. 827-837.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Been, K., S. Nam, H. Lee, H.S. Seo, and W. Moon, A lumped parameter model of the single free-flooded ring transducer. Journal of the Acoustical Society of America, 2017. 141(6): p. 4740.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Oh, B., C. Kim, D. Lee, J. Rho, and W. Moon, An improved analytic model for designing the polymer-composite stepped-plate transducer using the modified Mindlin plate theory. Ultrasonics, 2023. 131: p. 106933.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Kim, C., Y. Hwang, K. Shin, and W. Moon, A parametric array loudspeaker featuring a Langevin transducer, a circular aluminum plate, and composite polymer steps. Sensors and Actuators a-Physical, 2022. 338: p. 113466.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Hwang, Y., W. Moon, Y. Je, W. Kim, and S. Lee, A Precise Equivalent-Circuit Model for a Circular Plate Radiator. Acta Acustica United with Acustica, 2018. 104(1): p. 79-86.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Hwang, Y. and W. Moon, A wide-band in-air parametric array source composed of a circular plate with steps and a Langevin transducer with a horn. Applied Acoustics, 2018. 141: p. 223-233.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Je, Y., H. Lee, J. Park, and W. Moon, A stepped-plate bi-frequency source for generating a difference frequency sound with a parametric array. Journal of the Acoustical Society of America, 2010. 127(6): p. 3494-502.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Ahn, H.M., Y. Hwang, Y. Je, and W. Moon, Practical method for parametric array source evaluation at 120 kHz frequency range in the near-field region. Noise Control Engineering Journal, 2020. 68(5): p. 389-398.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Ahn, H., K. Been, I.D. Kim, C.H. Lee, and W. Moon, A Critical Step to Using a Parametric Array Loudspeaker in Mobile Devices. Sensors (Basel), 2019. 19(20).
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Je, Y., H. Lee, K. Been, and W. Moon, A micromachined efficient parametric array loudspeaker with a wide radiation frequency band. Journal of the Acoustical Society of America, 2015. 137(4): p. 1732-43.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Je, Y., H. Lee, and W. Moon, The impact of micromachined ultrasonic radiators on the efficiency of transducers in air. Ultrasonics, 2013. 53(6): p. 1124-34.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Lee, H., D. Kang, and W. Moon, A micro-machined source transducer for a parametric array in air. Journal of the Acoustical Society of America, 2009. 125(4): p. 1879-93.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Lee, S., H. Roh, J. Kim, S. Chung, D. Seo, W. Moon, and K. Cho, An Electret‐Powered Skin‐Attachable Auditory Sensor that Functions in Harsh Acoustic Environments. Advanced Materials, 2022. 34(40): p. 2205537.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Lee, S., J. Kim, H. Roh, W. Kim, S. Chung, W. Moon, and K. Cho, A High-Fidelity Skin-Attachable Acoustic Sensor for Realizing Auditory Electronic Skin. Advanced Materials, 2022. 34(21): p. e2109545.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Kim, J., S. Lee, G.Y. Bae, and W. Moon, Evaluation of Polymer Materials for MEMS Microphones. Journal of Microelectromechanical Systems, 2022. 31(4): p. 673-682.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Lee, S., J. Kim, I. Yun, G.Y. Bae, D. Kim, S. Park, I.M. Yi, W. Moon, Y. Chung, and K. Cho, An ultrathin conformable vibration-responsive electronic skin for quantitative vocal recognition. Nature Communications, 2019. 10(1): p. 2468.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Shin, K., C. Kim, M. Sung, J. Kim, and W. Moon, A Modeling and Feasibility Study of a Micro-Machined Microphone Based on a Field-Effect Transistor and an Electret for a Low-Frequency Microphone. Sensors (Basel), 2020. 20(19): p. 5554.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Shin, K., J. Jeon, J.E. West, and W. Moon, A Micro-Machined Microphone Based on a Combination of Electret and Field-Effect Transistor. Sensors (Basel), 2015. 15(8): p. 20232-49.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Sung, M., K. Shin, and W. Moon, A micro-machined hydrophone employing a piezoelectric body combined on the gate of a field-effect transistor. Sensors and Actuators a-Physical, 2016. 237: p. 155-166.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
+1. Sung, M., K. Shin, and W. Moon, A new transduction mechanism for hydrophones employing piezoelectricity and a field-effect transistor. Sensors and Actuators a-Physical, 2015. 233: p. 557-568.
+
+    게시 페이지: <https://vatrans.postech.ac.kr/research>
+
 ## POSTECH — 박성민
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+혁신의료솔루션연구실 (Innovative Medical Solution Lab) · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 학과 프로필이 연결한 박성민 교수 IMS Lab 사이트 Papers 페이지(112건)에서 최신순 50건(2026~2023)을 복사함. 권·쪽 정보는 페이지에 없는 항목이 많음.
+
+출처: <https://www.ims-postech.com/papers>
 
 출처: <https://me.postech.ac.kr/ko/page/professor26>
+
+1. Choo, Minhye; Cho, Mingeun; Lee, Jiho; Oh, Changhwa; Hong, Sungjun; Heo, Chaewon; Shon, Young-Min; Park, Sungmin | Recurrent latent dynamics in spinal circuits enable a digital twin of autonomic state transitions | iScience | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Jung, Sooyeon; Lee, Yein; Yoo, Junyoung; Rachim, Vega Pradana; Park, Sung-min | A sparse-data-driven personalization framework for glucose–insulin modeling of parenteral nutrition administration | Computer Methods and Programs in Biomedicine | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jina; Park, Sung-Min | On-device reinforcement learning-based insulin dosing controller for fully automated insulin delivery | Frontiers in Digital Health | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Seongjae; Jeong, Kawon; Hwang, Wonjun; Kim, Gwanwoo; Jeon, Hyokyoung; Kim, Nan Hee; Moon, Sun-Joon; Lee, Da Young; Park, Sung-Min | A personalized glucose-aware meal guidance agent for type 2 diabetes self-management | International Journal of Medical Informatics | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kang, Kyeongbin; Oh, Joosung; Dutta, Soumen; Jang, Sun Woo; Gu, Byeong Su; Cho, Woosung; Kwak, Mingyu; Hong, Sunguk; Lee, Seongjae; Jeon, Hyo Kyoung; Han, Juwan; Kim, Keehoon; Park, Sung-Min; Jeong, Unyong; Lee, In Su | Wafer-Scale Dendritic Nanoporous Platinum Films for Neural Electrodes | Advanced Science | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lim, Young-Soo; Kim, Hyunhee; Kim, Chulhong; Park, Sung-Min | Pulse Repetition Frequency Tuned Low-Intensity Focused Ultrasound Neuromodulation for Tibial Nerve Targeted Bladder Function Modulation | IEEE Transactions on Biomedical Engineering | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Choo, Minhye; Oh, Yoonbae; Hong, Lydia S.; Scheitler, Kristen M.; Tang-Cabrera, Jennifer; Shin, Jennifer; Blaha, Charles D.; Shin, Hojin; Park, Sung-Min; Lee, Kendall H. | Deep Brain Stimulation: Past, Present, and Future | IEEE Transactions on Biomedical Engineering | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hong, Sunguk; Yoo, Junyoung; Park, Sung-Min | Soft Multiaxial Strain Mapping Interface with AI-Driven Decoding for Silent Speech in Noise | Cyborg and Bionic Systems | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hong, Sunguk; Pak, Sungah; Cho, Mingeun; Ko, Matthew; Lee, Seongjae; Kim, Hyebin; Choo, Minhye; Kang, Wonok; Mun, Hyeok Jae; Park, Jiyoon; Ahn, Yong Joo; Park, Sung-Min | Unidirectional dynamic stiffness modulation enables easily insertable and conformally attachable spinal bioelectronic device | npj Flexible Electronics | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Do Hoon; Lee, Seungkyu; Park, Minyong; Kim, Junehyeok; Jin, Hanbit; Kim, Su Yeong; Lee, Donghyun; Lim, Young-Soo; Yang, Jun Chang; Lee, Taehoon; Oh, Byungkook; Sun, Sang Yu; Kim, Do-Wan; Wang, Sihong; Im, Sung Gap; Kim, Hye Jin; Park, Sung-Min; Kim, Jihan; Choi, Yang-Kyu; Park, Steve | Universal cryogenic transfer of liquid metal particles in polymers for wafer-scale stretchable integrated electronics | Nature Communications | 2026
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hong, Sunguk; Cho, Mingeun; Park, Sung-Min | Real-Time Rodent Pupillometry on an Embedded Platform for Neuromodulation | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Cho, Mingeun; Choo, Minhye; Koh, Matthew; Hong, Sunguk; Mun, Junseung; Koo, Juho; Oh, ChangHwa; Park, Sung-Min | Neuroprosthetic closed-loop strategy for sustained blood pressure reduction via simultaneous stimulation and recording from the spinal cord | Neurotherapeutics | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hwang, Minjoo; Rachim, Vega Pradana; Yoo, Junyoung; Lee, Yein; Park, Sung-Min | Generalized multi task learning framework for glucose forecasting and hypoglycemia detection using simulation to reality | npj Digital Medicine | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jungho; Yun, Gaeun; Jeon, Juhyeong; Le, Phuong Thao; Hwang, Tae Sik; Park, Jeongwoo; Baek, Jin-Hyeok; Kim, Seung Whan; Lee, Hyoun Wook; Kwon, Kisang; Kim, Jihee; Lim, Hoon; Kim, Chulhong; Park, Sung-Min; Lim, Geunbae | Cell-Stress-Free Percutaneous Bioelectrodes | Advanced Materials | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Jeong, Kawon; Moon, Sun-Joon; Rachim, Vega Pradana; Song, YoonJu; Cho, Young-Min; Park, Sung-Min | Enhanced Post-Prandial Glycemic Response Prediction in Type 2 Diabetes with Microbiome Data and Deep Learning | IEEE Journal of Biomedical and Health Informatics | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jina; Rachim, Vega Pradana; Park, Sung-Min | Pointcaré plot-based On-Device CGM Prediction Model and its Personalization for Smart Insulin Pump : A Step Towards Autonomous Diabetes Management | Biomedical Signal Processing and Control | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jinseung; Kang, Wonok; Choi, Wonsuk; Park, Eui Ho; Kwon, Jinju; Kwon, Minji; Ok, Hogwang; Kim, Jinseok; Park, Sung-Min; Kim, Junesun | The Analgesic and Antispastic Effects of Epidural Spinal Stimulation Depending on the Frequency and Intensity After Spinal Cord Injury | Neuromodulation | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Koh, Matthew; Lee, Jung Eun; Ye, Eunbi; Lee, Seohee; Kim, Hong-Lim; Song, Ha Eun; Yoo, Hyun Ju; Kim, Won Jong; Park, Sung-Min; Yang, Seung Ho | Intranasal administration of temozolomide conjugated nanoparticles with transcranial magnetic stimulation improves the survival in glioblastoma xenograft models | Drug Delivery and Translational Research | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lim, Young-Soo; Kim, Ji Hong; Kim, Junho; Hoang, MinhDuc; Kang, Wonok; Koh, Mattew; Choi, Won Hyuk; Park, Steve; Jeong, Unyong; Kim, Do Hwan; Park, Sung-Min | Precise control of tibial nerve stimulation for bladder regulation via evoked compound action potential feedback mechanisms | Nature Communications | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hoang, Minh Duc; Kang, Wonok; Koh, Matthew; Park, Sung-Min | Fully Wireless Implantable Device Capable of Multichannel Neural Spike Recording and Stimulation for Long-Term Freely Moving Rodent Study | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jiho; Mun, Junseung; Choo, Minhye; Park, Sung-Min | Predictive modeling of hemodynamics during viscerosensory neurostimulation via neural computation mechanism in the brainstem | npj Digital Medicine | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Rachim, Vega Pradana; Yoo, Junyoung; Lee, Jaeyeon; Lee, Yein; Park, Sung-Min | Generalized reinforcement learning control algorithm for fully automated insulin delivery system | Expert Systems with Applications | 2025
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Yoo, Junyoung; Rachim, Vega Pradana; Jung, Suyeon; Park, Sung-Min | Intelligent Dual Basal–Bolus Calculator for Multiple Daily Insulin Injections Via Offline Reinforcement Learning | IEEE Access | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. An, Dae Hyeok; Kang, Hee Cheol; Lim, Jun Woo; Kim, Junho; Lee, Hojin; Jeong, Jae Hyun; Park, Sung-Min; Chung, JaeWoo | Fabrication and Characterization of Biocompatible Multilayered Elastomer Hybrid with EnhancedWater Permeation Resistance for Packaging of Implantable Biomedical Devices | Micromachines | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, Namho; Lee, Seongjae; Kim, Junho; Choi, So Yoon; Park, Sung-Min | Shuffled ECA-Net for stress detection from multimodal wearable sensor data | Computers in Biology and Medicine | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, Namho; Lee, Seongjae; Kim, Seungmin; Park, Sung-Min | Automated Arrhythmia Classification System: Proof-of-Concept with Lightweight Model on an Ultra-Edge Device | IEEE Access | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Mun, Junseung; Lee, Jiho; Park, Sung-Min | Real-time closed-loop brainstem stimulation modality for enhancing temporal blood pressure reduction | Brain Stimulation | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Oh, Byungkook; Baek, Seunghyeok; Nam, Kum Seok; Sung, Changhoon; Yang, Congqi; Lim, Young-Soo; Ju, Min Sang; Kim, Soomin; Kim, Taek-Soo; Park, Sung-Min; Park, Seongjun; Park, Steve | 3D printable and biocompatible PEDOT:PSS-ionic liquid colloids with high conductivity for rapid on-demand fabrication of 3D bioelectronics | Nature Communications | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hwang, Dong Gyu; Kang, Wonok; Park, Sung-Min; Jang, Jinah | Biohybrid Printing Approaches for Cardiac Pathophysiological Studies | Biosensors and Bioelectronics | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hwang, Dong Gyu; Choi, Hwanyong; Yong, Uijung; Kim, Donghwan; Kang, Wonok; Park, Sung-Min; Jang, Jinah | Bioprinting-assisted Tissue Assembly for Structural and Functional Modulation of Engineered Heart Tissue Mimicking Left Ventricular Myocardial Fiber Orientation | Advanced Materials | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, YoungChan; Lee, Jina; Park, Sung-Min | Optimization of magnetoactive polymer membranes using radial magnetization | Materials Today Communications | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Seo, Wonju; Kim, Namho; Park, Sung-Woon; Jin, Sang-Man; Park, Sung-Min | Generative adversarial network-based data augmentation for improving hypoglycemia prediction: A proof-of-concept study | Biomedical Signal Processing and Control | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jina; Rachim, Vega Pradana; Hwang, YouMi; Park, Sung-Min | Modular-Hybrid wearable cardiopulmonary monitoring sensor for unobstructive critical care: with a demonstration in practice | IEEE Sensors Journal | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Gandla, Srinivas; Kang, Sunju; Kim, Junho; Yu, Yunjeong; Kim, Jaeseong; Lim, Hyeongtae; Kwon, Hyuk-Jun; Park, Sung-Min; Kim, Sunkook | Flex-to-Stretch Hybrid Electronics–Bonding-Free Robust Interface for Wearable Wireless Physiological Monitoring | IEEE Internet of Things Journal | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Jina; Hwang, You-Mi; Park, Sung-Min | Rationale and Design of a Wearable Cardiopulmonary Monitoring System for Improving the Efficiency of Critical Care Monitoring | Applied Science | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, Young-Jun; Lee, Jiho; Hwang, Joon-Ha; Chung, Youngwook; Park, Byung-Joon; Kim, Junho; Kim, So-Hee; Mun, Junseung; Yoon, Hong-Joon; Park, Sung-Min; Kim, Sang-Woo | High-Performing and Capacitive-Matched Triboelectric Implants Driven by Ultrasound | Advanced Materials | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Baek, JinHyeok; Lee, Bongjin; Rachim, Vega Pradana; Jang, Jaeseong; Kim, Sangkyu; Kim, Heechan; Park, Sung-Min | Cuffless Blood Pressure Estimation Model Using Clustering Technique | IEEE Sensors | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kang, Wonok; Lee, Jinseung; Choi, Wonsuk; Kim, Jinseok; Kim, Junesun; Park, Sung-Min | Fully Implantable Neurostimulation System for Long-term Behavioral Animal Study | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Lee, Da Young; Kim, Namho; Jung, Inha; Park, So Young; Yu, Ji Hee; Seo, Ji A; Park, Sung-Min; Kim, Nan Hee | Clinical and Lifestyle Determinants of Continuous Glucose Monitoring Metrics in Insulin-Treated Patients with Type 2 Diabetes | Diabetes and Metabolism Journal | 2024
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, Joo Sung; Kim, Junho; Lim, Jun Woo; Kim, Dong Jun; Lee, Jong Ik; Choi, Hanbin; Kweon, Hyukmin; Lee, Jiho; Yee, Hyeono; Kim, Ji Hong; Kim, Bokyung; Kang, Moon Sung; Jeong, Jae Hyun; Park, Sung-Min; Kim, Do Hwan | Implantable Multi-Cross-Linked Membrane-Ionogel Assembly for Reversible Non-Faradaic Neurostimulation | ACS Nano | 2023
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Hong, Sunguk; Rachim, Vega Pradana; Baek, Jin-Hyeok; Park, Sung-Min | Real-time multiaxial strain mapping using computer vision integrated optical sensors | npj Flexible Electronics | 2023
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Oh, Joosung; Kim, Junho; Moon, Sungmin; Lee, YoungHyun; Park, Daejong; Joo, Jaesoon; Shon, Young-Min; Park, Sung-Min; Jeong, Unyong | Subcutaneous mechano-electrocardiogram (MECG) sensor for complementary cardiac diagnosis | Biosensors and Bioelectronics | 2023
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Ahn, Joongho; Baik, Jin Woo; Kim, Donggyu; Choi, Karam; Lee, Seunghyun; Park, Sung-Min; Kim, Jin Young; Nam, Sung Hyun; Kim, Chulhong | In vivo photoacoustic monitoring of vasoconstriction induced by acute hyperglycemia | Photoacoustics | 2023
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Seo, Youjung; Kwon, Saehim; Sunarya, Unang; Park, Sung-Min; Park, Kwangsuk; Jung, Dawoon; Cho, Youngho; Park, Cheolsoo | Blood pressure estimation and its recalibration assessment using wrist cuff blood pressure monitor | Biomedical Engineering Letters | 2023
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Ye, Eunbi; Park, Eunkyoung; Kim, Eunseon; Lee, Jung Eun; Yang, Seung Ho; Park, Sung-Min | Transcranial application of magnetic pulses for improving brain drug delivery efficiency via intranasal injection of magnetic nanoparticles | Biomedical Engineering Letters | 2023
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, Eunseon; Ye, Eunbi; Lee, Jiho; Kim, Taekyung; Choi, Dongil; Lee, Kyusung; Park, Sung-Min | Optimization Framework for Temporal Interference Current Tibial Nerve Stimulation in Tibial Nerves Based on In-Silico Studies | Applied Sciences | 13(4), 2430 (2023)
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Ruiz-Preciado, Luis Arturo; Baek, Sanghoon; Strobel, Noah; Xia, Kai; Seiberlich, Mervin; Park, Sung-Min; Lemmer, Uli; Jung, Sungjune; Hernandez-Sosa, Gerardo | Monolithically printed all-organic flexible photosensor active matrix | Nature npj Flexible Electronics | 7, 6 (2023)
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Kim, Namho; Seo, Wonju; Kim, Ju-ho; Choi, So Yoon; Park, Sung-Min | WavelNet: A Novel Convolutional Neural Network Architecture for Arrhythmia Classification from Electrocardiograms | Computer Methods and Programs in Biomedicine | in press (2023)
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Oh, Byungkook; Lim, Young-Soo; Ko, Kun Woo; Seo, Hyeonyeob; Kim, Dong Jun; Kong, Dukyoo; You, Jae Min; Kim, Hansoul; Kim, Taek-Soo; Park, Seongjun; Kwon, Dong-Soo; Na, Joon Chae; Han, Woong Kyu; Park, Sung-Min; Park, Steve | Ultra-soft and highly stretchable tissue-adhesive hydrogel based multifunctional implantable sensor for monitoring of overactive bladder | Biosensors and Bioelectronics | 225, 115060 (2023)
+
+    게시 페이지: <https://www.ims-postech.com/papers>
+
+1. Rachim, Vega Pradana; Baek, Jin-Hyeok; Kim, Young Soo; Kim, Younho; Park, Sung-Min | High Sampling Rate Smartphone-PPG via built-in Rolling Shutter Image Sensor | IEEE Internet of Things Journal | 10(1), 512-525 (2023)
+
+    게시 페이지: <https://www.ims-postech.com/papers>
 
 ## POSTECH — 박재성
 
@@ -4340,27 +4628,269 @@ Brain-Robot-Artificial Intelligence Intergrated System Lab · 논문·원고 15�
 
 ## POSTECH — 안지환
 
-에너지-나노 통합 설계 및 생산 연구실 · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ENTeR Lab · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 안지환 교수 ENTeR Lab 공식 사이트 학술지 논문 페이지(약 100건)에서 최신순 50건(2025~2018)을 복사함. 일부 항목의 저자 목록은 '...'로 줄여져 있음(페이지 자체도 최근 항목 일부에서 '…' 사용).
+
+출처: <https://enterlab.postech.ac.kr/publications/academic-journal>
 
 출처: <https://me.postech.ac.kr/ko/page/professor27>
 
+1. Kim H., Wu Z., Kim Y.S., ... An J., Bu Y. | Engineering Metal-Metal Junctions from Layered Double Hydroxide Frameworks for High-Rate Solid Oxide Cells | Advanced Functional Materials (accepted) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J., Li H.Y., ... An J., Su P.C. | Reconciling the Stability-Activity Dilemma on Perovskite Oxide Electrode Surfaces with Oxygen-Deficient ZrOx Nanocoatings | ACS Energy Letters (accepted) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee S., Lee G., Oh J., An J. | Novel Atomic Layer Processes for Semiconductor Manufacturing: Area Selective Deposition, Atomic Layer Annealing, and Atomic Layer Etching | International Journal of Precision Engineering and Manufacturing (accepted) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Seong J., Yang Y., ... An J., Rho J. | Structurally reordered crystalline atomic layer - dielectric hybrid metasurfaces for near-unity efficiency in the visible | Materials Today (accepted) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee G., Sunwoo Y., ... An J., Kim B. | In-situ Post-Doping Plasma Process during Atomic Layer Deposition of Al-Doped TiO2 for Sub-Nanometer Lattice Ordering and Defect Annihilation | Int. J. Extrem. Manuf. (accepted) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Ju K., Oh S., ... An J. | Large Area High-Performance Thin Film Solid Oxide Fuel Cell with Nanoscale Anode Functional Layer by Scalable Reactive Sputtering | Adv. Sci. (accepted) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee J., Ju K., ... An J. | A Nanocrystalline La0.6Sr0.4Co0.4Fe0.6O3−δ Interlayer for Enhanced Oxygen Electrode-Electrolyte Interface in Solid Oxide Cell | J. Mater. Chem. A (13, 14743-14750) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Han G., Lee S., ... Go D., An J. | Tuning electrical performances of ALD TiO2-based thin film capacitor by Ar/O2 plasma-based atomic layer annealing | Surface and Coating Technology (503, 132014) | 2025
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J., Park G., ... An J., Su P.C. | Surface Modification of Sr2Fe1.5Mo0.5O6-δ Perovskite Electrode with Ru Nanoparticles via Plasma-Enhanced Atomic Layer Deposition for Solid Oxide Fuel Cells | Mat. Chem. Phys. (332, 130255) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim H.J., Li H., ... Park H., Lee M.H., An J. | Active and Stable Plasma-Enhanced ALD Pt@Ni-YSZ Hydrogen Electrode for Steam Reversible Solid Oxide Cells | Applied Catalysis B (362, 124740) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Park S.I., Lee S., ... An J., Cho J. | Simultaneous determination of the phase boundary thermal resistance and thermal conductivity in phase-separated TiO2 thin films | Acta Mater. (277, 120165) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee S., Han G., Kim K.H., Shim D., Go D., An J. | High-Performance TiO2/ZrO2/TiO2 Thin Film Capacitor by Plasma-Assisted Atomic Layer Annealing | ACS Appl. Mater. Interfaces (16, 34419) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Na Y., Kim C., Kim K., ... An J., Park J. | Quarter annulus Si-photodetector with equal inner and outer radii of curvature for reflective photoplethysmography sensors | Biosensors (14, 109) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim J., ... Shin J.W., Go D., An J., Rho J. | 8" Wafer-Scale, Centimeter-Sized, High-Efficiency Metalenses in the Ultraviolet | Materials Today (73, 9) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Park G., Kim K., Shin J.W., Han G., Go D., An J. | Hydrogen Plasma-Assisted Atomic Layer Deposition of Ru with Low Oxygen Content | Kor. J. Chem. Eng. (41, 1249) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Go D., Kim T., Li H., ... Lee M.H., An J. | PEALD Ru-decorated Ni-SDC Cermet Anode for Utilizing Methane Fuel in Low-temperature SOFCs | Surfaces and Interfaces (44, 103657) | 2024
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim B., An J., Sim M.K. | Optimal Continuous Control of Refrigerator for Electricity Cost Minimization - Reinforcement Learning Approach | Sustain. Energy Grids Netw. (36, 101177) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Jo S.E., Jeon S., Kim H.J., ... Jung W.C., An J. | Simultaneous Performance and Stability Enhancement in Intermediate Temperature Solid Oxide Fuel Cells by Powder-Atomic Layer Deposited LSCF@ZrO2 Cathodes | Small Methods (8, 2300790) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Li H., Kim H.J., Garcia T.J., ... An J., Lee M.H. | Ultralow Loading of Ru as a Bifunctional Catalyst for the Oxygen Electrode of Solid Oxide Cells | ACS Catalysis (13, 11172) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Park Y., Hwang C.K., Bang K., ... An J., ... Lee H.M. | Machine learning filters out efficient electrocatalysts in the massive ternary alloy space for fuel cells | Applied Catalysis B (339, 123128) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Park S.I., Yang B.C., Kim J., ... An J., Cho J. | Thermal conductivity of yttria-stabilized zirconia thin films grown by plasma-enhanced atomic layer deposition | J. Am. Ceram. Soc. (106, 5454) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J.W., Lee S., Go D., ... Su P.C., An J. | Nanometer Yttria-doped Ceria Shell by Atomic Layer Deposition over Porous Pt for Improved Oxygen Reduction Reactions | IJPEM-GT (10, 773) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Park G., Go D., Jo S., Lee T.H., Shin J.W., An J. | High-Performance Graphene-Dielectric Interface by UV-Assisted Atomic Layer Deposition for Graphene Field Effect Transistor | Advanced Electronic Materials (9, 2300074) | 2023
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Yoon S.H., Kil M.J., Jeon J.H., ... An J., ... Kim H. | Conformal three-dimensional platinum coating using rotary-type atomic layer deposition for a diesel oxidation catalyst application | IJPEM-GT (10, 1249) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee J., Go D., Lee U., ... Ok J.G., An J. | High Performance Nanostructured Flexible Capacitor by Plasma-Induced Low Temperature Atomic Layer Annealing | Advanced Materials Technologies (8, 2201134) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Jeon S.H., Seo J., Shin J.W., ... An J., Jung W.C. | Metal-Oxide Nanocomposite Catalysts Simultaneously Boosts the Oxygen Reduction Reactivity and Chemical Stability of Solid Oxide Fuel Cell Cathode | Chemical Engineering Journal (455, 140611) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Yang B.C., Jo S.E., Kim T., ... Gur T.M., An J. | Pt-SDC Alloy Anode for Methanol Fueled Solid Oxide Fuel Cell | Ceramics International (921, 166078) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim T., Kim H.J., Cho G.Y., Gur T.M., An J. | Reactive Sputtered Ni-SDC Cermet Alloy Anode for Low-Temperature Solid Oxide Fuel Cell | Journal of Alloys and Compounds (924, 166332) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J.W., Lee J., Kim K.H., ... Shim D., An J. | Effect of Nitrogen Plasma on the Mechanical and Electrical Properties of Plasma-Enhanced Atomic Layer Deposited TiN Films | Ceramics International (48, 25651-25655) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Go D., Shin J.W., Lee S., ... Motoyama M., An J. | Atomic Layer Deposition for Thin Film Solid-State Battery and Capacitor: A Review | IJPEM-GT (accepted) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee J., Go D., Kim H., ... Ok J.G., An J. | Co-sputtered Pt/Ti alloy cathode for low temperature solid oxide fuel cell | Journal of Alloys and Compounds (900, 163407) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Lee S., Kang Y., Lee J., ... Kim J., An J. | Atomic Layer Deposited Pt Nanoparticles on Functionalized MoS2 as Highly Sensitive H2 Sensor | Applied Surface Science (571, 151256) | 2022
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Go D., Lee J., Shin J.W., ... Han J.H., An J. | Phase-Gradient Atomic Layer Deposition of TiO2 Thin Films by Plasma-Induced Local Crystallization | Ceramics International (47, 28770-28777) | 2021
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Permatasari A., Shin J.W., An J., Kwon Y. | The Effect of the Carbon Felt Surface Modification by Plasma Treatment on the Performance of Quinone Based Organic Redox Flow Battery | Int. J. Energy Res. (45, 17878-17887) | 2021
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J.W., Oh S., Lee S., ... Cho G.Y., An J. | ALD CeO2-Coated Pt Anode for Thin-Film Solid Oxide Fuel Cells | Int. J. Hydrogen Energy (46, 20087-20092) | 2021
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kye S., Kim H.J., Go D., ... Shin J.W., An J. | Ultra-Low Loading Ruthenium Catalysts by Plasma Enhanced Atomic Layer Deposition for Solid Oxide Fuel Cell | ACS Catalysis (11, 3523-3529) | 2021
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim J., Lee S., Song Y., Choi S., An J., Cho J. | Thermal Conductivity of Plasma-Enhanced Atomic Layer Deposited Hafnium Zirconium Oxide Dielectric Thin Films | Journal of the European Ceramic Society (41, 3397-3403) | 2021
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim H.J., Kil M.J., Lee J., ... Kim Y.B., An J. | Ru/Samaria-doped Ceria Gradient Cermet Anode for Direct Methane Solid Oxide Fuel Cell | Applied Surface Science (538, 148105) | 2021
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Yang B.C., Kye S., Go D., ... Cho G.Y., An J. | Doping-Level Control of Atomic Layer Deposited YSZ Surface Layer on Platinum Catalyst | Ceramics International (47, 11372-11378) | 2020
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Go D., Yang B.C., Shin J.W., Lee S., Kye S.H., Kim S., An J. | Atomic layer deposited YSZ overlayer on Ru for direct methane utilization in solid oxide fuel cell | Ceramics International (46, 1705-1710) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J.W., Go D., Kye S.H., Lee S., An J. | Review on Process-Microstructure-Performance Relationship in ALD-Engineered SOFCs | J. Phys. Energy (1, 042002) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J.W., Oh S., Lee S., ... Kim H.J., An J. | Ultrathin Atomic Layer Deposited CeO2 Overlayer for High-Performance Fuel Cell Electrodes | ACS Appl. Mater. Interfaces (11, 46651-46657) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Cho G.Y., Lee Y.H., Noh S., ... An J., Cha S.W. | Optimization of Y2O3 Dopant Concentration of Yttria Stabilized Zirconia Thin Film Electrolyte Prepared by Plasma-Enhanced Atomic Layer Deposition for High Performance Thin Film Solid Oxide Fuel Cells | Energy (173, 436-442) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shim J.H., Han G.D., Choi H.J., ... An J., Prinz F.B. | Atomic Layer Deposition for Surface Engineering of Solid Oxide Fuel Cell Electrodes | IJPEM-GT (6, 1-18) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Yang B.C., Go D., Oh S., Shin J.W., Kim H.J., An J. | Atomic-Layer-Deposited ZrO2-Doped CeO2 Thin Film for Facilitating Oxygen Exchange in Solid Oxide Fuel Cell | Applied Surface Science (463, 102-106) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Yang B.C., Koo J., Shin J.W., Go D., Shim J.H., An J. | Direct Alcohol-Fueled Low-Temperature Solid Oxide Fuel Cells: A Review | Energy Technology (7, 5-19) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Kim Y., Park J., Shin J.W., An J., Cho J. | Thickness-dependent thermal conductivity of ultrathin (< 100 nm) barium titanate films | Ceramics International (45, 681-685) | 2019
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Yu J.G., Yang B.C., Shin J.W., ... Noh W., An J. | High Growth-Rate Atomic Layer Deposition Process of Cerium Oxide Thin Film for Solid Oxide Fuel Cell | Ceramics International (accepted) | 2018
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Cho J., Park J., Prinz F.B., An J. | Thermal Conductivity of Ultrathin BaTiO3 Films Grown by Plasma-Assisted Atomic Layer Deposition | Scripta Mater. (154, 225-229) | 2018
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
+1. Shin J.W., Kang M.H., Oh S., Yang B.C., Seong K., Ahn H.-S., Lee T.H., An J. | Atomic Layer Deposited High-k Dielectric on Graphene by Functionalization through Atmospheric Plasma Treatment | Nanotechnology (29, 195602) | 2018
+
+    게시 페이지: <https://enterlab.postech.ac.kr/publications/academic-journal>
+
 ## POSTECH — 유동현
 
-유동 물리 및 공학 연구실 · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+FPE Lab (Donghyun You) · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 구성원 페이지에서 PI가 Donghyun You로 확인된 FPE Lab 사이트의 International Journal 목록(총 88건, 페이지당 10건) 중 첫 페이지 10건만 복사함. 페이지에 저널명·연도가 표시되지 않아 저자·제목만 기록함.
+
+출처: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
 
 출처: <https://fpe.postech.ac.kr/fpe/index.do>
 
 출처: <https://me.postech.ac.kr/ko/page/professor12>
 
-출처: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+1. T. Kim, H. Ko, J. Jang, S. Park, J. M. Choe, Y. Kim, D. S. Kim, S. Lee, D. You | An efficient multiscale coupling method for simulations of reactor-scale chemical vapor deposition with microstructural features
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. J. T. Kim, T. Kim, H. Jung, Y. T. Huang, Y. Jeon, F. Liu, S. Cheng, J. Park, B. Jeffery, T. Kim, X. Ni, N. Kim, D. You, L. P. Chamorro, X. Ni, J. A. Rogers | Shape Morphing Programmable Systems for Enhanced Control in Low-Velocity Flow Applications
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. S. Hong, S. Kim, I. Kim, D. You | Deep reinforcement learning-based control algorithm for flight kinematics of insect-scale flyers
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. C. Kim, S. Seo, S. Yonn, J. Kim, Y. Park, P. Lee, D. You | Effects of oxygen bubble formation in the porous transport layer on the performance of polymer-electrolyte-membrane water electrolyzer
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. H. Yu, W. Han, J. Lim, K. Y. Huh, D. You | Model order reduction for CAE simulation of the windbox in a 500 MW tangentially fired coal boiler
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. I. Kim, J. Chae, D. You | Automatic mesh generation for optimal CFD of a blade passage using deep reinforcement learning
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. I. Kim, D. You | Discovering optimal gas injection strategies for a fluidized bed system using deep reinforcement learning
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. C. Kim, S. Seo, J. Kim, Y. Park, S. Yoon, P. Lee, D. You | Effects of wettability and pore size on the transport dynamics of multiphase flow in porous media
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. D. S. Joo, S. Whang, H. S. Park, D. You | Numerical study on Prandtl number dependence of thermal convection in an internally heated pool
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
+
+1. H. Kim, D. You | Effect of thermal fluctuations on mold coating delamination during continuous casting of high-alloy (Mn, Al) steel
+
+    게시 페이지: <https://fpe.postech.ac.kr/fpe/pub/international-journal.do>
 
 ## POSTECH — 고제성
 
@@ -5020,11 +5550,11 @@ Extreme Mechanics 연구실 · 논문·원고 56건 · 기타 성과 0건 · 상
 
 ## POSTECH — 임근배
 
-나노 및 바이오멤스 연구실 · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+나노 및 바이오멤스 연구실 (Nano and Bio MEMS Lab) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필(임근배, Geunbae Lim)에는 논문 목록이 없고, 연결된 연구실 사이트 biomems.postech.ac.kr은 본문이 비어 있게 읽혀(JavaScript/프레임 추정) 목록을 확인하지 못함. 브라우저로 열어보면 확인 가능할 수 있음.
 
 출처: <https://me.postech.ac.kr/ko/page/professor16>
 
@@ -8319,9 +8849,9 @@ Multifunctional Materials & Micro/nanosystems Laboratory · 논문·원고 85건
 
 초소형기전공학연구실 · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필(김준원, Joonwon Kim)에는 논문 목록이 없고, 연결된 연구실 사이트 mnt.postech.ac.kr은 본문이 비어 있게 읽혀(JavaScript/프레임 추정) 목록 존재 여부를 확인하지 못함. 브라우저로 연구실 사이트를 열어보면 확인 가능할 수 있음.
 
 출처: <https://me.postech.ac.kr/ko/page/professor06>
 

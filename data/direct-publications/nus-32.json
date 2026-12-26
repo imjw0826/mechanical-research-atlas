@@ -2,21 +2,107 @@
   "university": "National University of Singapore",
   "university_key": "nus",
   "pi": "SING Swee Leong",
-  "lab_name": null,
+  "lab_name": "SING Lab",
   "lab_url": "https://thesinglab.com/",
   "publication_urls": [
+    "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong",
     "https://thesinglab.com/",
     "https://thesinglab.com/publications"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: Welcome to SING Lab",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "Publication page visible text captured; structured extraction pending."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). SING Lab 사이트 논문 페이지는 JS로만 렌더링돼 비어 있음. NUS Life Sciences Institute 조직공학 PI 프로필의 논문 10편(2020–2022)을 필드별로 옮겨 합침. 최신 전체 목록은 브라우저로 thesinglab.com/publications 확인 필요.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong",
+        "kind": "department_profile",
+        "total_on_page": 10,
+        "copied": 10,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://thesinglab.com/publications",
+        "result": "js_only (filters shown, no entries)"
+      },
+      {
+        "url": "https://swee-leong-webpage.pages.dev/publications.html",
+        "result": "js_only (same SING Lab site build, no entries in static HTML)"
+      },
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/sing-swee-leong",
+        "result": "no list (links thesinglab.com and Google Scholar)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Microstructure evolution and enhanced mechanical properties of additively manufactured CrCoNi medium-entropy alloy composites",
+      "year": 2022,
+      "citation_raw": "P. Xue, L. Zhu, P. Xu, H. Lu, S. Wang, Z. Yang, J. Ning, S. L. Sing & Y. Ren (2022) Microstructure evolution and enhanced mechanical properties of additively manufactured CrCoNi medium-entropy alloy composites. Journal of Alloys and Compounds 928, 167169",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Preliminary investigation on the geometric accuracy of 3D printed dental implant using a monkey maxilla incisor model",
+      "year": 2022,
+      "citation_raw": "Y. Liu, S. L. Sing, R. X. E. Lim, W. Y. Yeong & B.T. Goh (2022) Preliminary investigation on the geometric accuracy of 3D printed dental implant using a monkey maxilla incisor model. International Journal of Bioprinting 8 (1), 476",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Machine learning for 3D printed multi-materials tissue-mimicking anatomical models",
+      "year": 2021,
+      "citation_raw": "G. D. Goh, S. L. Sing, Y. F. Lim, J. L. J. Thong, Z. K. Peh, S. R. Mogali & W. Y. Yeong (2021) Machine learning for 3D printed multi-materials tissue-mimicking anatomical models. Materials & Design 211, 110125",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Perspectives of using machine learning in laser powder bed fusion for metal additive manufacturing",
+      "year": 2021,
+      "citation_raw": "S. L. Sing, C. N. Kuo, C. T. Shih, C. C. Ho & C. K. Chua (2021) Perspectives of using machine learning in laser powder bed fusion for metal additive manufacturing. Virtual and Physical Prototyping 16(3), 359 – 370",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Fabrication and characterization of 3D bioprinted triple-layered human alveolar lung models",
+      "year": 2021,
+      "citation_raw": "W. L. Ng, T. C. Ayi, Y. C. Liu, S. L. Sing, W. Y. Yeong & B. H. Tan (2021) Fabrication and characterization of 3D bioprinted triple-layered human alveolar lung models. International Journal of Bioprinting 7(2), 332",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Emerging metallic systems for additive manufacturing: In-situ alloying and multi-metal processing in laser powder bed fusion",
+      "year": 2021,
+      "citation_raw": "S. L. Sing, S. Huang, G. D. Goh, G. L. Goh, C. F. Tey, J. H. K. Tan & W. Y. Yeong (2021) Emerging metallic systems for additive manufacturing: In-situ alloying and multi-metal processing in laser powder bed fusion. Progress in Materials Science 119, 100795",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "A review on machine learning in 3D printing: Applications, potential, and challenges",
+      "year": 2021,
+      "citation_raw": "G. D. Goh, S. L. Sing & W. Y. Yeong (2021) A review on machine learning in 3D printing: Applications, potential, and challenges. Artificial Intelligence Review 54, 63 – 94",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "3D direct printing of silicone meniscus implant using a novel heat-cured extrusion-based printer",
+      "year": 2020,
+      "citation_raw": "E. Luis, H. M. Pan, S. L. Sing, R. Bajpai, J. Song, W. Y. Yeong (2020) 3D direct printing of silicone meniscus implant using a novel heat-cured extrusion-based printer. Polymers 12(5), 1031",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Laser powder bed fusion of titanium-tantalum alloys: Compositions and designs for biomedical applications",
+      "year": 2020,
+      "citation_raw": "S. Huang, S. L. Sing, G. Delooze, R. Wilson & W. Y. Yeong (2020) Laser powder bed fusion of titanium-tantalum alloys: Compositions and designs for biomedical applications. Journal of the Mechanical Behavior of Biomedical Materials 108, 103775",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    },
+    {
+      "title": "Bioprinting of multimaterials with computer-aided design/computer-aided manufacturing",
+      "year": 2020,
+      "citation_raw": "J. M. Lee, S. L. Sing & W. Y. Yeong (2020) Bioprinting of multimaterials with computer-aided design/computer-aided manufacturing. International Journal of Bioprinting 6(1), 245",
+      "source_url": "https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong"
+    }
+  ]
 }

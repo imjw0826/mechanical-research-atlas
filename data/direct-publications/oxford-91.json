@@ -2,32 +2,133 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Nik Petrinic",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/nik-petrinic",
+  "lab_name": "Impact and Shock Mechanics Laboratory (ISML)",
+  "lab_url": "https://eng.ox.ac.uk/isml",
   "publication_urls": [
+    "https://eng.ox.ac.uk/isml/publications",
     "https://eng.ox.ac.uk/people/nik-petrinic",
     "http://iel.eng.ox.ac.uk/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 15건을 옮김(화면 문구 기준, 사람 검수 전). Petrinic 교수(프로필에 2월 24일 별세 부고)가 이끌던 Impact and Shock Mechanics 연구실 사이트의 최근 논문 15건(2025–2026)을 복사함. 연구실 전체 목록이라 Petrinic이 공저자인 것은 2건뿐이며, 현재 목록은 Eakins 등 다른 교수 논문 위주임.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://eng.ox.ac.uk/isml/publications",
+        "kind": "lab_site",
+        "total_on_page": 15,
+        "truncated": false,
+        "copied": 15
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/nik-petrinic",
+        "result": "no list (연구실 링크와 부고만 있음)"
+      },
+      {
+        "url": "http://iel.eng.ox.ac.uk/",
+        "result": "이전 시도에서 목록 없음"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": []
+      "title": "OX-NeRF: 3D X-ray Tomography Reconstruction from Sparse Views Using Implicit Neural Representation",
+      "year": 2026,
+      "citation_raw": "Welsch T, Tu M-H, Chapman DJ & Eakins DE (2026) OX-NeRF: 3D X-ray Tomography Reconstruction from Sparse Views Using Implicit Neural Representation",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/nik-petrinic",
-        "visible_name_line": "Nik Petrinic DiplIng PhD MA",
-        "following_lines": [
-          "PROFESSOR",
-          "Professor of Engineering Science"
-        ]
-      }
+      "title": "On the efficacy of VMamba for speckle image optical flow",
+      "year": 2026,
+      "citation_raw": "Ai Z, Falco S & Eakins D (2026) On the efficacy of VMamba for speckle image optical flow Optics Express, 34(18), 33254-33254",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "3D micro-mechanics of a CFRP laminate under high-rate and varying temperature loading using digital volume correlation",
+      "year": 2026,
+      "citation_raw": "Sun X, Lukić B, Chen Y, Xu Z, Chapman D et al. (2026) 3D micro-mechanics of a CFRP laminate under high-rate and varying temperature loading using digital volume correlation Composites Part B: Engineering, 321",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Targeted attenuation of spurious reflections in coupled wave propagation simulations",
+      "year": 2026,
+      "citation_raw": "Chan KF, Bombace N, Falco S, Chapman D, Petrinic N et al. (2026) Targeted attenuation of spurious reflections in coupled wave propagation simulations Computational Mechanics, 1-31",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Influence of strain rate and phase history on the spall failure of single and polycrystal tin",
+      "year": 2026,
+      "citation_raw": "Threadingham JG, Liang X, Leggett E, Smith LC, Millett JCF et al. (2026) Influence of strain rate and phase history on the spall failure of single and polycrystal tin Journal of Applied Physics, 139(21)",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Pressure amplification in single-stage gas launchers via Mach-stem formation",
+      "year": 2026,
+      "citation_raw": "Dias B, Doherty R, Shadbolt J, Beltrán V, Escauriza E et al. (2026) Pressure amplification in single-stage gas launchers via Mach-stem formation Journal of Applied Physics, 139(15)",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Experimental investigation of cavitation dynamics at mesoscale and microscale in swirled and non-swirled venturi tubes",
+      "year": 2026,
+      "citation_raw": "Shahsavari M, Eakins D, Vagovič P, Soyama H, Koliyadu J et al. (2026) Experimental investigation of cavitation dynamics at mesoscale and microscale in swirled and non-swirled venturi tubes Physics of Fluids, 38(3)",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Importance of surface defect removal and compressive residual stress introduction in improving fatigue strength of powder bed-fused Ti6Al4V and demonstration of fatigue strength beyond that of hot-rolled Ti6Al4V",
+      "year": 2026,
+      "citation_raw": "Soyama H, Eakins D & Korsunsky AM (2026) Importance of surface defect removal and compressive residual stress introduction in improving fatigue strength of powder bed-fused Ti6Al4V and demonstration of fatigue strength beyond that of hot-rolled Ti6Al4V International Journal of Fatigue, 203, 109342-109342",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Effects of crystal orientation on the shock properties of single crystal tin",
+      "year": 2026,
+      "citation_raw": "Threadingham JG, Liang X, Leggett E, Smith LC, Millett JCF et al. (2026) Effects of crystal orientation on the shock properties of single crystal tin Journal of Applied Physics, 139(6)",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Experimental study and modelling of shock-induced compaction of autoclaved aerated concrete through MHz X-ray radioscopy",
+      "year": 2025,
+      "citation_raw": "Tartière J, Arrigoni M, Lukic B, Rack A, Chapman D et al. (2025) Experimental study and modelling of shock-induced compaction of autoclaved aerated concrete through MHz X-ray radioscopy International Journal of Impact Engineering, 204, 105376-105376",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Practical methods for the implementation of material strength into an Eulerian hydrocode",
+      "year": 2025,
+      "citation_raw": "Fitzgerald M, Eakins D, Petrinic N, Leggett E, Niasse N et al. (2025) Practical methods for the implementation of material strength into an Eulerian hydrocode European Journal of Mechanics - A/Solids, 113, 105689-105689",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Role of temperature in the development of micro-scale damage in CFRP laminates through interrupted high-rate loading and synchrotron phase-contrast µ-CT",
+      "year": 2025,
+      "citation_raw": "Sun X, Lukić B, Liu KJ, Sory D, Lissner M et al. (2025) Role of temperature in the development of micro-scale damage in CFRP laminates through interrupted high-rate loading and synchrotron phase-contrast µ-CT Composites Part A: Applied Science and Manufacturing, 200",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "On the collapse features of cavitation bubbles near a flat wall: Effects of pressure and tandem distribution",
+      "year": 2025,
+      "citation_raw": "Shahsavari M, Eakins D, Soyama H, Sato T, Koliyadu JCP et al. (2025) On the collapse features of cavitation bubbles near a flat wall: Effects of pressure and tandem distribution Physics of Fluids, 37(9), 093378-093378",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Numerical framework for the optimization of HVRB parameters from experimental measurements",
+      "year": 2025,
+      "citation_raw": "Falco S, Smith L, Chapman D, Limbu A, Whittaker M et al. (2025) Numerical framework for the optimization of HVRB parameters from experimental measurements 165-175",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
+    },
+    {
+      "title": "Expansion of high-fidelity physics capabilities for simulating the detonation and behaviour of explosive materials",
+      "year": 2025,
+      "citation_raw": "Limbu A, Tam E, Whittaker M, Falco S, Eakins D et al. (2025) Expansion of high-fidelity physics capabilities for simulating the detonation and behaviour of explosive materials 120-141",
+      "source_url": "https://eng.ox.ac.uk/isml/publications"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

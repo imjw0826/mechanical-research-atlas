@@ -2,9 +2,10 @@
   "university": "Stanford University",
   "university_key": "stanford",
   "pi": "Juan G. Santiago",
-  "lab_name": "Microfluidics Laboratory",
+  "lab_name": "Stanford Microfluidics Laboratory",
   "lab_url": "https://microfluidics.stanford.edu/",
   "publication_urls": [
+    "https://web.stanford.edu/group/microfluidics/Publications/Publications.html",
     "https://microfluidics.stanford.edu/"
   ],
   "source_page_manifest": [
@@ -15,15 +16,331 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Publication links discovered: ",
-    "PARTIAL: visited official profile and available lab/publication page; raw visible text preserved. Structured paper extraction and subordinate year/category/pagination pages remain pending.",
-    "Actual publication page inspected in browser. All visible source text saved; conservative citation containers extracted. Remaining nested pages, pagination and field parsing not yet fully verified.",
-    "Official Publications link redirects to Google Scholar, an excluded aggregate source. No publications imported; official publication list not reached."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Santiago 교수의 Stanford Microfluidics Laboratory 구 사이트(web.stanford.edu/group/microfluidics) 논문 페이지에서 주제별 정렬 순서대로 앞 50건을 복사함(페이지 전체는 약 127건 이상, 최신 2018~2020년).",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html",
+        "kind": "lab_site",
+        "total_on_page": null,
+        "copied": 50,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://microfluidics.stanford.edu/",
+        "result": "no list on home page"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Self similarities in desalination dynamics and performance using capacitive deionization",
+      "year": 2018,
+      "citation_raw": "Ramachandran, A., Hemmatifar, A., Hawks, S. A., Stadermann, M., & Santiago, J. G., (2018) . Self similarities in desalination dynamics and performance using capacitive deionization. Water Research",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Adsorption and capacitive regeneration of nitrate using inverted capacitive deionization with surfactant functionalized carbon electrodes",
+      "year": 2018,
+      "citation_raw": "Oyarzun, D. I., Hemmatifar, A., Palko, J. W., Stadermann, M., & Santiago, J. G., (2018) . Adsorption and capacitive regeneration of nitrate using inverted capacitive deionization with surfactant functionalized carbon electrodes. Separation and Purification Technology",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Nitrate removal from water using electrostatic regeneration of functionalized adsorbent",
+      "year": 2018,
+      "citation_raw": "Palko, J. W., Oyarzun, D. I., Ha, B., Stadermann, M., & Santiago, J. G., (2018) . Nitrate removal from water using electrostatic regeneration of functionalized adsorbent. Chemical Engineering Journal",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Charging and Transport Dynamics of a Flow-Through Electrode Capacitive Deionization System",
+      "year": 2018,
+      "citation_raw": "Qu, Y., Campbell, P. G., Hemmatifar, A., Knipe, J. M., Loeb, C. K., Reidy, J. J., Hubert, M. A., Stadermann, M., & Santiago, J. G., (2018) . Charging and Transport Dynamics of a Flow-Through Electrode Capacitive Deionization System. The Journal of Physical Chemistry B",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Equilibria model for pH variations and ion adsorption in capacitive deionization electrodes",
+      "year": 2016,
+      "citation_raw": "Hemmatifar, A., Oyarzun, D. I., Palko, J. W.,Hawks, S. A., Stadermann, S., & Santiago, J. G., (2016) . Equilibria model for pH variations and ion adsorption in capacitive deionization electrodes. Water Research",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Energy consumption analysis of constantvoltageandconstant current operationsin capacitivedeionization",
+      "year": 2016,
+      "citation_raw": "Qu, Y., Campbell, P. G., Gu, L., Knipe, J. M., Dzenitis, E., Santiago, J. G., & Stadermann, M. (2016). Energy consumption analysis of constantvoltageandconstant current operationsin capacitivedeionization. Desalination, 400, 18-24",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Energy breakdown in capacitive deionization",
+      "year": 2016,
+      "citation_raw": "Hemmatifar, A., Palko, J. W., Stadermann, M., & Santiago, J. G. (2016). Energy breakdown in capacitive deionization. Water Research, 104, 303-311",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": null,
+      "year": 2015,
+      "citation_raw": "Hemmatifar, A.; Stadermann, M.; Santiago, J. G. Two-Dimensional Porous Electrode Model for Capacitive Deionization. J. Phys. Chem. C 2015.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Characterization of Resistances of a Capacitive Deionization System",
+      "year": 2015,
+      "citation_raw": "Qu,Y., Baumann, T.F., Santiago, J.G., and Stadermann, M. \"Characterization of Resistances of a Capacitive Deionization System,\" Environmental Science & Technology, 2015.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "In Situ Spatially and Temporally Resolved Measurements of Salt Concentration between Charging Porous Electrodes for Desalination by Capacitive Deionization",
+      "year": 2015,
+      "citation_raw": "Suss,M.E., Biesheuvel, P.M., Baumann, T.F., Stadermann, M., and Santiago, J.G.\"In Situ Spatially and Temporally Resolved Measurements of Salt Concentration between Charging Porous Electrodes for Desalination by Capacitive Deionization,\" Environmental Science & Technology 2014, 48, 2008-2015.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Impedance-based study of capacitive porous carbon electrodes with hierarchical and bimodal porosity",
+      "year": 2013,
+      "citation_raw": "Suss,M.E., Baumann, T.F., Worsley, M.A., Rose, K.A., Jaramillo, T.F., Stadermann, M., and Santiago, J.G.\"Impedance-based study of capacitive porous carbon electrodes with hierarchical and bimodal porosity\" Journal of Power Sources 2013, 241, 266-273.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Capacitive desalination with flow-through electrodes",
+      "year": 2012,
+      "citation_raw": "Suss, M. E., Baumann, T.F., Bourcier, W.L., Spadaccini, C.M., Rose, K.A., Santiago, J.G., and Stadermann, M., \"Capacitive desalination with flow-through electrodes,\" Energy and Environmental Science 2012, 5, 9511-9519.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Electric-field-driven microfluidics for rapid CRISPR-based diagnostics and its application to detection of SARS-CoV-2",
+      "year": 2020,
+      "citation_raw": "Ramachandran, A., Huyke, D.A., Sharma, E., Sahoo, M.K., Banaei, N., Pinsky, B.A., Santiago, J. G., \"Electric-field-driven microfluidics for rapid CRISPR-based diagnostics and its application to detection of SARS-CoV-2,\" Preprint, under peer review. 2020.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Isotachophoresis applied to biomolecular reactions",
+      "year": 2018,
+      "citation_raw": "Eid, C., Santiago, J. G., \"Isotachophoresis applied to biomolecular reactions\", Lab on a Chip 2018.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Assay for Listeria monocytogenes cells in whole blood using isotachophoresis and recombinase polymerase amplification",
+      "year": 2017,
+      "citation_raw": "Eid, C., Santiago, J. G., \"Assay for Listeria monocytogenes cells in whole blood using isotachophoresis and recombinase polymerase amplification\", The Analyst 2017.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Influx and Production Rates in Peak-Mode Isotachophoresis",
+      "year": 2016,
+      "citation_raw": "Eid, C., Santiago, J. G., \"Influx and Production Rates in Peak-Mode Isotachophoresis\", Analytical Chemistry 2016.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Rapid SOMAmer-based detection of C-reactive Protein using isotachophoresis and an ionic spacer",
+      "year": 2015,
+      "citation_raw": "Eid, C., Palko, J. W., Katilius, E., Santiago, J. G., \"Rapid SOMAmer-based detection of C-reactive Protein using isotachophoresis and an ionic spacer\", Analytical Chemistry 2015.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Simultaneous Purification and Fractionation of Nucleic Acids and Proteins from Complex Samples Using Bidirectional Isotachophoresis",
+      "year": 2014,
+      "citation_raw": "Qu, Y., Marshall, L. A., Santiago, J. G., \"Simultaneous Purification and Fractionation of Nucleic Acids and Proteins from Complex Samples Using Bidirectional Isotachophoresis,\" Analytical Chemistry 2014",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Coupling Isotachophoresis with Affinity Chromatography for Rapid and Selective Purification with High Column Utilization, Part 1: Theory",
+      "year": 2014,
+      "citation_raw": "Shkolnikov, V., Santiago, J. G., \"Coupling Isotachophoresis with Affinity Chromatography for Rapid and Selective Purification with High Column Utilization, Part 1: Theory,\" Analytical Chemistry 2014, 86, 6220-6228.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Coupling Isotachophoresis with Affinity Chromatography for Rapid and Selective Purification with High Column Utilization, Part 2: Experimental Study",
+      "year": 2014,
+      "citation_raw": "Shkolnikov, V., Santiago, J. G., \"Coupling Isotachophoresis with Affinity Chromatography for Rapid and Selective Purification with High Column Utilization, Part 2: Experimental Study,\" Analytical Chemistry 2014, 86, 6229–6236",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Increasing hybridization rate and sensitivity of DNA microarrays using isotachophoresis",
+      "year": 2014,
+      "citation_raw": "Han, C.M., Katilius, E., Santiago, J. G., \"Increasing hybridization rate and sensitivity of DNA microarrays using isotachophoresis,\" Lab on a Chip 2014",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Rapid High-Specificity microRNA Detection Using a Two-stage Isotachophoresis Assay",
+      "year": 2013,
+      "citation_raw": "Garcia-Schwarz, G., Santiago, J. G., \"Rapid High-Specificity microRNA Detection Using a Two-stage Isotachophoresis Assay,\" Angewandte Chemie 2013,52,1-5.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Isotachophoresis with ionic spacer and two-stage separation for high sensitivity DNA hybridization assay",
+      "year": 2013,
+      "citation_raw": "Eid, C., Garcia-Schwarz, G., Santiago, J. G., \"Isotachophoresis with ionic spacer and two-stage separation for high sensitivity DNA hybridization assay,\" Analyst 2013.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Coupling isotachophoresis and capillary electrophoresis: a review and comparison of methods",
+      "year": 2013,
+      "citation_raw": "Bahga, S. S., Santiago, J. G., \"Coupling isotachophoresis and capillary electrophoresis: a review and comparison of methods,\" Analyst 2013.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Integration of rapid DNA hybridization and capillary zone electrophoresis using bidirectional isotachophoresis",
+      "year": 2013,
+      "citation_raw": "Bahga, S. S., Han, C. M., Santiago, J. G., \"Integration of rapid DNA hybridization and capillary zone electrophoresis using bidirectional isotachophoresis,\" Analyst 2013, 138, 87-90.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Robust and high-resolution simulations of nonlinear electrokinetic processes in variable cross-section channels",
+      "year": 2012,
+      "citation_raw": "Bahga, S. S., Bercovici, M., Santiago, J. G., \"Robust and high-resolution simulations of nonlinear electrokinetic processes in variable cross-section channels,\" Electrophoresis 2012, 33, 3036-3051.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Integrated Printed Circuit Board Device for Cell Lysis and Nucleic Acid Extraction",
+      "year": 2012,
+      "citation_raw": "Marshall, L. A., Wu, L. L., Babikian, S., Bachman, M., Santiago, J. G., \"Integrated Printed Circuit Board Device for Cell Lysis and Nucleic Acid Extraction,\" Analytical Chemistry 2012, 84, 9640-9645.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Rapid hybridization of nucleic acids using isotachophoresis",
+      "year": 2012,
+      "citation_raw": "Bercovici, M., Han, C. M., Liao, J. C., Santiago, J. G., \"Rapid hybridization of nucleic acids using isotachophoresis,\" Proceedings of the National Academy of Sciences (PNAS), 2012.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Desalination and Hydrogen, Chlorine, and Sodium Hydroxide Production via Electrophoretic Ion Exchange and Precipitation",
+      "year": 2012,
+      "citation_raw": "Shkolnikov, V., Bahga, S.S., Santiago, J. G., \"Desalination and Hydrogen, Chlorine, and Sodium Hydroxide Production via Electrophoretic Ion Exchange and Precipitation,\" Phys. Chem. Chem. Phys., 2012, DOI: 10.1039/c2cp42121f",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Integration of On-Chip Isotachophoresis and Functionalized Hydrogels for Enhanced-Sensitivity Nucleic Acid Detection",
+      "year": 2012,
+      "citation_raw": "Garcia-Schwarz, G., Santiago, J. G., \"Integration of On-Chip Isotachophoresis and Functionalized Hydrogels for Enhanced-Sensitivity Nucleic Acid Detection,\" Anal. Chem. 2012.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Bacterial RNA Extraction and Purification from Whole Human Blood Using Isotachophoresis",
+      "year": 2012,
+      "citation_raw": "Rogacs, A., Qu, Y., and Santiago, J. G., \"Bacterial RNA Extraction and Purification from Whole Human Blood Using Isotachophoresis,\" Anal. Chem. 2012.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Concentration Cascade of Leading Electrolyte Using Bidirectional Isotachophoresis",
+      "year": 2012,
+      "citation_raw": "Bahga, S. S., and Santiago, J. G., \"Concentration Cascade of Leading Electrolyte Using Bidirectional Isotachophoresis,\" Electrophoresis 2012, 33, 1048-1059.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "On-chip Isotachophoresis for Separation of Ions and Purification of Nucleic Acids",
+      "year": 2012,
+      "citation_raw": "Garcia-Schwarz, G., Rogacs, A., Bahga, S. S., and Santiago, J. G., \"On-chip Isotachophoresis for Separation of Ions and Purification of Nucleic Acids,\" Journal of Visualized Experiments 2012, 61, e3890.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Extraction of DNA from Malaria-Infected Erythrocytes Using Isotachophoresis",
+      "year": 2011,
+      "citation_raw": "Marshall, L. A., Han, C. M., and Santiago, J. G., \"Extraction of DNA from Malaria-Infected Erythrocytes Using Isotachophoresis,\" Analytical Chemistry 2011, 83, 9715-9718.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Rapid Detection of Urinary Tract Infections Using Isotachophoresis and Molecular Beacons",
+      "year": 2011,
+      "citation_raw": "M. Bercovici, G.V. Kaigala, K.E. Mach, C.M. Han, J.C. Liao and J.G. Santiago, \"Rapid Detection of Urinary Tract Infections Using Isotachophoresis and Molecular Beacons,\" Analytical Chemistry 2011, 83, 4110-4117.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Coupled Isotachophoretic Preconcentration and Electrophoretic Separation Using Bidirectional Isotachophoresis",
+      "year": 2011,
+      "citation_raw": "S.S. Bahga, R.D. Chambers, and J.G. Santiago, \"Coupled Isotachophoretic Preconcentration and Electrophoretic Separation Using Bidirectional Isotachophoresis,\" Analytical Chemistry 2011.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Sample dispersion in isotachophoresis",
+      "year": 2011,
+      "citation_raw": "G. Garcia-Schwarz, M. Bercovici, L.A. Marshall, and J.G. Santiago, \"Sample dispersion in isotachophoresis,\" Journal of Fluid Mechanics 2011, 679, 455-475.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "MicroRNA Profiling by Simultaneous Selective Isotachophoresis and Hybridization with Molecular Beacons",
+      "year": 2011,
+      "citation_raw": "A. Persat, and J.G. Santiago, \"MicroRNA Profiling by Simultaneous Selective Isotachophoresis and Hybridization with Molecular Beacons,\" Analytical Chemistry 2011, 83, 2310-2316.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "High-sensitivity detection using isotachophoresis with variable cross-section geometry",
+      "year": 2010,
+      "citation_raw": "S.S. Bahga, G.V. Kaigala, M. Bercovici and J.G. Santiago, \"High-sensitivity detection using isotachophoresis with variable cross-section geometry,\" Electrophoresis 2010.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Quantification of global microRNA abundance by selective isotachophoresis",
+      "year": 2010,
+      "citation_raw": "A. Persat, R.R. Chivukula, J.T. Mendell and J.G. Santiago, \"Quantification of global microRNA abundance by selective isotachophoresis,\" Analytical Chemistry 2010.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Miniaturized device for isotachophoresis assays",
+      "year": 2010,
+      "citation_raw": "G.V. Kaigala, M. Bercovici, M. Behnam, D. Elliott, J.G. Santiago, and C.J. Backhouse, \"Miniaturized device for isotachophoresis assays,\" Lab on a Chip 2010. 10, 2242-2250.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Ionic strength effects on electrophoretic focusing and separations",
+      "year": 2010,
+      "citation_raw": "S.S. Bahga, M. Bercovici, and J.G. Santiago, \"Ionic strength effects on electrophoretic focusing and separations,\" Electrophoresis 2010, 31, 910–919.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Method for Analyte Identification Using Isotachophoresis and a Fluorescent Carrier Ampholyte Assay",
+      "year": 2010,
+      "citation_raw": "M. Bercovici, G.V. Kaigala, and J.G. Santiago, \"Method for Analyte Identification Using Isotachophoresis and a Fluorescent Carrier Ampholyte Assay,\" Analytical Chemistry, 2010.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Fluorescent Carrier Ampholytes Assay for Portable, Label-Free Detection of Chemical Toxins in Tap Water",
+      "year": 2010,
+      "citation_raw": "M. Bercovici, G.V. Kaigala, C.J. Backhouse, and J.G. Santiago, \"Fluorescent Carrier Ampholytes Assay for Portable, Label-Free Detection of Chemical Toxins in Tap Water,\" Analytical Chemistry, 2010.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Purification of Nucleic Acids from Whole Blood Using Isotachophoresis",
+      "year": 2009,
+      "citation_raw": "A. Persat, L.A. Marshall, and J.G. Santiago, \"Purification of Nucleic Acids from Whole Blood Using Isotachophoresis,\" Analytical Chemistry, vol. 81, 2009, pp. 9507-9511.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Electrokinetic control of sample splitting at a channel bifurcation using isotachophoresis",
+      "year": 2009,
+      "citation_raw": "Persat A., and Santiago J.G., \"Electrokinetic control of sample splitting at a channel bifurcation using isotachophoresis,\" New Journal of Physics, vol. 11, 2009, p. 075026.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Rapid and selective extraction, isolation, preconcentration, and quantitation of small RNAs from cell lysate using on-chip isotachophoresis",
+      "year": 2009,
+      "citation_raw": "Schoch R.B., Ronaghi M., and Santiago J.G., \"Rapid and selective extraction, isolation, preconcentration, and quantitation of small RNAs from cell lysate using on-chip isotachophoresis,\" Lab on a Chip, vol. 9, pp. 2145-2152, 2009.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Imaging and Quantification of Isotachophoresis Zones Using Nonfocusing Fluorescent Tracers",
+      "year": 2009,
+      "citation_raw": "Chambers R. D. and Santiago J.G., \"Imaging and Quantification of Isotachophoresis Zones Using Nonfocusing Fluorescent Tracers,\" Analytical Chemistry, vol. 81, pp. 3022-3028, 2009.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Effects of carbon dioxide on peak mode isotachophoresis: Simultaneous preconcentration and separation",
+      "year": 2009,
+      "citation_raw": "Khurana T.K. and Santiago J.G., \"Effects of carbon dioxide on peak mode isotachophoresis: Simultaneous preconcentration and separation,\" Lab on a Chip, vol. 9, 2009, pp. 1377-1384.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    },
+    {
+      "title": "Open source simulation tool for electrophoretic stacking, focusing, and separation",
+      "year": 2009,
+      "citation_raw": "Bercovici M., Lele S.K., and Santiago J.G., \"Open source simulation tool for electrophoretic stacking, focusing, and separation\", Journal of Chromatography A, 1216, pp. 1008-1018, 2009.",
+      "source_url": "https://web.stanford.edu/group/microfluidics/Publications/Publications.html"
+    }
+  ]
 }

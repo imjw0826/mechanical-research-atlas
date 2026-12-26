@@ -2,31 +2,71 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Xie Ming",
-  "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00965",
+  "lab_name": "Humanoid Robotics & AI Group",
+  "lab_url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/humanoid-ai-group",
   "publication_urls": [
+    "https://www.ntu.edu.sg/rrc/publications",
     "https://dr.ntu.edu.sg/cris/rp/rp00965",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00965",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Xie-Ming",
-      "identity_evidence": "Assoc Prof Xie Ming",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://personal.ntu.edu.sg/mmxie/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 4건을 옮김(화면 문구 기준, 사람 검수 전). NTU 로봇연구센터(RRC) 공식 Publications 페이지에 Xie Ming 교수 이름으로 실린 저서 4권(2003–2010)만 확인해 기록함. 학술지 논문 목록은 공식 사이트에서 찾지 못함(그룹 페이지·외부 링크 모두 목록 없음).",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/rrc/publications",
+        "kind": "institutional_repository",
+        "total_on_page": 4,
+        "copied": 4,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00965",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/humanoid-ai-group",
+        "result": "no list (group page; Xie Ming named as lead)"
+      },
+      {
+        "url": "http://www.robotics.sg",
+        "result": "wrong site (Robotics Society of Singapore, no list)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Natural Language Understanding by Robots",
+      "year": 2010,
+      "citation_raw": "Natural Language Understanding by Robots | LAP LAMBERT Academic Publishing Co.",
+      "source_url": "https://www.ntu.edu.sg/rrc/publications"
+    },
+    {
+      "title": "Intelligent Robotics and Applications",
+      "year": 2009,
+      "citation_raw": "Intelligent Robotics and Applications | Springer-Verlag Publishing Co.",
+      "source_url": "https://www.ntu.edu.sg/rrc/publications"
+    },
+    {
+      "title": "The Advances in Climbing and Walking Robots",
+      "year": 2007,
+      "citation_raw": "The Advances in Climbing and Walking Robots | World Scientific Publishing Co.",
+      "source_url": "https://www.ntu.edu.sg/rrc/publications"
+    },
+    {
+      "title": "The Fundamentals of Robotics: Linking Perception to Action",
+      "year": 2003,
+      "citation_raw": "The Fundamentals of Robotics: Linking Perception to Action | World Scientific Publishing Co.",
+      "source_url": "https://www.ntu.edu.sg/rrc/publications"
+    }
+  ]
 }

@@ -5,17 +5,185 @@
   "lab_name": null,
   "lab_url": "http://blog.nus.edu.sg/mpeleehp/",
   "publication_urls": [
+    "https://blog.nus.edu.sg/mpeleehp/highlights/",
+    "https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/",
+    "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/",
     "http://blog.nus.edu.sg/mpeleehp/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: BLOG OF HP LEE / World Noise Map",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 21건을 옮김(화면 문구 기준, 사람 검수 전). 본인 NUS 블로그(biological-sketch에서 LEE Heow Pueh 확인)의 Highlights 14편, N95 페이지 2편, Mechanics in Medicine 본문 속 논문 5편(제목+DOI만 있음)을 옮김. 전체 논문 목록 페이지는 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://blog.nus.edu.sg/mpeleehp/highlights/",
+        "kind": "personal_site",
+        "total_on_page": 14,
+        "copied": 14,
+        "truncated": false
+      },
+      {
+        "url": "https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/",
+        "kind": "personal_site",
+        "total_on_page": 2,
+        "copied": 2,
+        "truncated": false
+      },
+      {
+        "url": "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/",
+        "kind": "personal_site",
+        "total_on_page": 6,
+        "copied": 5,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://blog.nus.edu.sg/mpeleehp/",
+        "result": "no list (home)"
+      },
+      {
+        "url": "https://blog.nus.edu.sg/mpeleehp/research/",
+        "result": "no list"
+      },
+      {
+        "url": "https://blog.nus.edu.sg/mpeleehp/biological-sketch/",
+        "result": "no list (bio confirms LEE Heow Pueh, NUS ME)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Snoring source identification and snoring noise prediction",
+      "year": 2007,
+      "citation_raw": "Liu, ZS, C Lu, XY Luo and HP Lee, Snoring source identification and snoring noise prediction, Journal of Biomechanics, 40 (2007): 861-870",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Structural Intensity Analysis of Thin Laminated Composite Plates subjected to Thermally Induced Vibration",
+      "year": 2007,
+      "citation_raw": "Tran, TQN, HP Lee and SP Lim, Structural Intensity Analysis of Thin Laminated Composite Plates subjected to Thermally Induced Vibration, Composite Structures, 78, no. 1 (2007): 70-83",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Diversion of energy flow near crack tips of a vibrating plate using the structural intensity technique",
+      "year": 2006,
+      "citation_raw": "Lee, H P, SP Lim and M S Khun, Diversion of energy flow near crack tips of a vibrating plate using the structural intensity technique, Journal of Sound and Vibration, 296, no. 3 (2006): 602-622",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Passive and Active Interior Noise Control of Box Structures using Structural Intensity Method",
+      "year": 2006,
+      "citation_raw": "Liu, ZS, HP Lee and C Lu, Passive and Active Interior Noise Control of Box Structures using Structural Intensity Method, Applied Acoustics, 67, no. 2 (2006): 112-134",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "A three-dimensional human head finite element model and power flow in a human head subject to impact loading",
+      "year": 2006,
+      "citation_raw": "Zong, Z, H P Lee and C Lu, A three-dimensional human head finite element model and power flow in a human head subject to impact loading, Journal of Biomechanics, 39, no. 1 (2006): 284-292",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Structural intensity study of plates under low velocity impact",
+      "year": 2005,
+      "citation_raw": "Liu, ZS, HP Lee and C Lu, Structural intensity study of plates under low velocity impact, International Journal of Impact Engineering, 31, no. 8 (2005): 957-975",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Streamline representation for structural intensity fields",
+      "year": 2005,
+      "citation_raw": "Xu, XD, HP Lee, C Lu and JY Guo, Streamline representation for structural intensity fields, Journal of Sound and Vibration, 280, no. 1-2 (2005): 449-454",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Relations between structural intensity and J-Integral",
+      "year": 2004,
+      "citation_raw": "Wang, F, HP Lee and C Lu, Relations between structural intensity and J-Integral, Engineering Fracture Mechanics, no. 8 (2004): 1197-1202",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Structural intensity in plates with multiple discrete and distributed spring-dashpot systems",
+      "year": 2004,
+      "citation_raw": "Khun, MS, HP Lee and SP Lim, Structural intensity in plates with multiple discrete and distributed spring-dashpot systems, Journal of Sound and Vibration, 276, no. nos. 3-5 (2004): 627-648",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "The structural intensities of composite plates with a hole",
+      "year": 2004,
+      "citation_raw": "Xu, X D, HP Lee and C Lu, The structural intensities of composite plates with a hole, Composite Structures, 65, no. 3-4 (2004): 493-498",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "The energy flow analysis in stiffened plates of marine structures",
+      "year": 2004,
+      "citation_raw": "Xu, XD, H P Lee, YY Wang and C Lu, The energy flow analysis in stiffened plates of marine structures, Thin-Walled Structures, 42, no. 7 (2004): 979-994",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Power flow paths in stiffened plates",
+      "year": 2004,
+      "citation_raw": "Xu, XD, H P Lee and C Lu, Power flow paths in stiffened plates, Journal of Sound and Vibration, 282, no. 3-5 (2004): 1264-1272",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Numerical study on energy transmission for rotating hard disk systems by structural intensity technique",
+      "year": 2004,
+      "citation_raw": "Xu, XD, HP Lee and C Lu, Numerical study on energy transmission for rotating hard disk systems by structural intensity technique, International Journal of Mechanical Sciences, 46, no. 4 (2004): 639-652",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Computation of structural intensity for plates with multiple cutouts",
+      "year": 2003,
+      "citation_raw": "Khun, M S, HP Lee and SP Lim, Computation of structural intensity for plates with multiple cutouts, Structural Engineering and Mechanics, 16, no. 5 (2003): 627-641",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/highlights/"
+    },
+    {
+      "title": "Objective Assessment of Increase in Breathing Resistance of N95 Respirators on Human Subjects",
+      "year": 2011,
+      "citation_raw": "Lee, H. P., & Wang, D. Y. (2011). Objective Assessment of Increase in Breathing Resistance of N95 Respirators on Human Subjects. ANNALS OF OCCUPATIONAL HYGIENE, 55(8), 917-921. doi:10.1093/annhyg/mer065",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/"
+    },
+    {
+      "title": "Effects of Long-Duration Wearing of N95 Respirator and Surgical Facemask: A Pilot Study.",
+      "year": 2014,
+      "citation_raw": "Zhu JH, Lee SJ, Wang DY, Lee HP (2014) Effects of Long-Duration Wearing of N95 Respirator and Surgical Facemask: A Pilot Study. J Lung Pulm Respir Res 1(4): 00021. DOI:10.15406/jlprr.2014.01.00021",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/"
+    },
+    {
+      "title": "Can traditional cupping caused a stroke?",
+      "year": 2009,
+      "citation_raw": "Can traditional cupping caused a stroke? https://doi.org/10.1016/j.mehy.2009.11.037",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/"
+    },
+    {
+      "title": "Do shapes and dimensions of scleral flap and sclerostomy influence aqueous outflow in trabeculectomy?",
+      "year": 2011,
+      "citation_raw": "Do shapes and dimensions of scleral flap and sclerostomy influence aqueous outflow in trabeculectomy? http://dx.doi.org/10.1136/bjophthalmol-2011-300228",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/"
+    },
+    {
+      "title": "Similar Fracture Patterns in Human Nose and Gothic Cathedral",
+      "year": null,
+      "citation_raw": "Similar Fracture Patterns in Human Nose and Gothic Cathedral http://doi.org/10.1055/s-0035-1562877",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/"
+    },
+    {
+      "title": "Biomechanical study on the edge shapes for penetrating keratoplasty",
+      "year": 2011,
+      "citation_raw": "Biomechanical study on the edge shapes for penetrating keratoplasty https://doi.org/10.1080/10255842.2011.571677",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/"
+    },
+    {
+      "title": "Feasibility of using computer simulation to predict the postoperative outcome of the minimally invasive NUSS procedure: Simulation prediction vs postoperative clinical observation.",
+      "year": 2018,
+      "citation_raw": "Feasibility of using computer simulation to predict the postoperative outcome of the minimally invasive NUSS procedure: Simulation prediction vs postoperative clinical observation. https://doi.org/10.1016/j.bjps.2018.05.026",
+      "source_url": "https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/"
+    }
+  ]
 }

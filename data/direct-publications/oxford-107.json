@@ -2,31 +2,28 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Steve Sheard",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/steve-sheard",
+  "lab_name": "Communications Engineering",
+  "lab_url": "https://eng.ox.ac.uk/communications",
   "publication_urls": [
     "https://eng.ox.ac.uk/people/steve-sheard"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
-    {
-      "discovered_links": []
-    },
-    {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/steve-sheard",
-        "visible_name_line": "Steve Sheard DPhil MEng CEng",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Professor of Engineering Science"
-        ]
-      }
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필에는 논문이 없고, 검색으로도 연구실·칼리지 등 공식 논문 목록을 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/steve-sheard",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

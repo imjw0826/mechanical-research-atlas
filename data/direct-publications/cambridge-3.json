@@ -3,8 +3,12 @@
   "university_key": "cambridge",
   "pi": "Nick Atkins",
   "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/nra27",
+  "lab_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html",
   "publication_urls": [
+    "https://www3.eng.cam.ac.uk/~nra27/papers.html",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/3/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/6/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/9/",
     "https://www.eng.cam.ac.uk/profiles/nra27"
   ],
   "visible_txt_path": "/Users/garden/Documents/formyresearch/data/direct-publications/cambridge-3.visible.txt",
@@ -16,14 +20,184 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Followed department Turbomachinery group to Whittle lab and Research area; phase-based heat-transfer detail expanded. No all-years author publication list yet identified; investigation remains pending."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트, 연구실 사이트에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). Atkins 본인의 학과 서버 개인 페이지(~nra27/papers.html, 2010년 2월 이후 미갱신)에서 19편, Whittle Laboratory 공식 논문 목록에서 Atkins가 저자인 3편을 추가로 복사함(총 22편). 최근 논문은 거의 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www3.eng.cam.ac.uk/~nra27/papers.html",
+        "kind": "personal_site",
+        "total_on_page": 19,
+        "copied": 19,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/6/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/9/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/nra27",
+        "result": "no list (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Turbine blade tip heat transfer in low and high speed flows",
+      "year": 2009,
+      "citation_raw": "A. P. S. Wheeler, N. R. Atkins, L. He: Turbine blade tip heat transfer in low and high speed flows. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2009-59404)",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Unsteady effects on transonic turbine blade-tip heat transfer",
+      "year": 2008,
+      "citation_raw": "N. R. Atkins, S. J. Thorpe, R. W. Ainsworth: Unsteady effects on transonic turbine blade-tip heat transfer. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2008-51177)",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Turbine aerodynamic performance measurement under non-adiabatic conditions",
+      "year": 2008,
+      "citation_raw": "N. R. Atkins, R. W. Ainsworth: Turbine aerodynamic performance measurement under non-adiabatic conditions. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2008-27143)",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Turbine performance measurement in a fully scaled transient test facility",
+      "year": 2007,
+      "citation_raw": "N. R. Atkins, R. W. Ainsworth, N. W. Harvey: Turbine performance measurement in a fully scaled transient test facility. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2007-27142)",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "The effects of a casing step on the over-tip casing heat-transfer and static pressure in a transonic turbine stag.",
+      "year": 2007,
+      "citation_raw": "G. A. Thomas, N. R. Atkins, S. J. Thorpe, R. W. Ainsworth, N. W. Harvey: The effects of a casing step on the over-tip casing heat-transfer and static pressure in a transonic turbine stag.. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME paper number GT2007-27780)",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "An experimental study of sprays in cross flow representative of gas-turbine engine secondary air systems",
+      "year": 2009,
+      "citation_raw": "N. J. Regan, N. R. Atkins, K. Hart, P. Hutcheson, C. A. Long, P. R. N. Childs: An experimental study of sprays in cross flow representative of gas-turbine engine secondary air systems. Proceedings of the Turbo Expo 2009, Orlando, 8-12 June, Orlando, Florida USA",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Turbine blade tip heat transfer in low and high speed flows",
+      "year": 2009,
+      "citation_raw": "A. P. S. Wheeler, N. R. Atkins, L. He: Turbine blade tip heat transfer in low and high speed flows. ASME paper number GT2009-59404, Proceedings of the Turbo Expo 2009, Orlando, 8-12 June, Orlando, Florida USA",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Unsteady effects on transonic turbine blade-tip heat transfer",
+      "year": 2008,
+      "citation_raw": "N. R. Atkins, S. J. Thorpe, R. W. Ainsworth: Unsteady effects on transonic turbine blade-tip heat transfer. ASME paper number GT2008-51177, Proceedings of Turbo Expo 2008, Berlin, Germany, 8-13 June 2008",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "The effects of a casing step on the over-tip casing heat-transfer and static pressure in a Transonic turbine stage",
+      "year": 2007,
+      "citation_raw": "G. A. Thomas, N. R. Atkins, S. J. Thorpe, R. W. Ainsworth, N. W. Harvey: The effects of a casing step on the over-tip casing heat-transfer and static pressure in a Transonic turbine stage. ASME paper number GT2007-27780, Proceedings of Turbo Expo 2007, Montreal, Canada, 14-17 May 2007",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Aerodynamic performance measurement in a fully scaled transient turbine test facility",
+      "year": 2007,
+      "citation_raw": "N. R. Atkins, R. W. Ainsworth, N. W. Harvey: Aerodynamic performance measurement in a fully scaled transient turbine test facility. ASME paper number GT2007-27142, Proceedings of Turbo Expo 2007, Montreal, Canada, 14-17 May 2007. Received a nomination for the Turbomachinery Committee best paper.",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Turbine aerodynamic performance measurement under non-adiabatic conditions",
+      "year": 2007,
+      "citation_raw": "N. R. Atkins, R. W. Ainsworth: Turbine aerodynamic performance measurement under non-adiabatic conditions. ASME paper number GT2007-27143, Proceedings of Turbo Expo 2007, Montreal, Canada, 14-17 May 2007. Received a nomination for the Turbomachinery Committee best paper.",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "The measurement of shaft power in a fully scaled transient turbine test facility",
+      "year": 2005,
+      "citation_raw": "N. R. Atkins, R. W. Ainsworth: The measurement of shaft power in a fully scaled transient turbine test facility. ASME paper number GT2005-68998, Proceedings of GT2005, ASME Turbo Expo 2005: Power for Land, Sea and Air, June 6-9 2005, Reno-Tahoe, Nevada, USA",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "The development of aerodynamic performance measurement in a transient test facility",
+      "year": 2004,
+      "citation_raw": "N. R. Atkins, R. J. Miller, R. W. Ainsworth: The development of aerodynamic performance measurement in a transient test facility. ASME paper number GT2004-53813, Proceedings of ASME Turbo Expo 2004, Power for Land, Sea, and Air, Vienna, Austria, 14-17 June 2004",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Annual Report - University of Sussex Rolls-Royce supported UTC in Aerothermal Systems",
+      "year": 2009,
+      "citation_raw": "Compiled by N. R. Atkins, C. A. Long: Annual Report - University of Sussex Rolls-Royce supported UTC in Aerothermal Systems. Rolls-Royce internal report, June 2009",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "D1.5: Turbine Rig Set-up and Commissioning",
+      "year": 2006,
+      "citation_raw": "J. R. Turner, D. Eastwood, D. Coren, N. Atkins: D1.5: Turbine Rig Set-up and Commissioning. Deliverable Report, MAGPI (Main Annulus Gas Path Interactions), European Union FP6, Project AST5-CT-2006-030874",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "A Parametric Study of a Stepped Casing End-Wall on the Aerothermodynamics of a Transonic HP Turbine Stage - ATAP10 Programme Final Report",
+      "year": 2007,
+      "citation_raw": "N. R. Atkins, Q. Zhang, G. Thomas, A. Wheeler, P. Ligrani, R. W. Ainsworth: A Parametric Study of a Stepped Casing End-Wall on the Aerothermodynamics of a Transonic HP Turbine Stage - ATAP10 Programme Final Report. Rolls-Royce internal report, March 2007",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "An investigation of the Aerodynamics and Heat Transfer of an Unshrouded HP Rotor Tip Gap - Brochure B1D1-1493DC - Final Report",
+      "year": 2005,
+      "citation_raw": "N. R. Atkins, G. A. Thomas, S. J. Thorpe, S Yoshino, R. W. Ainsworth: An investigation of the Aerodynamics and Heat Transfer of an Unshrouded HP Rotor Tip Gap - Brochure B1D1-1493DC - Final Report. Rolls-Royce internal report, June 2005",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Performance measurements in a transient turbine test facility: Preliminary instrumentation development",
+      "year": 2002,
+      "citation_raw": "N. R. Atkins, R. J. Miller, R. W. Ainsworth: Performance measurements in a transient turbine test facility: Preliminary instrumentation development. The 16th Symposium on Measuring Techniques in Transonic and Supersonic Flow in Cascades and Turbomachines, Cambridge, UK - September 2002",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Shaft power measurement in a transient turbine test facility",
+      "year": 2004,
+      "citation_raw": "N. R. Atkins, R. W. Ainsworth: Shaft power measurement in a transient turbine test facility. 17th Symposium of Measuring Techniques in Transonic and Supersonic Flow in Cascades and Turbomachines, Stockholm, Sweden, September 2004",
+      "source_url": "https://www3.eng.cam.ac.uk/~nra27/papers.html"
+    },
+    {
+      "title": "Turbine Blade Tip Heat Transfer in Low Speed and High Speed Flows",
+      "year": null,
+      "citation_raw": "Turbine Blade Tip Heat Transfer in Low Speed and High Speed Flows — Andrew P. S. Wheeler, Nick R. Atkins, Li He — DOI: 10.1115/1.4002424",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/"
+    },
+    {
+      "title": "Novel usage of five-hole probes: Tidal channel turbulence measurements",
+      "year": null,
+      "citation_raw": "Novel usage of five-hole probes: Tidal channel turbulence measurements — Young, A., Guion, R., Atkins, N. and Costan, J., — DOI: ~",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/6/"
+    },
+    {
+      "title": "An unsteady pressure probe for the measurement of flow unsteadiness in tidal channels",
+      "year": 2023,
+      "citation_raw": "An unsteady pressure probe for the measurement of flow unsteadiness in tidal channels — Young, A., Clark, C., Atkins, N., and Germain, G. — DOI: 10.1109/JOE.2019.2933131 — 2023",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/9/"
+    }
+  ]
 }

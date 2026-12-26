@@ -3,30 +3,890 @@
   "university_key": "ntu",
   "pi": "Yang Chun, Charles",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00303",
+  "lab_url": "https://personal.ntu.edu.sg/mcyang",
   "publication_urls": [
+    "https://personal.ntu.edu.sg/mcyang/publications.html",
     "https://dr.ntu.edu.sg/cris/rp/rp00303",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00303",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Yang-Chun-Charles",
-      "identity_evidence": "Prof Yang Chun, Charles",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://personal.ntu.edu.sg/mcyang"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 142건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(personal.ntu.edu.sg/mcyang, Chun Yang) 논문 목록 224건 중 최근 150건(2019–2007)을 복사함. 목록은 2019년까지만 갱신돼 있고, 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://personal.ntu.edu.sg/mcyang/publications.html",
+        "kind": "personal_site",
+        "total_on_page": 224,
+        "copied": 142,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00303",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Microfluidics-based fundamental characterization of external concentration polarization in forward osmosis",
+      "year": 2019,
+      "citation_raw": "Microfluidics-based fundamental characterization of external concentration polarization in forward osmosis | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Thermal analysis of conjugated cooling configurations using phase change material and liquid cooling techniques for a battery module",
+      "year": 2019,
+      "citation_raw": "Thermal analysis of conjugated cooling configurations using phase change material and liquid cooling techniques for a battery module | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Triple Condensate Halo from a Single Water Droplet Impacting upon a Cold Surface",
+      "year": 2019,
+      "citation_raw": "Triple Condensate Halo from a Single Water Droplet Impacting upon a Cold Surface | Applied Physics Letters",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Scaled-up Inertial Microfluidics: Retention System for Microcarrier-based Suspension Cultures",
+      "year": 2019,
+      "citation_raw": "Scaled-up Inertial Microfluidics: Retention System for Microcarrier-based Suspension Cultures | Biotechnology Journal",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Breakup of ultra-thin liquid films on vertical fiber enhanced by Marangoni effect",
+      "year": 2019,
+      "citation_raw": "Breakup of ultra-thin liquid films on vertical fiber enhanced by Marangoni effect | Chemical Engineering Science",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Transient Characteristics of Electric Double Layer Charging and The Associated Induced-Charge Electrokinetic Flow",
+      "year": 2018,
+      "citation_raw": "Transient Characteristics of Electric Double Layer Charging and The Associated Induced-Charge Electrokinetic Flow | Physics of Fluids",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Foreword to Special Issue on Micro/Nanoscale Heat and Mass Transfer-Part II",
+      "year": 2018,
+      "citation_raw": "Foreword to Special Issue on Micro/Nanoscale Heat and Mass Transfer-Part II | Journal of Heat Transfer – Transactions of the ASME",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Inertial-Based Filtration Method for Removal of Microcarriers from Mesenchymal Stem Cell Suspensions",
+      "year": 2018,
+      "citation_raw": "Inertial-Based Filtration Method for Removal of Microcarriers from Mesenchymal Stem Cell Suspensions | Scientific Reports",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Wetting transition of sessile and condensate droplets on copper-based superhydrophobic surface",
+      "year": 2018,
+      "citation_raw": "Wetting transition of sessile and condensate droplets on copper-based superhydrophobic surface | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Comparison of direct numerical simulation with volume-averaged method on composite phase change materials for thermal energy storage",
+      "year": 2018,
+      "citation_raw": "Comparison of direct numerical simulation with volume-averaged method on composite phase change materials for thermal energy storage | Applied Energy",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "On-chip generation of microbubbles in photoacoustic contrast agents for dual modal ultrasound/photoacoustic in vivo animal imaging",
+      "year": 2018,
+      "citation_raw": "On-chip generation of microbubbles in photoacoustic contrast agents for dual modal ultrasound/photoacoustic in vivo animal imaging | Scientific Reports",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Investigation of inertial particle focusing dynamics in a trapezoid straight microchannel: Application to particle filtration",
+      "year": 2018,
+      "citation_raw": "Investigation of inertial particle focusing dynamics in a trapezoid straight microchannel: Application to particle filtration | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Continuous-Flow Trapping and Localized Enrichment of Micro- and Nano-Particles with Induced-Charge Electrokinetics",
+      "year": 2018,
+      "citation_raw": "Continuous-Flow Trapping and Localized Enrichment of Micro- and Nano-Particles with Induced-Charge Electrokinetics | Soft Matter",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Enhanced cell trapping throughput using DC-biased AC electric field in a dielectrophoresis based fluidic device with densely packed silica beads",
+      "year": 2018,
+      "citation_raw": "Enhanced cell trapping throughput using DC-biased AC electric field in a dielectrophoresis based fluidic device with densely packed silica beads | Electrophoresis",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Absolute instability induced by Marangoni effect in thin liquid film flows on vertical cylindrical surfaces",
+      "year": 2018,
+      "citation_raw": "Absolute instability induced by Marangoni effect in thin liquid film flows on vertical cylindrical surfaces | Chemical Engineering Science",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Numerical analysis and experimental visualization of phase change material melting process for thermal management of cylindrical power battery",
+      "year": 2018,
+      "citation_raw": "Numerical analysis and experimental visualization of phase change material melting process for thermal management of cylindrical power battery | Applied Thermal Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Confined Wetting of Water on CNT Web Patterned Surfaces",
+      "year": 2017,
+      "citation_raw": "Confined Wetting of Water on CNT Web Patterned Surfaces | Applied Physics Letters",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Rapid prototyping of single-layer microfluidic PDMS devices with abrupt depth variations under non-clean-room conditions by using laser ablation and UV-curable polymer",
+      "year": 2017,
+      "citation_raw": "Rapid prototyping of single-layer microfluidic PDMS devices with abrupt depth variations under non-clean-room conditions by using laser ablation and UV-curable polymer | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electrokinetically driven continuous-flow enrichment of colloidal particles by Joule heating induced temperature gradient focusing in a convergent-divergent microfluidic structure",
+      "year": 2017,
+      "citation_raw": "Electrokinetically driven continuous-flow enrichment of colloidal particles by Joule heating induced temperature gradient focusing in a convergent-divergent microfluidic structure | Scientific Reports",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Lab-on-chip microfluidic impedance measurement for laminar flow ratio sensing and dierential conductivity dierence detection",
+      "year": 2017,
+      "citation_raw": "Lab-on-chip microfluidic impedance measurement for laminar flow ratio sensing and dierential conductivity dierence detection | Applied Physics Letters",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Hydrodynamic Flow Effects on Particle Deposition in Microchannel Heat Exchangers at Elevated Temperatures",
+      "year": 2017,
+      "citation_raw": "Hydrodynamic Flow Effects on Particle Deposition in Microchannel Heat Exchangers at Elevated Temperatures | Journal of Heat Transfer – Transactions of the ASME",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Induced charge effects on electrokinetic entry flow",
+      "year": 2017,
+      "citation_raw": "Induced charge effects on electrokinetic entry flow | Physics of Fluids",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A human thermal balance based evaluation of thermal comfort subject to radiant cooling system and sedentary status",
+      "year": 2017,
+      "citation_raw": "A human thermal balance based evaluation of thermal comfort subject to radiant cooling system and sedentary status | Applied Thermal Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Dynamic electroosmotic flows of power-law fluids in rectangular microchannels",
+      "year": 2017,
+      "citation_raw": "Dynamic electroosmotic flows of power-law fluids in rectangular microchannels | Micromachines",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Frost spreading on microscale wettability/morphology patterned surfaces",
+      "year": 2017,
+      "citation_raw": "Frost spreading on microscale wettability/morphology patterned surfaces | Applied Thermal Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Permeability model of micro metal foam with surface micro roughness",
+      "year": 2017,
+      "citation_raw": "Permeability model of micro metal foam with surface micro roughness | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Microfluidic techniques for analytes concentration",
+      "year": 2017,
+      "citation_raw": "Microfluidic techniques for analytes concentration | Micromachines",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A multi-module microfluidic platform for continuous pre-concentration of water-soluble ions and separation of oil droplets from oil-in-water (O/W) emulsions using a DC-biased AC electrokinetic technique",
+      "year": 2017,
+      "citation_raw": "A multi-module microfluidic platform for continuous pre-concentration of water-soluble ions and separation of oil droplets from oil-in-water (O/W) emulsions using a DC-biased AC electrokinetic technique | Electrophoresis",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Interdroplet freezing wave propagation of condensation frosting on micropillar patterned superhydrophobic surfaces of varying pitches",
+      "year": 2017,
+      "citation_raw": "Interdroplet freezing wave propagation of condensation frosting on micropillar patterned superhydrophobic surfaces of varying pitches | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Vortex generation and control in a microfluidic chamber with actuations",
+      "year": 2016,
+      "citation_raw": "Vortex generation and control in a microfluidic chamber with actuations | Physics of Fluids",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A membrane-free micro-fluidic microbial fuel cell for rapid characterization of exoelectrogenic bacteria",
+      "year": 2016,
+      "citation_raw": "A membrane-free micro-fluidic microbial fuel cell for rapid characterization of exoelectrogenic bacteria | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Thermophoresis of charged colloidal particles in aqueous media - Effect of Particle Size",
+      "year": 2016,
+      "citation_raw": "Thermophoresis of charged colloidal particles in aqueous media - Effect of Particle Size | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Solidification of fluid saturated in open-cell metallic foams with graded morphologies",
+      "year": 2016,
+      "citation_raw": "Solidification of fluid saturated in open-cell metallic foams with graded morphologies | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Retarded freezing propagation on superhydrophobic surfaces patterned with micro-pillars",
+      "year": 2016,
+      "citation_raw": "Retarded freezing propagation on superhydrophobic surfaces patterned with micro-pillars | Applied Physics Letters",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Combinational concentration gradient confinement through stagnation flow",
+      "year": 2016,
+      "citation_raw": "Combinational concentration gradient confinement through stagnation flow | Lab on a Chip",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Sample concentration in a microfluidic paper-based analytical device using ion concentration polarization",
+      "year": 2016,
+      "citation_raw": "Sample concentration in a microfluidic paper-based analytical device using ion concentration polarization | Sensors and Actuators B: Chemical",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Bubble dynamics in a microfluidic chamber under low-frequency actuation",
+      "year": 2016,
+      "citation_raw": "Bubble dynamics in a microfluidic chamber under low-frequency actuation | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Freezing of sessile water droplet for various contact angles",
+      "year": 2016,
+      "citation_raw": "Freezing of sessile water droplet for various contact angles | International Journal of Thermal Sciences",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Experimental study on thermophoresis of colloids in aqueous surfactant solutions",
+      "year": 2015,
+      "citation_raw": "Experimental study on thermophoresis of colloids in aqueous surfactant solutions | Journal of Physics: Condensed Matter",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Fabrication of nanoporous junctions using off-the-shelf Nafion membrane",
+      "year": 2015,
+      "citation_raw": "Fabrication of nanoporous junctions using off-the-shelf Nafion membrane | Journal of Micromechanics and Microengineering",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Continuous detection of trace level concentration of oil droplets in water using microfluidic AC electroosmosis",
+      "year": 2015,
+      "citation_raw": "Continuous detection of trace level concentration of oil droplets in water using microfluidic AC electroosmosis | RSC Advances",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Continuous-flow droplet-based concentrator using ion concentration polarization",
+      "year": 2015,
+      "citation_raw": "Continuous-flow droplet-based concentrator using ion concentration polarization | RSC Advances",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Translational thermophoresis and rotational movement of peanut-like colloids under temperature gradient",
+      "year": 2015,
+      "citation_raw": "Translational thermophoresis and rotational movement of peanut-like colloids under temperature gradient | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Three dimensional features of convective heat transfer in droplet-based microchannel heat sinks",
+      "year": 2015,
+      "citation_raw": "Three dimensional features of convective heat transfer in droplet-based microchannel heat sinks | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Superhydrophobic carbon nanotube/polydimethylsiloxane composite coatings",
+      "year": 2015,
+      "citation_raw": "Superhydrophobic carbon nanotube/polydimethylsiloxane composite coatings | Materials Science and Technology",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Thermal effect on microchannel electroosmotic flow with consideration of thermodiffusion",
+      "year": 2015,
+      "citation_raw": "Thermal effect on microchannel electroosmotic flow with consideration of thermodiffusion | Journal of Heat Transfer – Transactions of the ASME",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Induced-charge electrokinetics in a conducting nanochannel with broken geometric symmetry-towards a flexible control of ionic transport",
+      "year": 2015,
+      "citation_raw": "Induced-charge electrokinetics in a conducting nanochannel with broken geometric symmetry-towards a flexible control of ionic transport | Physics of Fluids",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Microfluidic concentration of sample solutes using Joule heating effects under a combined AC and DC electric field",
+      "year": 2015,
+      "citation_raw": "Microfluidic concentration of sample solutes using Joule heating effects under a combined AC and DC electric field | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Rapid concentration of Deoxyribonucleic Acid via Joule Heating Induced Temperature Gradient Focusing in Poly-dimethylsiloxane Microfluidic Channel",
+      "year": 2015,
+      "citation_raw": "Rapid concentration of Deoxyribonucleic Acid via Joule Heating Induced Temperature Gradient Focusing in Poly-dimethylsiloxane Microfluidic Channel | Analytica Chimica Acta",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Continuous droplet-based liquid-liquid extraction of phenol from oil",
+      "year": 2015,
+      "citation_raw": "Continuous droplet-based liquid-liquid extraction of phenol from oil | Separation Science and Technology",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Mixing enhancement by the vortex in a microfluidic mixer with actuation.",
+      "year": 2015,
+      "citation_raw": "Mixing enhancement by the vortex in a microfluidic mixer with actuation. | Experimental Thermal and Fluid Science",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Enhancement of electrophoretic mobility of microparticles near a solid wall – Experimental verification",
+      "year": 2015,
+      "citation_raw": "Enhancement of electrophoretic mobility of microparticles near a solid wall – Experimental verification | Electrophoresis",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Ion transport and selection through DCGC based electroosmosis in a conducting nanofluidic channel.",
+      "year": 2015,
+      "citation_raw": "Ion transport and selection through DCGC based electroosmosis in a conducting nanofluidic channel. | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Design of variable-speed dish-Stirling solar-thermal power plant for maximum energy harness.",
+      "year": 2015,
+      "citation_raw": "Design of variable-speed dish-Stirling solar-thermal power plant for maximum energy harness. | IEEE Transactions on Energy Conversion",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Deposition of colloidal particles in a microchannel at elevated temperatures.",
+      "year": 2015,
+      "citation_raw": "Deposition of colloidal particles in a microchannel at elevated temperatures. | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Vortex generation in a microfluidic chamber with actuations.",
+      "year": 2015,
+      "citation_raw": "Vortex generation in a microfluidic chamber with actuations. | Experiments in Fluids",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Saturated pool boiling from carbon nanotube coated surfaces at different orientations.",
+      "year": 2014,
+      "citation_raw": "Saturated pool boiling from carbon nanotube coated surfaces at different orientations. | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Asymmetric heat transfer in liquid-liquid segmented flow in microchannels.",
+      "year": 2014,
+      "citation_raw": "Asymmetric heat transfer in liquid-liquid segmented flow in microchannels. | International Journal of Heat and Mass Transfer",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Energy conversion from salinity gradients by forward osmosis-electrokinetics.",
+      "year": 2014,
+      "citation_raw": "Energy conversion from salinity gradients by forward osmosis-electrokinetics. | Journal of Physical Chemistry C",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Dish-Stirling solar power plants: modeling, analysis and control of receiver temperature.",
+      "year": 2014,
+      "citation_raw": "Dish-Stirling solar power plants: modeling, analysis and control of receiver temperature. | IEEE Transactions on Sustainable Energy",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Continuous separation of multiple particles by negative and positive dielectrophoresis in a modified H-filter.",
+      "year": 2014,
+      "citation_raw": "Continuous separation of multiple particles by negative and positive dielectrophoresis in a modified H-filter. | Electrophoresis",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Dynamic contact angle of water based titanium oxide nanofluid.",
+      "year": 2014,
+      "citation_raw": "Dynamic contact angle of water based titanium oxide nanofluid. | Nanoscale Research Letters",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Flow boiling heat transfer enhancement from carbon nanotube-enhanced surfaces.",
+      "year": 2014,
+      "citation_raw": "Flow boiling heat transfer enhancement from carbon nanotube-enhanced surfaces. | Defect and Diffusion Forum",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Engineering microfluidic concentration gradient generators for biological applications.",
+      "year": 2014,
+      "citation_raw": "Engineering microfluidic concentration gradient generators for biological applications. | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electrokinetics of non-Newtonian fluids: a review.",
+      "year": 2013,
+      "citation_raw": "Electrokinetics of non-Newtonian fluids: a review. | Advanced in Colloid and Interface Science",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Visco-elastic traffic flow model.",
+      "year": 2013,
+      "citation_raw": "Visco-elastic traffic flow model. | Journal of Advanced Transportation",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electroosmotic flows of non-Newtonian power-law fluids in a cylindrical microchannel.",
+      "year": 2013,
+      "citation_raw": "Electroosmotic flows of non-Newtonian power-law fluids in a cylindrical microchannel. | Electrophoresis",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Collective effect on thermophoresis of colloids: a microfluidic study within framework of DLVO theory.",
+      "year": 2013,
+      "citation_raw": "Collective effect on thermophoresis of colloids: a microfluidic study within framework of DLVO theory. | Soft Matter",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A method of producing electrokinetic power through forward osmosis.",
+      "year": 2012,
+      "citation_raw": "A method of producing electrokinetic power through forward osmosis. | Applied Physics Letters",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Advances in electrokinetics and their applications in micro/nano fluidics.",
+      "year": 2012,
+      "citation_raw": "Advances in electrokinetics and their applications in micro/nano fluidics. | Microfluidics and Nanofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Fabrication and experimental characterization of nanochannels.",
+      "year": 2012,
+      "citation_raw": "Fabrication and experimental characterization of nanochannels. | Journal of Heat Transfer – Transactions of the ASME",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Microfluidic bubble generation by acoustic field for mixing enhancement.",
+      "year": 2012,
+      "citation_raw": "Microfluidic bubble generation by acoustic field for mixing enhancement. | Journal of Heat Transfer – Transactions of the ASME",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electroosmotic flows in a microchannel with patterned hydrodynamic slip walls",
+      "year": 2012,
+      "citation_raw": "Electroosmotic flows in a microchannel with patterned hydrodynamic slip walls | Electrophoresis",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "AC-dielectrophoretic characterization and separation of submicron and micron particles using sidewall AgPDMS electrodes.",
+      "year": 2012,
+      "citation_raw": "AC-dielectrophoretic characterization and separation of submicron and micron particles using sidewall AgPDMS electrodes. | Biomicrofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Preface to Special Topic: Selected Papers from the Second Conference on Advances in Microfluidics and Nanofluidics and Asia-Pacific International Symposium on Lab on Chip.",
+      "year": 2012,
+      "citation_raw": "Preface to Special Topic: Selected Papers from the Second Conference on Advances in Microfluidics and Nanofluidics and Asia-Pacific International Symposium on Lab on Chip. | Biomicrofluidics",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electrokinetically-driven concentration of particles and cells by dielectrophoresis with DC-offset AC electric field",
+      "year": 2012,
+      "citation_raw": "Electrokinetically-driven concentration of particles and cells by dielectrophoresis with DC-offset AC electric field | Microfluidics and Nanofluidics, Vol. 12",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Joule heating induced heat transfer for electroosmotic flow of power-law fluids in a microcapillary",
+      "year": 2012,
+      "citation_raw": "Joule heating induced heat transfer for electroosmotic flow of power-law fluids in a microcapillary | International Journal of Heat and Mass Transfer, Vol. 55",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Capillary filling in nanochannels – modeling, fabrication and experiments",
+      "year": 2011,
+      "citation_raw": "Capillary filling in nanochannels – modeling, fabrication and experiments | Heat Transfer Engineering, Vol. 32",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Microfluidic characterization and continuous separation of cells and particles using conducting Poly(dimethyl silosxane) electrode induced alternating current-dielectrophoresis",
+      "year": 2011,
+      "citation_raw": "Microfluidic characterization and continuous separation of cells and particles using conducting Poly(dimethyl silosxane) electrode induced alternating current-dielectrophoresis | Analytical Chemistry, Vol. 83",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "An exact solution for electroosmosis of non-Newtonian fluids in microchannels",
+      "year": 2011,
+      "citation_raw": "An exact solution for electroosmosis of non-Newtonian fluids in microchannels | Journal of Non-Newtonian Fluid Mechanics, Vol. 166",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "On the competition between streaming potential effect and hydrodynamic slip effect in pressure-driven microchannel flows",
+      "year": 2011,
+      "citation_raw": "On the competition between streaming potential effect and hydrodynamic slip effect in pressure-driven microchannel flows | Colloids and Surfaces A: Physicochemical and Engineering Aspects, Vol. 386",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "AC electrokinetic phenomena over semiconductive surfaces: Effective electric boundary conditions and their applications",
+      "year": 2011,
+      "citation_raw": "AC electrokinetic phenomena over semiconductive surfaces: Effective electric boundary conditions and their applications | Physical Review E, Vol. 83, 066304",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Adsorption kinetics of methane on a template-synthesized carbon powder and its pellet",
+      "year": 2011,
+      "citation_raw": "Adsorption kinetics of methane on a template-synthesized carbon powder and its pellet | Asia-Pacific Journal of Chemical Engineering, Vol. 6",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electroosmotic mobility of non-Newtonian fluids",
+      "year": 2011,
+      "citation_raw": "Electroosmotic mobility of non-Newtonian fluids | Biomicrofluidics, Vol. 5",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "AC field induced-charge electroosmosis over leaky dielectric blocks embedded in a microchannel",
+      "year": 2011,
+      "citation_raw": "AC field induced-charge electroosmosis over leaky dielectric blocks embedded in a microchannel | Electrophoresis, Vol. 32",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Methane storage in carbon pellets prepared via a binderless method",
+      "year": 2011,
+      "citation_raw": "Methane storage in carbon pellets prepared via a binderless method | Energy Conversion and Management, Vol. 52",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Towards high concentration enhancement of microfluidic temperature gradient focusing of sample solutes using combined AC and DC field induced Joule heating",
+      "year": 2011,
+      "citation_raw": "Towards high concentration enhancement of microfluidic temperature gradient focusing of sample solutes using combined AC and DC field induced Joule heating | Lab on a Chip, Vol. 11",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Mixing enhancement for high viscous fluids in a microfluidic chamber",
+      "year": 2011,
+      "citation_raw": "Mixing enhancement for high viscous fluids in a microfluidic chamber | Lab on a Chip, Vol. 11",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Droplet microfluidic preparation of Au nanoparticles-coated Chitosan microbeads for flow-through surface-enhanced Raman scattering detection",
+      "year": 2010,
+      "citation_raw": "Droplet microfluidic preparation of Au nanoparticles-coated Chitosan microbeads for flow-through surface-enhanced Raman scattering detection | Microfluidics and Nanofluidics, Vol. 9",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Capillary filling in closed end nanochannels",
+      "year": 2010,
+      "citation_raw": "Capillary filling in closed end nanochannels | Langmuir, Vol. 26",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Continuous sorting and separation of microparticles by size using AC dielectrophoresis in a PDMS microfluidic device with 3D conducting PDMS composite electrodes",
+      "year": 2010,
+      "citation_raw": "Continuous sorting and separation of microparticles by size using AC dielectrophoresis in a PDMS microfluidic device with 3D conducting PDMS composite electrodes | Electrophoresis, Vol. 31",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A response to 'Comments on the effect of liquid layering on the thermal conductivity of nanofluids', E. Doroodchi, T.M. Evans & B. Moghtaderi, 2009. J. Nanoparticle Research, Vol. 11(6):1501-1507",
+      "year": 2010,
+      "citation_raw": "A response to 'Comments on the effect of liquid layering on the thermal conductivity of nanofluids', E. Doroodchi, T.M. Evans & B. Moghtaderi, 2009. J. Nanoparticle Research, Vol. 11(6):1501-1507 | Journal of Nanoparticle Research, Vol. 12",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Capillary filling with the effect of pneumatic pressure of trapped air",
+      "year": 2010,
+      "citation_raw": "Capillary filling with the effect of pneumatic pressure of trapped air | Microfluidics and Nanofluidics, Vol. 9",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Concentration enhancement of sample solutes in a sudden expansion microchannel structure with Joule heating",
+      "year": 2010,
+      "citation_raw": "Concentration enhancement of sample solutes in a sudden expansion microchannel structure with Joule heating | International Journal of Heat and Mass Transfer, Vol. 53",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Valveless micropump with acoustically featured pumping chamber",
+      "year": 2010,
+      "citation_raw": "Valveless micropump with acoustically featured pumping chamber | Microfluidics and Nanofluidics, Vol. 8",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Mixing enhancement in microfluidic channel with a constriction under periodic electroosmotic flow",
+      "year": 2010,
+      "citation_raw": "Mixing enhancement in microfluidic channel with a constriction under periodic electroosmotic flow | Biomicrofluidics Vol. 4",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Nonlinear Smoluchowski velocity for electroosmosis of Power-law fluids over a surface with arbitrary zeta potentials",
+      "year": 2010,
+      "citation_raw": "Nonlinear Smoluchowski velocity for electroosmosis of Power-law fluids over a surface with arbitrary zeta potentials | Electrophoresis, Vol. 31",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "On-demand droplet release for droplet-based microfluidic system",
+      "year": 2010,
+      "citation_raw": "On-demand droplet release for droplet-based microfluidic system | Lab on a Chip, Vol. 10",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Influence of particle effects on the material removal rate utilizing electrokinetic phenomenon",
+      "year": 2009,
+      "citation_raw": "Influence of particle effects on the material removal rate utilizing electrokinetic phenomenon | Advanced Materials Research, Vol. 76 – 78",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A benchmark study on the thermal conductivity of nanofluids",
+      "year": 2009,
+      "citation_raw": "A benchmark study on the thermal conductivity of nanofluids | Journal of Applied Physics, Vol. 106, 094312",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A study of capillary flow from a pendant droplet",
+      "year": 2009,
+      "citation_raw": "A study of capillary flow from a pendant droplet | Microfluidics and Nanofluidics, Vol.7",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Analysis of capillary filling in nanochannels with electroviscous effects",
+      "year": 2009,
+      "citation_raw": "Analysis of capillary filling in nanochannels with electroviscous effects | Microfluidics and Nanofluidics, Vol. 7",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Analysis of induced charge electroosmotic flow in a microchannel embedded with polarizable dielectric blocks",
+      "year": 2009,
+      "citation_raw": "Analysis of induced charge electroosmotic flow in a microchannel embedded with polarizable dielectric blocks | Physical Review E, Vol. 80, 046312",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Enhancement of electrokinetically driven microfluidic T-mixer using frequency modulated electric field and channel geometry effects",
+      "year": 2009,
+      "citation_raw": "Enhancement of electrokinetically driven microfluidic T-mixer using frequency modulated electric field and channel geometry effects | Electrophoresis, Vol. 30",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A combined model for the effective thermal conductivity of nanofluids",
+      "year": 2009,
+      "citation_raw": "A combined model for the effective thermal conductivity of nanofluids | Applied Thermal Engineering, Vol. 29",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Acoustically induced bubbles in a microfluidic channel for mixing enhancement",
+      "year": 2009,
+      "citation_raw": "Acoustically induced bubbles in a microfluidic channel for mixing enhancement | Microfluidics and Nanofluidics, Vol. 6",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Analysis of power-law fluid flow in a microchannel with electrokinetic effects",
+      "year": 2009,
+      "citation_raw": "Analysis of power-law fluid flow in a microchannel with electrokinetic effects | International Journal of Emerging Multidisciplinary Fluid Sciences, Vol. 1",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Efficient on-demand compound droplet formation: from microfluidics to microdroplets as miniaturized laboratories",
+      "year": 2009,
+      "citation_raw": "Efficient on-demand compound droplet formation: from microfluidics to microdroplets as miniaturized laboratories | Small, Vol. 5",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Exact solutions for electro-osmotic flow of viscoelastic fluids in rectangular micro-channels",
+      "year": 2009,
+      "citation_raw": "Exact solutions for electro-osmotic flow of viscoelastic fluids in rectangular micro-channels | Applied Mathematics and Computation, Vol. 211",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Investigation of H-2 storage in a templated carbon derived from zeolite Y and PFA",
+      "year": 2009,
+      "citation_raw": "Investigation of H-2 storage in a templated carbon derived from zeolite Y and PFA | Separation and Purification Technology, Vol. 66",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Colloidal particle deposition from electrokinetic flow in a microfluidic channel",
+      "year": 2009,
+      "citation_raw": "Colloidal particle deposition from electrokinetic flow in a microfluidic channel | Electrophoresis, Vol. 30",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Characterization of a zeolite-templated carbon for H2 storage application",
+      "year": 2009,
+      "citation_raw": "Characterization of a zeolite-templated carbon for H2 storage application | Microporous and Mesoporous Materials, Vol. 118",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "DC-biased AC-electroosmotic and AC-electrothermal flow mixing in microchannels",
+      "year": 2009,
+      "citation_raw": "DC-biased AC-electroosmotic and AC-electrothermal flow mixing in microchannels | Lab on a Chip, Vol. 9",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "On-demand microfluidic droplet trapping and fusion for on-chip static droplet assays",
+      "year": 2009,
+      "citation_raw": "On-demand microfluidic droplet trapping and fusion for on-chip static droplet assays | Lab on a Chip, Vol. 9",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Characterization of electrokinetic properties of nanofluids",
+      "year": 2008,
+      "citation_raw": "Characterization of electrokinetic properties of nanofluids | Journal of Nanoscience and Nanotechnology, Vol. 8",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Convective heat transfer characteristics of aqueous TiO2 nanofluid under laminar flow conditions",
+      "year": 2008,
+      "citation_raw": "Convective heat transfer characteristics of aqueous TiO2 nanofluid under laminar flow conditions | International Journal of Nanoscience, Vol. 7(6)",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Thermophysical and electrokinetic properties of nanofluids- a critical review",
+      "year": 2008,
+      "citation_raw": "Thermophysical and electrokinetic properties of nanofluids- a critical review | Applied Thermal Engineering, Vol. 28",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Analysis of electroosmotic flow of power-law fluids in a slit microchannel",
+      "year": 2008,
+      "citation_raw": "Analysis of electroosmotic flow of power-law fluids in a slit microchannel | Journal of Colloid and Interface Science, Vol. 326",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Sorption Properties of a Single Wall Carbon Nanotube",
+      "year": 2008,
+      "citation_raw": "Sorption Properties of a Single Wall Carbon Nanotube | Journal of Chemical and Engineering Data, Vol. 53",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Modeling of dielectrophoretic force for moving dielectrophoresis electrodes",
+      "year": 2008,
+      "citation_raw": "Modeling of dielectrophoretic force for moving dielectrophoresis electrodes | Journal of Electrostatics, Vol. 66",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Cell motion model for moving dielectrophoresis",
+      "year": 2008,
+      "citation_raw": "Cell motion model for moving dielectrophoresis | Analytical Chemistry, Vol. 80",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Dielectrophoretic manipulation of particles in a modified microfluidic H-filter with multi-insulating blocks",
+      "year": 2008,
+      "citation_raw": "Dielectrophoretic manipulation of particles in a modified microfluidic H-filter with multi-insulating blocks | Biomicrofluidics, Vol. 2, 034105",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Contact line mobility in liquid droplet spreading on rough solid surface",
+      "year": 2008,
+      "citation_raw": "Contact line mobility in liquid droplet spreading on rough solid surface | Journal of Colloid and Interface Science, Vol. 323",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Fabrication of 3-D curved microstructures by constrained gas expansion and photopolymerization",
+      "year": 2008,
+      "citation_raw": "Fabrication of 3-D curved microstructures by constrained gas expansion and photopolymerization | Langmuir, Vol. 24",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Investigations of thermal conductivity and viscosity of nanofluids",
+      "year": 2008,
+      "citation_raw": "Investigations of thermal conductivity and viscosity of nanofluids | International Journal of Thermal Sciences, Vol. 47",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "The residual pattern of double thin-film over-etching for the fabrication of continuous patterns with dimensions varying from 50 nm to millimeters over a large area",
+      "year": 2008,
+      "citation_raw": "The residual pattern of double thin-film over-etching for the fabrication of continuous patterns with dimensions varying from 50 nm to millimeters over a large area | Nanotechnology, Vol. 19",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Numerical modeling of Joule heating induced temperature gradient focusing in microfluidic channels",
+      "year": 2008,
+      "citation_raw": "Numerical modeling of Joule heating induced temperature gradient focusing in microfluidic channels | Electrophoresis, Vol. 29",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Kinetics of colloidal particle deposition onto a solid surface from pressure-driven microchannel flow",
+      "year": 2007,
+      "citation_raw": "Kinetics of colloidal particle deposition onto a solid surface from pressure-driven microchannel flow | Canadian Journal of Chemical Engineering, Vol. 85",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Dynamic cell fractionation and transportation using moving dielectrophoresis",
+      "year": 2007,
+      "citation_raw": "Dynamic cell fractionation and transportation using moving dielectrophoresis | Analytical Chemistry, Vol. 79",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Joule heating and its effects on electrokinetic transport of solutes in rectangular microchannels",
+      "year": 2007,
+      "citation_raw": "Joule heating and its effects on electrokinetic transport of solutes in rectangular microchannels | Sensors and Actuators A-Physical, Vol 139",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Simulation of droplet formation and coalescence using Lattice Boltzmann based single-phase model",
+      "year": 2007,
+      "citation_raw": "Simulation of droplet formation and coalescence using Lattice Boltzmann based single-phase model | Journal of Colloid and Interface Science, Vol 311",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Characterization of electroosmotic flow in rectangular microchannels",
+      "year": 2007,
+      "citation_raw": "Characterization of electroosmotic flow in rectangular microchannels | International Journal of Heat and Mass Transfer Vol. 50",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Effect of finite reservoir size on electroosmotic flow in microchannels",
+      "year": 2007,
+      "citation_raw": "Effect of finite reservoir size on electroosmotic flow in microchannels | Microfluidics and Nanofluidics, Vol. 3",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Interfacial tension measurement with an optofluidic sensor",
+      "year": 2007,
+      "citation_raw": "Interfacial tension measurement with an optofluidic sensor | IEEE Sensors Journal, Vol. 7",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "A Lattice Boltzmann based single-phase method for modeling surface tension and wetting",
+      "year": 2007,
+      "citation_raw": "A Lattice Boltzmann based single-phase method for modeling surface tension and wetting | Computational Materials Science, Vol. 39",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Investigation of active interface control of pressure driven two-phase flow in microchannels",
+      "year": 2007,
+      "citation_raw": "Investigation of active interface control of pressure driven two-phase flow in microchannels | Sensors and Actuators A-Physical, Vol. 133",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electrokinetic pumping using packed microcapillary",
+      "year": 2007,
+      "citation_raw": "Electrokinetic pumping using packed microcapillary | Sensors and Actuators A -Physical, Vol. 133",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Analysis of electrokinetic transport of a spherical particle in a microchannel",
+      "year": 2007,
+      "citation_raw": "Analysis of electrokinetic transport of a spherical particle in a microchannel | Electrophoresis, Vol. 28",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Electro-osmotic control of the interface position of two-liquid flow through a microchannel",
+      "year": 2007,
+      "citation_raw": "Electro-osmotic control of the interface position of two-liquid flow through a microchannel | Journal of Micromechanics and Microengineering, Vol. 17",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Efficient mixing of viscoelastic fluids in a microchannel at low Reynolds number",
+      "year": 2007,
+      "citation_raw": "Efficient mixing of viscoelastic fluids in a microchannel at low Reynolds number | Microfluidics and Nanofluidics, Vol. 3",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Lattice Boltzmann based single-phase method for free surface tracking of droplet motions",
+      "year": 2007,
+      "citation_raw": "Lattice Boltzmann based single-phase method for free surface tracking of droplet motions | International Journal for Numerical Methods in Fluids, Vol. 53",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    },
+    {
+      "title": "Diagnosis of transient electrokinetic flow in microfluidic channels",
+      "year": 2007,
+      "citation_raw": "Diagnosis of transient electrokinetic flow in microfluidic channels | Physics of Fluids, Vol. 19, 017114",
+      "source_url": "https://personal.ntu.edu.sg/mcyang/publications.html"
+    }
+  ]
 }

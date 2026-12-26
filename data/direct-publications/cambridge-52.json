@@ -2,18 +2,100 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Letizia Mortara",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/lm367",
+  "lab_name": "Decision-Making for Emerging Technologies group, Centre for Technology Management (IfM)",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/ctmresearch/decision-making-for-emerging-technologies/",
   "publication_urls": [
+    "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/",
     "https://www.eng.cam.ac.uk/profiles/lm367"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). Mortara 교수 IfM 프로필의 논문 항목은 Google Scholar로만 연결되어, 소속 기술경영센터(CTM)의 2015~2016년 연구논문 목록에서 Mortara가 저자인 9건(중복 표기 1건 포함)을 옮김. 최근 논문은 공식 페이지에서 찾지 못함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 9,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/lm367/",
+        "result": "papers section points to Google Scholar only; lists 6 books/guides (not copied verbatim by reader)"
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/ctm/ctmresearch/decision-making-for-emerging-technologies/",
+        "result": "working-paper titles only, no citations"
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/ctm/paper13/",
+        "result": "list exists (2013-14) but the reader tool would only return truncated/condensed citations, so not copied"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "The Emergence of Additive Manufacturing: Introduction to the Special Issue",
+      "year": 2016,
+      "citation_raw": "Ford, S., L. Mortara and T. Minshall, (2016), 'The Emergence of Additive Manufacturing: Introduction to the Special Issue,' Technological Forecasting & Social Change 102 (January 2016): 156-159.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Beyond absorptive capacity in open innovation process: the relationships between openness, capacities and firm performance.",
+      "year": 2016,
+      "citation_raw": "Ahn, J. M., Y. Ju, T. H. Moon, T. Minshall, D. Probert, S. Y. Sohn and L. Mortara (2016). \"Beyond absorptive capacity in open innovation process: the relationships between openness, capacities and firm performance.\" Technology Analysis and Strategic Management 28(9): 1009-1028.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "University-industry partnerships and open innovation implementation: Experiences from Cambridge",
+      "year": 2015,
+      "citation_raw": "Minshall, T., L. Mortara and T. Ulrichsen, (2015), 'University-industry partnerships and open innovation implementation: Experiences from Cambridge', 2nd World Open Innovation Conference 19-20th November 2015. Santa Clara, CA.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Open innovation: a new classification and its impact on firm performance in innovative SMEs",
+      "year": 2015,
+      "citation_raw": "Joon Mo Ahn, Tim Minshall, Letizia Mortara., 'Open innovation: a new classification and its impact on firm performance in innovative SMEs', Journal of Innovation Management 3, 2 (2015) 33-54.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Economic Implications of Additive Manufacturing and the Contribution of MIS",
+      "year": 2015,
+      "citation_raw": "Thiesse, Frederic., Wirth, Wirth., Kemper, Hans-Georg., Moisa, Michelle., Morar, Dominik., Lasi, Heiner., Piller, Frank., Buxmann, Peter., Mortara, Letizia., Ford, Simon. & Minshall, Tim., (2015), 'Economic Implications of Additive Manufacturing and the Contribution of MIS', Business & Information Systems Engineering, DOI: 10.1007/s12599-015-0374-4.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Open innovation: a new classification and its impact on firm performance in innovative SMEs.",
+      "year": 2015,
+      "citation_raw": "Ahn, J. M., T. Minshall, and L. Mortara. 2015. \"Open innovation: a new classification and its impact on firm performance in innovative SMEs.\" Journal of Innovation Management 3 (2):33-54.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": null,
+      "year": 2015,
+      "citation_raw": "Mortara, L. 2015 Communicating intelligence The XXVI ISPIM Conference – Shaping the Frontiers of Innovation Management, Budapest, Hungary on 14-17 June 2015.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": null,
+      "year": 2015,
+      "citation_raw": "Mortara, L. (2015) Communicating Intelligence. Institute for Manufacturing. University of Cambridge. 978-1-902546-49-0",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": null,
+      "year": 2015,
+      "citation_raw": "Mortara L. (2015) Communicating Intelligence Centre for Technology Management working paper series. ISSN 2058-8887, No. 7 July 2015",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    }
+  ]
 }

@@ -823,11 +823,13 @@ Dynamic Design Lab (DDL) · 논문·원고 20건 · 기타 성과 0건 · 상태
 
 ## Stanford University — John Eaton
 
-Eaton Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Eaton Lab · 논문·원고 60건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 60건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 로스터의 ddl.stanford.edu는 Gerdes 교수의 Dynamic Design Lab이라 다른 사람. Stanford Profiles(John K. Eaton, ME 명예교수) 논문 탭에서 최신순 60건(2024~2014)만 복사했고 전체 목록은 1990년대까지 더 있음.
+
+출처: <https://profiles.stanford.edu/john-eaton?tab=publications>
 
 출처: <http://ddl.stanford.edu/>
 
@@ -838,6 +840,246 @@ Eaton Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 출처: <https://ddl.stanford.edu/publications/recent-publications/ethical-decision-making-autonomous-vehicles>
 
 출처: <https://ddl.stanford.edu/publications/book-chapter/implementable-ethics-autonomous-vehicles-2015>
+
+1. Assessing the Impact of Cardiac Output and Valve Orientation on Bioprosthetic Pulmonary Valve Hemodynamics Using In Vitro 4D-Flow MRI and High-Speed Imaging Cardiovascular engineering and technology Schiavone, N. K., Nair, P. J., Elkins, C. J., McElhinney, D. B., Ennis, D. B., Eaton, J. K., Marsden, A. L. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Comparison of Immersed Boundary Simulations of Heart Valve Hemodynamics Against In Vitro 4D Flow MRI Data Annals of biomedical engineering Kaiser, A. D., Schiavone, N. K., Elkins, C. J., McElhinney, D. B., Eaton, J. K., Marsden, A. L. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. A coupled framework for symbolic turbulence models from deep-learning INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Lav, C., Banko, A. J., Waschkowski, F., Zhao, Y., Elkins, C. J., Eaton, J. K., Sandberg, R. D. 2023; 101
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Experimental investigation of particle aggregation in a humid and turbulent environment INTERNATIONAL JOURNAL OF MULTIPHASE FLOW Hoffman, D. W., Eaton, J. K. 2023; 163
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. MRV challenge 2: phase locked turbulent measurements in a roughness array EXPERIMENTS IN FLUIDS Benson, M. J., Banko, A. J., Elkins, C. J., An, D., Song, S., Bruschewski, M., Grundmann, S., Bandopadhyay, T., Roca, L., Sutton, B., Han, K., Hwang, W., Eaton, J. K. 2023; 64 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Magnetic Resonance Imaging measurements of scalar dispersion for a scaled urban transient release BUILDING AND ENVIRONMENT Homan, T. A., Benson, M. J., Banko, A. J., Elkins, C. J., Chung, D. H., Rhee, J., Mooradian, L. D., Eaton, J. K. 2021; 205
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. On the generality of tensor basis neural networks for turbulent scalar flux modeling INTERNATIONAL COMMUNICATIONS IN HEAT AND MASS TRANSFER Milani, P. M., Ling, J., Eaton, J. K. 2021; 128
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Isotropic turbulence apparatus with a large vertical extent EXPERIMENTS IN FLUIDS Hoffman, D. W., Eaton, J. K. 2021; 62 (10)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Velocity and concentration field measurements and large eddy simulation of a shaped film cooling hole INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Gunady, I. E., Milani, P. M., Banko, A. J., Elkins, C. J., Eaton, J. K. 2021; 90
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Conjugate Heat Transfer Analysis Using the Discrete Green's Function JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Hoffman, D. W., Eaton, J. K. 2021; 143 (3)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. In Vitro Assessment of Right Ventricular Outflow Tract Anatomy and Valve Orientation Effects on Bioprosthetic Pulmonary Valve Hemodynamics Cardiovascular engineering and technology Schiavone, N. K., Elkins, C. J., McElhinney, D. B., Eaton, J. K., Marsden, A. L. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Turbulent scalar flux in inclined jets in crossflow: counter gradient transport and deep learning modelling JOURNAL OF FLUID MECHANICS Milani, P. M., Ling, J., Eaton, J. K. 2020; 906
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. The Discrete Green's Function for Convective Heat Transfer-Part 1: Definition and Physical Understanding JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Eaton, J. K. 2020; 142 (10)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Experimental Analysis of a Particle Separator Design With Full-Field Three-Dimensional Measurements JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Borup, D. D., Elkins, C. J., Eaton, J. K. 2020; 142 (10)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. The Discrete Green's Function for Convective Heat Transfer-Part 2: Semi-Analytical Estimates of Boundary Layer Discrete Green's Function JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Eaton, J. K., Milani, P. M. 2020; 142 (10)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Temperature statistics in a radiatively heated particle-laden turbulent square duct flow ELSEVIER SCIENCE INC. Banko, A. J., Villafane, L., Kim, J., Eaton, J. K. 2020
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. The 2019 MRV challenge: turbulent flow through a U-bend EXPERIMENTS IN FLUIDS Benson, M. J., Banko, A. J., Elkins, C. J., An, D., Song, S., Bruschewski, M., Grundmann, S., Borup, D. D., Eaton, J. K. 2020; 61 (6)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Experimental Study of Flow Inside a Centrifugal Fan Using Magnetic Resonance Velocimetry JOURNAL OF ENGINEERING FOR GAS TURBINES AND POWER-TRANSACTIONS OF THE ASME Hoffman, D. W., Villafane, L., Elkins, C. J., Eaton, J. K. 2020; 142 (4)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Large-eddy simulation study of unsteady wake dynamics and geometric sensitivity on a skewed bump JOURNAL OF FLUID MECHANICS Ching, D. S., Eaton, J. K. 2020; 885
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Shear layer of inclined jets in crossflow studied with spectral proper orthogonal decomposition and spectral transfer entropy INTERNATIONAL JOURNAL OF HEAT AND MASS TRANSFER Milani, P. M., Ching, D. S., Banko, A. J., Eaton, J. K. 2020; 147
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. An improved three-dimensional concentration measurement technique using magnetic resonance imaging EXPERIMENTS IN FLUIDS Banko, A. J., Benson, M. J., Gunady, I. E., Elkins, C. J., Eaton, J. K. 2020; 61 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Transport and dispersion of particle-Laden streaks in a standardized human nasal geometry EXPERIMENTS IN FLUIDS Borup, D. D., Engel, L. E., Elkins, C. J., Eaton, J. K. 2020; 61 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Generalization of Machine-Learned Turbulent Heat Flux Models Applied to Film Cooling Flows JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Milani, P. M., Ling, J., Eaton, J. K. 2020; 142 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Enriching MRI mean flow data of inclined jets in crossflow with Large Eddy Simulations INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Milani, P. M., Gunady, I. E., Ching, D. S., Banko, A. J., Elkins, C. J., Eaton, J. K. 2019; 80
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. 3D MRI measurements of the effects of wind direction on flow characteristics and contaminant dispersion in a model urban canopy ENVIRONMENTAL FLUID MECHANICS Shim, G., Prasad, D., Elkins, C. J., Eaton, J. K., Benson, M. J. 2019; 19 (4): 851–78
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Effects of motion on MRI signal decay from micron-scale particles. Journal of magnetic resonance (San Diego, Calif. : 1997) Borup, D. D., Elkins, C. J., Eaton, J. K. 2019; 305: 152–61
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Experimental Study of Periodic Free Stream Unsteadiness Effects on Discrete Hole Film Cooling in Two Geometries JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Borup, D. D., Fan, D., Elkins, C. J., Eaton, J. K. 2019; 141 (6)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Stochastic modeling of direct radiation transmission in particle-laden turbulent flow JOURNAL OF QUANTITATIVE SPECTROSCOPY & RADIATIVE TRANSFER Banko, A. J., Villafane, L., Kim, J., Esmaily, M., Eaton, J. K. 2019; 226: 1–18
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. GENERALIZATION OF MACHINE-LEARNED TURBULENT HEAT FLUX MODELS APPLIED TO FILM COOLING FLOWS ASME AMER SOC MECHANICAL ENGINEERS Milani, P. M., Ling, J., Eaton, J. K. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. COMPOUND ANGLE EFFECTS ON SHAPED HOLE FILM COOLING ASME AMER SOC MECHANICAL ENGINEERS Gunady, I. E., Borup, D. D., Banko, A. J., Elkins, C. J., Eaton, J. K. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Physical Interpretation of Machine Learning Models Applied to Film Cooling Flows JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Milani, P. M., Ling, J., Eaton, J. K. 2019; 141 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. EXPERIMENTAL STUDY OF FLOW INSIDE A CENTRIFUGAL FAN USING MAGNETIC RESONANCE VELOCIMETRY ASME AMER SOC MECHANICAL ENGINEERS Hoffman, D. W., Villafane, L., Elkins, C. J., Eaton, J. K. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. EXPERIMENTAL ANALYSIS OF A PARTICLE SEPARATOR DESIGN WITH FULL-FIELD 3D MEASUREMENTS ASME AMER SOC MECHANICAL ENGINEERS Borup, D. D., Elkins, C. J., Eaton, J. K. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Unsteady vortex structures in the wake of nonaxisymmetric bumps using spiral MRV EXPERIMENTS IN FLUIDS Ching, D. S., Elkins, C. J., Alley, M. T., Eaton, J. K. 2018; 59 (10)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Investigation of geometric sensitivity of a non-axisymmetric bump: 3D mean velocity measurements EXPERIMENTS IN FLUIDS Ching, D. S., Elkins, C. J., Eaton, J. K. 2018; 59 (9)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Development and validation of an MRI-based method for 3D particle concentration measurement ELSEVIER SCIENCE INC. Borup, D. D., Elkins, C. J., Eaton, J. K. 2018: 275–87
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. 3D Measurements of coupled freestream turbulence and secondary flow effects on film cooling EXPERIMENTS IN FLUIDS Ching, D. S., Xu, H. H. A., Elkins, C. J., Eaton, J. K. 2018; 59 (6)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Measurements in discrete hole film cooling behavior with periodic freestream unsteadiness EXPERIMENTS IN FLUIDS Fan, D., Borup, D. D., Elkins, C. J., Eaton, J. K. 2018; 59 (3)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. A Machine Learning Approach for Determining the Turbulent Diffusivity in Film Cooling Flows JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Milani, P. M., Ling, J., Saez-Mischlich, G., Bodart, J., Eaton, J. K. 2018; 140 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. EXPERIMENTAL STUDY OF PERIODIC FREE STREAM UNSTEADINESS EFFECTS ON DISCRETE HOLE FILM COOLING IN TWO GEOMETRIES ASME AMER SOC MECHANICAL ENGINEERS Borup, D. D., Fan, D., Elkins, C. J., Eaton, J. K. 2018: 327–41
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. PHYSICAL INTERPRETATION OF MACHINE LEARNING MODELS APPLIED TO FILM COOLING FLOWS ASME AMER SOC MECHANICAL ENGINEERS Milani, P. M., Ling, J., Eaton, J. K. 2018
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Turbulent Scalar Mixing in a Skewed Jet in Crossflow: Experiments and Modeling FLOW TURBULENCE AND COMBUSTION Ryan, K. J., Bodart, J., Folkersma, M., Elkins, C. J., Eaton, J. K. 2017; 98 (3): 781-801
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. TRANSPORT OF MICROPARTICLES IN A TURBULATED SERPENTINE PASSAGE ASME AMER SOC MECHANICAL ENGINEERS Borup, D. D., Elkins, C. J., Eaton, J. K. 2017
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. MAGNETIC RESONANCE THERMOMETRY EXPERIMENTAL SETUP: A PORTABLE HEAT TRANSFER EXPERIMENT ASME AMER SOC MECHANICAL ENGINEERS Williams, E. T., Spirnak, J. R., Samland, M. C., Tremont, B. G., McQuirter, A. L., VerHulst, C. M., Van Poppel, B. P., Benson, M. J., Elkins, C. J., Burton, L. S., Eaton, J. K. 2017
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. A MACHINE LEARNING APPROACH FOR DETERMINING THE TURBULENT DIFFUSIVITY IN FILM COOLING FLOWS ASME AMER SOC MECHANICAL ENGINEERS Milani, P. M., Ling, J., Saez-Mischlich, G., Bodart, J., Eaton, J. K. 2017
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Validation of magnetic resonance concentration measurements with adiabatic wall temperature measurements EXPERIMENTS IN FLUIDS Sayles, E. L., Eaton, J. K. 2016; 57 (12)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Oscillatory flow in the human airways from the mouth through several bronchial generations INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Banko, A. J., Coletti, F., Elkins, C. J., Eaton, J. K. 2016; 61: 45-57
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Film Cooling Effectiveness Improvements Using a Nondiffusing Oval Hole JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Issakhanian, E., Elkins, C. J., Eaton, J. K. 2016; 138 (4)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Three-dimensional flow field around and downstream of a subscale model rotating vertical axis wind turbine EXPERIMENTS IN FLUIDS Ryan, K. J., Coletti, F., Elkins, C. J., Dabiri, J. O., Eaton, J. K. 2016; 57 (3)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Analysis of Turbulent Scalar Flux Models for a Discrete Hole Film Cooling Flow JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Ling, J., Ryan, K. J., Bodart, J., Eaton, J. K. 2016; 138 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. The Effect of Land Taper Angle on Trailing Edge Slot Film Cooling JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Ling, J., Elkins, C. J., Eaton, J. K. 2015; 137 (7)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Optimal Turbulent Schmidt Number for RANS Modeling of Trailing Edge Slot Film Cooling JOURNAL OF ENGINEERING FOR GAS TURBINES AND POWER-TRANSACTIONS OF THE ASME Ling, J., Elkins, C. J., Eaton, J. K. 2015; 137 (7)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Three-dimensional inspiratory flow in the upper and central human airways EXPERIMENTS IN FLUIDS Banko, A. J., Coletti, F., Schiavazzi, D., Elkins, C. J., Eaton, J. K. 2015; 56 (6)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Near Wall Modeling for Trailing Edge Slot Film Cooling JOURNAL OF FLUIDS ENGINEERING-TRANSACTIONS OF THE ASME Ling, J., Rossi, R., Eaton, J. K. 2015; 137 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Shock boundary layer interactions in a low aspect ratio duct INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Campo, L. M., Eaton, J. K. 2015; 51: 353-371
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. BUILDING BLOCK EXPERIMENTS IN DISCRETE HOLE FILM COOLING ASME AMER SOC MECHANICAL ENGINEERS Ryan, K. J., Coletti, F., Elkins, C. J., Eaton, J. K. 2015
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. ANALYSIS OF TURBULENT SCALAR FLUX MODELS FOR A DISCRETE HOLE FILM COOLING FLOW ASME AMER SOC MECHANICAL ENGINEERS Ling, J., Ryan, K. J., Bodart, J., Eaton, J. K. 2015
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. FILM COOLING EFFECTIVENESS IMPROVEMENTS USING A NON-DIFFUSING OVAL HOLE ASME AMER SOC MECHANICAL ENGINEERS Issakhanian, E., Elkins, C. J., Eaton, J. K. 2015
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. QUANTITATIVE MRI MEASUREMENTS OF HOT STREAK DEVELOPMENT IN A TURBINE VANE CASCADE ASME AMER SOC MECHANICAL ENGINEERS Yapa, S. D., Elkins, C. J., Eaton, J. K. 2015
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
+
+1. Confinement effects in shock wave/turbulent boundary layer interactions through wall-modelled large-eddy simulations JOURNAL OF FLUID MECHANICS Bermejo-Moreno, I., Campo, L., Larsson, J., Bodart, J., Helmer, D., Eaton, J. K. 2014; 758: 5-62
+
+    게시 페이지: <https://profiles.stanford.edu/john-eaton?tab=publications>
 
 ## Stanford University — Matthias Ihme
 
@@ -2637,13 +2879,215 @@ Feig Lab · 논문·원고 35건 · 기타 성과 0건 · 상태: partial
 
 ## Stanford University — Sanjiva Lele
 
-Flow Physics and Aeroacoustics Laboratory (FPAL) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Flow Physics and Aeroacoustics Laboratory · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. ME 학과 페이지가 연결한 Stanford Profiles(Sanjiva Lele)에서 최신순 50건(2026~2015)을 복사함. 목록은 그 이전 연도까지 더 있음.
+
+출처: <https://profiles.stanford.edu/8749>
 
 출처: <https://fpal.stanford.edu/>
+
+1. Shear-free, inhomogeneous turbulence in a stably stratified fluid JOURNAL OF FLUID MECHANICS Hass, R., Lele, S. 2026; 1037
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Effects of lower floating-point precision on scale-resolving numerical simulations of turbulence JOURNAL OF COMPUTATIONAL PHYSICS Karp, M., Stanly, R., Mukha, T., Galimberti, L., Song, H., Dalcin, L., Rezaeiravesh, S., Jansson, N., Markidis, S., Parsani, M., Bose, S., Lele, S., Schlatter, P. 2026; 549
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Two neural network Unet architecture for subfilter stress modeling PHYSICAL REVIEW FLUIDS Wu, A., Lele, S. K. 2025; 10 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Analysis of Guided Jet Modes and Energy Transfer in High Aspect Ratio Rectangular Screeching Jets AIAA AMER INST AERONAUTICS & ASTRONAUTICS Martin, O. G., Lele, S. K., Wu, G. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Heat transfer effects in dense-gas boundary layer flows AIAA AMER INST AERONAUTICS & ASTRONAUTICS Chandra, A., Song, H., Lele, S. K. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Exploration of Supersonic Jet Noise Mitigation for a Rectangular Jet using Fluidic Injection AIAA AMER INST AERONAUTICS & ASTRONAUTICS Dai, S., Yamasaki, J., Martin, O., Lele, S. K., Gautam, K., Mohammed, A., Cramer, J., Gutmark, E. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. A robust compact finite difference framework for simulations of compressible turbulent flows JOURNAL OF COMPUTATIONAL PHYSICS Song, H., Ghate, A. S., Matsuno, K. V., West, J. R., Subramaniam, A., Lele, S. K. 2024; 519
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. A high-order, localized-artificial-diffusivity method for Eulerian simulation of multi-material elastic-plastic deformation with strain hardening JOURNAL OF COMPUTATIONAL PHYSICS West, J. R., Adler, M. C., Lele, S. K. 2024; 514
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. A closure mechanism for screech coupling in rectangular twin jets JOURNAL OF FLUID MECHANICS Jeun, J., Wu, G., Lele, S. K. 2024; 987
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Heat transfer and transport property contrast effects on the compressible Rayleigh-Taylor instability PHYSICAL REVIEW FLUIDS Cherng, K., Lele, S., Livescu, D. 2024; 9 (4)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Noise Predictions for a Dual-Stream Jet with Forced Internal Mixing AIAA AMER INST AERONAUTICS & ASTRONAUTICS Martin, O., Wu, G., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Large eddy simulations of unsheared, stably stratified, inhomogeneous turbulence AIAA AMER INST AERONAUTICS & ASTRONAUTICS Hass, R. D., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Analysis of Feedback Mechanism in Transonic Laminar Shock Buffet on the OALT25 Airfoil AIAA AMER INST AERONAUTICS & ASTRONAUTICS Yamasaki, J., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Numerical study of transonic laminar shock buffet on the OALT25 airfoil AIAA AMER INST AERONAUTICS & ASTRONAUTICS Song, H., Wong, M., Ghate, A. S., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Toward a Data-informed Update of Park2 Wind Turbine Wake Model for Predicting Power Efficiency of Wind Farms AIAA AMER INST AERONAUTICS & ASTRONAUTICS Hadfield, B., Lele, S. K., Karlsson, T., Spencer, J. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. A Subgrid Stress Model with Tensor Basis Convolutional Neural Networks: Analysis and Integration AIAA AMER INST AERONAUTICS & ASTRONAUTICS Wu, A., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Turbulent mixing in transcritical and supercritical carbon-dioxide free-shear and boundary layer flows AIAA AMER INST AERONAUTICS & ASTRONAUTICS Song, H., Chandra, A., Dai, S., Ghate, A. S., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Computational Aeroacoustic Study of Coannular Nozzles with Internal Mixing Geometries at High Transonic Mach Numbers AIAA AMER INST AERONAUTICS & ASTRONAUTICS Wu, G., Martin, O. G., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Assessment of High Resolution Numerical Methods for Two Phase Shear Layers AIAA AMER INST AERONAUTICS & ASTRONAUTICS Barbeau, Z., Lele, S. K. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Wavelet-based pressure decomposition for airfoil noise in low-Mach number flows PHYSICS OF FLUIDS Kang, D., Lee, S., Brouzet, D., Lele, S. K. K. 2023; 35 (7)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Assessment of diffuse-interface methods for compressible multiphase fluid flows and elastic-plastic deformation in solids JOURNAL OF COMPUTATIONAL PHYSICS Jain, S. S., Adler, M. C., West, J. R., Mani, A., Moin, P., Lele, S. K. 2023; 475
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Unstructured Large-Eddy Simulations of Rectangular Jet Screech: Assessment and Validation AIAA JOURNAL Jun Wu, G., Lele, S. K., Jeun, J., Gustavsson, J., Sellappan, P., Kumar, R. 2022
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Scalable parallel linear solver for compact banded systems on heterogeneous architectures JOURNAL OF COMPUTATIONAL PHYSICS Song, H., Matsuno, K. V., West, J. R., Subramaniam, A., Ghate, A. S., Lele, S. K. 2022; 468
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Aeroacoustics of Twin Rectangular Jets Including Screech: Large-Eddy Simulations with Experimental Validation AIAA JOURNAL Jeun, J., Karnam, A., Wu, G., Lele, S. K., Baier, F., Gutmark, E. J. 2022
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Analysis of second moments and their budgets for Richtmyer-Meshkov instability and variable-density turbulence induced by reshock PHYSICAL REVIEW FLUIDS Wong, M., Baltzer, J. R., Livescu, D., Lele, S. K. 2022; 7 (4)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Optimal closed-loop wake steering - Part 2: Diurnal cycle atmospheric boundary layer conditions WIND ENERGY SCIENCE Howland, M. F., Ghate, A. S., Quesada, J., Martinez, J., Zhong, W., Larranaga, F., Lele, S. K., Dabiri, J. O. 2022; 7 (1): 345-365
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Subgrid-scale pressure field of scale-enriched large eddy simulations using Gabor modes PHYSICAL REVIEW FLUIDS Hass, R. D., Ghate, A. S., Lele, S. K. 2021; 6 (12)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Settling of two-way momentum and energy coupled particles subject to Boussinesq and non-Boussinesq heating THEORETICAL AND COMPUTATIONAL FLUID DYNAMICS Horwitz, J. A. K., Ganguli, S., Lele, S. K., Mani, A. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Homogenized Flux-Body Force Treatment of Compressible Viscous Porous Wall Boundary Conditions AIAA JOURNAL Huang, D. Z., Wong, M., Lele, S. K., Farhat, C. 2021; 59 (6): 2045-2059
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Optimal closed-loop wake steering - Part 1: Conventionally neutral atmospheric boundary layer conditions WIND ENERGY SCIENCE Howland, M. F., Ghate, A. S., Lele, S. K., Dabiri, J. O. 2020; 5 (4): 1315–38
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited ENERGIES West, J. R., Lele, S. K. 2020; 13 (5)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Effect of tip spacing, thrust coefficient and turbine spacing in multi-rotor wind turbines and farms WIND ENERGY SCIENCE Ghaisas, N. S., Ghate, A. S., Lele, S. K. 2020; 5 (1): 51–72
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Modelling of jet noise: a perspective from large-eddy simulations. Philosophical transactions. Series A, Mathematical, physical, and engineering sciences Bres, G. A., Lele, S. K. 2019; 377 (2159): 20190081
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. A high-order weighted compact high resolution scheme with boundary closures for compressible turbulent flows with shocks JOURNAL OF COMPUTATIONAL PHYSICS Subramaniam, A., Wong, M., Lele, S. K. 2019; 397
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. High-resolution Navier-Stokes simulations of Richtmyer-Meshkov instability with reshock PHYSICAL REVIEW FLUIDS Wong, M., Livescu, D., Lele, S. K. 2019; 4 (10)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Low Mach, compressibility, and finite size effects of localized uniform heat sources in a gas THEORETICAL AND COMPUTATIONAL FLUID DYNAMICS Ganguli, S., Lele, S. K. 2019; 33 (3-4): 341–58
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Wind farm power optimization through wake steering. Proceedings of the National Academy of Sciences of the United States of America Howland, M. F., Lele, S. K., Dabiri, J. O. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Drag of a heated sphere at low Reynolds numbers in the absence of buoyancy JOURNAL OF FLUID MECHANICS Ganguli, S., Lele, S. K. 2019; 869: 264–91
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Modal analysis of the laminar boundary layer instability and tonal noise of an airfoil at Reynolds number 150,000 INTERNATIONAL JOURNAL OF AEROACOUSTICS Sanjose, M., Towne, A., Jaiswal, P., Moreau, S., Lele, S., Mann, A. 2019; 18 (2-3): 317–50
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. A unified high-order Eulerian method for continuum simulations of fluid flow and of elastic-plastic deformations in solids JOURNAL OF COMPUTATIONAL PHYSICS Ghaisas, N. S., Subramaniam, A., Lele, S. K. 2018; 371: 452–82
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Importance of the nozzle-exit boundary-layer state in subsonic turbulent jets JOURNAL OF FLUID MECHANICS Bres, G. A., Jordan, P., Jaunet, V., Le Rallic, M., Cavalieri, A. V. G., Towne, A., Lele, S. K., Colonius, T., Schmidt, O. T. 2018; 851: 83–124
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. High-Order Eulerian Simulations of Multimaterial Elastic-Plastic Flow JOURNAL OF FLUIDS ENGINEERING-TRANSACTIONS OF THE ASME Subramaniam, A., Ghaisas, N. S., Lele, S. K. 2018; 140 (5)
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Influence of the horizontal component of Earth's rotation on wind turbine wakes IOP IOP PUBLISHING LTD. Howland, M. F., Ghate, A. S., Lele, S. K. 2018
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Large-eddy simulation study of multi-rotor wind turbines IOP IOP PUBLISHING LTD. Ghaisas, N. S., Ghate, A. S., Lele, S. K. 2018
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Localized artificial diffusivity scheme for deflagrations and detonation waves COMPUTERS & FLUIDS Lee, C., Lele, S. K. 2017; 159: 33–52
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. High-order localized dissipation weighted compact nonlinear scheme for shock- and interface-capturing in compressible flows JOURNAL OF COMPUTATIONAL PHYSICS Wong, M. L., Lele, S. K. 2017; 339: 179-209
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Unstructured Large-Eddy Simulations of Supersonic Jets AIAA JOURNAL Bres, G. A., Ham, F. E., Nichols, J. W., Lele, S. K. 2017; 55 (4): 1164-1184
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Instability waves in high-speed jets: near-and far-field DNS/LES data analysis INTERNATIONAL JOURNAL OF AEROACOUSTICS Ryu, J., Lele, S. K. 2015; 14 (3-4): 643-673
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Stabilization of a hypersonic boundary layer using a felt-metal porous coating JOURNAL OF FLUID MECHANICS Tritarelli, R. C., Lele, S. K., Fedorov, A. 2015; 769: 729-739
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
+
+1. Linear and nonlinear modelling of a theoretical travelling-wave thermoacoustic heat engine JOURNAL OF FLUID MECHANICS Scalo, C., Lele, S. K., Hesselink, L. 2015; 766
+
+    게시 페이지: <https://profiles.stanford.edu/8749>
 
 ## Stanford University — Wendy Gu
 
@@ -2968,11 +3412,13 @@ Hanson Research Group · 논문·원고 20건 · 기타 성과 0건 · 상태: p
 
 ## Stanford University — Reginald Mitchell
 
-Heterogeneous Combustion Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Heterogeneous Combustion Lab · 논문·원고 71건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 71건을 옮김(화면 문구 기준, 사람 검수 전). 로스터의 hanson.stanford.edu는 Ronald Hanson 교수 연구실이라 다른 사람. Stanford Profiles(Reginald E. Mitchell) 논문 탭에서 목록을 복사함. 목록 중 'Symptomatic Myocardial Bridging…'(Mitchell, R. S.)은 프로필에 잘못 연결된 의학 논문으로 보임.
+
+출처: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
 
 출처: <https://hanson.stanford.edu/>
 
@@ -2984,13 +3430,297 @@ Heterogeneous Combustion Lab · 논문·원고 0건 · 기타 성과 0건 · 상
 
 출처: <https://meintranet.stanford.edu/design-group-intranet>
 
+1. Numerical approaches for thermochemical conversion of char PROGRESS IN ENERGY AND COMBUSTION SCIENCE Haugen, N. L., Loong, B., Mitchell, R. E. 2022; 91
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. High Heating Rate Devolatilization Kinetics of Pulverized Biomass Fuels ENERGY & FUELS Johansen, J. M., Jensen, P. A., Glarborg, P., De Martini, N., Ek, P., Mitchell, R. E. 2018; 32 (12): 12955–61
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Insights into Sulfur Uptake by Solid Sorbents from Fossil Fuels and Biomass: Revisiting C-H-O Ternary Diagrams ENERGY & FUELS Johnson, D. U., Mitchell, R. E., Gur, T. M. 2018; 32 (12): 12066–80
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Comprehensive Char Particle Gasification Model Adequate for Entrained-Flow and Fluidized-Bed Gasifiers ENERGY & FUELS Tilghman, M. B., Haugen, N. E., Mitchell, R. E. 2017; 31 (3): 2164-2174
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Impact of Co-firing Coal and Biomass on Mixed Char Reactivity under Gasification Conditions ENERGY & FUELS Tilghman, M. B., Mitchell, R. E. 2016; 30 (3): 1708-1719
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Symptomatic Myocardial Bridging in D-Transposition of the Great Arteries Post-Arterial Switch JACC: Case Reports, Vol 8, Iss , Pp 101730- (2023) Vaikunth, S. S., Murphy, D. J., Tremmel, J. A., Schnittger, I., Mitchell, R. S., Maeda, K., Rogers, I. S. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Extension of apparent devolatilization kinetics from thermally thin to thermally thick particles in zero dimensions for woody biomass ENERGY Johansen, J. M., Jensen, P. A., Glarborg, P., Mancini, M., Weber, R., Mitchell, R. E. 2016; 95: 279-290
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Devolatilization kinetics of woody biomass at short residence times and high heating rates and peak temperatures APPLIED ENERGY Johansen, J. M., Gadsboll, R., Thomsen, J., Jensen, P. A., Glarborg, P., Ek, P., De Martini, N., Mancini, M., Weber, R., Mitchell, R. E. 2016; 162: 245-256
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling defect transport during Cu oxidation CORROSION SCIENCE Goldstein, E. A., Guer, T. M., Mitchell, R. E. 2015; 99: 53-65
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Coal and biomass char reactivities in gasification and combustion environments COMBUSTION AND FLAME Tilghman, M. B., Mitchell, R. E. 2015; 162 (9): 3220-3235
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling radiation in particle clouds: on the importance of inter-particle radiation for pulverized solid fuel combustion HEAT AND MASS TRANSFER Haugen, N. E., Mitchell, R. E. 2015; 51 (7): 991-999
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. A comprehensive model for char particle conversion in environments containing O-2 and CO2 COMBUSTION AND FLAME Haugen, N. E., Mitchell, R. E., Tilghman, M. B. 2015; 162 (4): 1455-1463
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. An experimental study of the reactivity of cellulosic-based chars from wastes FUEL Sorum, L., Campbell, P. A., Haugen, N. E., Mitchell, R. E. 2014; 130: 306-314
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. The conversion mode of a porous carbon particle during oxidation and gasification COMBUSTION AND FLAME Haugen, N. E., Tilghman, M. B., Mitchell, R. E. 2014; 161 (2): 612-619
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling Power Production in a Tubular Carbon Fuel Cell IONIC AND MIXED CONDUCTING CERAMICS 9 Johnson, D. U., Mitchell, R. E., Guer, T. M. 2014; 61 (1): 235-243
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling of experimental results for carbon utilization in a carbon fuel cell JOURNAL OF POWER SOURCES Alexander, B. R., Mitchell, R. E., Guer, T. M. 2013; 228: 132-140
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Characterizing char particle fragmentation during pulverized coal combustion PROCEEDINGS OF THE COMBUSTION INSTITUTE Tilghman, M. B., Mitchell, R. E. 2013; 34: 2461-2469
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling Heat Transfer Effects In a Solid Oxide Carbon Fuel Cell Symposium on Batteries and Energy Technol Joint Gen Sess in Honor of James McBreen held during the PRiME Joint Int Meeting of the Electrochem-Soc and the Electrochem-Soc-of-Japan ARMSTRONG, G. J., Alexander, B. R., Mitchell, R. E., Guer, T. M. 2013: 143–50
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. DEVELOPMENT OF A SYSTEM FOR THE STUDY OF SOLID FUEL CONVERSION UNDER SUPERCRITICAL WATER CONDITIONS ASME International Mechanical Engineering Congress and Exposition Kim, B., Mitchell, R. E. 2013: 993–1003
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Oxy-combustion of solid fuels in a carbon fuel cell PROCEEDINGS OF THE COMBUSTION INSTITUTE Alexander, B. R., Mitchell, R. E., Guer, T. M. 2013; 34: 3445-3452
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Experimental and Modeling Study of Biomass Conversion in a Solid Carbon Fuel Cell JOURNAL OF THE ELECTROCHEMICAL SOCIETY Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012; 159 (3): B347-B354
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Coal and Biomass Utilization in Solid Oxide Fuel Cells International Symposia on Electrochemical Utilization of Solid Fuels Mitchell, R. E. 2012: 3–28
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Hydrogen and Electricity from Carbon in a Coupled Steam-Carbon-Air Fuel Cell International Symposia on Electrochemical Utilization of Solid Fuels Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012: 69–80
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Viability of Coupled Steam-Carbon-Air Fuel Cell Concept for Spontaneous Co-Production of Hydrogen and Electrical Power JOURNAL OF THE ELECTROCHEMICAL SOCIETY Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012; 159 (12): F810-F818
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Model of Carbon Utilization in a Carbon Fuel Cell International Symposia on Electrochemical Utilization of Solid Fuels Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012: 45–55
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Feasibility of hydrogen production in a steam-carbon electrochemical cell 17th International Conference on Solid State Ionics Lee, A. C., Mitchell, R. E., Guer, T. M. 2011: 607–10
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Steam-Carbon Fuel Cell Concept for Cogeneration of Hydrogen and Electrical Power JOURNAL OF THE ELECTROCHEMICAL SOCIETY Alexander, B. R., Mitchell, R. E., Guer, T. M. 2011; 158 (5): B505-B513
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Biomass Conversion in a Solid Oxide Fuel Cell 12th International Symposium on Solid Oxide Fuel Cells (SOFC) Alexander, B. R., Mitchell, R. E., Guer, T. M. 2011: 2685–92
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Chemical kinetics of copper oxide reduction with carbon monoxide PROCEEDINGS OF THE COMBUSTION INSTITUTE Goldstein, E. A., Mitchell, R. E. 2011; 33: 2803-2810
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Carbon-Free Hydrogen Production in a Steam-Carbon Electrochemical Cell Symposium on Electrochemical Technologies for Hydrogen Production held during the 217th Meeting of the Electrochemical-Society Alexander, B. R., Lee, A. C., Mitchell, R. E., Guer, T. M. 2010: 67–76
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Thermodynamic analysis of gasification-driven direct carbon fuel cells JOURNAL OF POWER SOURCES Lee, A. C., Mitchell, R. E., Gur, T. M. 2009; 194 (2): 774-785
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling of CO2 Gasification of Carbon for Integration with Solid Oxide Fuel Cells AICHE JOURNAL Lee, A. C., Mitchell, R. E., Guer, T. M. 2009; 55 (4): 983-992
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Modeling char oxidation behavior under Zone II burning conditions at elevated pressures COMBUSTION AND FLAME Ma, L., Mitchell, R. 2009; 156 (1): 37-50
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Direct carbon conversion in a helium fluidized bed fuel cell 16th International Conference on Solid State Ionics Li, S., Lee, A. C., Mitchell, R. E., Guer, T. M. 2008: 1549–52
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. The impact of the distributions of surface oxides and their migration on characterization of the heterogeneous carbon-oxygen reaction COMBUSTION AND FLAME Campbell, P. A., Mitchell, R. E. 2008; 154 (1-2): 47-66
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Conversion of solid carbonaceous fuels in a fluidized bed fuel cell ELECTROCHEMICAL AND SOLID STATE LETTERS Lee, A. C., Li, S., Mitchell, R. E., Guer, T. M. 2008; 11 (2): B20-B23
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. On the burning behavior of pulverized coal chars COMBUSTION AND FLAME Mitchell, R. E., Ma, L., Kim, B. 2007; 151 (3): 426-436
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Characterization of coal char and biomass char reactivities to oxygen 29th International Combustion Symposium Campbell, P. A., Mitchell, R. E., Ma, L. Q. 2002: 519–526
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. An intrinsic kinetics-based, particle-population balance model for char oxidation during pulverized coal combustion 28th International Symposium on Combustion Mitchell, R. E. 2000: 2261–2270
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Release of inorganic material during coal devolatilization COMBUSTION AND FLAME Baxter, L. L., Mitchell, R. E., Fletcher, T. H. 1997; 108 (4): 494-502
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Nitrogen release during coal combustion ENERGY & FUELS Baxter, L. L., Mitchell, R. E., Fletcher, T. H., Hurt, R. H. 1996; 10 (1): 188-196
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. The impact of fragmentation on char conversion during pulverized coal combustion TWENTY-SIXTH SYMPOSIUM (INTERNATIONAL) ON COMBUSTION, VOLS 1 AND 2 Mitchell, R. E., Akanetuk, A. E. 1996: 3137-3144
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. The temperature, burning rates and char character of pulverised coal particles prepared from maceral concentrates Twenty-Fourth Symposium on Combustion Wall, T. F., Tate, A. G., Bailey, J. G., Jeness, L. G., Mitchell, R. E., Hurt, R. H. 1992: 1207–1215
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. THE RELEASE OF IRON DURING THE COMBUSTION OF ILLINOIS NO-6 COAL COMBUSTION AND FLAME Baxter, L. L., Mitchell, R. E. 1992; 88 (1): 1-14
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. On the combustion kinetics of heterogeneous char particle populations Twenty-Fourth Symposium on Combustion Hurt, R. H., Mitchell, R. E. 1992: 1233–1241
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Unified high-temperature char combustion kinetics for a suite of coals of various rank Twenty-Fourth Symposium on Combustion Hurt, R. H., Mitchell, R. E. 1992: 1243–1250
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. ON THE COMBUSTION KINETICS OF HETEROGENEOUS CHAR PARTICLE-POPULATIONS AMER CHEMICAL SOC Hurt, R. H., Mitchell, R. E. 1991: 26-FUEL
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. The effect of CO conversion in the boundary layers surrounding pulverized-coal char particles Twenty-Third Symposium (International) on Combustion Mitchell, R. E., Kee, R. J., Glarborg, P., Coltrin, M. E. 1991: 1169–1176
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Variations in the temperatures of coal-char particles during combustion: A consequence of particle-to-particle variations in ASH-content Twenty-Third Symposium (International) on Combustion Mitchell, R. E. 1991: 297–1304
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. NUMERICAL-SOLUTION OF CONFINED AXISYMMETRIC LAMINAR DIFFUSION FLAMES 2ND WORKSHOP ON ADAPTIVE COMPUTATIONAL METHODS FOR PARTIAL DIFFERENTIAL EQUATIONS Smooke, M. D., Mitchell, R. E., Keyes, D. E. SIAM 1989: 125–150
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. THE INFLUENCE OF THE MINERAL MATTER CONTENT OF COAL ON THE TEMPERATURES AND BURNING RATES OF CHAR PARTICLES DURING PULVERIZED COAL COMBUSTION 6TH ANNUAL INTERNATIONAL PITTSBURGH COAL CONF Mitchell, R. E. 1989: 32–41
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. THE RELEASE OF IRON DURING THE COMBUSTION OF ILLINOIS =6 COAL 6TH ANNUAL INTERNATIONAL PITTSBURGH COAL CONF Baxter, L. L., Mitchell, R. E. 1989: 64–73
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. NUMERICAL-SOLUTION OF 2-DIMENSIONAL AXISYMMETRIC LAMINAR DIFFUSION FLAMES COMBUSTION SCIENCE AND TECHNOLOGY Smooke, M. D., Mitchell, R. E., Keyes, D. E. 1989; 67 (4-6): 85-122
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. RATES AND MECHANISMS OF COMBUSTION OF PULVERIZED COAL CHARS 1989 REVIEW MEETING OF THE ADVANCED RESEARCH AND TECHNOLOGY DEVELOPMENT DIRECT UTILIZATION, AND INSTRUMENTATION AND DIAGNOSTICS CONTRACTORS Mitchell, R. E., HARDESTY, D. R. 1989: 33–42
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. EVIDENCE FOR FORMATION OF CO2 IN THE VICINITY OF BURNING PULVERIZED CARBON PARTICLES COMBUSTION AND FLAME WATERS, B. J., Squires, R. G., Laurendeau, N. M., Mitchell, R. E. 1988; 74 (1): 91-106
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Experimentally determined overall burning rates of pulverized-coal chars in specified O2 and CO2 environments Twenty-First Symposuim (International on Combustion) Mitchell, R. E. 1988: 173–181
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Solution of Two-Dimensional Axisymmetric Laminar Diffusion Flames by Adaptive Boundary Value Methods Mathematical Modeling in Combustion and Related Topics Smooke, M. D., Turnbull, A. A., Mitchell, R. E., Keyes, D. E. 1988: 261–300
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. EXPERIMENTALLY DETERMINED OVERALL BURNING RATES OF COAL CHARS COMBUSTION SCIENCE AND TECHNOLOGY Mitchell, R. E. 1987; 53 (2-3): 165-186
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. DETERMINATION OF OVERALL KINETIC RATES AND OXYGEN REACTION ORDER FOR SARAN CHAR COMBUSTION AMER CHEMICAL SOC Mitchell, R. E., WATERS, B. J., Squires, R. G., Laurendeau, N. M. 1986: 2-FUEL
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Simultaneous in situ measurement of the size, temperature and velocity of particles in a combustion environment Twentieth Symposium (International) on Combustion Tichenor, D. A., Mitchell, R. E., Hencken, K. R., Niksa, S. 1985: 1213–1221
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. OPTICALLY DETERMINED TEMPERATURES, SIZES, AND VELOCITIES OF INDIVIDUAL CARBON PARTICLES UNDER TYPICAL COMBUSTION CONDITIONS COMBUSTION AND FLAME Niksa, S., Mitchell, R. E., Hencken, K. R., Tichenor, D. A. 1985; 60 (2): 183-193
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. TEMPERATURE-MEASUREMENTS OF SINGLE PULVERIZED-FUEL PARTICLES BY 2-COLOR PYROMETRY ELECTROCHEMICAL SOC INC Mitchell, R. E., Niksa, S., McLean, W. J. 1983: C106–C106
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Toward a comprehensive chemical kinetic mechanism for the oxidation of acetylene: Comparison of model predictions with results from flame and shock tube experiments Nineteenth Symposium (International) on Combustion Miller, J. A., Mitchell, R. E., Smooke, M. D., Kee, R. J. 1982
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. On the temperature and reaction rate of burning pulverized fuels Nineteenth Symposium (International) on Combustion Mitchell, R. E., McLean, W. J. 1982: 1113–1122
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. NITRIC-OXIDE AND HYDROGEN-CYANIDE FORMATION IN LAMINAR METHANE-AIR DIFFUSION FLAMES COMBUSTION SCIENCE AND TECHNOLOGY Mitchell, R. E., SAROFIM, A. F., Yu, R. 1980; 21 (3-4): 157-167
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. PARTIAL EQUILIBRIUM IN THE REACTION ZONE OF METHANE-AIR DIFFUSION FLAMES COMBUSTION AND FLAME Mitchell, R. E., SAROFIM, A. F., CLOMBURG, L. A. 1980; 37 (2): 201-206
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. EXPERIMENTAL AND NUMERICAL INVESTIGATION OF CONFINED LAMINAR DIFFUSION FLAMES COMBUSTION AND FLAME Mitchell, R. E., SAROFIM, A. F., CLOMBURG, L. A. 1980; 37 (3): 227-244
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. COMPARISON OF RAMAN AND THERMOCOUPLE TEMPERATURE-MEASUREMENTS IN FLAMES COMBUSTION AND FLAME SCHOENUNG, S. M., Mitchell, R. E. 1979; 35 (2): 207-211
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. Overall kinetic parameters for combustion of a highly non-spherical carbon char Twenty-Second Symposium (International) on Combustion Walters, B. J., Mitchell, R. E., Squires, R. G., Laurendeau, N. M. : 17–27
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. On the products of the heterogeneous oxidation reaction at the surfaces of burning coal char particles Twenty-Second Symposium (International) on Combustion Mitchell, R. E. : 69–78
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
+1. NUMERICAL SOLUTION OF A CONFINED LAMINAR DIFFUSION FLAME Elliptic Problem Solvers Conference Smooke, M. D., Mitchell, R. E., Grcar, J. F. 1984: 557–568
+
+    게시 페이지: <https://profiles.stanford.edu/reginald-mitchell?tab=publications>
+
 ## Stanford University — Steve Jones
 
-High Performance Computing Center (HPCC) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+High Performance Computing Center · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Steve Jones는 HPC 센터 디렉터이자 연구원(교수 아님)으로, HPCC 사이트와 Stanford Profiles 어디에도 논문 목록이 없음.
 
 출처: <https://hpcc.stanford.edu/>
 
@@ -3298,15 +4028,21 @@ Assistive Robotics and Manipulation Laboratory (ARM) · 논문·원고 37건 · 
 
 ## Stanford University — David Kelley
 
-Life Design Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Life Design Lab · 논문·원고 1건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 1건을 옮김(화면 문구 기준, 사람 검수 전). Stanford Profiles(David Kelley, ME 교수)에는 논문이 1건(HBR 2012)만 실려 있어 그것만 복사함. 로스터의 Life Design Lab 사이트에는 논문 목록이 없음.
+
+출처: <https://profiles.stanford.edu/david-kelley>
 
 출처: <https://lifedesignlab.stanford.edu/>
 
 출처: <https://share.hsforms.com/12VNB77yKSY60BhiikNN7fw4uqeq>
+
+1. Reclaim Your Creative Confidence HARVARD BUSINESS REVIEW Kelley, T., Kelley, D. 2012;90
+
+    게시 페이지: <https://profiles.stanford.edu/david-kelley>
 
 ## Stanford University — Ellen Kuhl
 
@@ -4887,13 +5623,215 @@ Living Matter Lab · 논문·원고 313건 · 기타 성과 0건 · 상태: part
 
 ## Stanford University — Dr. Arun Majumdar
 
-Magic Laboratory · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Magic Laboratory · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). Stanford Profiles(Arun Majumdar, 기계공학과)에 실린 대표 논문 50건(2026~1991)을 모두 복사함. 로스터의 magiclab 주소는 확인하지 않았고 Majumdar 연구실로 검증되지 않음.
+
+출처: <https://profiles.stanford.edu/arun-majumdar>
 
 출처: <https://ieeexplore.ieee.org/document/10342763>
+
+1. Autothermal methane pyrolysis: Scalable heat integration for hydrogen and graphite production. Science (New York, N.Y.) Moise, H., Moll, S., Pathak, S., Martinez-Navarro, J., Varanasi, S., Xu, K., McFarland, E., Majumdar, A., Cargnello, M. 2026; 393 (6815): 1014-1020
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. The Efficiencies and Products of Dilute Methane Oxidation in a Chlorine Radical Photoreactor. Environmental science & technology Randall, R., Kessler, M. I., Jackson, R. B., Majumdar, A. 2026
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Cooperativity Between Free Radicals Promotes Selective Methane Oxidation. Joule Wan, G., Heyer, A. J., Sun, E., Xie, C., Solomon, E. I., Majumdar, A. 2026; 10 (4)
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. A Humidity-Tolerant Photocatalyst for Methane Removal. Environmental science & technology Kessler, M. I., Randall, R., Wan, G., Xu, K., Zhang, Y., Dionne, J. A., Jackson, R. B., Majumdar, A. 2026
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Atmospheric-pressure ammonia synthesis on AuRu catalysts enabled by plasmon-controlled hydrogenation and nitrogen-species desorption NATURE ENERGY Yuan, L., Bourgeois, B. B., Begin, E., Zhang, Y., Dai, A. X., Cheng, Z., Mckeown-Green, A. S., Xue, Z., Cui, Y., Xu, K., Wang, Y., Jones, M. R., Majumdar, A., Bao, J., Dionne, J. A. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Solar and batteries are affordable options for US households NATURE ENERGY Sun, T., Feng, Y., Zanocco, C., Flora, J., Majumdar, A., Rajagopal, R. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Solar and battery can reduce energy costs and provide affordable outage backup for US households NATURE ENERGY Sun, T., Feng, Y., Zanocco, C., Flora, J., Majumdar, A., Rajagopal, R. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. PyOpticon: An Open-Source Python Package for Laboratory Control, Automation, and Visualization CHEMISTRY OF MATERIALS Randall, R., Majumdar, A. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Simultaneous Characterization of In-Plane and Cross-Plane Resistivities in Highly Anisotropic 2D Layered Heterostructures. ACS nano Weng, S., Wang, Y., Price, C., Blackwood, H. R., Choffel, M., Miller, A., Li, R., Chen, M., Lu, P., Ilkhani, S., Majumdar, A., Johnson, D. C., Cronin, S. B. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Requirements for CO2-free hydrogen production at scale JOULE Sun, E., Sarkar, A., Gigantino, M., Randall, R., Jaffer, S., Rojas, J., Zhai, S., Majumdar, A. 2024; 8 (6)
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Cost modeling of photocatalytic decomposition of atmospheric methane and nitrous oxide ENVIRONMENTAL RESEARCH LETTERS Randall, R., Jackson, R. B., Majumdar, A. 2024; 19 (6)
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Spin disorder control of topological spin texture. Nature communications Zhang, H., Shao, Y. T., Chen, X., Zhang, B., Wang, T., Meng, F., Xu, K., Meisenheimer, P., Chen, X., Huang, X., Behera, P., Husain, S., Zhu, T., Pan, H., Jia, Y., Settineri, N., Giles-Donovan, N., He, Z., Scholl, A., N'Diaye, A., Shafer, P., Raja, A., Xu, C., Martin, L. W., Crommie, M. F., Yao, J., Qiu, Z., Majumdar, A., Bellaiche, L., Muller, D. A., Birgeneau, R. J., Ramesh, R. 2024; 15 (1): 3828
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Exploring the potential of non-residential solar to tackle energy injustice NATURE ENERGY Wussow, M., Zanocco, C., Wang, Z., Prabha, R., Flora, J., Neumann, D., Majumdar, A., Rajagopal, R. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Geospatial mapping of distribution grid with machine learning and publicly-accessible multi-modal data. Nature communications Wang, Z., Majumdar, A., Rajagopal, R. 2023; 14 (1): 5006
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Local and utility-wide cost allocations for a more equitable wildfire-resilient distribution grid NATURE ENERGY Wang, Z., Wara, M., Majumdar, A., Rajagopal, R. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Imaging the electron charge density in monolayer MoS2 at the Ångstrom scale. Nature communications Martis, J., Susarla, S., Rayabharam, A., Su, C., Paule, T., Pelz, P., Huff, C., Xu, X., Li, H. K., Jaikissoon, M., Chen, V., Pop, E., Saraswat, K., Zettl, A., Aluru, N. R., Ramesh, R., Ercius, P., Majumdar, A. 2023; 14 (1): 4363
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Fluids and Electrolytes under Confinement in Single-Digit Nanopores. Chemical reviews Aluru, N. R., Aydin, F., Bazant, M. Z., Blankschtein, D., Brozena, A. H., de Souza, J. P., Elimelech, M., Faucher, S., Fourkas, J. T., Koman, V. B., Kuehne, M., Kulik, H. J., Li, H., Li, Y., Li, Z., Majumdar, A., Martis, J., Misra, R. P., Noy, A., Pham, T. A., Qu, H., Rayabharam, A., Reed, M. A., Ritt, C. L., Schwegler, E., Siwy, Z., Strano, M. S., Wang, Y., Yao, Y., Zhan, C., Zhang, Z. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Transport Mediating Core-Shell Photocatalyst Architecture for Selective Alkane Oxidation. Nano letters Xie, C., Sun, E., Wan, G., Zheng, J., Gupta, R., Majumdar, A. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Iron-Poor Ferrites for Low-Temperature CO2 Conversion via Reverse Water-Gas Shift Thermochemical Looping ACS SUSTAINABLE CHEMISTRY & ENGINEERING Rojas, J., Sun, E., Wan, G., Oh, J., Randall, R., Haribal, V., Jung, I., Gupta, R., Majumdar, A. 2022
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermodynamic guiding principles of high-capacity phase transformation materials for splitting H2O and CO2 by thermochemical looping JOURNAL OF MATERIALS CHEMISTRY A Zhai, S., Nam, J., Sai Gautam, G., Lim, K., Rojas, J., Toney, M. F., Carter, E. A., Jung, I., Chueh, W. C., Majumdar, A. 2022
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. The use of poly-cation oxides to lower the temperature of two-step thermochemical water splitting ENERGY & ENVIRONMENTAL SCIENCE Zhai, S., Rojas, J., Ahlborg, N., Lim, K., Toney, M. F., Jin, H., Chueh, W. C., Majumdar, A. 2018; 11 (8): 2172–78
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. A dual-mode textile for human body radiative heating and cooling SCIENCE ADVANCES Hsu, P., Liu, C., Song, A. Y., Zhang, Z., Peng, Y., Xie, J., Liu, K., Wu, C., Catrysse, P. B., Cai, L., Zhai, S., Majumdar, A., Fan, S., Cui, Y. 2017; 3 (11): e1700895
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Heterodyne x-ray diffuse scattering from coherent phonons STRUCTURAL DYNAMICS Kozina, M., Trigo, M., Chollet, M., Clark, J. N., Glownia, J. M., Gossard, A. C., Henighan, T., Jiang, M. P., Lu, H., Majumdar, A., Zhu, D., Reis, D. A. 2017; 4 (5): 054305
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Evaluation of a Silicon Sr-90 Betavoltaic Power Source SCIENTIFIC REPORTS Dixon, J., Rajan, A., Bohlemann, S., Coso, D., Upadhyaya, A. D., Rohatgi, A., Chu, S., Majumdar, A., Yee, S. 2016; 6
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Sr Betavoltaic Power Source. Scientific reports Dixon, J., Rajan, A., Bohlemann, S., Coso, D., Upadhyaya, A. D., Rohatgi, A., Chu, S., Majumdar, A., Yee, S. 2016; 6: 38182-?
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Elucidating the synergistic mechanism of nickel-molybdenum electrocatalysts for the hydrogen evolution reaction MRS COMMUNICATIONS Mckay, I. S., Schwalbe, J. A., Goodman, E. D., Willis, J. J., Majumdar, A., Cargnello, M. 2016; 6 (3): 241-246
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Label-Free Electrical Detection of Enzymatic Reactions in Nanochannels. ACS nano Duan, C., Alibakhshi, M. A., Kim, D., Brown, C. M., Craik, C. S., Majumdar, A. 2016; 10 (8): 7476-7484
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Nanoscale thermal transport. II. 2003-2012 APPLIED PHYSICS REVIEWS Cahill, D. G., Braun, P. V., Chen, G., Clarke, D. R., Fan, S., Goodson, K. E., Keblinski, P., King, W. P., Mahan, G. D., Majumdar, A., Maris, H. J., Phillpot, S. R., Pop, E., Shi, L. 2014; 1 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Crossover from incoherent to coherent phonon scattering in epitaxial oxide superlattices NATURE MATERIALS Ravichandran, J., Yadav, A. K., Cheaito, R., Rossen, P. B., Soukiassian, A., Suresha, S. J., Duda, J. C., Foley, B. M., Lee, C., Zhu, Y., Lichtenberger, A. W., Moore, J. E., Muller, D. A., Schlom, D. G., Hopkins, P. E., Majumdar, A., Ramesh, R., Zurbuchen, M. A. 2014; 13 (2): 168-172
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Opportunities and challenges for a sustainable energy future NATURE Chu, S., Majumdar, A. 2012; 488 (7411): 294-303
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Nanostructured Thermoelectrics: Big Efficiency Gains from Small Features ADVANCED MATERIALS Vineis, C. J., Shakouri, A., Majumdar, A., Kanatzidis, M. G. 2010; 22 (36): 3970-3980
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Nanowires for Enhanced Boiling Heat Transfer NANO LETTERS Chen, R., Lu, M., Srinivasan, V., Wang, Z., Cho, H. H., Majumdar, A. 2009; 9 (2): 548-553
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Enhanced thermoelectric performance of rough silicon nanowires NATURE Hochbaum, A. I., Chen, R., Delgado, R. D., Liang, W., Garnett, E. C., Najarian, M., Majumdar, A., Yang, P. 2008; 451 (7175): 163-U5
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermoelectricity in molecular junctions SCIENCE Reddy, P., Jang, S., Segalman, R. A., Majumdar, A. 2007; 315 (5818): 1568-1571
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Rectification of ionic current in a nanofluidic diode NANO LETTERS Karnik, R., Duan, C., Castelino, K., Daiguji, H., Majumdar, A. 2007; 7 (3): 547-551
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Solid-state thermal rectifier SCIENCE Chang, C. W., Okawa, D., Majumdar, A., Zettl, A. 2006; 314 (5802): 1121-1124
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermal conductivity reduction and thermoelectric figure of merit increase by embedding nanoparticles in crystalline semiconductors PHYSICAL REVIEW LETTERS Kim, W., Zide, J., Gossard, A., Klenov, D., Stemmer, S., Shakouri, A., Majumdar, A. 2006; 96 (4)
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermal conductance and thermopower of an individual single-wall carbon nanotube NANO LETTERS Yu, C. H., Shi, L., Yao, Z., Li, D. Y., Majumdar, A. 2005; 5 (9): 1842-1846
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. DNA translocation in inorganic nanotubes NANO LETTERS Fan, R., Karnik, R., Yue, M., Li, D. Y., Majumdar, A., Yang, P. D. 2005; 5 (9): 1633-1637
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Electrostatic control of ions and molecules in nanofluidic transistors NANO LETTERS Karnik, R., Fan, R., Yue, M., Li, D. Y., Yang, P. D., Majumdar, A. 2005; 5 (5): 943-948
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. A 2-D microcantilever array for multiplexed biomolecular analysis JOURNAL OF MICROELECTROMECHANICAL SYSTEMS Yue, M., Lin, H., Dedrick, D. E., Satyanarayana, S., Majumdar, A., Bedekar, A. S., Jenkins, J. W., Sundaram, S. 2004; 13 (2): 290-299
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermoelectricity in semiconductor nanostructures SCIENCE Majumdar, A. 2004; 303 (5659): 777-778
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermal conductivity of individual silicon nanowires APPLIED PHYSICS LETTERS Li, D. Y., Wu, Y. Y., Kim, P., Shi, L., Yang, P. D., Majumdar, A. 2003; 83 (14): 2934-2936
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Nanoscale thermal transport JOURNAL OF APPLIED PHYSICS Cahill, D. G., FORD, W. K., Goodson, K. E., Mahan, G. D., Majumdar, A., Maris, H. J., Merlin, R., Phillpot, S. R. 2003; 93 (2): 793-818
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermometry and thermal transport in micro/nanoscale solid-state devices and structures JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Cahill, D. G., Goodson, K. E., Majumdar, A. 2002; 124 (2): 223-241
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Thermal transport measurements of individual multiwalled nanotubes PHYSICAL REVIEW LETTERS Kim, P., Shi, L., Majumdar, A., McEuen, P. L. 2001; 87 (21)
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Bioassay of prostate-specific antigen (PSA) using microcantilevers NATURE BIOTECHNOLOGY Wu, G. H., Datar, R. H., Hansen, K. M., Thundat, T., Cote, R. J., Majumdar, A. 2001; 19 (9): 856-860
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. Scanning thermal microscopy ANNUAL REVIEW OF MATERIALS SCIENCE Majumdar, A. 1999; 29: 505-585
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. MICROSCALE HEAT-CONDUCTION IN DIELECTRIC THIN-FILMS JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Majumdar, A. 1993; 115 (1): 7-16
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
+
+1. FRACTAL MODEL OF ELASTIC-PLASTIC CONTACT BETWEEN ROUGH SURFACES JOURNAL OF TRIBOLOGY-TRANSACTIONS OF THE ASME Majumdar, A., BHUSHAN, B. 1991; 113 (1): 1-11
+
+    게시 페이지: <https://profiles.stanford.edu/arun-majumdar>
 
 ## Stanford University — Ali Mani
 
@@ -8028,23 +8966,427 @@ Micro Structures and Sensors Lab · 논문·원고 284건 · 기타 성과 0건 
 
 ## Stanford University — Juan G. Santiago
 
-Microfluidics Laboratory · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Stanford Microfluidics Laboratory · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Santiago 교수의 Stanford Microfluidics Laboratory 구 사이트(web.stanford.edu/group/microfluidics) 논문 페이지에서 주제별 정렬 순서대로 앞 50건을 복사함(페이지 전체는 약 127건 이상, 최신 2018~2020년).
+
+출처: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
 
 출처: <https://microfluidics.stanford.edu/>
 
+1. Ramachandran, A., Hemmatifar, A., Hawks, S. A., Stadermann, M., & Santiago, J. G., (2018) . Self similarities in desalination dynamics and performance using capacitive deionization. Water Research
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Oyarzun, D. I., Hemmatifar, A., Palko, J. W., Stadermann, M., & Santiago, J. G., (2018) . Adsorption and capacitive regeneration of nitrate using inverted capacitive deionization with surfactant functionalized carbon electrodes. Separation and Purification Technology
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Palko, J. W., Oyarzun, D. I., Ha, B., Stadermann, M., & Santiago, J. G., (2018) . Nitrate removal from water using electrostatic regeneration of functionalized adsorbent. Chemical Engineering Journal
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Qu, Y., Campbell, P. G., Hemmatifar, A., Knipe, J. M., Loeb, C. K., Reidy, J. J., Hubert, M. A., Stadermann, M., & Santiago, J. G., (2018) . Charging and Transport Dynamics of a Flow-Through Electrode Capacitive Deionization System. The Journal of Physical Chemistry B
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Hemmatifar, A., Oyarzun, D. I., Palko, J. W.,Hawks, S. A., Stadermann, S., & Santiago, J. G., (2016) . Equilibria model for pH variations and ion adsorption in capacitive deionization electrodes. Water Research
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Qu, Y., Campbell, P. G., Gu, L., Knipe, J. M., Dzenitis, E., Santiago, J. G., & Stadermann, M. (2016). Energy consumption analysis of constantvoltageandconstant current operationsin capacitivedeionization. Desalination, 400, 18-24
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Hemmatifar, A., Palko, J. W., Stadermann, M., & Santiago, J. G. (2016). Energy breakdown in capacitive deionization. Water Research, 104, 303-311
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Hemmatifar, A.; Stadermann, M.; Santiago, J. G. Two-Dimensional Porous Electrode Model for Capacitive Deionization. J. Phys. Chem. C 2015.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Qu,Y., Baumann, T.F., Santiago, J.G., and Stadermann, M. "Characterization of Resistances of a Capacitive Deionization System," Environmental Science & Technology, 2015.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Suss,M.E., Biesheuvel, P.M., Baumann, T.F., Stadermann, M., and Santiago, J.G."In Situ Spatially and Temporally Resolved Measurements of Salt Concentration between Charging Porous Electrodes for Desalination by Capacitive Deionization," Environmental Science & Technology 2014, 48, 2008-2015.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Suss,M.E., Baumann, T.F., Worsley, M.A., Rose, K.A., Jaramillo, T.F., Stadermann, M., and Santiago, J.G."Impedance-based study of capacitive porous carbon electrodes with hierarchical and bimodal porosity" Journal of Power Sources 2013, 241, 266-273.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Suss, M. E., Baumann, T.F., Bourcier, W.L., Spadaccini, C.M., Rose, K.A., Santiago, J.G., and Stadermann, M., "Capacitive desalination with flow-through electrodes," Energy and Environmental Science 2012, 5, 9511-9519.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Ramachandran, A., Huyke, D.A., Sharma, E., Sahoo, M.K., Banaei, N., Pinsky, B.A., Santiago, J. G., "Electric-field-driven microfluidics for rapid CRISPR-based diagnostics and its application to detection of SARS-CoV-2," Preprint, under peer review. 2020.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Eid, C., Santiago, J. G., "Isotachophoresis applied to biomolecular reactions", Lab on a Chip 2018.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Eid, C., Santiago, J. G., "Assay for Listeria monocytogenes cells in whole blood using isotachophoresis and recombinase polymerase amplification", The Analyst 2017.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Eid, C., Santiago, J. G., "Influx and Production Rates in Peak-Mode Isotachophoresis", Analytical Chemistry 2016.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Eid, C., Palko, J. W., Katilius, E., Santiago, J. G., "Rapid SOMAmer-based detection of C-reactive Protein using isotachophoresis and an ionic spacer", Analytical Chemistry 2015.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Qu, Y., Marshall, L. A., Santiago, J. G., "Simultaneous Purification and Fractionation of Nucleic Acids and Proteins from Complex Samples Using Bidirectional Isotachophoresis," Analytical Chemistry 2014
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Shkolnikov, V., Santiago, J. G., "Coupling Isotachophoresis with Affinity Chromatography for Rapid and Selective Purification with High Column Utilization, Part 1: Theory," Analytical Chemistry 2014, 86, 6220-6228.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Shkolnikov, V., Santiago, J. G., "Coupling Isotachophoresis with Affinity Chromatography for Rapid and Selective Purification with High Column Utilization, Part 2: Experimental Study," Analytical Chemistry 2014, 86, 6229–6236
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Han, C.M., Katilius, E., Santiago, J. G., "Increasing hybridization rate and sensitivity of DNA microarrays using isotachophoresis," Lab on a Chip 2014
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Garcia-Schwarz, G., Santiago, J. G., "Rapid High-Specificity microRNA Detection Using a Two-stage Isotachophoresis Assay," Angewandte Chemie 2013,52,1-5.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Eid, C., Garcia-Schwarz, G., Santiago, J. G., "Isotachophoresis with ionic spacer and two-stage separation for high sensitivity DNA hybridization assay," Analyst 2013.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Bahga, S. S., Santiago, J. G., "Coupling isotachophoresis and capillary electrophoresis: a review and comparison of methods," Analyst 2013.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Bahga, S. S., Han, C. M., Santiago, J. G., "Integration of rapid DNA hybridization and capillary zone electrophoresis using bidirectional isotachophoresis," Analyst 2013, 138, 87-90.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Bahga, S. S., Bercovici, M., Santiago, J. G., "Robust and high-resolution simulations of nonlinear electrokinetic processes in variable cross-section channels," Electrophoresis 2012, 33, 3036-3051.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Marshall, L. A., Wu, L. L., Babikian, S., Bachman, M., Santiago, J. G., "Integrated Printed Circuit Board Device for Cell Lysis and Nucleic Acid Extraction," Analytical Chemistry 2012, 84, 9640-9645.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Bercovici, M., Han, C. M., Liao, J. C., Santiago, J. G., "Rapid hybridization of nucleic acids using isotachophoresis," Proceedings of the National Academy of Sciences (PNAS), 2012.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Shkolnikov, V., Bahga, S.S., Santiago, J. G., "Desalination and Hydrogen, Chlorine, and Sodium Hydroxide Production via Electrophoretic Ion Exchange and Precipitation," Phys. Chem. Chem. Phys., 2012, DOI: 10.1039/c2cp42121f
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Garcia-Schwarz, G., Santiago, J. G., "Integration of On-Chip Isotachophoresis and Functionalized Hydrogels for Enhanced-Sensitivity Nucleic Acid Detection," Anal. Chem. 2012.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Rogacs, A., Qu, Y., and Santiago, J. G., "Bacterial RNA Extraction and Purification from Whole Human Blood Using Isotachophoresis," Anal. Chem. 2012.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Bahga, S. S., and Santiago, J. G., "Concentration Cascade of Leading Electrolyte Using Bidirectional Isotachophoresis," Electrophoresis 2012, 33, 1048-1059.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Garcia-Schwarz, G., Rogacs, A., Bahga, S. S., and Santiago, J. G., "On-chip Isotachophoresis for Separation of Ions and Purification of Nucleic Acids," Journal of Visualized Experiments 2012, 61, e3890.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Marshall, L. A., Han, C. M., and Santiago, J. G., "Extraction of DNA from Malaria-Infected Erythrocytes Using Isotachophoresis," Analytical Chemistry 2011, 83, 9715-9718.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. M. Bercovici, G.V. Kaigala, K.E. Mach, C.M. Han, J.C. Liao and J.G. Santiago, "Rapid Detection of Urinary Tract Infections Using Isotachophoresis and Molecular Beacons," Analytical Chemistry 2011, 83, 4110-4117.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. S.S. Bahga, R.D. Chambers, and J.G. Santiago, "Coupled Isotachophoretic Preconcentration and Electrophoretic Separation Using Bidirectional Isotachophoresis," Analytical Chemistry 2011.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. G. Garcia-Schwarz, M. Bercovici, L.A. Marshall, and J.G. Santiago, "Sample dispersion in isotachophoresis," Journal of Fluid Mechanics 2011, 679, 455-475.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. A. Persat, and J.G. Santiago, "MicroRNA Profiling by Simultaneous Selective Isotachophoresis and Hybridization with Molecular Beacons," Analytical Chemistry 2011, 83, 2310-2316.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. S.S. Bahga, G.V. Kaigala, M. Bercovici and J.G. Santiago, "High-sensitivity detection using isotachophoresis with variable cross-section geometry," Electrophoresis 2010.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. A. Persat, R.R. Chivukula, J.T. Mendell and J.G. Santiago, "Quantification of global microRNA abundance by selective isotachophoresis," Analytical Chemistry 2010.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. G.V. Kaigala, M. Bercovici, M. Behnam, D. Elliott, J.G. Santiago, and C.J. Backhouse, "Miniaturized device for isotachophoresis assays," Lab on a Chip 2010. 10, 2242-2250.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. S.S. Bahga, M. Bercovici, and J.G. Santiago, "Ionic strength effects on electrophoretic focusing and separations," Electrophoresis 2010, 31, 910–919.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. M. Bercovici, G.V. Kaigala, and J.G. Santiago, "Method for Analyte Identification Using Isotachophoresis and a Fluorescent Carrier Ampholyte Assay," Analytical Chemistry, 2010.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. M. Bercovici, G.V. Kaigala, C.J. Backhouse, and J.G. Santiago, "Fluorescent Carrier Ampholytes Assay for Portable, Label-Free Detection of Chemical Toxins in Tap Water," Analytical Chemistry, 2010.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. A. Persat, L.A. Marshall, and J.G. Santiago, "Purification of Nucleic Acids from Whole Blood Using Isotachophoresis," Analytical Chemistry, vol. 81, 2009, pp. 9507-9511.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Persat A., and Santiago J.G., "Electrokinetic control of sample splitting at a channel bifurcation using isotachophoresis," New Journal of Physics, vol. 11, 2009, p. 075026.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Schoch R.B., Ronaghi M., and Santiago J.G., "Rapid and selective extraction, isolation, preconcentration, and quantitation of small RNAs from cell lysate using on-chip isotachophoresis," Lab on a Chip, vol. 9, pp. 2145-2152, 2009.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Chambers R. D. and Santiago J.G., "Imaging and Quantification of Isotachophoresis Zones Using Nonfocusing Fluorescent Tracers," Analytical Chemistry, vol. 81, pp. 3022-3028, 2009.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Khurana T.K. and Santiago J.G., "Effects of carbon dioxide on peak mode isotachophoresis: Simultaneous preconcentration and separation," Lab on a Chip, vol. 9, 2009, pp. 1377-1384.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
+1. Bercovici M., Lele S.K., and Santiago J.G., "Open source simulation tool for electrophoretic stacking, focusing, and separation", Journal of Chromatography A, 1216, pp. 1008-1018, 2009.
+
+    게시 페이지: <https://web.stanford.edu/group/microfluidics/Publications/Publications.html>
+
 ## Stanford University — Hai Wang
 
-NanoEnergy Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+NanoEnergy Lab · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Hai Wang 교수 본인 사이트(web.stanford.edu/~haiwang) 논문 페이지에서 저널 논문 125건 중 최신순 50건(2013~2006)을 복사함. 페이지가 2013년 이후 갱신되지 않았고, Stanford Profiles 목록은 동명이인 논문이 섞여 있어 쓰지 않음.
+
+출처: <https://web.stanford.edu/~haiwang/Publications/index.html>
 
 출처: <https://nanoenergy.stanford.edu/>
+
+1. Lieb, S., Wang, H. Height and Phase Mode Imaging of Flame-Generated Nanoparticles Using Atomic Force Microscopy Combustion and Flame submitted 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Xin, Y., Wang, H., Law, C. K. Kinetics of catalytic oxidation of methane, ethane and propane over palladium oxide Combustion and Flame submitted 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Schenk, M. Lieb, S., Vieker, H. Beyer, A., GšlzhŠuser, A. Wang, H., Kohse-Hšinghaus, K. Imaging nano carbon materials – tiniest soot particles in flames are not structurally homogeneous ChemPhysChem 14, pp. 3248 – 3254 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Xin, Y., Lieb, S., Wang, H., Law, C. K. Kinetics of catalytic oxidation of methane over palladium oxide by wire microcalorimetry Journal of Physical Chemistry C 117, pp. 19499–19507 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Wang, H. On potential energy landscape and combustion chemistry modeling Combustion and Flame 160, pp. 222-223 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Camacho, J., Lieb, S., Wang, H. Evolution of size distributions of nascent soot in n- and i-butanol flames Proceedings of the Combustion Institute 34, pp. 1853-1860 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Dames, E., Wang, H. Isomerization kinetics of benzylic and methylphenyl type radicals in single-ring aromatics Proceedings of the Combustion Institute 34, pp. 307-314 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Nikraz, S., Wang, H. Dye sensitized solar cells prepared by flames stabilized on a rotating surface Proceedings of the Combustion Institute 34, pp. 2171-2178 2013
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Nikraz, S., Phares, D. J., Wang, H. Mesoporous titania films prepared by flame stabilized on a rotating surface-Application in dye sensitized solar cells Journal of Physical Chemistry C 116, pp. 5342-5351 2012
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Ji, C.-S., Dames, E., Wang, H., Egolfopoulos, F. N. Propagation and extinction of benzene and alkylated benzene flames Combustion and Flame 159, pp. 1070-1081 2012
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Sirjean, B., Dames, E., Wang H., Tsang, W. Tunneling in hydrogen transfer isomerization of n-alkyl radical Journal of Physical Chemistry A 116, pp. 319-332 2012
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Tolmachoff, E. D., Memarzadeh, S., Wang, H. Nanoporous titania gas sensing films prepared in a premixed stagnation flame Journal of Physical Chemistry C 115, pp. 21620-21628 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Sheen, D. A., Wang, H. The method of uncertainty quantification and minimization using polynomial chaos expansions Combustion and Flame 158, pp. 2358-2374 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Liu, Y., Minofar, B., Desyaterik, Y., Dames, E., Zhu, Z., Cain, J. P., Hopkins, R. J., Gilles, M. K., Wang, H., Jungwirth, P., Laskin, A. Internal structure, hygroscopic and reactive properties of mixed sodium methanesulfonate—sodium chloride particles Physical Chemistry Chemical Physics 13, pp. 11846-11857 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Sheen, D. A., Wang, H. Combustion kinetic modeling using multispecies time-histories in shock-tube oxidation of heptane Combustion and Flame 158, pp. 645-656 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Wang, H. Formation of nascent soot and other condensed-phase materials in flames Proceedings of the Combustion Institute 33, pp. 41-67 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Memarzadeh, S., Tolmachoff, E., Phares, D. J., Wang, H. Properties of nanocrystalline TiO1 synthesized by flame stabilized on a rotating surface Proceedings of the Combustion Institute 33, pp. 1917-1924 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Shimizu, T., Wang, H. Temperature-dependent gas-surface chemical kinetic model for methane ignition catalyzed by in situ generated palladium nanoparticles Proceedings of the Combustion Institute 33, pp. 1859-1866 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Cain, J. P., Camacho, J., Phares, D. J., Wang, H., Laskin, A. Evidence of aliphatics in nascent soot particles formed in premixed ethylene flames Proceedings of the Combustion Institute 33, pp. 533-540 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Ji, C.-S., Sirjean, B., Dames, E., Wang, H., Egolfopoulos, F. N. An experimental and modeling study of the propagation of cyclohexane and mono-alkylated cyclohexane flames Proceedings of the Combustion Institute 33, pp. 971-978 2011
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Cain, J. P., Gassman, P. L., Wang, H., Laskin, A. Micro-FTIR study of soot chemical composition - evidence of aliphatic hydrocarbons on nascent soot surfaces Physical Chemistry Chemical Physics 12, pp. 5206 - 5218 2010
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Taatjes, C. A., Osborn, D. L., Selby, T. M., Meloni, G., Trevitt, A. J., Epifanivskii,E. Krylov, A. I., Sirjean, B., Dames, E., Wang, H. Products of the benzene + O(2P) reaction Journal of Physical Chemistry A 114, pp. 3355-3370 2010
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Dames, E., Sirjean B., Wang, H. Weakly bound carbon-carbon bonds in acenaphthene derivatives and hexaphenylethane Journal of Physical Chemistry A 114, pp. 1161-1168 2010
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Shimizu, T., Abid, A. D., Poskrebyshev, G., Wang, H., Nabity, J., Engel, J., Yu, J., Wickham, D., Van Devener, B., Anderson, S. L., Williams, S. Methane ignition catalyzed by in-situ generated palladium nanoparticles Combustion and Flame 157, pp. 421-435 2010
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Ji, C., Dames, E., Wang, Y. L., Wang, H., Egolfopoulos, F. N. Propagation and extinction of premixed C5-C12 n-alkane flames Combustion and Flame 157, pp. 277-287 2010
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Van Devener, B., Anderson, S. L., Shimizu, T., Wang, H., Nabity, J., Engel, J., Yu, J., Wickham, D., Williams, S. In situ generation of Pd/PdO nanoparticle methane combustion catalyst from a fuel-soluble organometallic precursor Journal of Physical Chemistry C 113, pp. 20632-20639 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Abid, A. D., Camacho, J., Sheen, D. A., Wang, H. Evolution of soot particle size distribution function in burner-stabilized stagnation n-dodecane-oxygen-argon flames Energy & Fuels 23, pp. 4286-4298 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Abid, A. D., Camacho, J., Sheen, D. A., Wang, H. Quantitative measurement of soot particle size distribution in premixed flames—the burner-stabilized stagnation flame approach Combustion and Flame 156, pp. 1862-1870 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Smallbone, A., Liu, W., Law, C.-K., You, X., Wang, H. Experiment and modeling study of laminar flame speed and non-premixed counterflow ignition of n-heptane Proceedings of the Combustion Institute 32, pp. 1245-1252 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Holley, A. T., You, X., Dames, E., Wang, H., Egolfopoulos, F. N. Sensitivity of propagation and extinction of large hydrocarbon flames to fuel diffusion Proceedings of the Combustion Institute 32, pp. 1157-1163 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Tolmachoff, E. D., Abid, A. D., Phares, D. J., Campbell, C. S., Wang, H. Synthesis of nano-phase TiO2 crystalline films over premixed stagnation flames Proceedings of the Combustion Institute 32, pp. 1839-1845 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Sheen, D. A., You, X., Wang, H., L¿vŒs, T. Spectral uncertainty quantification, propagation and optimization of a detailed kinetic model for ethylene combustion Proceedings of the Combustion Institute 32, pp. 535-542 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Abid, A. D., Tolmachoff, E. D., Phares, D. J., Wang, H., Liu, Y., Laskin A. Size distribution and morphology of nascent soot in premixed ethylene flames with and without benzene doping Proceedings of the Combustion Institute 32, pp. 681-688 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. You, X., Egolfopoulos, F. N., Wang, H. Detailed and simplified kinetic models of n-dodecane oxidation: The role of fuel cracking in aliphatic hydrocarbon combustion Proceedings of the Combustion Institute 32, pp. 403-410 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Wang, H. Transport properties of small spherical particles Annals of New York Academy of Science 1161, pp. 484-493 2009
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Abid, A. D., Heinz, N., Tolmachoff, E. D., Phares, D. J., Campbell, C. S., Wang, H. On the evolution of particle size distribution functions of soot in premixed ethylene-oxygen-argon flames Combustion and Flame 154, pp. 775-788 2008
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Liu, Y., Yang, Z., Dessyaterik, Y., Gassman, P. L., Wang, H., Laskin, A. Hygroscopic behavior of substrate deposited aerosols studied by micro-FTIR spectroscopy and complementary methods of particle analysis Analytical Chemistry 80, pp. 633-642 2008
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Liu, Y., Gibson, E. R., Cain, J. P., Wang, H., Grassian, V. H., Laskin, A. Kinetics of heterogeneous reaction of CaCO3 particles with gaseous HNO3 over a wide range of humidity Journal of Physical Chemistry A 112, pp. 1561-1571 2008
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Cathey, C., Cain, J., Wang, H., Gundersen, M. A., Carter, C., Ryan, M. OH production by transient plasma and mechanism of flame ignition and propagation in quiescent methane-air mixtures Combustion and Flame 154, pp. 715-727 2008
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Petrova, M., McGarry, M., Wang, H. A numerical and analytical study of thermally-driven combustion oscillations in a perfectly stirred reactor Journal of Heat Transfer-Transactions of the ASME 130, article 071201 2008
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Liu, Y., Cain, J. P., Wang, H., Laskin, A. Kinetic study of heterogeneous reaction of deliquesced NaCl particles with gaseous HNO3 using particle-on-substrate stagnation flow reactor approach Journal of Physical Chemistry A 111, pp. 10026-10043 2007
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. You, X., Wang, H., Goos, E., Sung, C. J., Klippenstein, S. J. Reaction Kinetics of CO+HO2 -> products: ab initio transition state theory study with master equation modeling Journal of Physical Chemistry A 111, pp. 4031-4042 2007
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Sivaramakrishnan, R., Comandini, A., Tranter, R. S., Brezinsky, K., Davis, S. G., Wang, H. Combustion of CO/H2 mixture at elevated pressures Proceedings of the Combustion Institute 31, pp. 429-437 2007
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Zhao, B., Uchikawa, K., Wang, H. A comparative study of nanoparticles in premixed flames by scanning mobility particle sizer, small angle neutron scattering, and transmission electron microscopy Proceedings of the Combustion Institute 31, pp. 851-860 2007
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Thierley, M., Grotheer, H.-H., Aigner, M., Yang, Z., Abid, A. D., Zhao, B., Wang, H. On existence of nanoparticles below sooting threshold Proceedings of the Combustion Institute 31, pp. 639-647 2007
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Ibarreta, A. F., Sung, C.-J., Wang, H. Experimental characterization of premixed spherical ethylene/air flames under sooting conditions Proceedings of the Combustion Institute 31, pp. 1047-1054 2007
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Li, Z., Wang, H. Molecular dynamics simulation of gas-nanoparticle collisions Physics No. 6, pp. 428-431 2006
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Laskin, A., Wang, H., Robertson, W. H., Cowin, J. P., Ezell, M. J., Finlayson-Pitts, B. J. A new approach to determining gas-particle reaction probabilities and application to the heterogeneous reaction of deliquesced sodium chloride particles with gas-phase hydroxyl radicals Journal of Physical Chemistry A 110, pp. 10619-10627 2006
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Singh, J., Patterson, R. I. A., Kraft, M., Wang, H. Numerical simulation and sensitivity analysis of detailed soot particle size distribution in laminar premixed ethylene flames Combustion and Flame 145, pp. 117-127 2006
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
+
+1. Joshi, A. V., Wang, H. Master equation modeling of wide temperature and pressure dependence of CO + OH ¨ products International Journal of Chemical Kinetics 38, pp. 57-73 2006
+
+    게시 페이지: <https://web.stanford.edu/~haiwang/Publications/index.html>
 
 ## Stanford University — Steven Hartley Collins
 
@@ -11115,21 +12457,211 @@ SHAPE Lab · 논문·원고 95건 · 기타 성과 0건 · 상태: partial
 
 Smart Product Design Laboratory (SPDL) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Karl Gumerlock은 ME 디자인 강사(Lecturer)로, SPDL 사이트와 Stanford Profiles 모두 논문 목록이 없음.
 
 출처: <http://design.stanford.edu/spdl/>
 
 ## Stanford University — Marc Levenston
 
-Soft Tissue Biomechanics Laboratory (STBL) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Soft Tissue Biomechanics Laboratory (STBL) · 논문·원고 47건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 47건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 로스터 URL(SPDL)은 Levenston 교수 연구실이 아님. Stanford Profiles(Marc Levenston, ME 부교수)에서 최신순 48건(2025~2010)을 복사했고 그 이전 항목이 더 있음.
+
+출처: <https://profiles.stanford.edu/marc-levenston>
 
 출처: <http://design.stanford.edu/spdl/>
+
+1. Pediatric Meniscotibial Ligament Complex Anatomy and Biomechanics. Orthopaedic journal of sports medicine van Deursen, W. H., Johnstone, T. M., Cuellar-Montes, A., Baird, D. R., Chan, C. K., Hollyer, I., Rohde, M. S., Tompkins, M., Ellis, H. B., Ganley, T. J., Yen, Y. M., Schmitz, M. R., Pham, N. S., Sherman, S. L., Levenston, M., Shea, K. G. 2025; 13 (9): 23259671251367060
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Texture profile analysis and rheology of plant-based and animal meat. Food research international (Ottawa, Ont.) Dunne, R. A., Darwin, E. C., Perez Medina, V. A., Levenston, M. E., St Pierre, S. R., Kuhl, E. 2025; 205: 115876
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Increasing Spatial Resolution in Photon Counting CT by Exploiting the Non-Linear Partial Volume Effect SPIE-INT SOC OPTICAL ENGINEERING Li, B., Yang, Y., Wang, S., Darwin, E., Stevens, G., Levenston, M., Wang, A. S. 2025
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. The mechanical and sensory signature of plant-based and animal meat. NPJ science of food St Pierre, S. R., Darwin, E. C., Adil, D., Aviles, M. C., Date, A., Dunne, R. A., Lall, Y., Parra Vallecillo, M., Perez Medina, V. A., Linka, K., Levenston, M. E., Kuhl, E. 2024; 8 (1): 94
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Discovering the mechanics of artificial and real meat COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING St Pierre, S. R., Rajasekharan, D., Darwin, E. C., Linka, K., Levenston, M. E., Kuhl, E. 2023; 415
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Validating MRI-Derived Myocardial Stiffness Estimates Using In Vitro Synthetic Heart Models. Annals of biomedical engineering Kolawole, F. O., Peirlinck, M., Cork, T. E., Levenston, M., Kuhl, E., Ennis, D. B. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Contrast solution properties and scan parameters influence the apparent diffusivity of computed tomography contrast agents in articular cartilage. Journal of the Royal Society, Interface Hall, M. E., Wang, A. S., Gold, G. E., Levenston, M. E. 2022; 19 (193): 20220403
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Validation of watershed-based segmentation of the cartilage surface from sequential CT arthrography scans. Quantitative imaging in medicine and surgery Hall, M. E., Black, M. S., Gold, G. E., Levenston, M. E. 2022; 12 (1): 1-14
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Weight-Bearing C-Arm Cone-Beam CT Using a Dynamic Range Reducer (DyRaR): Initial Prototype and Phantom Studies WILEY Bennett, N., Zhang, H., Mueller, K., Fahrig, R., Maier, A., Levenston, M., Gold, G., Wang, A. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Characterizing the transient response of knee cartilage to running: Decreases in cartilage T2 of female recreational runners. Journal of orthopaedic research : official publication of the Orthopaedic Research Society Crowder, H. A., Mazzoli, V., Black, M. S., Watkins, L. E., Kogan, F., Hargreaves, B. A., Levenston, M. E., Gold, G. E. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. On the impact of vessel wall stiffness on quantitative flow dynamics in a synthetic model of the thoracic aorta. Scientific reports Zimmermann, J., Loecher, M., Kolawole, F. O., Bäumler, K., Gifford, K., Dual, S. A., Levenston, M., Marsden, A. L., Ennis, D. B. 2021; 11 (1): 6703
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Rapid volumetric gagCEST imaging of knee articular cartilage at 3 T: evaluation of improved dynamic range and an osteoarthritic population. NMR in biomedicine Watkins, L. E., Rubin, E. B., Mazzoli, V., Uhlrich, S. D., Desai, A. D., Black, M., Ho, G. K., Delp, S. L., Levenston, M. E., Beaupré, G. S., Gold, G. E., Kogan, F. 2020: e4310
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Non-ionic CT Contrast Solutions Rapidly Alter Bovine Cartilage and Meniscus Mechanics. Osteoarthritis and cartilage Baylon, E. G., Crowder, H. A., Gold, G. E., Levenston, M. E. 2020
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Osmotic Swelling Responses are Conserved Across Cartilaginous Tissues with Varied Sulfated-Glycosaminoglycan Contents. Journal of orthopaedic research : official publication of the Orthopaedic Research Society Baylon, E. G., Levenston, M. E. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. EVALUATING THE RELATIONSHIP BETWEEN GAGCEST MRI AND CARTILAGE BIOCHEMICAL COMPOSITION IN JUVENILE BOVINE ARTICULAR CARTILAGE ELSEVIER SCI LTD Watkins, L., Kogan, F., Rubin, E., Black, M., Levenston, M., Gold, G. 2019: S369–S370
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Rapid and durable photochemical bonding of cartilage using the porphyrin photosensitizer verteporfin. Osteoarthritis and cartilage Arvayo, A. L., Imbrie-Moore, A., Levenston, M. E. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Mechanical Properties of the Airway Tree: Heterogeneous and Anisotropic Pseudoelastic and Viscoelastic Tissue Responses. Journal of applied physiology (Bethesda, Md. : 1985) Eskandari, M., Arvayo, A. L., Levenston, M. E. 2018
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Enhancing integration of articular cartilage grafts via photochemical bonding. Journal of orthopaedic research : official publication of the Orthopaedic Research Society Arvayo, A. L., Wong, I. J., Dragoo, J. L., Levenston, M. E. 2018
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Detecting Anatomical Landmarks for Motion Estimation in Weight-Bearing Imaging of Knees SPRINGER INTERNATIONAL PUBLISHING AG Bier, B., Aschoff, K., Syben, C., Unberath, M., Levenston, M., Gold, G., Fahrig, R., Maier, A. 2018: 83–90
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Feasibility of Motion Compensation using Inertial Measurement in C-arm CT IEEE Maier, J., Aichert, A., Mehringer, W., Bier, B., Eskofier, B., Levenston, M., Gold, G., Fahrig, R., Bonaretti, S., Maier, A. 2018
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Adipokines Induce Catabolism of Newly Synthesized Matrix in Cartilage and Meniscus Tissues. Connective tissue research Nishimuta, J. F., Levenston, M. E. 2017
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Mechanical confinement regulates cartilage matrix formation by chondrocytes. Nature materials Lee, H. P., Gu, L., Mooney, D. J., Levenston, M. E., Chaudhuri, O. 2017; 16 (12): 1243–51
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. JOINT CALIBRATION AND MOTION ESTIMATION IN WEIGHT-BEARING CONE-BEAM CT OF THE KNEE JOINT USING FIDUCIAL MARKERS IEEE Syben, C., Bier, B., Berger, M., Aichert, A., Fahrig, R., Gold, G., Levenston, M., Maier, A. 2017: 494–97
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Comparison of Different Approaches for Measuring Tibial Cartilage Thickness JOURNAL OF INTEGRATIVE BIOINFORMATICS Maier, J., Black, M., Bonaretti, S., Bier, B., Eskofier, B., Choi, J., Levenston, M., Gold, G., Fahrig, R., Maier, A. 2017; 14 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Co-Culture with Infrapatellar Fat Pad Differentially Stimulates Proteoglycan Synthesis and Accumulation in Cartilage and Meniscus Tissues. Connective tissue research Nishimuta, J. F., Bendernagel, M. F., Levenston, M. E. 2016: -?
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Bovine meniscal tissue exhibits age- and interleukin-1 dose-dependent degradation patterns and composition-function relationships JOURNAL OF ORTHOPAEDIC RESEARCH Ling, C. H., Lai, J. H., Wong, I. J., Levenston, M. E. 2016; 34 (5): 801-811
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. TIBIAL CARTILAGE CREEP DURING WEIGHT BEARING: IN VIVO 3D CT ASSESSMENT ELSEVIER SCI LTD Choi, J., McWalter, E. J., Datta, S., Mueller, K., Maier, A., Fahrig, R., Levenston, M. E., Gold, G. E. 2016: S104
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Object Removal in Gradient Domain of Cone-Beam CT Projections IEEE Bier, B., Berger, M., Maier, J., Unberath, M., Hsieh, S., Bonaretti, S., Fahrig, R., Levenston, M. E., Gold, G. E., Maier, A. 2016
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Meniscus is more susceptible than cartilage to catabolic and anti-anabolic effects of adipokines OSTEOARTHRITIS AND CARTILAGE Nishimuta, J. F., Levenston, M. E. 2015; 23 (9): 1551-1562
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Quantitative tracking of passage and 3D culture effects on chondrocyte and fibrochondrocyte gene expression. Journal of tissue engineering and regenerative medicine Son, M., Levenston, M. E. 2015
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. FACT VERSUS ARTIFACT: AVOIDING ERRONEOUS ESTIMATES OF SULFATED GLYCOSAMINOGLYCAN CONTENT USING THE DIMETHYLMETHYLENE BLUE COLORIMETRIC ASSAY FOR TISSUE-ENGINEERED CONSTRUCTS EUROPEAN CELLS & MATERIALS Zheng, C. H., Levenston, M. E. 2015; 29: 224-236
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Mechanisms of osteoarthritis in the knee: MR imaging appearance. Journal of magnetic resonance imaging Shapiro, L. M., McWalter, E. J., Son, M., Levenston, M., Hargreaves, B. A., Gold, G. E. 2014; 39 (6): 1346-1356
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Regional variation in T1ρ and T2 times in osteoarthritic human menisci: correlation with mechanical properties and matrix composition. Osteoarthritis and cartilage Son, M., Goodman, S. B., Chen, W., Hargreaves, B. A., Gold, G. E., Levenston, M. E. 2013; 21 (6): 796-805
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Application of advanced magnetic resonance imaging techniques in evaluation of the lower extremity. Radiologic clinics of North America Braun, H. J., Dragoo, J. L., Hargreaves, B. A., Levenston, M. E., Gold, G. E. 2013; 51 (3): 529-545
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Modulation of Mesenchymal Stem Cell Shape in Enzyme-Sensitive Hydrogels Is Decoupled from Upregulation of Fibroblast Markers Under Cyclic Tension TISSUE ENGINEERING PART A Yang, P. J., Levenston, M. E., Temenoff, J. S. 2012; 18 (21-22): 2365-2375
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Variations in chondrogenesis of human bone marrow-derived mesenchymal stem cells in fibrin/alginate blended hydrogels ACTA BIOMATERIALIA Ma, K., Titan, A. L., Stafford, M., Zheng, C. H., Levenston, M. E. 2012; 8 (10): 3754-3764
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Self-assembling nanoparticles for intra-articular delivery of anti-inflammatory proteins BIOMATERIALS Whitmire, R. E., Wilson, D. S., Singh, A., Levenston, M. E., Murthy, N., Garcia, A. J. 2012; 33 (30): 7665-7675
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Regional variations in the distribution and colocalization of extracellular matrix proteins in the juvenile bovine meniscus JOURNAL OF ANATOMY Vanderploeg, E. J., Wilson, C. G., Imler, S. M., Ling, C. H., Levenston, M. E. 2012; 221 (2): 174-186
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Quantitative imaging of cartilage and bone morphology, reactive oxygen species, and vascularization in a rodent model of osteoarthritis ARTHRITIS AND RHEUMATISM Xie, L., Lin, A. S., Kundu, K., Levenston, M. E., Murthy, N., Guldberg, R. E. 2012; 64 (6): 1899-1908
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Response of cartilage and meniscus tissue explants to in vitro compressive overload OSTEOARTHRITIS AND CARTILAGE Nishimuta, J. F., Levenston, M. E. 2012; 20 (5): 422-429
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Depth-Dependent Transverse Shear Properties of the Human Corneal Stroma INVESTIGATIVE OPHTHALMOLOGY & VISUAL SCIENCE Petsche, S. J., Chernyak, D., Martiz, J., Levenston, M. E., Pinsky, P. M. 2012; 53 (2): 873-880
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. DISCRIMINATION OF MENISCAL CELL PHENOTYPES USING GENE EXPRESSION PROFILES EUROPEAN CELLS & MATERIALS Son, M., Levenston, M. E. 2012; 23: 195-208
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Comparison of osmotic swelling influences on meniscal fibrocartilage and articular cartilage tissue mechanics in compression and shear JOURNAL OF ORTHOPAEDIC RESEARCH Nguyen, A. M., Levenston, M. E. 2012; 30 (1): 95-102
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. FIBRONECTIN- AND COLLAGEN-MIMETIC LIGANDS REGULATE BONE MARROW STROMAL CELL CHONDROGENESIS IN THREE-DIMENSIONAL HYDROGELS EUROPEAN CELLS & MATERIALS Connelly, J. T., Petrie, T. A., Garcia, A. J., Levenston, M. E. 2011; 22: 168-177
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Cyclic Tensile Culture Promotes Fibroblastic Differentiation of Marrow Stromal Cells Encapsulated in Poly(Ethylene Glycol)-Based Hydrogels TISSUE ENGINEERING PART A Doroski, D. M., Levenston, M. E., Temenoff, J. S. 2010; 16 (11): 3457-3466
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Meniscus and cartilage exhibit distinct intra-tissue strain distributions under unconfined compression OSTEOARTHRITIS AND CARTILAGE Lai, J. H., Levenston, M. E. 2010; 18 (10): 1291-1299
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
+
+1. Tensile Loading Modulates Bone Marrow Stromal Cell Differentiation and the Development of Engineered Fibrocartilage Constructs TISSUE ENGINEERING PART A Connelly, J. T., Vanderploeg, E. J., Mouw, J. K., Wilson, C. G., Levenston, M. E. 2010; 16 (6): 1913-1923
+
+    게시 페이지: <https://profiles.stanford.edu/marc-levenston>
 
 ## Stanford University — Mark A. Cappelli
 
@@ -18445,15 +19977,605 @@ Collaborative Haptics and Robotics in Medicine Lab (CHARM Lab) · 논문·원고
 
 ## Stanford University — Eric Darve
 
-Darve Research Group · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Darve Research Group · 논문·원고 147건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 147건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 로스터 URL은 학부 실습실·인트라넷 로그인 페이지라 Darve 교수와 무관. Stanford Profiles 논문 탭에서 최신순 147건(2026~2006)을 복사했고, 그 이전 항목은 페이지가 길어 생략함.
+
+출처: <https://profiles.stanford.edu/eric-darve?tab=publications>
 
 출처: <https://meintranet.stanford.edu/user/login?destination=/student-intranet>
 
 출처: <https://meintranet.stanford.edu/faculty/darbeloff-undergraduate-research-and-teaching-lab>
+
+1. Physically interpretable representation learning with Gaussian Mixture Variational AutoEncoder (GM-VAE) COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Fan, T., Cutforth, M., D'Elia, M., Cortiella, A., Doostan, A., Darve, E. 2026; 462
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Discrete wavelet transform for serial X-ray crystallography image segmentation JOURNAL OF INSTRUMENTATION Doering, D., Claret, N., Paulino, G., Scomparin, L., Poitevin, F., Darve, E., Hansson, C., Russell, J., Dave, A., Rota, L., Miceli, A., Herbst, R., Dragone, A. 2026; 21 (8)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Bi-fidelity interpolative decomposition for multimodal data COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Cutforth, M., Fan, T., Zahtila, T., Doostan, A., Darve, E. 2026; 451
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Interpolative Bayesian Formulation to Improve Transfer Learning for Anomaly Detection in Rotating Machinery INTERNATIONAL JOURNAL OF PROGNOSTICS AND HEALTH MANAGEMENT Liang, J., Gupta, R., Shui, H., Upadhyay, D., Darve, E. 2026; 17 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Data-driven bifurcation handling in physics-based reduced-order vascular hemodynamic models. Computer methods and programs in biomedicine Rubio, N. L., Darve, E. F., Marsden, A. L. 2025; 276: 109230
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Coincident learning for beam-based rf station fault identification using phase information at the SLAC linac coherent light source PHYSICAL REVIEW ACCELERATORS AND BEAMS Liang, J., Colocho, W., Decker, F., Humble, R., Morris, B., O'Shea, F. H., Steele, D. A., Zhang, Z., Darve, E., Ratner, D. 2025; 28 (12)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Reinforced ridges in Thwaites Glacier yield insights into resolution requirements for coupled ice sheet and solid Earth models CRYOSPHERE Houriez, L., Larour, E., Caron, L., Schlegel, N., Adhikari, S., Ivins, E., Pelle, T., Seroussi, H., Darve, E., Fischer, M. 2025; 19 (10): 4355-4372
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Transfer Learning for Anomaly Detection in Rotating Machinery Using Data-Driven Key Order Estimation IEEE TRANSACTIONS ON AUTOMATION SCIENCE AND ENGINEERING Liang, J., Shui, H., Gupta, R., Upadhyay, D., Darve, E. 2025; 22: 13310-13326
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Unsupervised Learning Techniques for Identification of Anomalous LZ Waveform Data E D P SCIENCES Winnicki, J., Arthurs, M., Anderson, T., O'Shea, F. H., Monzani, M., Darve, E., LZ Collaboration 2025
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Physically Interpretable Representation and Controlled Generation for Turbulence Data IEEE COMPUTER SOC Fan, T., Cutforth, M., D'Elia, M., Cortiella, A., Doostan, A., Darve, E. 2025: 1084-1085
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Hybrid physics-based and data-driven modeling of vascular bifurcation pressure differences. Computers in biology and medicine Rubio, N. L., Pegolotti, L., Pfaller, M. R., Darve, E. F., Marsden, A. L. 2024; 184: 109420
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Coincident learning for unsupervised anomaly detection of scientific instruments MACHINE LEARNING-SCIENCE AND TECHNOLOGY Humble, R., Zhang, Z., OShea, F., Darve, E., Ratner, D. 2024; 5 (3)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A NUMERICALLY STABLE COMMUNICATION-AVOIDING s- STEP GMRES ALGORITHM SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Xu, Z., Alonso, J., Darve, E. 2024; 45 (4): 2039-2074
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Matrix Sketching for Online Analysis of LCLS Imaging Datasets ASSOC COMPUTING MACHINERY IEEE Winnicki, J., Poitevin, F., Li, H., Darve, E. 2024: 2144-2153
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Resilient VAE: Unsupervised Anomaly Detection at the SLAC Linac Coherent Light Source E D P SCIENCES Humble, R., Colocho, W., O'Shea, F., Ratner, D., Darve, E. 2024
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Learning reduced-order models for cardiovascular simulations with graph neural networks. Computers in biology and medicine Pegolotti, L., Pfaller, M. R., Rubio, N. L., Ding, K., Brugarolas Brufau, R., Darve, E., Marsden, A. L. 2023; 168: 107676
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Temperature field optimization for laser powder bed fusion as a traveling salesperson problem with history INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Wang, G., Darve, E., Lew, A. J. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Probabilistic partition of unity networks for high-dimensional regression problems INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Fan, T., Trask, N., D'Elia, M., Darve, E. 2023
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Beam-based rf station fault identification at the SLAC Linac Coherent Light Source PHYSICAL REVIEW ACCELERATORS AND BEAMS Humble, R., O'Shea, F. H., Colocho, W., Gibbs, M., Chaffee, H., Darve, E., Ratner, D. 2022; 25 (12)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Variational encoder geostatistical analysis (VEGAS) with an application to large scale riverine bathymetry ADVANCES IN WATER RESOURCES Forghani, M., Qian, Y., Lee, J., Farthing, M., Hesser, T., Kitanidis, P. K., Darve, E. F. 2022; 170
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. HyKKT: a hybrid direct-iterative method for solving KKT linear systems OPTIMIZATION METHODS & SOFTWARE Regev, S., Chiang, N., Darve, E., Petra, C. G., Saunders, M. A., Swirydowicz, K., Peles, S. 2022
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Second-order accurate hierarchical approximate factorizations for solving sparse linear systems INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Klockiewicz, B., Cambier, L., Humble, R., Tchelepi, H., Darve, E. 2022
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Linear solvers for power grid optimization problems: A review of GPU-accelerated linear solvers PARALLEL COMPUTING Swirydowicz, K., Darve, E., Jones, W., Maack, J., Regev, S., Saunders, M. A., Thomas, S. J., Peles, S. 2022; 111
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Learning generative neural networks with physics knowledge RESEARCH IN THE MATHEMATICAL SCIENCES Xu, K., Zhu, W., Darve, E. 2022; 9 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Hierarchical Orthogonal Factorization: Sparse Least Squares Problems JOURNAL OF SCIENTIFIC COMPUTING Gnanasekaran, A., Darve, E. 2022; 91 (2)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Physics constrained learning for data-driven inverse modeling from sparse observations JOURNAL OF COMPUTATIONAL PHYSICS Xu, K., Darve, E. 2022; 453
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. On the fractional Laplacian of variable order FRACTIONAL CALCULUS AND APPLIED ANALYSIS Darve, E., D'Elia, M., Garrappa, R., Giusti, A., Rubio, N. L. 2022; 25 (1): 15-28
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Integrating deep neural networks with full-waveform inversion: Reparameterization, regularization, and uncertainty quantification GEOPHYSICS Zhu, W., Xu, K., Darve, E., Biondi, B., Beroza, G. C. 2022; 87 (1): R93-R109
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Soft Masking for Cost-Constrained Channel Pruning SPRINGER INTERNATIONAL PUBLISHING AG Humble, R., Shen, M., Latorre, J., Darve, E., Alvarez, J. 2022: 641-657
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. HIERARCHICAL ORTHOGONAL FACTORIZATION: SPARSE SQUARE MATRICES SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Gnanasekaran, A., Darve, E. 2022; 43 (1): 94-123
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Memory-Augmented Generative Adversarial Networks for Anomaly Detection IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS Yang, Z., Zhang, T., Bozchalooi, I., Darve, E. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Learning viscoelasticity models from indirect data using deep neural networks COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Xu, K., Tartakovsky, A. M., Burghardt, J., Darve, E. 2021; 387
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Solving inverse problems in stochastic models using deep neural networks and adversarial training COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Xu, K., Darve, E. 2021; 384
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. PBBFMM3D: A parallel black-box algorithm for kernel matrix-vector multiplication JOURNAL OF PARALLEL AND DISTRIBUTED COMPUTING Wang, R., Chen, C., Lee, J., Darve, E. 2021; 154: 64-73
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A general approach to seismic inversion with automatic differentiation COMPUTERS & GEOSCIENCES Zhu, W., Xu, K., Darve, E., Beroza, G. C. 2021; 151
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Learning constitutive relations using symmetric positive definite neural networks JOURNAL OF COMPUTATIONAL PHYSICS Xu, K., Huang, D. Z., Darve, E. 2021; 428
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Application of deep learning to large scale riverine flow velocity estimation STOCHASTIC ENVIRONMENTAL RESEARCH AND RISK ASSESSMENT Forghani, M., Qian, Y., Lee, J., Farthing, M. W., Hesser, T., Kitanidis, P. K., Darve, E. F. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Deep learning technique for fast inference of large-scale riverine bathymetry ADVANCES IN WATER RESOURCES Ghorbanidehno, H., Lee, J., Farthing, M., Hesser, T., Darve, E. F., Kitanidis, P. K. 2021; 147
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Universal Sentence Representation Learning with Conditional Masked Language Model ASSOC COMPUTATIONAL LINGUISTICS-ACL Yang, Z., Yang, Y., Cer, D., Law, J., Darve, E. 2021: 6216-6228
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A Task-Based Distributed Parallel Sparsified Nested Dissection Algorithm ACM ASSOC COMPUTING MACHINERY Cambier, L., Darve, E. 2021
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A Simple and Effective Method To Eliminate the Self Language Bias in Multilingual Representations ASSOC COMPUTATIONAL LINGUISTICS-ACL Yang, Z., Yang, Y., Cer, D., Darve, E. 2021: 5825-5832
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Recent developments in fast and scalable inverse modeling and data assimilation methods in hydrology JOURNAL OF HYDROLOGY Ghorbanidehno, H., Kokkinaki, A., Lee, J., Darve, E. 2020; 591
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Learning constitutive relations from indirect observations using deep neural networks JOURNAL OF COMPUTATIONAL PHYSICS Huang, D. Z., Xu, K., Farhat, C., Darve, E. 2020; 416
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Coupled Time-Lapse Full-Waveform Inversion for Subsurface Flow Problems Using Intrusive Automatic Differentiation WATER RESOURCES RESEARCH Li, D., Xu, K., Harris, J. M., Darve, E. 2020; 56 (8)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Isogeometric collocation method for the fractional Laplacian in the 2D bounded domain COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Xu, K., Darve, E. 2020; 364
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Parallelization of the inverse fast multipole method with an application to boundary element method COMPUTER PHYSICS COMMUNICATIONS Takahashi, T., Chen, C., Darve, E. 2020; 247
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. AN ALGEBRAIC SPARSIFIED NESTED DISSECTION ALGORITHM USING LOW-RANK APPROXIMATIONS SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Cambier, L., Chen, C., Boman, E. G., Rajamanickam, S., Tuminaro, R. S., Darve, E. 2020; 41 (2): 715–46
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Regularized Cycle Consistent Generative Adversarial Network for Anomaly Detection IOS PRESS Yang, Z., Bozchalooi, I., Darve, E. 2020: 1618-1625
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. TaskTorrent: a Lightweight Distributed Task-Based Runtime System in C plus IEEE COMPUTER SOC Cambier, L., Qian, Y., Darve, E. 2020: 16-26
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. SPARSE HIERARCHICAL PRECONDITIONERS USING PIECEWISE SMOOTH APPROXIMATIONS OF EIGENVECTORS SIAM JOURNAL ON SCIENTIFIC COMPUTING Klockiewicz, B., Darve, E. 2020; 42 (6): A3907–A3931
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A robust hierarchical solver for ill-conditioned systems with applications to ice sheet modeling JOURNAL OF COMPUTATIONAL PHYSICS Chen, C., Cambier, L., Boman, E. G., Rajamanickam, S., Tuminaro, R. S., Darve, E. 2019; 396: 819–36
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Sparse hierarchical solvers with guaranteed convergence INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Yang, K., Pouransari, H., Darve, E. 2019
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Erratum: "Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers" [J. Chem. Phys. 149, 072330 (2018)]. The Journal of chemical physics Ahn, S., Grate, J. W., Darve, E. F. 2019; 150 (17): 179901
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers (vol 149, 072330, 2018) JOURNAL OF CHEMICAL PHYSICS Ahn, S., Grate, J. W., Darve, E. F. 2019; 150 (17)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The multi-dimensional generalized Langevin equation for conformational motion of proteins JOURNAL OF CHEMICAL PHYSICS Lee, H., Ahn, S., Darve, E. F. 2019; 150 (17)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Novel Data Assimilation Algorithm for Nearshore Bathymetry JOURNAL OF ATMOSPHERIC AND OCEANIC TECHNOLOGY Ghorbanidehno, H., Lee, J., Farthing, M., Hesser, T., Kitanidis, P. K., Darve, E. F. 2019; 36 (4): 699–715
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The multi-dimensional generalized Langevin equation for conformational motion of proteins. The Journal of chemical physics Lee, H. S., Ahn, S. H., Darve, E. F. 2019; 150 (17): 174113
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Embedding Imputation with Grounded Language Information ACL Yang, Z., Zhu, C., Sachidananda, V., Darve, E. 2019: 3356–61
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. BLOCK BASIS FACTORIZATION FOR SCALABLE KERNEL EVALUATION SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Wang, R., Li, Y., Mahoney, M. W., Darve, E. 2019; 40 (4): 1497–1526
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. FAST LOW-RANK KERNEL MATRIX FACTORIZATION USING SKELETONIZED INTERPOLATION SIAM JOURNAL ON SCIENTIFIC COMPUTING Cambier, L., Darve, E. 2019; 41 (3): A1652–A1680
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers. The Journal of chemical physics Ahn, S., Grate, J. W., Darve, E. F. 2018; 149 (7): 072330
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Sparse supernodal solver using block low-rank compression: Design, performance and analysis JOURNAL OF COMPUTATIONAL SCIENCE Pichon, G., Darve, E., Faverge, M., Ramet, P., Roman, J. 2018; 27: 255–70
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A distributed-memory hierarchical solver for general sparse linear systems ELSEVIER SCIENCE BV Chen, C., Pouransari, H., Rajamanickam, S., Boman, E. G., Darve, E. 2018: 49–64
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Riverine Bathymetry Imaging With Indirect Observations WATER RESOURCES RESEARCH Lee, J., Ghorbanidehno, H., Farthing, M. W., Hesser, T. J., Darve, E. F., Kitanidis, P. K. 2018; 54 (5): 3704–27
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. An efficient preconditioner for the fast simulation of a 2D stokes flow in porous media INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Quaife, B., Coulier, P., Darve, E. 2018; 113 (4): 561–80
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. ON THE NUMERICAL RANK OF RADIAL BASIS FUNCTION KERNELS IN HIGH DIMENSIONS SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Wang, R., Li, Y., Darve, E. 2018; 39 (4): 1810–35
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. LOW-RANK FACTORIZATIONS IN DATA SPARSE HIERARCHICAL ALGORITHMS FOR PRECONDITIONING SYMMETRIC POSITIVE DEFINITE MATRICES SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Agullo, E., Darve, E., Giraud, L., Harness, Y. 2018; 39 (4): 1701–25
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Optimal estimation and scheduling in aquifer management using the rapid feedback control method ADVANCES IN WATER RESOURCES Ghorbanidehno, H., Kokkinaki, A., Kitanidis, P. K., Darve, E. 2017; 110: 310–18
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Efficiently sampling conformations and pathways using the concurrent adaptive sampling (CAS) algorithm. The Journal of chemical physics Ahn, S. H., Grate, J. W., Darve, E. F. 2017; 147 (7): 074115
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Smoothing-based compressed state Kalman filter for joint state-parameter estimation: Applications in reservoir characterization and CO2 storage monitoring WATER RESOURCES RESEARCH Li, Y. J., Kokkinaki, A., Darve, E. F., Kitanidis, P. K. 2017; 53 (8): 7190–7207
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A numerical study of super-resolution through fast 3D wideband algorithm for scattering in highly-heterogeneous media WAVE MOTION Letourneau, P., Wu, Y., Papanicolaou, G., Garnier, J., Darve, E. 2017; 70: 113-134
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Computing the non-Markovian coarse-grained interactions derived from the Mori-Zwanzig formalism in molecular systems: Application to polymer melts JOURNAL OF CHEMICAL PHYSICS Li, Z., Lee, H. S., Darve, E., Karniadakis, G. E. 2017; 146 (1)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Sparse Supernodal Solver Using Block Low-Rank Compression IEEE Pichon, G., Darve, E., Faverge, M., Ramet, P., Roman, J. 2017: 1138–47
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Efficient mesh deformation based on radial basis function interpolation by means of the inverse fast multipole method COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Coulier, P., Darve, E. 2016; 308: 286-309
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A fast, memory efficient and robust sparse preconditioner based on a multifrontal approach with applications to finite-element matrices INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Aminfar, A., Darve, E. 2016; 107 (6): 520-540
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Task-based FMM for heterogeneous architectures CONCURRENCY AND COMPUTATION-PRACTICE & EXPERIENCE Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2016; 28 (9): 2608-2629
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A fast block low-rank dense solver with applications to finite-element matrices JOURNAL OF COMPUTATIONAL PHYSICS Aminfar, A., Ambikasaran, S., Darve, E. 2016; 304: 170-188
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Real-time data assimilation for large-scale systems: The spectral Kalman filter ADVANCES IN WATER RESOURCES Ghorbanidehno, H., Kokkinaki, A., Li, J. Y., Darve, E., Kitanidis, P. K. 2015; 86: 260-272
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The compressed state Kalman filter for nonlinear state estimation: Application to large-scale reservoir monitoring WATER RESOURCES RESEARCH Li, J. Y., Kokkinaki, A., Ghorbanidehno, H., Darve, E. F., Kitanidis, P. K. 2015; 51 (12): 9942-9963
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A new sparse matrix vector multiplication graphics processing unit algorithm designed for finite element problems INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Wong, J., Kuhl, E., Darve, E. 2015; 102 (12): 1784-1814
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A comparison of weighted ensemble and Markov state model methodologies JOURNAL OF CHEMICAL PHYSICS Feng, H., Costaouec, R., Darve, E., Izaguirre, J. A. 2015; 142 (21)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. OPTIMIZING THE ADAPTIVE FAST MULTIPOLE METHOD FOR FRACTAL SETS SIAM JOURNAL ON SCIENTIFIC COMPUTING Pouransari, H., Darve, E. 2015; 37 (2): A1040-A1066
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. AWE-WQ: Fast-Forwarding Molecular Dynamics Using the Accelerated Weighted Ensemble JOURNAL OF CHEMICAL INFORMATION AND MODELING Abdul-Wahid, B., Feng, H., Rajan, D., Costaouec, R., Darve, E., Thain, D., Izaguirre, J. A. 2014; 54 (10): 3033-3043
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A Kalman filter powered by H-2-matrices for quasi-continuous data assimilation problems WATER RESOURCES RESEARCH Li, J. Y., Ambikasaran, S., Darve, E. F., Kitanidis, P. K. 2014; 50 (5): 3734-3749
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Method and advantages of genetic algorithms in parameterization of interatomic potentials: Metal oxides COMPUTATIONAL MATERIALS SCIENCE Solomon, J., Chung, P., Srivastava, D., Darve, E. 2014; 81: 453-465
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. CAUCHY FAST MULTIPOLE METHOD FOR GENERAL ANALYTIC KERNELS SIAM JOURNAL ON SCIENTIFIC COMPUTING Letourneau, P., Cecka, C., Darve, E. 2014; 36 (2): A396-A426
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. TASK-BASED FMM FOR MULTICORE ARCHITECTURES SIAM JOURNAL ON SCIENTIFIC COMPUTING Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2014; 36 (1): C66-C93
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. An Fast Direct Solver for Partial Hierarchically Semi-Separable Matrices JOURNAL OF SCIENTIFIC COMPUTING Ambikasaran, S., Darve, E. 2013; 57 (3): 477-501
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Large-scale stochastic linear inversion using hierarchical matrices COMPUTATIONAL GEOSCIENCES Ambikasaran, S., Li, J. Y., Kitanidis, P. K., Darve, E. 2013; 17 (6): 913-927
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. ANALYSIS OF THE ACCELERATED WEIGHTED ENSEMBLE METHODOLOGY DISCRETE AND CONTINUOUS DYNAMICAL SYSTEMS Costaouec, R., Feng, H., Izaguirre, J., Darve, E. 2013: 171-181
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The accuracy of the CHARMM22/CMAP and AMBER ff99SB force fields for modelling the antimicrobial peptide cecropin P1 MOLECULAR SIMULATION Kia, A., Darve, E. 2013; 39 (11): 922-936
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A fast algorithm for sparse matrix computations related to inversion JOURNAL OF COMPUTATIONAL PHYSICS Li, S., Wu, W., Darve, E. 2013; 242: 915-945
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. FOURIER-BASED FAST MULTIPOLE METHOD FOR THE HELMHOLTZ EQUATION SIAM JOURNAL ON SCIENTIFIC COMPUTING Cecka, C., Darve, E. 2013; 35 (1): A79-A103
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Accuracy in One-way and Two-way Algorithms for Computing Desired Entries in the Inverse of Sparse Matrices 11th International Conference of Numerical Analysis and Applied Mathematics (ICNAAM) Li, S., Darve, E. AMER INST PHYSICS 2013: 1501–1504
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Task-based FMM for multicore architectures Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2013
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. An\ mathcal O (N\ log N) Fast Direct Solver for Partial Hierarchically Semi-Separable Matrices Journal of Scientific Computing Ambikasaran, S., Darve, E. 2013; 57 (3): 477-501
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Fast Algorithms for Bayesian Inversion Computational Challenges in the Geosciences Ambikasaran, S., Saibaba, A. K., Darve, E. F., Kitanidis, Peter, K. 2013; 156: 101-142
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Task-based Parallelization of the Fast Multipole Method on NVIDIA GPUs and Multicore Processors Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2013
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Optimizing the Black-box FMM for Smooth and Oscillatory Kernels Darve, E., Messner, M., Schanz, M., Coulaud, O. 2013
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Composition and reuse with compiled domain-specific languages Darve, E., Sujeeth, Arvind, K., Rompf, T., Brown, Kevin, J., Lee, H., Chafi, H. 2013
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Folding Proteins at 500 ns/hour with Work Queue. Proceedings ... IEEE International Conference on eScience Abdul-Wahid, B., Yu, L., Rajan, D., Feng, H., Darve, E., Thain, D., Izaguirre, J. A. 2012; 2012: 1-8
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Application of Hierarchical Matrices to Linear Inverse Problems in Geostatistics OIL & GAS SCIENCE AND TECHNOLOGY-REVUE D IFP ENERGIES NOUVELLES Saibaba, A. K., Ambikasaran, S., Li, J. Y., Kitanidis, P. K., Darve, E. F. 2012; 67 (5): 857-875
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Fast directional multilevel summation for oscillatory kernels based on Chebyshev interpolation JOURNAL OF COMPUTATIONAL PHYSICS Messner, M., Schanz, M., Darve, E. 2012; 231 (4): 1175-1196
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Extension and optimization of the FIND algorithm: Computing Green's and less-than Green's functions JOURNAL OF COMPUTATIONAL PHYSICS Li, S., Darve, E. 2012; 231 (4): 1121-1139
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Optimizing the multipole-to-local operator in the fast multipole method for graphical processing units INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Takahashi, T., Cecka, C., Fong, W., Darve, E. 2012; 89 (1): 105-133
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Time integrators based on approximate discontinuous Hamiltonians INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Dharmaraja, S., Kesari, H., Darve, E., Lew, A. J. 2012; 89 (1): 71-104
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Fast Multipole Method Using the Cauchy Integral Formula Workshop on Numerical Analysis and Multiscale Computations Cecka, C., Letourneau, P., Darve, E. SPRINGER-VERLAG BERLIN 2012: 127–144
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Optimization of the parallel black-box fast multipole method on CUDA Innovative Parallel Computing (InPar) Takahashi, T., Cecka, C., Darve, E. 2012: 1-14
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Poster: Matrices over Runtime Systems at Exascale Darve, E., Agullo, E., Bosilca, G., Bramas, B., Castagnede, C., Coulaud, O. 2012
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Folding Proteins at 500 ns/hour with Work Queue IEEE 8th International Conference on E-Science (e-Science) Abdul-Wahid, B., Yu, L., Rajan, D., Feng, H., Darve, E., Thain, D., Izaguirre, J. A. IEEE 2012
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Folding Proteins at 500 ns/hour with Work Queue Abdul-Wahid, B., Yu, L., Rajan, D., Feng, H., Darve, E., Thain, D. 2012
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. EFFICIENT DATA ASSIMILATION TOOL IN CONJUNCTION WITH TOUGH2 FOR CO2 MONITORING Li, J. Y., Ambikasaran, S., Kitanidis, P. K., Darve, E. 2012
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Matrices Over Runtime Systems at Exascale Agullo, E., Bosilca, G., Bramas, B., Castagnede, C., Coulaud, O., Darve, E. 2012
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Matrices Over Runtime Systems @ Exascale 25th ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis (SC) Agullo, E., Bosilca, G., Bramas, B., Castagnede, C., Coulaud, O., Darve, E., Dongarra, J., Faverge, M., Furmento, N., Giraud, L., Lacoste, X., Langou, J., Ltaief, H., Messner, M., Namyst, R., Ramet, P., Takahashi, T., Thibault, S., Tomov, S., Yamazaki, I. IEEE 2012: 1330–1331
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Assembly of finite element methods on graphics processors INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Cecka, C., Lew, A. J., Darve, E. 2011; 85 (5): 640-669
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The fast multipole method on parallel clusters, multicore processors, and graphics processing units COMPTES RENDUS MECANIQUE Darve, E., Cecka, C., Takahashi, T. 2011; 339 (2-3): 185-193
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Liszt: a domain specific language for building portable mesh-based PDE solvers DeVito, Z., Joubert, N., Palacios, F., Oakley, S., Medina, M., Barrientos, M., Darve, E. 2011
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Generalized Fast Multipole Method 9th World Congress on Computational Mechanics/4th Asian Pacific Congress on Computational Mechanics Letourneau, P., Cecka, C., Darve, E. IOP PUBLISHING LTD. 2010
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The CUDA codes to perform M2L operation in FMM Takahashi, T., Cecka, C., Fong, W., Darve, E. 2010
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Generalized fast multipole method Létourneau, P. D., Cecka, C., Darve, E. 2010
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. An implementation of low-frequency fast multipole BIEM for Helmholtz'equation on GPU Takahashi, T., Cecka, C., Darve, E. 2010
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Application of assembly of finite element methods on graphics processors for real-time elastodynamics GPU Computing Gems Cecka, C., Lew, A., Darve, E. Elsevier 2010: 1
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Introduction to Assembly of Finite Element Methods on Graphics Processors 9th World Congress on Computational Mechanics/4th Asian Pacific Congress on Computational Mechanics Cecka, C., Lew, A., Darve, E. IOP PUBLISHING LTD. 2010
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The black-box fast multipole method JOURNAL OF COMPUTATIONAL PHYSICS Fong, W., Darve, E. 2009; 228 (23): 8712-8725
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A hybrid method for the parallel computation of Green's functions JOURNAL OF COMPUTATIONAL PHYSICS Petersen, D. E., Li, S., Stokbro, K., Sorensen, H. H., Hansen, P. C., Skelboe, S., Darve, E. 2009; 228 (14): 5020-5039
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Computing generalized Langevin equations and generalized Fokker-Planck equations PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA Darve, E., Solomon, J., Kia, A. 2009; 106 (27): 10884-10889
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. High-ionic-strength electroosmotic flows in uncharged hydrophobic nanochannels JOURNAL OF COLLOID AND INTERFACE SCIENCE Kim, D., Darve, E. 2009; 330 (1): 194-200
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Optimization of the FIND Algorithm to Compute the Inverse of a Sparse Matrix 13th International Workshop on Computational Electronics Li, S., Darve, E. IEEE 2009: 285–288
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Concentration distributions of arbitrary shaped particles in microfluidic channel flows Bulletin of the American Physical Society Saibaba, A., Shaqfeh, E., Darve, E. 2009; 54 (19)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Optimization of the FIND algorithm to compute the inverse of a sparse matrix Li, S., Darve, E. 2009
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Computing generalized Langevin equations and generalized Fokker–Planck equations Darve, E., Solomon, J., Kia, A. 2009
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Large calculation of the flow over a hypersonic vehicle using a GPU JOURNAL OF COMPUTATIONAL PHYSICS Elsen, E., LeGresley, P., Darve, E. 2008; 227 (24): 10148-10161
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Computing entries of the inverse of a sparse matrix using the FIND algorithm JOURNAL OF COMPUTATIONAL PHYSICS Li, S., Ahmed, S., Klimeck, G., Darve, E. 2008; 227 (22): 9408-9427
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Fast electrostatic force calculation on parallel computer clusters JOURNAL OF COMPUTATIONAL PHYSICS Kia, A., Kim, D., Darve, E. 2008; 227 (19): 8551-8567
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Stability of asynchronous variational integrators JOURNAL OF COMPUTATIONAL PHYSICS Fong, W., Darve, E., Lew, A. 2008; 227 (18): 8367-8394
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Adaptive biasing force method for scalar and vector free energy calculations JOURNAL OF CHEMICAL PHYSICS Darve, E., Rodriguez-Gomez, D., Pohorille, A. 2008; 128 (14)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. A black-box Fast Multipole Method Darve, E., Fong, W. 2008
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. BIRS 08w5074: Mathematical and numerical methods for free energy calculations in molecular systems Darve, E., Chipot, C. 2008
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Fast inverse using nested dissection for NEGF JOURNAL OF COMPUTATIONAL ELECTRONICS Li, S., Ahmed, S., Darve, E. 2007; 6 (1-3): 187-190
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Stability of asynchronous variational integrators 21st International Workshop on Principles of Advanced and Distributed Simulation (PADS 2007) Fong, W., Darve, E., Lew, A. IEEE COMPUTER SOC 2007: 38–44
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Thermodynamic integration using constrained and unconstrained dynamics Free Energy Calculations Darve, E. 2007; 86: 119-170
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The effect of stratification on the wave number selection in the instability of sedimenting spheroids PHYSICS OF FLUIDS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 18 (12)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Stabilization of a suspension of sedimenting rods by induced-charge electrophoresis PHYSICS OF FLUIDS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 18 (12)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Hydrodynamic interactions in the induced-charge electrophoresis of colloidal rod dispersions JOURNAL OF FLUID MECHANICS Saintillan, D., Darve, E., Shaqfeh, E. S. 2006; 563: 223-259
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Effect of flexibility on the shear-induced migration of short-chain polymers in parabolic channel flow JOURNAL OF FLUID MECHANICS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 557: 297-306
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. Molecular dynamics simulation of electro-osmotic flows in rough wall nanochannels PHYSICAL REVIEW E Kim, D., Darve, E. 2006; 73 (5)
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
+
+1. The growth of concentration fluctuations in dilute dispersions of orientable and deformable particles under sedimentation JOURNAL OF FLUID MECHANICS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 553: 347-388
+
+    게시 페이지: <https://profiles.stanford.edu/eric-darve?tab=publications>
 
 ## Stanford University — Reinhold Dauskardt
 

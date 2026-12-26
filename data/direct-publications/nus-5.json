@@ -2,9 +2,10 @@
   "university": "National University of Singapore",
   "university_key": "nus",
   "pi": "CHNG Tat Loon",
-  "lab_name": null,
+  "lab_name": "Fluids, Plasmas and Optical Diagnostics (FPOD) Group",
   "lab_url": "https://research.nus.edu.sg/fpod",
   "publication_urls": [
+    "https://cde.nus.edu.sg/me/staff/chng-tat-loon/",
     "https://research.nus.edu.sg/fpod",
     "https://research.nus.edu.sg/fpod/research-page-template/"
   ],
@@ -16,14 +17,65 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile.",
-    "Actual official FPOD lab home and Research pages navigated. Navigation offers Home, News and Events, Research, Our Team; News submenu checked. No Publications list or citations exposed in Research text. No claim of complete publication coverage."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). FPOD 그룹 팀 페이지에서 Chng Tat Loon이 PI임을 확인했고, 학과 프로필(cde.nus.edu.sg)의 선정 논문 5편을 그대로 옮김.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/chng-tat-loon/",
+        "kind": "department_profile",
+        "total_on_page": 5,
+        "copied": 5,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://research.nus.edu.sg/fpod",
+        "result": "no list (lab home)"
+      },
+      {
+        "url": "https://research.nus.edu.sg/fpod/staff-profiles-template/",
+        "result": "no list (team page confirms Chng Tat Loon as Group PI)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Evaluation of picosecond laser electronic excitation tagging (PLEET) at ultraviolet wavelengths for high speed flows",
+      "year": 2025,
+      "citation_raw": "Xiao, H., & Chng, T. L. (2025). Evaluation of picosecond laser electronic excitation tagging (PLEET) at ultraviolet wavelengths for high speed flows. Optics Express, 33(5), 10342-10354.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/chng-tat-loon/"
+    },
+    {
+      "title": "A deep learning approach for electric field profile reconstruction based on the E-FISH method",
+      "year": 2025,
+      "citation_raw": "Yang, Z., Sugeng, E. S., & Chng, T. L. (2025). A deep learning approach for electric field profile reconstruction based on the E-FISH method. Plasma Sources Science and Technology, 34(2), 02LT01.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/chng-tat-loon/"
+    },
+    {
+      "title": "Electric field measurements in plasmas: how focusing strongly distorts the E-FISH signal",
+      "year": 2020,
+      "citation_raw": "Chng, T. L., Starikovskaia, S. M., & Schanne-Klein, M.-C. (2020) Electric field measurements in plasmas: how focusing strongly distorts the E-FISH signal, Plasma Sources Science and Technology, 29(12), 125002.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/chng-tat-loon/"
+    },
+    {
+      "title": "TALIF atomic nitrogen density measurements in a nanosecond capillary discharge",
+      "year": 2020,
+      "citation_raw": "Chng, T. L., Orel, I., Popov, N. A., & Starikovskaia, S. M. (2020). TALIF atomic nitrogen density measurements in a nanosecond capillary discharge, Plasma Sources Science and Technology, 29(3), 035017.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/chng-tat-loon/"
+    },
+    {
+      "title": "Electric field evolution in a diffuse ionization wave nanosecond pulse discharge in atmospheric pressure air",
+      "year": 2019,
+      "citation_raw": "Chng, T.L., Brisset, A., Jeanney, P., Starikovskaia, S.M., Adamovich, I.V. and Tardiveau, P., 2019. Electric field evolution in a diffuse ionization wave nanosecond pulse discharge in atmospheric pressure air. Plasma Sources Science and Technology, 28(9), 09LT02.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/chng-tat-loon/"
+    }
+  ]
 }

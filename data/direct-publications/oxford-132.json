@@ -5,28 +5,77 @@
   "lab_name": null,
   "lab_url": "https://eng.ox.ac.uk/people/martin-williams",
   "publication_urls": [
+    "https://www.new.ox.ac.uk/node/1015",
     "https://eng.ox.ac.uk/people/martin-williams"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 뉴칼리지 공식 프로필의 저서 2권과 주요 논문 5건(2017–2018)을 복사함. 공학부 프로필은 Google Scholar만 안내함.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.new.ox.ac.uk/node/1015",
+        "kind": "department_profile",
+        "total_on_page": 7,
+        "truncated": false,
+        "copied": 7
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/martin-williams",
+        "result": "no list (Google Scholar 링크만)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": []
+      "title": "Structural Dynamics",
+      "year": 2016,
+      "citation_raw": "Structural Dynamics. Taylor and Francis, 2016.",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/martin-williams",
-        "visible_name_line": "Martin Williams FIStructE CEng FICE PhD MA BSc",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Head (People)"
-        ]
-      }
+      "title": "Structures: Theory and Analysis",
+      "year": 2000,
+      "citation_raw": "Structures: Theory and Analysis. Palgrave Macmillan, 2000.",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
+    },
+    {
+      "title": "Examining the energy loss in systems of stacked rocking bodies",
+      "year": 2018,
+      "citation_raw": "Examining the energy loss in systems of stacked rocking bodies. Journal of Engineering Mechanics, 2018 (with M Chatzis, M Garcia Espinosa, C Needham).",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
+    },
+    {
+      "title": "Seismic performance assessment of concentric braced frame buildings",
+      "year": 2018,
+      "citation_raw": "Seismic performance assessment of concentric braced frame buildings. Engineering Structures, 155, 192-208, 2018 (with G Del Gobbo, A Blakeborough). doi: 10.1016/j.engstruct.2017.11.016.",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
+    },
+    {
+      "title": "The kinematics and kinetics of pedestrians on a swaying footbridge",
+      "year": 2017,
+      "citation_raw": "The kinematics and kinetics of pedestrians on a swaying footbridge. Journal of Sound and Vibration, 407, 286-308, 2017 (with D Claff, A Blakeborough). doi: 10.1016/j.jsv.2017.06.036.",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
+    },
+    {
+      "title": "Structural appraisal of a Roman concrete vaulted monument: the Basilica of Maxentius",
+      "year": 2017,
+      "citation_raw": "Structural appraisal of a Roman concrete vaulted monument: the Basilica of Maxentius. International Journal of Architectural Heritage, 2017 (with A Albuerne). doi: 10.1080/15583058.2017.1309086.",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
+    },
+    {
+      "title": "Passive control of bridge wind-induced instabilities by tuned mass dampers and movable flaps",
+      "year": 2017,
+      "citation_raw": "Passive control of bridge wind-induced instabilities by tuned mass dampers and movable flaps. Journal of Engineering Mechanics, 143(9), 2017 (with K Bakis, M Massaro, J Graham). doi: 10.1061/(ASCE)EM.1943-7889.0001287",
+      "source_url": "https://www.new.ox.ac.uk/node/1015"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

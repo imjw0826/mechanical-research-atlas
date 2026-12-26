@@ -5,6 +5,7 @@
   "lab_name": null,
   "lab_url": "https://www.eng.cam.ac.uk/profiles/hb209",
   "publication_urls": [
+    "https://www.magd.cam.ac.uk/user/babinsky",
     "https://www.eng.cam.ac.uk/profiles/hb209"
   ],
   "visible_txt_path": "/Users/garden/Documents/formyresearch/data/direct-publications/cambridge-1.visible.txt",
@@ -16,16 +17,69 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Discovered Fluids: https://www.eng.cam.ac.uk/node/40",
-    "Discovered Publications: https://orcid.org/0000-0002-7647-7126",
-    "Department research-group page inspected beyond profile; no publication list or personal lab navigation exposed. Further official lab discovery remains pending; not full-site attempted."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필은 ORCID 링크뿐이라, 소속 칼리지(Magdalene College) 공식 프로필의 'Key Publications' 5편을 복사함. 전체 목록을 보여주는 공식 페이지는 찾지 못함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.magd.cam.ac.uk/user/babinsky",
+        "kind": "department_profile",
+        "total_on_page": 5,
+        "copied": 5,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/hb209",
+        "result": "no list (ORCID link only; ORCID is js_only)"
+      },
+      {
+        "url": "https://www.energy.cam.ac.uk/node/1264",
+        "result": "no list"
+      },
+      {
+        "url": "https://www.eng.cam.ac.uk/node/40",
+        "result": "no list (Fluids group page)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Shock Wave – Boundary Layer Interactions",
+      "year": 2011,
+      "citation_raw": "Babinsky & Harvey (eds.): Shock Wave – Boundary Layer Interactions. Cambridge Aerospace Series (Cambridge: Cambridge University Press), ISBN 978-0521848527",
+      "source_url": "https://www.magd.cam.ac.uk/user/babinsky"
+    },
+    {
+      "title": "How Do Wings Work?",
+      "year": 2003,
+      "citation_raw": "Babinsky, H.: How Do Wings Work?. Physics Education, Vol. 38, pp. 497–503, November",
+      "source_url": "https://www.magd.cam.ac.uk/user/babinsky"
+    },
+    {
+      "title": "Microramp Control of Supersonic Oblique Shock-Wave/Boundary-Layer Interactions",
+      "year": 2009,
+      "citation_raw": "Babinsky, H., Li, Y., Pitt Ford, C.W.: Microramp Control of Supersonic Oblique Shock-Wave/Boundary-Layer Interactions. AIAA Journal, Vol. 47, No. 3, pp. 668–675, March",
+      "source_url": "https://www.magd.cam.ac.uk/user/babinsky"
+    },
+    {
+      "title": "On the development and early observations from a towing tank-based transverse wing–gust encounter test rig",
+      "year": 2018,
+      "citation_raw": "Corkery, S.J., Babinsky, H., Harvey, J.K.: On the development and early observations from a towing tank-based transverse wing–gust encounter test rig. Experiments in Fluids, Vol. 59, Issue 9, pp. 1–?, September",
+      "source_url": "https://www.magd.cam.ac.uk/user/babinsky"
+    },
+    {
+      "title": "Corner effects for oblique shock wave/turbulent boundary layer interactions in rectangular channels",
+      "year": 2019,
+      "citation_raw": "Xiang, X., Babinsky, H.: Corner effects for oblique shock wave/turbulent boundary layer interactions in rectangular channels. Journal of Fluid Mechanics, Vol. 862, pp. 1060–1083, March",
+      "source_url": "https://www.magd.cam.ac.uk/user/babinsky"
+    }
+  ]
 }

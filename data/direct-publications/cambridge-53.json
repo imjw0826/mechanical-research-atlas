@@ -2,20 +2,169 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "James Moultrie",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/jm329",
+  "lab_name": "Design Management Group, Institute for Manufacturing",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/",
   "publication_urls": [
+    "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/",
     "https://www.eng.cam.ac.uk/profiles/jm329",
     "http://www.ifm.eng.cam.ac.uk/people/jm329/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://www.ifm.eng.cam.ac.uk/people/jm329/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 21건을 옮김(화면 문구 기준, 사람 검수 전). Moultrie 교수가 연구를 맡고 있는('responsible for research activities in Design Management') IfM 디자인경영 그룹(DMG) 논문 페이지의 21편(2004~2013, 모두 Moultrie 공저, 중복 표기 2쌍 포함)을 그대로 옮김. 2014년 이후로는 갱신되지 않은 목록.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/",
+        "kind": "lab_site",
+        "total_on_page": 21,
+        "copied": 21,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/jm329/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www-edc.eng.cam.ac.uk/people/james-moultrie",
+        "result": "'Selected Publications' heading empty; refers to Google Scholar/Scopus; says he is responsible for Design Management research"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": null,
+      "year": 2012,
+      "citation_raw": "Nathan, A; Ahnood, A; Cole, MT; Lee, S; Suzuki, Y; Hiralal, P; Bonaccorso, F; Hasan, T; Garcia-Gancedo, L; Dyadyusha, A; Haque, S; Andrew, P; Hofmann, S; Moultrie, J; Chu, D; Flewitt, AJ; Ferrari, AC; Kelly, MJ; Robertson, J; Amaratunga, GAJ; Milne, WI (2012) Flexible electronics: The next ubiquitous platform. Proceedings of the IEEE, 100. pp. 1486-1517. ISSN 0018-9219",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2013,
+      "citation_raw": "Felekoglu B, Maier A M, Moultrie J, (2013) Interactions in new product development: How the nature of the NPD process influences interaction between teams and management, Journal of Engineering and Technology Management, Volume 30, Issue 4, Pages 384–401",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2013,
+      "citation_raw": "Felekoglu B, and Moultrie J, (2013) Top Management Involvement in New Product Development: A Review and Synthesis, Journal of Product Innovation Management, 31(1): DOI: 10.1111/jpim.12086",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2013,
+      "citation_raw": "Moultrie J, and Livesey T F, (2013), Measuring design investment in firms: conceptual foundations and exploratory UK survey, Research Policy",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2013,
+      "citation_raw": "Miller K, Moultrie J, (2013), Delineating Design Leaders: A Framework of Design Management Roles in Fashion Retail, Creativity and Innovation Management, available online",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2012,
+      "citation_raw": "Johnson J, Moultrie J, (2012), Technology Confidence in Early Stage Development of Medical Devices, International Journal of Innovation Science, Volume 4, Issue 2, pp 57-70",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2012,
+      "citation_raw": "Maier A, Moultrie J, Clarkson P J, (2012), Assessing organisational capabilities: reviewing and guiding the development of maturity grids, Journal of IEEE Transactions in Engineering Management, Vol. 59 No. 1, pp 138-159",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2011,
+      "citation_raw": "Driver, A., Peralta, C., & Moultrie, J. 2011 Apr 30. Exploring How Industrial Designers Can Contribute to Scientific Research. International Journal of Design, 5:1",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2011,
+      "citation_raw": "Stevens J, Moultrie J, (2011), Aligning strategy and design perspectives: a framework of design's strategic contributions, The Design Journal, Vol. 14 No. 4 pp475-500",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2009,
+      "citation_raw": "Moultrie J, Young A, (2009), Exploratory study of organisational creativity in creative organisations, Creativity and Innovation Management, Vol. 18 Issue 4",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2009,
+      "citation_raw": "Moultrie, J and Livesey, TF and Malvido, C and Beltagui, A and Pawar, K and Riedel, J (2009) Design funding in firms: a conceptual model of the role of design in industry. Design Management Journal, 5. pp. 68-82. ISSN 1948-7177",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2009,
+      "citation_raw": "Moultrie, J and Young, A (2009) Exploratory study of organisational creativity in creative organisations. Creativity and Innovation Management, 18. pp. 299-314. ISSN 0963-1690",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2009,
+      "citation_raw": "Crilly, N and Moultrie, J and Clarkson, PJ (2009) Shaping things: intended consumer response and other determinants of product form. Design Studies, 30. pp. 224-254. ISSN 0142-694X",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2007,
+      "citation_raw": "Moultrie J, Clarkson P J, Probert D R, (2007), Development of a design audit tool, Journal of Product Innovation Management, Vol. 24 No. 4, pp. 335-368",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2007,
+      "citation_raw": "Moultrie, J and Nilsson, M and Dissel, M and Haner, U and Janssen, S and Van der Lugt, R (2007) Innovation spaces: towards a framework for understanding the role of the physical environment in innovation. Creativity and Innovation Management, 16. pp. 53-65. ISSN 0963-1690",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2006,
+      "citation_raw": "Moultrie J, Clarkson P J, Probert D R, (2006), Development of a product audit, Journal of Engineering Manufacture, Proceedings of the I.Mech.E Part B, Vol. 220 No. 7, pp 1157-1174",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2008,
+      "citation_raw": "Stevens, J and Moultrie, J (2008) How is design strategic? Design Principles and Practices: An International Journal. ISSN 1833-1874",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2006,
+      "citation_raw": "Moultrie, J and Clarkson, PJ and Probert, D (2006) Development of a product audit tool. Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture, 220. pp. 1157-1174. ISSN 0954-4054",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2006,
+      "citation_raw": "Moultrie, J and Clarkson, PJ and Probert, D (2006) A tool to evaluate design performance in SMEs. International Journal of Productivity and Performance Management, 55. pp. 184-216. ISSN 1741-0401",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2005,
+      "citation_raw": "Moultrie, J and Lewis, M and Dissel, M and Gregory, M (2005) The organizational innovation laboratory. Creativity and Innovation Management, 14. pp. 73-83. ISSN 0963-1690",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    },
+    {
+      "title": null,
+      "year": 2004,
+      "citation_raw": "Crilly, N and Moultrie, J and Clarkson, PJ (2004) Seeing things: consumer response to the visual domain in product design. Design Studies, 25. pp. 547-577. ISSN 0142-694X",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dmg/publications/"
+    }
+  ]
 }

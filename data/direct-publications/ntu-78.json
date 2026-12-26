@@ -5,28 +5,282 @@
   "lab_name": null,
   "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00184",
   "publication_urls": [
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023",
+    "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021",
     "https://dr.ntu.edu.sg/cris/rp/rp00184",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00184",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Yeong-Wai-Yee",
-      "identity_evidence": "Prof Yeong Wai Yee",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "http://www.yeongresearch.com/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 35건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 학술지 논문 페이지(2021–2025)에서 저자에 'Yeong'(WY Yeong)이 포함된 35건의 제목을 추림. 센터 소속 논문만 포함되고 일부 제목은 '…'로 잘림.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025",
+        "kind": "institutional_repository",
+        "total_on_page": 62,
+        "copied": 4,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024",
+        "kind": "institutional_repository",
+        "total_on_page": 114,
+        "copied": 4,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023",
+        "kind": "institutional_repository",
+        "total_on_page": 69,
+        "copied": 4,
+        "truncated": false
+      },
+      {
+        "url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022",
+        "kind": "institutional_repository",
+        "total_on_page": 80,
+        "copied": 12,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021",
+        "kind": "institutional_repository",
+        "total_on_page": 81,
+        "copied": 11,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00184",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/research/faculty-directory/detail/Yeong-Wai-Yee",
+        "result": "not fetched (NTU directory pages render no content)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Exploring PLA/TPU blends in pellet-based printing for multifunctional applications: Blending and interfacial properties",
+      "year": 2025,
+      "citation_raw": "Exploring PLA/TPU blends in pellet-based printing for multifunctional applications: Blending and interfacial properties",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025"
+    },
+    {
+      "title": "Physically crosslinked gelatin bio-inks with enhanced printability, degradation and mechanical robustness for multi-modal bioprinting",
+      "year": 2025,
+      "citation_raw": "Physically crosslinked gelatin bio-inks with enhanced printability, degradation and mechanical robustness for multi-modal bioprinting",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025"
+    },
+    {
+      "title": "A perspective on transformative bioprinting",
+      "year": 2025,
+      "citation_raw": "A perspective on transformative bioprinting",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025"
+    },
+    {
+      "title": "Dual-hydrogel thermoresponsive system with bioinspired pore control for drug delivery",
+      "year": 2025,
+      "citation_raw": "Dual-hydrogel thermoresponsive system with bioinspired pore control for drug delivery",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025"
+    },
+    {
+      "title": "A facile method to fabricate cell-laden hydrogel microparticles of tunable sizes using thermal inkjet bioprinting",
+      "year": 2024,
+      "citation_raw": "A facile method to fabricate cell-laden hydrogel microparticles of tunable sizes using thermal inkjet bioprinting",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Enhancing interlaminar adhesion in multi-material 3D printing: A study of conductive PLA and TPU…",
+      "year": 2024,
+      "citation_raw": "Enhancing interlaminar adhesion in multi-material 3D printing: A study of conductive PLA and TPU…",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Predicting the number of printed cells during inkjet-based bioprinting process based on droplet…",
+      "year": 2024,
+      "citation_raw": "Predicting the number of printed cells during inkjet-based bioprinting process based on droplet…",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Decision matrix for integrating 3D printing technologies for biomanufacturing of alternative testing model",
+      "year": 2024,
+      "citation_raw": "Decision matrix for integrating 3D printing technologies for biomanufacturing of alternative testing model",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024"
+    },
+    {
+      "title": "Anomaly Detection in Fused Filament Fabrication Using Machine Learning",
+      "year": 2023,
+      "citation_raw": "Anomaly Detection in Fused Filament Fabrication Using Machine Learning",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Polyvinylpyrrolidone-based bioink: influence of bioink properties on printing performance and cell proliferation…",
+      "year": 2023,
+      "citation_raw": "Polyvinylpyrrolidone-based bioink: influence of bioink properties on printing performance and cell proliferation…",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Predicting the number of printed cells during inkjet-based bioprinting process based on droplet velocity profile…",
+      "year": 2023,
+      "citation_raw": "Predicting the number of printed cells during inkjet-based bioprinting process based on droplet velocity profile…",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Machine Learning for Bioelectronics on Wearable and Implantable Devices: Challenges and Potential",
+      "year": 2023,
+      "citation_raw": "Machine Learning for Bioelectronics on Wearable and Implantable Devices: Challenges and Potential",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023"
+    },
+    {
+      "title": "Controlling Droplet Impact Velocity and Droplet Volume: Key Factors to Achieving High Cell Viability…",
+      "year": 2022,
+      "citation_raw": "Controlling Droplet Impact Velocity and Droplet Volume: Key Factors to Achieving High Cell Viability…",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Quasi-static indentation and sound-absorbing properties of 3D printed sandwich core panels",
+      "year": 2022,
+      "citation_raw": "Quasi-static indentation and sound-absorbing properties of 3D printed sandwich core panels",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "3D Printing of Robotic Soft Grippers: Toward Smart Actuation and Sensing",
+      "year": 2022,
+      "citation_raw": "3D Printing of Robotic Soft Grippers: Toward Smart Actuation and Sensing",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Process-structure-property of additively manufactured continuous carbon fiber reinforced thermoplastic…",
+      "year": 2022,
+      "citation_raw": "Process-structure-property of additively manufactured continuous carbon fiber reinforced thermoplastic…",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Use of Fumed Silica Nanostructured Additives in Selective Laser Melting and Fabrication of Steel…",
+      "year": 2022,
+      "citation_raw": "Use of Fumed Silica Nanostructured Additives in Selective Laser Melting and Fabrication of Steel…",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Fabrication of design-optimized multifunctional safety cage with conformal circuits for drone using…",
+      "year": 2022,
+      "citation_raw": "Fabrication of design-optimized multifunctional safety cage with conformal circuits for drone using…",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Fracture behavior of laser powder bed fusion fabricated Ti41Nb via in-situ alloying",
+      "year": 2022,
+      "citation_raw": "Fracture behavior of laser powder bed fusion fabricated Ti41Nb via in-situ alloying",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "The role of block-type support structure design on the thermal field and deformation in components…",
+      "year": 2022,
+      "citation_raw": "The role of block-type support structure design on the thermal field and deformation in components…",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Investigating the effectiveness of three-dimensionally printed anatomical models compared with plastinated…",
+      "year": 2022,
+      "citation_raw": "Investigating the effectiveness of three-dimensionally printed anatomical models compared with plastinated…",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Preliminary Investigation on the Geometric Accuracy of 3D Printed Dental Implant Using a Monkey Maxilla Incisor Model",
+      "year": 2022,
+      "citation_raw": "Preliminary Investigation on the Geometric Accuracy of 3D Printed Dental Implant Using a Monkey Maxilla Incisor Model",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Students' learning experiences of three-dimensional printed models and plastinated specimens: a qualitative analysis",
+      "year": 2022,
+      "citation_raw": "Students' learning experiences of three-dimensional printed models and plastinated specimens: a qualitative analysis",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "Recent Progress in Research of Additive Manufacturing for Polymers",
+      "year": 2022,
+      "citation_raw": "Recent Progress in Research of Additive Manufacturing for Polymers",
+      "source_url": "https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022"
+    },
+    {
+      "title": "A review on machine learning in 3D printing: applications, potential, and challenges",
+      "year": 2021,
+      "citation_raw": "A review on machine learning in 3D printing: applications, potential, and challenges",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Emerging metallic systems for additive manufacturing: In-situ alloying and multi-metal processing in laser powder bed fusion",
+      "year": 2021,
+      "citation_raw": "Emerging metallic systems for additive manufacturing: In-situ alloying and multi-metal processing in laser powder bed fusion",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "3D Printing of Multilayered and Multimaterial Electronics: A Review",
+      "year": 2021,
+      "citation_raw": "3D Printing of Multilayered and Multimaterial Electronics: A Review",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Additively manufactured continuous carbon fiber-reinforced thermoplastic for topology optimized unmanned aerial vehicle structures",
+      "year": 2021,
+      "citation_raw": "Additively manufactured continuous carbon fiber-reinforced thermoplastic for topology optimized unmanned aerial vehicle structures",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Bioprinting of Collagen: Considerations, Potentials, and Applications",
+      "year": 2021,
+      "citation_raw": "Bioprinting of Collagen: Considerations, Potentials, and Applications",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Resolving the porosity-unmelted inclusion dilemma during in-situ alloying of Ti34Nb via laser powder bed fusion",
+      "year": 2021,
+      "citation_raw": "Resolving the porosity-unmelted inclusion dilemma during in-situ alloying of Ti34Nb via laser powder bed fusion",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Machine learning for 3D printed multi-materials tissue-mimicking anatomical models",
+      "year": 2021,
+      "citation_raw": "Machine learning for 3D printed multi-materials tissue-mimicking anatomical models",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Fabrication and Characterization of 3D Bioprinted Triple-layered Human Alveolar Lung Models",
+      "year": 2021,
+      "citation_raw": "Fabrication and Characterization of 3D Bioprinted Triple-layered Human Alveolar Lung Models",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Potential of Printed Electrodes for Electrochemical Impedance Spectroscopy (EIS): Toward Membrane Fouling Detection",
+      "year": 2021,
+      "citation_raw": "Potential of Printed Electrodes for Electrochemical Impedance Spectroscopy (EIS): Toward Membrane Fouling Detection",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "High-Resolution Novel Indirect Bioprinting of Low-Viscosity Cell-Laden Hydrogels via Model-Support Bioink Interaction",
+      "year": 2021,
+      "citation_raw": "High-Resolution Novel Indirect Bioprinting of Low-Viscosity Cell-Laden Hydrogels via Model-Support Bioink Interaction",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    },
+    {
+      "title": "Quasi-static indentation analysis on three-dimensional printed continuous-fiber sandwich composites",
+      "year": 2021,
+      "citation_raw": "Quasi-static indentation analysis on three-dimensional printed continuous-fiber sandwich composites",
+      "source_url": "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021"
+    }
+  ]
 }

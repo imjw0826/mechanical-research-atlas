@@ -1,0 +1,120 @@
+{
+ "id": "eth-43",
+ "pi": "Melanie Zeilinger",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "Intelligent Control Systems (IDSC)",
+ "lab_url": "https://idsc.ethz.ch/research-zeilinger.html",
+ "sources": [
+  {
+   "url": "https://idsc.ethz.ch/research-zeilinger/publications.html",
+   "kind": "lab_site",
+   "total_on_page": 15,
+   "truncated": true,
+   "copied": 15
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://idsc.ethz.ch/research-zeilinger/publications.html",
+   "result": "Preprints 15건은 정적 텍스트로 읽음, 본 'Publications' 목록은 js_only"
+  },
+  {
+   "url": "https://ics.mavt.ethz.ch/publications.html",
+   "result": "js_only (연구실 책임자 이름도 페이지에 없음)"
+  }
+ ],
+ "note": "IDSC Zeilinger 그룹 논문 페이지의 'Preprints' 15건(arXiv, 2020–2024)만 복사함. 본 학술지·학회 논문 목록은 JavaScript로만 떠서 브라우저로 따로 확인해야 함.",
+ "papers": [
+  {
+   "citation_raw": "J. Trisovic, A. Didier, S. Muntwiler, M. N. Zeilinger: Moving horizon estimation for simultaneous localization and mapping with robust estimation error bounds. e-Print arXiv:2411.13310, 2024",
+   "title": "Moving horizon estimation for simultaneous localization and mapping with robust estimation error bounds",
+   "year": 2024,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "A. Didier, M. N. Zeilinger: Approximate predictive control barrier function for discrete-time systems. e-Print arXiv:2411.11610, 2024",
+   "title": "Approximate predictive control barrier function for discrete-time systems",
+   "year": 2024,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "S. Muntwiler, J. Köhler, M. N. Zeilinger: MHE under parametric uncertainty - Robust state estimation without informative data. e-Print arXiv:2312.14049, 2023",
+   "title": "MHE under parametric uncertainty - Robust state estimation without informative data",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "R.Rickenbach, A.Scampicchio, M.N. Zeilinger: Inverse optimal control as an errors-in-variables problem. e-Print arXiv:2312.03532, 2023",
+   "title": "Inverse optimal control as an errors-in-variables problem",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "D.Saccani, G. Ferrari-Trecate, M.N. Zeilinger, J. Köhler,: Homothetic tube model predictive control with multi-step predictors. e-Print arXiv:2309.06591, 2023",
+   "title": "Homothetic tube model predictive control with multi-step predictors",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "J. Köhler, F. Geuss, M.N. Zeilinger,: On stochastic MPC formulations with closed-loop guarantees: Analysis and a unifying framework. e-Print arXiv:2304.00069, 2023",
+   "title": "On stochastic MPC formulations with closed-loop guarantees: Analysis and a unifying framework",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "R.Rickenbach, J. Köhler, A. Scampicchio, M.N. Zeilinger, Andrea Carron: Active Learning-based Model Predictive Coverage Control.  e-Print arXiv:2303.09910, 2023",
+   "title": "Active Learning-based Model Predictive Coverage Control",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "J.I. Alora, L. A. Pabon, ,J.Köhler, M. Cenedese, E.Schmerling, M.N. Zeilinger, G. Haller G., M. Pavone: Robust Nonlinear Reduced-Order Model Predictive Control. e-Print arXiv:2309.05746, 2023",
+   "title": "Robust Nonlinear Reduced-Order Model Predictive Control",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "H. Hose, J. Köhler, M.N. Zeilinger, S. Trimpe: Approximate non-linear model predictive control with safety-augmented neural networks. e-Print arXiv:2304.09575",
+   "title": "Approximate non-linear model predictive control with safety-augmented neural networks",
+   "year": null,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "A.P Leeman, J. Köhler, A. Zanelli, S. Bennani, M.N. Zeilinger: Robust nonlinear optimal control via system level synthesis.  e-Print arXiv:2301.04943",
+   "title": "Robust nonlinear optimal control via system level synthesis",
+   "year": null,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "J. Frey, Y. Gao, F. Messerer, A. Lahr, M. N. Zeilinger, M. Diehl: Efficient Zero-Order Robust Optimization for Real-Time Model Predictive Control with acados. e-Print arXiv:2311.04557, 2023",
+   "title": "Efficient Zero-Order Robust Optimization for Real-Time Model Predictive Control with acados",
+   "year": 2023,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "J. Köhler, M. N. Zeilinger: Globally stable and locally optimal model predictive control using a softened initial state constraint. e-Print arXiv:2207.10216, 2021",
+   "title": "Globally stable and locally optimal model predictive control using a softened initial state constraint",
+   "year": 2021,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "E. Arcari*, M. V. Minniti*, A. Scampicchio, A. Carron, F. Farshidian, M. Hutter, M. N. Zeilinger: Bayesian Multi-Task Learning MPC for Robotic Mobile Manipulation  (*equal contribution) e-Print arXiv:2211.10270, 2022",
+   "title": "Bayesian Multi-Task Learning MPC for Robotic Mobile Manipulation",
+   "year": 2022,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "E. Arcari, A. Iannelli, A. Carron, M. N. Zeilinger: Stochastic MPC with robustness to bounded parametric uncertainty e-Print  arXiv:2205.10275, 2022",
+   "title": "Stochastic MPC with robustness to bounded parametric uncertainty",
+   "year": 2022,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  },
+  {
+   "citation_raw": "K. P. Wabersich and M. N. Zeilinger: Performance and safety of Bayesian model predictive control: Scalable model-based RL with guarantees.e-Print arXiv:2006.03483, 2020",
+   "title": "Performance and safety of Bayesian model predictive control: Scalable model-based RL with guarantees",
+   "year": 2020,
+   "source_url": "https://idsc.ethz.ch/research-zeilinger/publications.html"
+  }
+ ]
+}

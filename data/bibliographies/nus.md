@@ -6,13 +6,39 @@
 
 ## National University of Singapore — A Senthil KUMAR
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 6건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 6건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NUS 대학원 지도교수 페이지의 논문 목록(자바스크립트, 494건·83쪽)을 브라우저로 열어 첫 쪽 6건을 옮김. 첫 쪽 논문은 화학 주제가 많아 같은 이름의 다른 연구자 논문이 섞였을 가능성이 있음(페이지에 실린 그대로 기록). 일부 수집.
+
+출처: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
 
 출처: <https://cde.nus.edu.sg/me/staff/kumar-a-senthil-2/>
+
+1. Basha Zakriya Waseem, Kumar Annamalai Senthil, Muniraj Sarangapani. Green synthesis of carbon quantum dots from teak leaves biomass for in situ precipitation and regenerative-removal of methylene blue-dye.. Environmental science and pollution research international ·32(49):28143-28158 (Oct 2025)
+
+    게시 페이지: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
+
+1. Meena Jayaprakash, Dinakaran Anusha, Kumaraguru N, veerappa N Sami, Shin Paik‐kyun, Tatsugi Jiro, Kumar Annamalai Senthil, Santhakumar Kannappan. Bioengineered Nickel Oxide Nanofabrication for Energy Storage Systems, Degradation of Refractory Water Toxicity, and Antibacterial Study. ChemistrySelect ·9(37) ·Wiley (Oct 2024)
+
+    게시 페이지: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
+
+1. Vinodha S, Suganya M, Shanmugam N, Senthil Kumar Annamalai, Rajarajan M. Optimization of the dosage of ZnO photocatalyst for the degradation of sunlight driven multi dose organic dye brilliant green. Journal of the Indian Chemical Society ·101(10):101328-101328 ·Elsevier BV (Oct 2024)
+
+    게시 페이지: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
+
+1. Monisha Sugumar, Kumar Annamalai Senthil. A sustainable redox-active electrocatalyst utilizing natural quercetin-infused MWCNT for ultra-sensitive detection of environmental Cr(VI) contaminants. Chemical Engineering Journal ·487:150381-150381 ·Elsevier BV (May 2024)
+
+    게시 페이지: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
+
+1. Harish S, Keerthika R, Kumar A Senthil, Sathyakam P Uma. FEM simulation of porous TiO2 nanotube electrodes for supercapacitors. AIP Conference Proceedings ·3031(1) ·AIP Publishing (Apr 2024)
+
+    게시 페이지: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
+
+1. Monisha Sugumar, Kumar Annamalai Senthil. Redox-active green-electrode: Plant-extract based rutin and caffeic acid functionalized MWCNT for scanning electrochemical microscopy imaging and selective electrocatalytic oxidative sensing of dopamine. Green Analytical Chemistry ·8:100099-100099 ·Elsevier BV (Mar 2024)
+
+    게시 페이지: <https://nusgs.nus.edu.sg/thesis-advisors/mpeask>
 
 ## National University of Singapore — FUH Ying Hsi, Jerry
 
@@ -142,11 +168,161 @@
 
 ## National University of Singapore — James Utama SURJADI
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+SUMMIT Research Group · 논문·원고 37건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:55:58.150Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive. / Attempted http://www.summit-research-group.com/; Error: Invalid url: "https://".
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 37건을 옮김(화면 문구 기준, 사람 검수 전). SUMMIT Research Group(NUS 기계공학과) 사이트의 All Publications 37건(특허 3건·심사 중 1건 포함)을 필드별로 옮겨 합침. People 페이지 맨 위에 Surjadi 교수가 있어 PI로 판단. 특허 연도는 페이지의 연도 구분 제목 기준.
+
+출처: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U.#, Aymon, B.F.G.#, Kumar, A., Wu, L., Lem, J., Kamrin, K.N., and Portela, C.M*. Hierarchical granular metamaterials. Nature Materials (Under Review)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Sun, S., Gu, L., Wang, Z., Surjadi, J.U., Portela, C.M., Lu, N*. Topology-enhanced sensitivity of architected hybrid-response pressure sensors. Matter (2026)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Cline, B., Bai, C., Jeong, S., Xu, L., Wang, Y., Surjadi, J.U., Portela, C.M., and Chen, T*. Entanglement-driven responses through multiscale 3D-printed knits. PNAS (2026)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Carton, M.A., Surjadi, J.U., Aymon, B.F.G., and Portela, C.M*. Design framework for programmable three-dimensional woven metamaterials. Nature Communications (2026)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Wang, L.#, Yin, D.#, Surjadi, J.U.#, Ding, J., Fu, H., Zhou, X.*, Li, R., Xiong, T., Song, X.*, Ho, J.C.*, and Lu, Y*. Harnessing screw dislocations in shell-lattice metamaterials for efficient, stable electrocatalysts. Nature Communications (2025)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U.#, Wang, L.#, Qu, S., Aymon, B.F.G., Ding, J., Yang, H., Fan, R., Zhao, Q., Song, X.*, and Lu, Y*. Exploiting multiscale dynamic toughening in multicomponent alloy metamaterials for extreme impact mitigation. Science Advances (2025) - Front Cover
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U., Aymon, B.F.G., Carton, M.A., and Portela, C.M*. Double-network-inspired mechanical metamaterials. Nature Materials (2025) - Front Cover, ESI Highly Cited Paper
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U. and Portela, C.M*. Enabling three-dimensional architected materials across length scales and timescales. Nature Materials (2025) - ESI Highly Cited Paper
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Wu, Y., Lu, Y., Ong, A., Cheng, M. K., Hou, S., Chui, C. S., Leung, Y. M., Surjadi, J. U., and Fan, R. Methods of preparing a biochar composite panel, and biochar composite panels prepared thereform. U.S. Patent (U.S. Application No. 63/814,398)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Wang, L., Wang, H., Zhou, X., Fu, H., Surjadi, J.U., Qu, S., Song, X., Fan, R., and Lu, Y*. Hierarchical crystalline–amorphous nanocomposites with high strength and large deformability enabled by elemental diffusion. Journal of Materials Science & Technology (2024)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Vaithinathan, K., Surjadi, J.U., Vellaisamy, A.L.R., and Lu, Y. Thermoelectric device, thermoelectric unit for thermoelectric device, and its method of making. U.S. Patent (U.S. Application No. 18/156,621)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Karthikeyan, V.#, Surjadi, J.U.#, Fan, R., Li, X., Vellaisamy, A.L.R.*, and Lu, Y*. Three dimensional architected thermoelectric devices with high toughness and power conversion efficiency. Nature Communications (2023)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U., Zhou, Y., Huang, S., Fan, S., Li, X., Zhou, J., Lam, R.H.W., Wang, Z., and Lu, Y*. Lightweight, ultra-tough, 3D-architected hybrid carbon microlattices. Matter (2022)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U. and Lu, Y*. Design criteria for tough metamaterials. Nature Materials (2022)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U.#, Feng, X.#, Fan, R., Lin, W., Li, X., and Lu, Y*. Hollow medium-entropy alloy nanolattices with ultrahigh energy absorption and resilience. NPG Asia Materials (2021) - Top Page Graphics
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Feng, X.#, Surjadi, J.U.#, Fan, R., Li, X., Zhou, W., Zhao, S., and Lu, Y*. Microalloyed medium-entropy alloy (MEA) composite nanolattices with ultrahigh toughness and cyclability. Materials Today (2021) - Front Cover
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U.#, Feng, X.#, Zhou, W.#, and Lu, Y*. Optimizing film thickness to delay strut fracture in high-entropy alloy composite microlattices. International Journal of Extreme Manufacturing (2021) - Front Cover
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U.#, Zhou, Y.#, Wang, T., Yang, Y., Kai, J., Lu, Y.*, and Wang, Z*. 3D architected temperature-tolerant organohydrogels with ultra-tunable energy absorption. iScience (2021)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L.*, Han, Y., Surjadi, J.U., Cao, K., Zhou, W., ... Wang, W.*, and Espinosa, H.D*. Magnetically induced micropillar arrays for an ultrasensitive flexible sensor with a wireless recharging system. Science China Materials (2021) - Front Cover
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Karthikeyan, V., Oo, S. L., Surjadi, J.U., Li, X., Theja, V.C.S., ... Vellaisamy A.L.R*. Defect engineering boosted ultrahigh thermoelectric power conversion efficiency in polycrystalline SnSe. ACS Applied Materials & Interfaces (2021)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Xiao, R., Li, X., Jia, H., Surjadi, J.U., Li, J., Lin, W., Gao, L., Chirarattananon, P.*, and Lu, Y*. 3D printing of dual phase-strengthened microlattices for lightweight micro aerial vehicles. Materials & Design (2021)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Feng, X., Fan, S., Meng, F., Surjadi, J.U., Cao, K., Liao, W., and Lu, Y*. Effect of Zr addition on microstructure and mechanical properties of CoCrFeNiZrx high-entropy alloy thin films. Applied Nanoscience (2021)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Lu, Y. and Surjadi, J.U. Method for the fabrication of architected 3D high entropy alloy structures. U.S. Patent (U.S. Application No. 15/984,673)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Feng, X.#, Surjadi, J.U.#, and Lu, Y*. Annealing-induced abnormal hardening in nanocrystalline NbMoTaW high-entropy alloy thin films. Materials Letters (2020)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Karthikeyan, V., Surjadi, J.U., Wong, J.C., Kannan, V., Lam, K.-H., Chen, X., Lu, Y., and Vellaisamy, A.L.R*. Wearable and flexible thin film thermoelectric module for multi-scale energy harvesting. Journal of Power Sources (2020)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Feng, X., Surjadi, J.U., Li, X., and Lu, Y*. Size dependency in stacking fault-mediated ultrahard high-entropy alloy thin films. Journal of Alloys and Compounds (2020)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U., Gao, L., Du, H., Li, X., Xiong, X., Fang, N.X.*, and Lu, Y*. Mechanical metamaterials and their engineering applications. Advanced Engineering Materials (2019) - ESI Highly Cited Paper
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Surjadi, J.U.#, Gao, L.#, Cao, K., Fan, R., and Lu, Y*. Mechanical enhancement of core-shell microlattices through high-entropy alloy coating. Scientific Reports (2018) - 2018 Scientific Reports Top 100, Materials Science
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Dang, C., Surjadi, J.U., Gao, L., and Lu, Y*. Mechanical properties of nanostructured CoCrFeNiMn high-entropy alloy (HEA) coating. Frontiers in Materials (2018)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L., Song, J., Surjadi, J.U., Cao, K., Han, Y., Sun, D., Tao, X., and Lu, Y*. Graphene-bridged multifunctional flexible fiber supercapacitor with high energy density. ACS Applied Materials & Interfaces (2018) - Front Cover
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L., Zhang, H., Surjadi, J.U., Li, P., Han, Y., Sun, D., and Lu, Y*. Mechanically stable ternary heterogeneous electrodes for energy storage and conversion. Nanoscale (2018)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Song, J.#, Gao, L.#, Cao, K., Zhang, H., Xu, S., Jiang, C., Surjadi, J.U., Xu, Y., and Lu, Y*. Metal-coated hybrid meso-lattice composites and their mechanical characterizations. Composite Structures (2018)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L.#, Song, J.#, Jiao, Z., Liao, W., Luan, J., Surjadi, J.U., Li, J., Zhang, H., Sun, D., and Liu, C.T, and Lu, Y*. High‐entropy alloy (HEA)‐coated nanolattice structures and their mechanical properties. Advanced Engineering Materials (2019) - Front Cover
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L., Surjadi, J.U., Cao, K., Zhang, H., Li, P., Xu, S., Jiang, C., Song, J., Sun, D., and Lu, Y*. Flexible fiber-shaped supercapacitor based on nickel–cobalt double hydroxide and pen ink electrodes on metallized carbon fiber. ACS Applied Materials & Interfaces (2017)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Song, J., Surjadi, J.U., Hu, D., and Lu, Y*. Fatigue characterization of structural bamboo materials under flexural bending. International Journal of Fatigue (2017)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L., Liao, W., Zhang, H., Surjadi, J.U., Sun, D., and Lu, Y*. Microstructure, Mechanical and Corrosion Behaviors of CoCrFeNiAl0.3 High Entropy Alloy (HEA) Films. Coatings (2017)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
+
+1. Gao, L., Cao, K., Zhang, H., Li, P., Song, J., Surjadi, J.U., Li, Y., Sun, D., and Lu, Y*. Rationally designed nickel oxide ravines@ iron cobalt-hydroxides with largely enhanced capacitive performance for asymmetric supercapacitors. Journal of Materials Chemistry A (2017)
+
+    게시 페이지: <https://www.summit-research-group.com/publications/all-publications>
 
 ## National University of Singapore — Jianshu ZHOU
 
@@ -200,23 +376,197 @@
 
 ## National University of Singapore — Karl Erik BIRGERSSON
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 7건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필의 'Selected Publications' 7편을 저자·제목·게재지 필드별로 그대로 옮겨 합침(구분자 쉼표는 재구성). 페이지는 전체 약 90편이라고 하나 나머지는 Google Scholar에만 있음.
 
 출처: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
 
+1. E. Birgersson, M. Noponen and M. Vynnycky, Analysis of a two-phase non-isothermal model for a PEFC, Journal of the Electrochemical Society, 152, A1021 (2005)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
+1. E. Birgersson, H. Li, S. Wu, Transient analysis of temperature-sensitive neutral hydrogels, Journal of the Mechanics and Physics of Solids, 56, 444 (2007)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
+1. U Birgersson, E Birgersson, P Åberg, I Nicander, S Ollmar, Non-invasive bioimpedance of intact skin: mathematical modeling and experiments, Physiological measurement 32 (1), 1 (2010)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
+1. K Somasundaram, E Birgersson, AS Mujumdar, Analysis of a model for an electrochemical capacitor, Journal of The Electrochemical Society 158 (11), A1220-A1230 (2011)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
+1. K Somasundaram, E Birgersson, AS Mujumdar, Thermal–electrochemical model for passive thermal management of a spiral-wound lithium-ion battery, Journal of Power Sources 203, 84-96 (2012)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
+1. T Zhang, E Birgersson, J Luther, A spatially smoothed device model for organic bulk heterojunction solar cells, Journal of Applied Physics 113 (17), 174505 (2013)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
+1. E Birgersson, EH Tang, WLJ Lee, KJ Sak, Reduction of carbon dioxide in filtering facepiece respirators with an active-venting system: A computational study, PloS one 10 (6), e0130306 (2015)
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/birgersson-karl-erik/>
+
 ## National University of Singapore — KHOO Boo Cheong
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Temasek Laboratories @ NUS (Director); Centre for Aerodynamics & Propulsion · 논문·원고 36건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 36건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필엔 목록이 없음. 본인이 소장인 Temasek Laboratories @ NUS의 Aerodynamics & Propulsion 센터 논문 페이지(49건) 중 Khoo가 저자인 37건만 골라 옮김(기관 단위 목록이라 개인 전체 목록 아님). 5건은 게재지 문자열이 길어 '…'로 잘림, 1건 중복 표기(Acta Astronautica)도 페이지 그대로 유지.
+
+출처: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
 
 출처: <https://cde.nus.edu.sg/me/staff/khoo-boo-cheong-2/>
+
+1. Ramesh SS, Di Fede S, Shivakumar R, Athreyas KN, Lim WS, Tsang SH, Teo EHT, Khoo BC, Chan WL. ELITE: A VLEO Mission in Singapore Developed with Simulations and Sensing. CEAS Space Journal Article, 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. J. H. Ng, C. M. Tay, Y. Cui, S. C. Chew, B. C. Khoo. Numerical Study of Ice Accretion in Unsteady and Inhomogeneous Icing Environment. 2nd European Fluid Dynamics Conference (EFDC2) , 26−29 August 2025, Dublin, Ireland
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ng JH, Cui YD, Khoo BC. Strategies for Supersonic Flow Control Using ns-DBD Plasma Actuators. Springer Nature Singapore. 291-302. 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Nasr MA, Tay CM, Khoo BC. Investigation of Dimple Geometries for Enhanced Thermo-Aerodynamic Performance in Turbulent Channel Flow. International Conference on Thermal Engineering, 01 Jan 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Wenhao Xu, Po-Hsiung Chang, Zhen Wei Teo, Jiun-Ming Li, Chiang Juay Teo, and Boo Cheong Khoo. Combustor Length and Reactant Concentration Effects on Shuttling Transverse Detonation Wave Modes. The 35th International Symposium on Shock Waves (ISSW35), 06-11 July 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ramesh SS, Elhadidi B, Khoo BC, Chan WL. Aerodynamic Force and Moment Computations for very Low Earth Orbit satellites using a TPMC model. ACTA Astronautica 228:88-100 01 Mar 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Tay, W. B.; Chong, T. S. J. S.; Chan, J. Q.; Chan, W. L.; Khoo, B. C.. Numerical Simulation of a Bird-Inspired UAV Which Turns Without a Tail Through Proverse Yaw. Biomimetics 10(4) 01 Apr 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ng, M.; Li, J. M.; Teo, C. J.; Khoo, B. C.. Characterization of the Effects of Unsteadiness and Unstarting on a Supersonic Axial Turbine. AIAA Science and Technology Forum and Exposition AIAA Scitech Forum 2025. 01 Jan 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Teo, Z. W.; Chang, P. H.; Huang, X.; Ng, J. H.; Li, J. M.; Teo, C. J.; Khoo, B. C.. Detonation Properties of Jet A-1 and Sustainable Aviation Fuel. AIAA Science and Technology Forum and Exposition AIAA Scitech Forum 2025. 01 Jan 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Huang, X.; Chang, P. H.; Teo, Z. W.; Li, J. M.; Teo, C. J.; Khoo, B. C.. Complex Continuous Detonation Wave Behaviors in a Disk Combustor. AIAA Science and Technology Forum and Exposition AIAA Scitech Forum 2025. 01 Jan 2025
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Huang X, Chang PH, Teo ZW, Li JM, Teo CJ, Khoo BC. Cyclical Wave Mode Changes and Reacting Flow Structures in an Optically Accessible Disk Pressure Gain Combustor. AIAA SciTech Forum and Exposition, 2024
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Chang PH, Huang X, Teo ZW, Li JM, Teo CJ, Khoo BC. Experimental Study of Jet A1 Vapor Continuous Detonation in Shuttling Transverse Combustion. AIAA SciTech Forum and Exposition, 2024
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Po-Hsiung Chang, Zhen Wei Teo, Jiun-Ming Li, Chiang Juay Teo, and Boo Cheong Khoo. Wave Dynamics in a Small Scale Continuous Detonation Combustor. The 34th International Symposium on Shock Waves, Daegu, Korea (16 Jul 2023 - 21 Jul 2023)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Po-Hsiung Chang, Jiun-Ming Li, Chiang Juay Teo, Boo Cheong Khoo. Operation and Power Generation of a Disk-Shaped Pressure Gain Combustor. JOURNAL OF PROPULSION AND POWER, Reston, USA, AIAA, 1533-3876(eISSN), PP:1-16, 1.9(IF) / 18%2F51(Jour Rank)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Po-Hsiung Chang, Zhen Wei Teo, Jiun-Ming Li, Chiang Juay Teo, and Boo Cheong Khoo. An Attempt for Establishing Continuous Detonation in a Linearized Combustor by Directly Injecting Liquid Jet A1. The 29th International Colloquium on the Dynamics of Explosions and Reactive Systems, Seoul National University Siheung Campus, Korea (23 Jul 2023 - 28 Jul 2023)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Wen Hao Xu, Po-Hsiung Chang, Zhen Wei Teo, Jiun-Ming Li, Chiang Juay Teo, and Boo Cheong Khoo. Shuttling Transverse Detonation Waves in a Linear Channel. The 34th International Symposium on Shock Waves, Daegu, Korea (16 Jul 2023 - 21 Jul 2023)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ng JH, Shan R, Ngiam HK, Li J, Teo CJ, Khoo BC. Numerical Studies of Shuttling Transverse Combustion with Discrete Injection of Premixed Reactant Mixture. 34th International Symposium on Shock Waves (ISSW34), Daegu, Korea (16 Jul 2023 - 21 Jul 2023)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ng JH, Cui YD, Khoo BC. Strategies for Supersonic Flow Control Using ns-DBD Plasma Actuators. 34th International Symposium on Shock Waves (ISSW34), Daegu, Korea (16 Jul 2023 - 21 Jul 2023)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Po-Hsiung Chang, Zhen Wei Teo, Jiun-Ming Li, Chiang Juay Teo, and Boo Cheong Khoo. Particle Image Velocimetry Measurements of Unsteady Exhaust from a Linearized Continuous Detonation Combustor. AIAA SciTech 2023 Forum, National Harbor, MD & Online, USA (23 Jan 2023 - 27 Jan 2023)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Jichao Li, Mengqi Zhang, Chien Ming Jonathan Tay, Ningyu Liu, Yongdong Cui, Siou Chye Chew, Boo Cheong Khoo. Low-Reynolds-Number High-Lift Airfoil Design using Deep-learning-based Tailored Airfoil Modes. Aerospace Science and Technology, Amsterdam, Netherlands, Elsevier, Vol/Iss:121/107309, 1270-9638(ISSN), PP:1-12, 5.107(IF) / 2/34 (Jour Rank) / 1(Citations)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Po-Hsiung Chang, Jiun-Ming Li, Heng Kee Ngiam, Ruiqin Shan, Chiang Juay Teo, and Boo Cheong Khoo. A Continuous Detonation Phenomenon: Shuttling Transverse Combustion. AIAA SciTech 2022 Forum, San Diego, CA & Virtual, USA (03 Jan 2022 - 07 Jan 2022)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Huang Xin, Chang Po-Hsiung, Li Jiun-Ming, Teo Chiang Juay, Khoo, Boo Cheong. Wave Dynamics, Power Production and Combustion Instabilities of a Disk-Shaped Pressure Gain Combustor. AIAA Propulsion and Energy 2021 Forum, Virtual Conference (09 Aug 2021 - 11 Aug 2021), American Institute of Aeronautics and Astronautics
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ruiqin Shan, Heng Kee Ngiam, Jiun-Ming Li, Chiang Juay Teo and Boo Cheong Khoo. Numerical Investigation of Combustion Wave Modes in Hydrogen-Air Shuttling Transverse Combustion. AIAA Propulsion and Energy 2021 Forum, Virtual Event (09 Aug 2021 - 11 Aug 2021), AIAA
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Chiang Juay Teo, and Boo Cheong Khoo. Experimental Study of Wave Mode Dynamics in an Ethylene-Air Rotating Detonation Combustor. AIAA JOURNAL, 1801 ALEXANDER BELL DRIVE, STE 500, RESTON, VA 22091-4344 USA, American Institute of Aeronautics and Astronautics, 1533-385X(eISSN) / 0001-1452(ISSN)…
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Chiang Juay Teo, and Boo Cheong Khoo. Experimental Investigation on Coexisting Wave Components in an Optically Accessible Rotating Detonation Combustor. Aerospace Science and Technology, GAUTHIER-VILLARS/EDITIONS ELSEVIER 23 RUE LINOIS, 75015 PARIS, FRANCE, ELSEVIER, Vol:111…
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Xin Huang, Taehyun Kim, Po-Hsiung Chang, Jiun-Ming Li, Chiang Juay Teo, Boo Cheong Khoo. THERMAL LOAD AND WALL HEAT FLUX CHARACTERIZATIONS OF A PRESSURE GAIN COMBUSTOR IN LONG DURATION TESTS. Special International Workshop on Detonation for Propulsion 2020, Poland (21 Oct 2020 - 23 Oct 2020)…
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Shan Ruiqin, Ngiam Heng Kee, Li Jiun-Ming, Teo Chiang Juay, Khoo Boo Cheong. Numerical Investigation of Hydrogen-Air Shuttling Transverse Combustion. Special International Workshop on Detonation for Propulsion 2020, Warsaw, Poland and virtual event (21 Oct 2020 - 23 Oct 2020)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Wee-beng Tay, Zhenbo Lu, Sai Sudha Ramesh, Boo-cheong Khoo. Numerical simulations of serrated propellers to reduce noise. 6th Asian Supercomputing Conference, SCFA 2020, Singapore (24 Feb 2020 - 27 Feb 2020), Panda D.K, Springer, Vol:12082…
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Zhang Xin, Cui Y D, Tay Chien-Ming Jonathan and Khoo B C. Unsteady Flow Structures Induced by a Single Microsecond Pulsed DBD Plasma Actuator in Quiescent Air. AIAA SciTech Forum, 12700 Sunrise Valley Drive, Reston, VA 20191-5807 (06 Jan 2020 - 10 Jan 2020), AIAA
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Jadhav Siddharth, Cui Y D, Chan W L, Tay Chien-Ming Jonathan, Chan Chi Hin, Chew S C, and Khoo B C. STUDY ON TWO-ELEMENT AIRFOILS FOR LONG ENDURANCE FLIGHT AT TRANSIENT REYNOLDS NUMBER. AIAA SciTech Forum, 12700 Sunrise Valley Drive, Reston, VA 20191-5807 (06 Jan 2020 - 10 Jan 2020), AIAA
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Shan Ruiqin, Li Jiun-Ming, Teo Chiang Juay, Khoo Boo Cheong. Numerical Investigation of Rotating Detonation Engines with Ethylene. 32nd International Symposium on Shock Waves (ISSW32), Singapore (14 Jul 2019 - 19 Jul 2019)
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. W. B. Tay, J.M. Li, C.J. Teo, B.C. Khoo, X.Y. Zhang. Validation of OpenFOAM and hy2Foam in hypersonic flow simulations. 32nd International Symposium on Shock Waves (ISSW32), Singapore (14 Jul 2019 - 19 Jul 2019), PP:1-9
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. J. H. Ng, Y. D. Cui, B. C. Khoo. Supersonic Flow Control using Multi-pulse Nanosecond Dielectric Barrier Discharge Plasma Actuators. Proc. of the 32nd International Symposium on Shock Waves, Singapore (14 Jul 2019 - 19 Jul 2019), ISSW32, PP:1367-1376
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Van Bo Nguyen, Quoc Thien Phan, JM Li, CJ Teo, BC Khoo. Enhancement of the DDT Process with Energetic Solid Particle. 31st International Symposium on Shock Waves, Switzerland AG (09 Jul 2017 - 14 Jul 2017)…
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Tay WB, Murugaya KR, Chan WL, Khoo BC. Numerical Simulation of Flapping Wing MAVs in V-formation. Journal of Bionic Engineering, Switzerland, Springer, Vol/Iss:16/2, 2543-2141(eISSN) / 2543-2141(ISSN), PP:264-280
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
+
+1. Ng Jee Hann, Khoo Boo Cheong, Cui Yongdong. Feasibility study of supersonic flow control using multi-pulse Nanosecond Dielectric Barrier Discharge plasma actuators. European Drag Reduction and Flow Control Meeting (EDRFCM), Karlsruhe (26 Mar 2019 - 29 Mar 2019), Not applicable, Not applicable, Not applicable, Vol:1, 00000000(eISSN), PP:1
+
+    게시 페이지: <https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html>
 
 ## National University of Singapore — KOH Yee Kan
 
@@ -358,13 +708,103 @@
 
 ## National University of Singapore — LEE Heow Pueh
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 21건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 21건을 옮김(화면 문구 기준, 사람 검수 전). 본인 NUS 블로그(biological-sketch에서 LEE Heow Pueh 확인)의 Highlights 14편, N95 페이지 2편, Mechanics in Medicine 본문 속 논문 5편(제목+DOI만 있음)을 옮김. 전체 논문 목록 페이지는 없음.
+
+출처: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+출처: <https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/>
+
+출처: <https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/>
 
 출처: <http://blog.nus.edu.sg/mpeleehp/>
+
+1. Liu, ZS, C Lu, XY Luo and HP Lee, Snoring source identification and snoring noise prediction, Journal of Biomechanics, 40 (2007): 861-870
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Tran, TQN, HP Lee and SP Lim, Structural Intensity Analysis of Thin Laminated Composite Plates subjected to Thermally Induced Vibration, Composite Structures, 78, no. 1 (2007): 70-83
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Lee, H P, SP Lim and M S Khun, Diversion of energy flow near crack tips of a vibrating plate using the structural intensity technique, Journal of Sound and Vibration, 296, no. 3 (2006): 602-622
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Liu, ZS, HP Lee and C Lu, Passive and Active Interior Noise Control of Box Structures using Structural Intensity Method, Applied Acoustics, 67, no. 2 (2006): 112-134
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Zong, Z, H P Lee and C Lu, A three-dimensional human head finite element model and power flow in a human head subject to impact loading, Journal of Biomechanics, 39, no. 1 (2006): 284-292
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Liu, ZS, HP Lee and C Lu, Structural intensity study of plates under low velocity impact, International Journal of Impact Engineering, 31, no. 8 (2005): 957-975
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Xu, XD, HP Lee, C Lu and JY Guo, Streamline representation for structural intensity fields, Journal of Sound and Vibration, 280, no. 1-2 (2005): 449-454
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Wang, F, HP Lee and C Lu, Relations between structural intensity and J-Integral, Engineering Fracture Mechanics, no. 8 (2004): 1197-1202
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Khun, MS, HP Lee and SP Lim, Structural intensity in plates with multiple discrete and distributed spring-dashpot systems, Journal of Sound and Vibration, 276, no. nos. 3-5 (2004): 627-648
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Xu, X D, HP Lee and C Lu, The structural intensities of composite plates with a hole, Composite Structures, 65, no. 3-4 (2004): 493-498
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Xu, XD, H P Lee, YY Wang and C Lu, The energy flow analysis in stiffened plates of marine structures, Thin-Walled Structures, 42, no. 7 (2004): 979-994
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Xu, XD, H P Lee and C Lu, Power flow paths in stiffened plates, Journal of Sound and Vibration, 282, no. 3-5 (2004): 1264-1272
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Xu, XD, HP Lee and C Lu, Numerical study on energy transmission for rotating hard disk systems by structural intensity technique, International Journal of Mechanical Sciences, 46, no. 4 (2004): 639-652
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Khun, M S, HP Lee and SP Lim, Computation of structural intensity for plates with multiple cutouts, Structural Engineering and Mechanics, 16, no. 5 (2003): 627-641
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/highlights/>
+
+1. Lee, H. P., & Wang, D. Y. (2011). Objective Assessment of Increase in Breathing Resistance of N95 Respirators on Human Subjects. ANNALS OF OCCUPATIONAL HYGIENE, 55(8), 917-921. doi:10.1093/annhyg/mer065
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/>
+
+1. Zhu JH, Lee SJ, Wang DY, Lee HP (2014) Effects of Long-Duration Wearing of N95 Respirator and Surgical Facemask: A Pilot Study. J Lung Pulm Respir Res 1(4): 00021. DOI:10.15406/jlprr.2014.01.00021
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/research-on-n95-respirators-and-surgical-masks/>
+
+1. Can traditional cupping caused a stroke? https://doi.org/10.1016/j.mehy.2009.11.037
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/>
+
+1. Do shapes and dimensions of scleral flap and sclerostomy influence aqueous outflow in trabeculectomy? http://dx.doi.org/10.1136/bjophthalmol-2011-300228
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/>
+
+1. Similar Fracture Patterns in Human Nose and Gothic Cathedral http://doi.org/10.1055/s-0035-1562877
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/>
+
+1. Biomechanical study on the edge shapes for penetrating keratoplasty https://doi.org/10.1080/10255842.2011.571677
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/>
+
+1. Feasibility of using computer simulation to predict the postoperative outcome of the minimally invasive NUSS procedure: Simulation prediction vs postoperative clinical observation. https://doi.org/10.1016/j.bjps.2018.05.026
+
+    게시 페이지: <https://blog.nus.edu.sg/mpeleehp/mechanics-in-medicine/>
 
 ## National University of Singapore — LEE Poh Seng
 
@@ -973,31 +1413,191 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필은 Google Scholar 링크만 있고, Temasek Labs 비행과학 센터 논문 목록에도 Leng 저자 항목이 없음. 공식 목록 없음.
 
 출처: <https://cde.nus.edu.sg/me/staff/leng-siew-bing-gerard/>
 
 ## National University of Singapore — LI Rong
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Rong Li Lab (Mechanobiology Institute) · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). NUS 기계공학과 겸임 교수로, 본 소속인 Mechanobiology Institute(MBI) 프로필·연구실 페이지의 'Recent Publications' 10편을 옮김. 전체 목록은 페이지에 링크된 CV PDF(2021)에 있으나 읽지 않음.
+
+출처: <https://www.mbi.nus.edu.sg/rong-li/>
 
 출처: <https://cde.nus.edu.sg/me/staff/rong-li/>
 
+1. Wang S, Li R, Tang Z, Li Y, Gong C, Song WJ, Lim CT, Chen X, and Zhao X. Interpenetrating bottlebrush elastomer for low-loss soft ultrasonic interfaces. Science 2026; 394(6826):895-900.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Lu Y, Walji T, Ravaux B, Pandey P, Yang C, Li B, Luvsanjav D, Lam KH, Zhang R, Luo Z, Zhou C, Habela CW, Snapper SB, Li R, Goldhamer DJ, Schmidtke DW, Pan D, Svitkina TM, and Chen EH. Author Correction: Spatiotemporal coordination of actin regulators generates invasive protrusions in cell-cell fusion. Nat Cell Biol 2026;.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Shen X, Wang H, Cao G, Lee Y, Zhu J, Wang LC, Zhao T, Ler SG, Sobota RM, Li R, and Young JL. Ovarian Extracellular Matrix Mechanics Regulate Oocyte-Follicle Interactions During Female Reproductive Aging. Aging Cell 2026; 25(8):e70668.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Liu AZ, Narkar A, Li K, Bertomeu T, Johnson BA, Coulombe-Huntington J, Dong Y, Zhu J, Tyers M, and Li R. The scaffold protein PRR14L is linked to mitotic fidelity and sensitivity to MPS1 inhibition. Mol Biol Cell 2026;:mbcE25120634.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Lu Y, Walji T, Pandey P, Zhou C, Habela CW, Snapper SB, Li R, and Chen EH. Branched actin polymerization drives invasive protrusion formation to promote myoblast fusion during mouse skeletal muscle regeneration. Elife 2026; 14.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Liu AZ, Narkar A, Li K, Bertomeu T, Johnson BA, Coulombe-Huntington J, Dong Y, Zhu J, Tyers M, and Li R. The scaffold protein PRR14L links the PP2A-TACC3 axis to mitotic fidelity and sensitivity to MPS1 inhibition. bioRxiv 2025;.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Wang H, Huang Z, Shen X, Lee Y, Song X, Shu C, Wu LH, Pakkiri LS, Lim PL, Zhang X, Drum CL, Zhu J, and Li R. Publisher Correction: Rejuvenation of aged oocyte through exposure to young follicular microenvironment. Nat Aging 2025;.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Lee Y, Shen X, Dreesen O, Zhua J, and Li R. Dysregulation of Extracellular Fibronectin and 5-integrin in Dermal Aging. Mol Biol Cell 2025;:mbcE25020074.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Zhu J, Chan SJW, Cui H, Mikhalovsky AA, Garcia FL, Goh BYW, Soh WWM, Moreland AS, Limwongyut J, Shyamasundar S, Wu Y, Liang F, Li R, and Bazan GC. Mechanosensitive Conjugated Oligoelectrolytes for Visualizing Temporal Changes in Live Cells. Angew Chem Int Ed Engl 2025;:e202506396.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
+1. Liu S, Meng Y, Lan X, Li R, and Kanchanawong P. Ground-state pluripotent stem cells are characterized by Rac1-dependent Cadherin-enriched F-actin Complexes. J Cell Sci 2025;.
+
+    게시 페이지: <https://www.mbi.nus.edu.sg/rong-li/>
+
 ## National University of Singapore — LIM Kian Meng
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 29건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). 본인 NUS 블로그에 링크된 CV PDF(2025년 8월)의 'Selected Publications' 29편(저널 28+학회 1)을 저자·제목·게재지 필드별로 옮겨 합침. 두 번째 항목 제목은 PDF에서 두 줄로 나뉜 것을 이어 붙임.
+
+출처: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
 
 출처: <http://blog.nus.edu.sg/limkm>
+
+1. Tang S., Jiang Y., Zhou T., Zhu Y., Lim K.M., Bayesian algorithm optimized deep model for multi-signal fault identification of hydraulic pumps, Alexandria Engineering Journal 121, pp 465–483. (2025)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Li Y., Sun Y., Chong Y.B., Lim K.M., Lee H.P., Predicting wave attenuation in sonic crystals using complex band structures calculated by boundary DOF replacement Bloch Mode Synthesis (BDR-BMS) for Unfitted Boundary Meshes, Journal of Sound and Vibration 601, 118928. (2025)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Zhao W., Zhang Y., Lim K.M., Yang L., Wang N., Peng L., Design, modeling, and experiment of a multi-degree-of-freedom pneumatic soft bionic actuator, Mechanics of Advanced Materials and Structures 32, pp 2793–2806. (2025)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Lim K.M., Mohapatra A.R., Ma N., Nyang K.M., Chia C.S., How B., Wong B., Experimental and Numerical Study of Underwater Acoustic Scattering from Cylinder with Air Cavity, OCEANS 2024 Singapore. (2024)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Chen Z., Chong Y.B., Lim K.M., Lee H.P., Reconfigurable 3D printed acoustic metamaterial chamber for sound insulation, International Journal of Mechanical Sciences 266, 108978. (2024)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. He C., Zhang F., Lim K.M., Jiang J., Zhao J., Wave attenuation of a laminated acoustic black hole array in a load-bearing beam structure, Thin-Walled Structures 188, 110821. (2023)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ang L.Y.L., Cui F., Lim K.M., Lee H.P., A systematic review of emerging ventilated acoustic metamaterials for noise control, Sustainability 15, 4113. (2023)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Zhao W., Zhang Y., Lim K.M., Luo J., Wang N., Development and Performance Analysis of Pneumatic Soft-Bodied Bionic Flipper, Advanced Engineering Materials 24, 2101566. (2022)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Sepehrirahnama S., Mohapatra A.R., Oberst S., Chiang Y.K., Powell D.A., Lim K.M., Acoustofluidics 24: theory and experimental measurements of acoustic interaction force, Lab on a Chip 22, pp. 3290-3313. (2022)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Sepehrirahnama S. and Lim K.M., Acoustophoretic agglomeration patterns of particulate phase in a host fluid, Microfluidics and Nanofluidics 24, pp. 1–14. (2021)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Sepehrirahnama S. and Lim K.M., Generalized potential theory for close-range acoustic interactions in the Rayleigh limit, Physical Review E 102, 043307. (2020)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Sepehrirahnama S., Ong E.T., Lee H.P. and Lim K.M., Numerical modeling of free-surface wave effects on flexural vibration of floating structures, International Journal of Computational Methods, 17, 1940016. (2020)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Sepehrirahnama S., Ong E.T., Lee H.P. and Lim K.M., Fast computation for vibration study of partially submerged structures using low resolution hydrodynamic model, Journal of Fluids and Structures. 91, 102756. (2019)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ramesh S.S., Ma J., Lim K.M., Lee H.P. and Khoo B.C., Numerical Evaluation of Stationkeeping Strategies for Stratospheric Balloons, Aerospace Science and Technology, 80, pp. 288–300. (2018)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Wijaya F.B., Sepehrirahnama S. and Lim K.M., Interparticle Force and Torque on Spheroidal Particles in Acoustophoresis, Wave Motion, 81, pp 28–45. (2018)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Mohapatra A.R., Sepehrirahnama S. and Lim K.M., Experimental measurement of interparticle acoustic radiation Force in the Rayleigh limit, Physical Review E, 97, Article 053105. (2018)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ramesh S.S. and Lim K.M., Reduced-order model for underwater target identification using proper orthogonal decomposition, Journal of Sound and Vibration, 391, pp. 50-72. (2017)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Wijaya F.B. and Lim K.M., Numerical Calculation of Acoustic Radiation Force and Torque Acting on Non-spherical Rigid Particles, Acta Acustica united with Acustica, 101, pp. 531 – 542. (2015)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ramesh S.S., Lim K.M. and Khoo B.C., An Axisymmetric Hypersingular Boundary Integral Formulation for Simulating Acoustic Wave Propagation in Supercavitating Flows, Journal of Sound and Vibration, 331, pp. 4313–4342. (2012)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Hartono D., Liu Y., Tan P.L., Then X.Y.S., Yung L.Y.L and Lim K.M., On-Chip Measurements of Cell Compressibility via Acoustic Radiation, Lab on a Chip, 11, pp 4072–4080. (2011)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Liu Y. and Lim K.M., Particle Separation in Microfluidics using a Switching Ultrasonic Field, Lab on a Chip, 11, pp 3167–3173. (2011)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Cui H.H., Voldman J., He X.F. and Lim K.M., Separation of particles by pulsed dielectrophoresis, Lab on a Chip, 9, pp 2306–2312. (2009)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Le D.V., White J., Peraire J., Lim K.M. and Khoo B.C., An implicit immersed boundary method for three-dimensional fluid-membrane interactions, Journal of Computational Physics, 228, pp 8427–8449. (2009)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. He X.F., Lim K.M. and Lim S.P., Fast BEM solvers for Poisson-type equations, Computer Methods in Engineering and Sciences, 35, pp 21–48. (2008)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Le D.V., Khoo B.C. and Lim K.M., An implicit-forcing immersed boundary method for simulating viscous flows in irregular domains, Computer Methods in Applied Mechanics and Engineering, 197, pp 2119–2130. (2008)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ong E.T. and Lim K.M., Three-dimensional singular boundary elements for corner and edge singularites in potential problems, Engineering Analysis with Boundary Elements, 29, pp 175–189. (2005)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ong E.T., Lee H.P. and Lim K.M., A fast Fourier transform on multipoles (FFTM) algorithm for solving Helmholtz equation in acoustics analysis, Journal for the Acoustical Society of America, 116, pp 1362–1371. (2004)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Ong E.T., Lim K.M., Lee K.H. and Lee H.P., A fast algorithm for three-dimansional potential fields calculation: Fast Fourier Transform on Multipole (FFTM)., Journal of Computational Physics, 192, pp 244–261. (2003)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
+
+1. Lim K.M. and Steele C.R., A three-dimensional nonlinear active cochlear model analyzed by the WKB-numeric method, Hearing Research 170 pp 190–205. (2002)
+
+    게시 페이지: <https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf>
 
 ## National University of Singapore — LIU Chang (Will)
 
@@ -1109,31 +1709,145 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 실무형 부교수(Associate Professor, Practice)로 학과 프로필에 Google Scholar 링크만 있고 연구실·논문 목록 페이지가 없음.
 
 출처: <https://cde.nus.edu.sg/me/staff/loh-wai-lam-2/>
 
 ## National University of Singapore — Manoj GUPTA
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 6건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 6건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필의 'Selected Publications'에는 저널 논문 개별 목록 없이 건수(국제 저널 740+ 등)와 저서 6권만 있어 저서 6권을 옮김(필드별 인용을 쉼표로 합침). 두 번째 저서의 2011년은 페이지 텍스트 기준 추출값.
 
 출처: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
 
+1. Manoj Gupta and Wong Wai Leong, Eugene, Microwaves and Metals, John Wiley and Sons (Asia) Pte Ltd, Sept. 2007, Singapore.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
+
+1. Manoj Gupta and Nai Mui Ling Sharon, Magnesium, Magnesium Alloys and Magnesium Composites, Publishers: John Wiley.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
+
+1. M Gupta and GK Meenashsundaram, Insight into Designing Biocompatible Magnesium Alloys and Composites, SpringerBriefs in Materials, 2015
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
+
+1. S. Jayalakshmi and M. Gupta, Metallic Amorphous Alloy Reinforcements in Light Metal Matrices, SpringerBriefs in Materials, 2015
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
+
+1. Lorella Ceschini, Arne Dahle, Manoj Gupta, Anders Eric Wollmar Jarfors, S. Jayalakshmi, Alessandro Morri, Fabio Rotundo, Stefania Toschi, R. Arvind Singh, Aluminum and Magnesium Metal Matrix Nanocomposites, Springer, Oct. 2016.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
+
+1. Mojtaba Salehi, Manoj Gupta, Saeed Maleksaeedi, Nai Mui Ling Sharon, Inkjet Based 3D Additive Manufacturing of Metals, MRF- USA, 2018.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/gupta-manoj-2/>
+
 ## National University of Singapore — Marcelo H ANG Jr
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 22건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). 본인 NUS 홈페이지(guppy.mpe.nus.edu.sg/~mpeangh)의 'Selected publications' 22편(1992–2006)을 필드별로 옮겨 합침. 오래된 목록이라 최신 논문은 없음(이력서 PDF는 읽지 않음).
+
+출처: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
 
 출처: <http://guppy.mpe.nus.edu.sg/~mpeangh>
+
+1. Q H Xia, S Y Lim, M H Ang Jr, and T M Lim, Adaptive friction compensation using a velocity observer, Experimental Robotics IX, STAR 21, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. M. Saedan, C W Lim, and M H Ang Jr, Vision-based localization using a central catadioptric vision system, Proceedings of the 10th International Symposium on Experimental Robotics, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. M. Saedan, C W Lim, and M H Ang Jr, Omnidirectional image matching for vision-based localization, Proceedings of the IEEE International Conference on Mechatronics, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Koh, N W, C Zielinski, M H Jr Ang and S Y Lim, Matrix-based supervisory controller for transition-function specified robot controllers, Romansy 16, Robot Design, Dynamics and Control, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Li, Y P, T Zielinska, M H Jr Ang and W Lin, Vehicle dynamics of redundant mobile robots with powered caster wheels, Romansy 16, Robot Design, Dynamics and Control, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Li Y P, T Zielisnka, M H Jr Ang and W Lin, Wheel-ground interaction modelling and torque distribution for a redundant mobile robot, Proceedings of 2006 International Conference on Robotics and Automation, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Bandyopadhyay, T., Y.P. Li, M H Jr Ang and D Hsu, A greedy strategy for tracking a locally predictable target among obstacles, Proc. IEEE Int. Conf. on Robotics & Automation, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Low, K H, W K Leow and M H Jr Ang, Autonomic mobile sensor network with self-coordinated task allocation and execution, IEEE Transactions on Systems, Man and Cybernetics Part C, 2006
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. M Saedan and M H Ang Jr., 3D Vision-Based Control of an Industrial Robot, Proceedings of the IASTED International Conference on Robotics and Applications, 2001
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Ng Kuang Chern, Nathaniel, Poo Aun Neow and Marcelo H. Ang Jr., Practical Issues in Pixel-Based Autofucusing for Machine Vision, Proceedings of the 2001 IEEE International Conference on Robotics and Automation, 2001
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. R.O. Atienza, and M.H. Ang Jr., A Flexible Control Architecture for Mobile Robots: An Application for a Walking Robot, Journal of Intelligent and Robotic Systems, 2001
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. D. Oetomo, M H Ang Jr., and S Y Lim, Singularity Handling on Puma in Operational Space Formulation, Experimental Robotics VII, 2001
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. M H Ang Jr., W. Lin, and S.Y. Lim, A Walk-Through Programmed Robot for Welding in Shipyards, Industrial Robot, 1999
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. R. Jamisola, M H Ang Jr., T M Lim, O. Khatib, and S Y Lim, Dynamics Identification and Control of an Industrial Robot, Proceedings of the Ninth International Conference on Advanced Robotics (ICAR'99), 1999
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. Romyaldy and M H Ang Jr., Observations and Guidelines on Interpolation with Radial Basis Function Network for One Dimensional Approximation Problem, Proceedings of the 2000 IEEE International Conference on Industrial Electronics, Control and Instrumentation, 2000
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. S.H. Hu, M.H. Ang Jr., and H. Krishnan, NN Controller for Constrained Robot Manipulators, Proceedings of the 2000 IEEE International Conference on Robotics and Automation, 2000
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. S.H. Hu, M.H. Ang Jr., and H. Krishnan, NN Controller of the Constrained Robot Under Unknown Constraint, Proceedings of the 2000 IEEE International Conference on Industrial Electronics, Control and Instrumentation, 2000
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. S.H. Hu, M.H. Ang Jr., and H. Krishnan, On-line Neural Network Compensator for Constrained Robot Manipulators, Proceedings of the 3rd Asian Control Conference, 2000
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. D Bajaj, and M H. Ang Jr., An Incremental Approach in Evolving Robot Behavior, Proceedings of the Sixth International Conference on Control, Automation, Robotics and Vision (ICARCV'2000), 2000
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. C. Liu, M.H. Ang Jr., H. Krishnan, and S.Y. Lim, Virtual Obstacle Concept for Local Minimum Recovery in Potential Field Based Navigation, Proceedings of the 2000 IEEE International Conference on Robotics and Automation, 2000
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. S.Y. Lim, H.Y. Wong, and M.H. Ang Jr., Robot Task Execution with Telepresence Using Virtual Reality Technology, Proceedings of 1998 International Conference on Mechatronic Technology, 1998
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
+
+1. A.N. Poo, M.H. Ang Jr., C.L. Teo, and Q Li, Performance of a neuro-model-based robot controller: adaptability and noise rejection, Intelligent Systems Engineering, 1992
+
+    게시 페이지: <https://guppy.mpe.nus.edu.sg/~mpeangh/publications>
 
 ## National University of Singapore — ONG Chong Jin
 
@@ -3572,31 +4286,73 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필에 Google Scholar 링크만 있고, 검색으로도 공식 연구실·논문 목록 페이지를 찾지 못함.
 
 출처: <https://cde.nus.edu.sg/me/staff/shu-chang/>
 
 ## National University of Singapore — SING Swee Leong
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+SING Lab · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). SING Lab 사이트 논문 페이지는 JS로만 렌더링돼 비어 있음. NUS Life Sciences Institute 조직공학 PI 프로필의 논문 10편(2020–2022)을 필드별로 옮겨 합침. 최신 전체 목록은 브라우저로 thesinglab.com/publications 확인 필요.
+
+출처: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
 
 출처: <https://thesinglab.com/>
 
 출처: <https://thesinglab.com/publications>
 
+1. P. Xue, L. Zhu, P. Xu, H. Lu, S. Wang, Z. Yang, J. Ning, S. L. Sing & Y. Ren (2022) Microstructure evolution and enhanced mechanical properties of additively manufactured CrCoNi medium-entropy alloy composites. Journal of Alloys and Compounds 928, 167169
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. Y. Liu, S. L. Sing, R. X. E. Lim, W. Y. Yeong & B.T. Goh (2022) Preliminary investigation on the geometric accuracy of 3D printed dental implant using a monkey maxilla incisor model. International Journal of Bioprinting 8 (1), 476
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. G. D. Goh, S. L. Sing, Y. F. Lim, J. L. J. Thong, Z. K. Peh, S. R. Mogali & W. Y. Yeong (2021) Machine learning for 3D printed multi-materials tissue-mimicking anatomical models. Materials & Design 211, 110125
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. S. L. Sing, C. N. Kuo, C. T. Shih, C. C. Ho & C. K. Chua (2021) Perspectives of using machine learning in laser powder bed fusion for metal additive manufacturing. Virtual and Physical Prototyping 16(3), 359 – 370
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. W. L. Ng, T. C. Ayi, Y. C. Liu, S. L. Sing, W. Y. Yeong & B. H. Tan (2021) Fabrication and characterization of 3D bioprinted triple-layered human alveolar lung models. International Journal of Bioprinting 7(2), 332
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. S. L. Sing, S. Huang, G. D. Goh, G. L. Goh, C. F. Tey, J. H. K. Tan & W. Y. Yeong (2021) Emerging metallic systems for additive manufacturing: In-situ alloying and multi-metal processing in laser powder bed fusion. Progress in Materials Science 119, 100795
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. G. D. Goh, S. L. Sing & W. Y. Yeong (2021) A review on machine learning in 3D printing: Applications, potential, and challenges. Artificial Intelligence Review 54, 63 – 94
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. E. Luis, H. M. Pan, S. L. Sing, R. Bajpai, J. Song, W. Y. Yeong (2020) 3D direct printing of silicone meniscus implant using a novel heat-cured extrusion-based printer. Polymers 12(5), 1031
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. S. Huang, S. L. Sing, G. Delooze, R. Wilson & W. Y. Yeong (2020) Laser powder bed fusion of titanium-tantalum alloys: Compositions and designs for biomedical applications. Journal of the Mechanical Behavior of Biomedical Materials 108, 103775
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
+1. J. M. Lee, S. L. Sing & W. Y. Yeong (2020) Bioprinting of multimaterials with computer-aided design/computer-aided manufacturing. International Journal of Bioprinting 6(1), 245
+
+    게시 페이지: <https://nus.edu.sg/lsi/tissue-engineering/principal-investigators/dr-sing-swee-leong>
+
 ## National University of Singapore — SUBRAMANIAM Velusamy
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:59.386Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile access failed or not found; attempted https://sites.google.com/view/v-subra/home
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필은 최신 논문이 개인 연구 사이트에 있다고 하나, 그 Google Sites 페이지가 구글 로그인으로 넘어가 공개 접근이 안 됨.
 
 ## National University of Singapore — TAN Xipeng
 
@@ -3760,31 +4516,91 @@
 
 ## National University of Singapore — TAY Eng Hock, Francis
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 2건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:57:16.211Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile access failed or not found; attempted http://memslab.nus.edu.sg/
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 2건을 옮김(화면 문구 기준, 사람 검수 전). 연구실 사이트(memslab.nus.edu.sg)와 전체 목록 PDF는 접속 실패. 학과 프로필(cde.nus.edu.sg/me/staff/tay-eng-hock-francis)의 선정 논문 2편만 옮김.
+
+출처: <https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis>
+
+1. M N Nyan, Francis E H Tay, Matthew Z E Mah, “Application of motion analysis system in pre-impact fall detection,” Journal of Biomechanics, 41, no. 10, (2008): 2297-2304. (United Kingdom).
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis>
+
+1. Yu, L, C Iliescu, G Xu and E H Tay, “Sequential field flow cell separation method in a dielectrophoretic chip with 3D electrodes,” Journal of Microelectromechanical Systems, 16, no. 5 (2007): 1120-1129. (United States).
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis>
 
 ## National University of Singapore — TAY Tong-Earn
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필에 '185편 이상' 건수와 Google Scholar 링크만 있고 개별 목록이나 연구실 사이트는 찾지 못함.
 
 출처: <https://cde.nus.edu.sg/me/staff/tay-tong-earn/>
 
 ## National University of Singapore — TEO Chiang Juay
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 12건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 개인 블로그는 NUS 로그인으로 넘어가 접근 불가. 학과 프로필의 'Selected Publications' 12편을 옮겼으나 페이지에 논문 제목이 없어 저자·연도·게재지만 있음.
+
+출처: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
 
 출처: <http://blog.nus.edu.sg/teocj/>
+
+1. Khoo, B. C., Chew, Y. T., and Teo, C. J. 2000. Exp. Fluids, Vol. 29, 448-460.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Teo, C. J., Khoo, B. C., and Chew, Y. T. 2001. Meas. Sci. Technol., Vol. 12, 37-51.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Khoo, B. C., Chew, Y. T., and Teo, C. J. 2001. Exp. Fluids, Vol. 31, 494-505.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Miki, N., Teo, C. J., Ho, L. C., and Zhang, X. 2003. Sensors and Actuators A, Vol. 104, 263-267.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Liu, L. X., Teo, C. J., Epstein, A. H., and Spakovszky Z. S. 2005. ASME J. of Vibration and Acoustics, Vol. 127, 157-164.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Savoulides, N., Jacobson S. A., Li H., Ho L., Khanna R., Teo C. J., ... 2008. J. Microelectromech. Syst., Vol. 17, 1270-1282.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Teo, C. J., Spakovszky, Z. S., and Jacobson, S. A. 2008. ASME J. of Tribology, Vol. 130, 011001
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Teo C. J. and Khoo B. C. 2009. Microfluid. Nanofluid., Vol. 7, 353-382.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Cheng Y. P., Teo C. J., and Khoo B. C. 2009. Phys. Fluids, Vol. 21, 122004.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Sui, Y., Teo, C. J., Lee, P. S., Chew, Y. T., and Shu, C. 2010. Int. J. Heat and Mass Transfer, Vol. 53 (13-14), 2760-2772.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Teo, C. J. and Khoo, B. C. 2010. Microfluid. Nanofluid., Vol. 9, 499-511.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
+
+1. Sahay, R., Teo, C. J., and Chew, Y. T. 2013. J. Fluid Mechanics, Vol. 735, 150-175.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/teo-chiang-juay/>
 
 ## National University of Singapore — THIAN Eng San
 
@@ -5322,15 +6138,83 @@
 
 ## National University of Singapore — YANG Wenming
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Green and Sustainable Transportation and Power Generation Laboratory · 논문·원고 17건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 17건을 옮김(화면 문구 기준, 사람 검수 전). 연구실 블로그 Publications 페이지(2017년 항목 17편)를 저자·제목·게재지 필드별로 옮겨 합침. 전체 목록은 페이지에 링크된 CV PDF(2020)에 있으나 이번엔 읽지 않음.
+
+출처: <https://blog.nus.edu.sg/yangwm/publications/>
 
 출처: <http://blog.nus.edu.sg/yangwm/home/>
 
-출처: <https://blog.nus.edu.sg/yangwm/publications/>
+1. D Jiang, W Yang, A dielectric-encapsulated 2D photonic crystal based solar thermophotovoltaic power generator, Applied Thermal Engineering 125, 1253-1259, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. D Zhou, W Yang, F Zhao, J Li, Dual-fuel RCCI engine combustion modeling with detailed chemistry considering flame propagation in partially premixed combustion., Applied Energy 203, 164-176, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. KL Tay, W Yang, F Zhao, W Yu, B Mohan, A numerical study on the effects of boot injection rate-shapes on the combustion and emissions of a kerosene-diesel fueled direct injection compression ignition engine., Fuel 203, 430-444, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. D Zhou, W Yang, J Li, KL Tay, M Kraft, Combustion modeling in RCCI engines with a hybrid characteristic time combustion and closed reactor model, Applied Energy, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. Y Tu, W Yang, H Liu, A Refined Global Reaction Mechanism for Gently Preheated MILD Combustion of Methane, Energy & Fuels 31 (9), 10144-10157, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. J Pan, Q Lu, S Bani, A Tang, W Yang, X Shao, Hetero-/homogeneous combustion characteristics of premixed hydrogen-air mixture in a planar micro-reactor with catalyst segmentation., Chemical Engineering Science 167, 327-333, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. LM Yang, C Shu, WM Yang, Y Wang, J Wu, An immersed boundary-simplified sphere function-based gas kinetic scheme for simulation of 3D incompressible flows, Physics of Fluids 29 (8), 083605, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. X Li, Y Huang, D Zhao, W Yang, X Yang, H Wen, Stability study of a nonlinear thermoacoustic combustor: Effects of time delay, acoustic loss and combustion-flow interaction index., Applied Energy 199, 217-224, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. W Wang, J Liu, Z Zuo, W Yang, Entropy generation analysis of unsteady premixed methane/air flames in a narrow channel, Applied Thermal Engineering, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. W Zhao, W Yang, L Fan, D Zhou, X Ma, Development of a skeletal mechanism for heavy-duty engines fuelled by diesel and natural gas, Applied Thermal Engineering, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. B Fan, J Pan, W Yang, Z Pan, S Bani, W Chen, R He, Combined effect of injection timing and injection angle on mixture formation and combustion process in a direct injection (DI) natural gas rotary engine., Energy 128, 519-530, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. D Jiang, W Yang, Refractory material based frequency selective emitters/absorbers for high efficiency and thermal stable thermophotovoltaics, Solar Energy Materials and Solar Cells 163, 98-104, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. S Wu, EKY Yapp, J Akroyd, S Mosbach, R Xu, W Yang, M Kraft, Extension of moment projection method to the fragmentation process, Journal of Computational Physics 335, 516-534, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. X Kan, Z Yao, J Zhang, YW Tong, W Yang, Y Dai, CH Wang, Energy performance of an integrated bio-and-thermal hybrid system for lignocellulosic biomass waste treatment, Bioresource technology 228, 77-88, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. KL Tay, W Yang, J Li, D Zhou, W Yu, F Zhao, SK Chou, B Mohan, Numerical investigation on the combustion and emissions of a kerosene-diesel fueled compression ignition engine assisted by ammonia fumigation., Applied Energy, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. J Li, W Yang, D Zhou, Review on the management of RCCI engines, Renewable and Sustainable Energy Reviews 69, 65-79, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
+
+1. KL Tay, W Yang, F Zhao, W Yu, B Mohan, Numerical investigation on the combined effects of varying piston bowl geometries and ramp injection rate-shapes on the combustion characteristics of a kerosene-diesel fueled direct injection compression ignition engine., Energy Conversion and Management 136, 1-10, 2017
+
+    게시 페이지: <https://blog.nus.edu.sg/yangwm/publications/>
 
 ## National University of Singapore — ZENG Kaiyang
 
@@ -6266,21 +7150,61 @@
 
 ## National University of Singapore — ZHANG Yunfeng
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필의 'Selected Publications' 10편을 저자·제목·게재지 필드별로 그대로 옮겨 합침(쉼표 구분은 재구성). 마지막 3편은 페이지에 연도 표기가 없음.
 
 출처: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
 
+1. Liu, N, Y F Zhang and W Lu, A Hybrid Approach to Energy Consumption Modelling based on Cutting Power: A Milling Case, Journal of Cleaner Production, 104 (2015): 264-272
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Wang, J J, Y F Zhang, L Geng, J Y H Fuh and S H Teo, A Heuristic Mission Planning Algorithm for Heterogeneous Tasks with Heterogeneous UAVs, Unmanned Systems, 3, no. 3 (2015): 205-219
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Geng, L and Y F Zhang, Generation of Kinematic Smooth Tool paths in Five axis Milling of Sculptured Surfaces, International Journal of Manufacturing Research, 10, no. 3 (2015): 237-266
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Geng, L, Y F Zhang*, J WANG, J Y H Fuh and S H Teo, Cooperative Mission Planning with Multiple UAVs in Realistic Environments, Unmanned Systems, 2, no. 1 (2014): 73-86
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Li, L L, Y F Zhang, H LI and L GENG, Generating tool path with smooth posture change for 5 axis sculptured surface machining based on cutter's accessibility map, International Journal of Advanced Manufacturing Technology, 53, no. 5 8 (2012): 699-709
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Wang, Y, Y F Zhang, and J Y H Fuh, Job rescheduling by exploring the solution space of process planning for machine breakdown/arrival problems, Proceedings of the Institution of Mechanical Engineers Part B Journal of Engineering Manufacture, 225, no. 2 (2011): 282-296
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Wang, J, Y F Zhang*, A Y C Nee, Y WANG and J Y H Fuh, Reducing tardy jobs by integrating process planning and scheduling functions, International Journal of Production Research, 47, no. 21 (2009): 6069-6084
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Zhang F, Zhang YF, and Nee AYC, Using genetic algorithms in process planning for job shop machining, IEEE Trans on Evolutionary Computation, 1(4): 278-289
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Sun W, Bradley C, Zhang YF, and Loh HT, Cloud Data Modelling employing a unified, non-redundant triangular mesh, CAD, 33(2):183-193
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
+1. Xu XJ, Bradley C., Zhang YF, Loh HT, and Wong YS, Tool-path generation for 5-axis machining of free-form surfaces based on accessibility analysis, Int J. Production Research, 40(14): 3253-3274
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/zhang-yunfeng/>
+
 ## National University of Singapore — ZHOU Guangya
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:57:47.948Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile access failed or not found; attempted https://sites.google.com/site/zhousresearch/
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필에 목록 없음. 프로필이 링크한 개인 연구 사이트(Google Sites)는 구글 로그인으로 넘어가 공개 접근 불가.
 
 ## National University of Singapore — ZHU Lailai
 
@@ -6546,23 +7470,45 @@
 
 ## National University of Singapore — CHNG Tat Loon
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Fluids, Plasmas and Optical Diagnostics (FPOD) Group · 논문·원고 5건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). FPOD 그룹 팀 페이지에서 Chng Tat Loon이 PI임을 확인했고, 학과 프로필(cde.nus.edu.sg)의 선정 논문 5편을 그대로 옮김.
+
+출처: <https://cde.nus.edu.sg/me/staff/chng-tat-loon/>
 
 출처: <https://research.nus.edu.sg/fpod>
 
 출처: <https://research.nus.edu.sg/fpod/research-page-template/>
 
+1. Xiao, H., & Chng, T. L. (2025). Evaluation of picosecond laser electronic excitation tagging (PLEET) at ultraviolet wavelengths for high speed flows. Optics Express, 33(5), 10342-10354.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/chng-tat-loon/>
+
+1. Yang, Z., Sugeng, E. S., & Chng, T. L. (2025). A deep learning approach for electric field profile reconstruction based on the E-FISH method. Plasma Sources Science and Technology, 34(2), 02LT01.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/chng-tat-loon/>
+
+1. Chng, T. L., Starikovskaia, S. M., & Schanne-Klein, M.-C. (2020) Electric field measurements in plasmas: how focusing strongly distorts the E-FISH signal, Plasma Sources Science and Technology, 29(12), 125002.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/chng-tat-loon/>
+
+1. Chng, T. L., Orel, I., Popov, N. A., & Starikovskaia, S. M. (2020). TALIF atomic nitrogen density measurements in a nanosecond capillary discharge, Plasma Sources Science and Technology, 29(3), 035017.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/chng-tat-loon/>
+
+1. Chng, T.L., Brisset, A., Jeanney, P., Starikovskaia, S.M., Adamovich, I.V. and Tardiveau, P., 2019. Electric field evolution in a diffuse ionization wave nanosecond pulse discharge in atmospheric pressure air. Plasma Sources Science and Technology, 28(9), 09LT02.
+
+    게시 페이지: <https://cde.nus.edu.sg/me/staff/chng-tat-loon/>
+
 ## National University of Singapore — Christina LIM Y H
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필과 E-Scholars 프로필 모두 논문 목록·연구실 링크가 없음. 공식 출처에서 목록을 찾지 못함.
 
 출처: <https://cde.nus.edu.sg/me/staff/lim-christina-y-h/>
 

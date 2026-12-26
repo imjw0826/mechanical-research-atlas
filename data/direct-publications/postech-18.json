@@ -2,9 +2,10 @@
   "university": "POSTECH",
   "university_key": "postech",
   "pi": "안지환",
-  "lab_name": "에너지-나노 통합 설계 및 생산 연구실",
-  "lab_url": "https://me.postech.ac.kr/ko/page/professor27",
+  "lab_name": "ENTeR Lab",
+  "lab_url": "https://enterlab.postech.ac.kr/",
   "publication_urls": [
+    "https://enterlab.postech.ac.kr/publications/academic-journal",
     "https://me.postech.ac.kr/ko/page/professor27"
   ],
   "investigation_stage": "full_site_attempted",
@@ -25,14 +26,331 @@
       "characters": 6933
     }
   ],
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official POSTECH mechanical engineering profile and linked lab/publication landing page attempted. Visible text preserved. Structured extraction and all subordinate year/category/pagination pages remain pending; not complete.",
-    "Actual official lab publication page visited; visible text saved. Quoted-title subset only where available. Unquoted titles, additional categories and pagination remain incomplete.",
-    "Audit: uncertain metadata left null rather than inferred; year only populated when a single distinct year occurs in citation block. Raw source preserved for further parsing. All records remain partial."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 안지환 교수 ENTeR Lab 공식 사이트 학술지 논문 페이지(약 100건)에서 최신순 50건(2025~2018)을 복사함. 일부 항목의 저자 목록은 '...'로 줄여져 있음(페이지 자체도 최근 항목 일부에서 '…' 사용).",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://enterlab.postech.ac.kr/publications/academic-journal",
+        "kind": "lab_site",
+        "total_on_page": 100,
+        "copied": 50,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://me.postech.ac.kr/ko/page/professor27",
+        "result": "no list (profile only)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Engineering Metal-Metal Junctions from Layered Double Hydroxide Frameworks for High-Rate Solid Oxide Cells",
+      "year": 2025,
+      "citation_raw": "Kim H., Wu Z., Kim Y.S., ... An J., Bu Y. | Engineering Metal-Metal Junctions from Layered Double Hydroxide Frameworks for High-Rate Solid Oxide Cells | Advanced Functional Materials (accepted) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Reconciling the Stability-Activity Dilemma on Perovskite Oxide Electrode Surfaces with Oxygen-Deficient ZrOx Nanocoatings",
+      "year": 2025,
+      "citation_raw": "Shin J., Li H.Y., ... An J., Su P.C. | Reconciling the Stability-Activity Dilemma on Perovskite Oxide Electrode Surfaces with Oxygen-Deficient ZrOx Nanocoatings | ACS Energy Letters (accepted) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Novel Atomic Layer Processes for Semiconductor Manufacturing: Area Selective Deposition, Atomic Layer Annealing, and Atomic Layer Etching",
+      "year": 2025,
+      "citation_raw": "Lee S., Lee G., Oh J., An J. | Novel Atomic Layer Processes for Semiconductor Manufacturing: Area Selective Deposition, Atomic Layer Annealing, and Atomic Layer Etching | International Journal of Precision Engineering and Manufacturing (accepted) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Structurally reordered crystalline atomic layer - dielectric hybrid metasurfaces for near-unity efficiency in the visible",
+      "year": 2025,
+      "citation_raw": "Seong J., Yang Y., ... An J., Rho J. | Structurally reordered crystalline atomic layer - dielectric hybrid metasurfaces for near-unity efficiency in the visible | Materials Today (accepted) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "In-situ Post-Doping Plasma Process during Atomic Layer Deposition of Al-Doped TiO2 for Sub-Nanometer Lattice Ordering and Defect Annihilation",
+      "year": 2025,
+      "citation_raw": "Lee G., Sunwoo Y., ... An J., Kim B. | In-situ Post-Doping Plasma Process during Atomic Layer Deposition of Al-Doped TiO2 for Sub-Nanometer Lattice Ordering and Defect Annihilation | Int. J. Extrem. Manuf. (accepted) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Large Area High-Performance Thin Film Solid Oxide Fuel Cell with Nanoscale Anode Functional Layer by Scalable Reactive Sputtering",
+      "year": 2025,
+      "citation_raw": "Ju K., Oh S., ... An J. | Large Area High-Performance Thin Film Solid Oxide Fuel Cell with Nanoscale Anode Functional Layer by Scalable Reactive Sputtering | Adv. Sci. (accepted) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "A Nanocrystalline La0.6Sr0.4Co0.4Fe0.6O3−δ Interlayer for Enhanced Oxygen Electrode-Electrolyte Interface in Solid Oxide Cell",
+      "year": 2025,
+      "citation_raw": "Lee J., Ju K., ... An J. | A Nanocrystalline La0.6Sr0.4Co0.4Fe0.6O3−δ Interlayer for Enhanced Oxygen Electrode-Electrolyte Interface in Solid Oxide Cell | J. Mater. Chem. A (13, 14743-14750) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Tuning electrical performances of ALD TiO2-based thin film capacitor by Ar/O2 plasma-based atomic layer annealing",
+      "year": 2025,
+      "citation_raw": "Han G., Lee S., ... Go D., An J. | Tuning electrical performances of ALD TiO2-based thin film capacitor by Ar/O2 plasma-based atomic layer annealing | Surface and Coating Technology (503, 132014) | 2025",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Surface Modification of Sr2Fe1.5Mo0.5O6-δ Perovskite Electrode with Ru Nanoparticles via Plasma-Enhanced Atomic Layer Deposition for Solid Oxide Fuel Cells",
+      "year": 2024,
+      "citation_raw": "Shin J., Park G., ... An J., Su P.C. | Surface Modification of Sr2Fe1.5Mo0.5O6-δ Perovskite Electrode with Ru Nanoparticles via Plasma-Enhanced Atomic Layer Deposition for Solid Oxide Fuel Cells | Mat. Chem. Phys. (332, 130255) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Active and Stable Plasma-Enhanced ALD Pt@Ni-YSZ Hydrogen Electrode for Steam Reversible Solid Oxide Cells",
+      "year": 2024,
+      "citation_raw": "Kim H.J., Li H., ... Park H., Lee M.H., An J. | Active and Stable Plasma-Enhanced ALD Pt@Ni-YSZ Hydrogen Electrode for Steam Reversible Solid Oxide Cells | Applied Catalysis B (362, 124740) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Simultaneous determination of the phase boundary thermal resistance and thermal conductivity in phase-separated TiO2 thin films",
+      "year": 2024,
+      "citation_raw": "Park S.I., Lee S., ... An J., Cho J. | Simultaneous determination of the phase boundary thermal resistance and thermal conductivity in phase-separated TiO2 thin films | Acta Mater. (277, 120165) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "High-Performance TiO2/ZrO2/TiO2 Thin Film Capacitor by Plasma-Assisted Atomic Layer Annealing",
+      "year": 2024,
+      "citation_raw": "Lee S., Han G., Kim K.H., Shim D., Go D., An J. | High-Performance TiO2/ZrO2/TiO2 Thin Film Capacitor by Plasma-Assisted Atomic Layer Annealing | ACS Appl. Mater. Interfaces (16, 34419) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Quarter annulus Si-photodetector with equal inner and outer radii of curvature for reflective photoplethysmography sensors",
+      "year": 2024,
+      "citation_raw": "Na Y., Kim C., Kim K., ... An J., Park J. | Quarter annulus Si-photodetector with equal inner and outer radii of curvature for reflective photoplethysmography sensors | Biosensors (14, 109) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "8\" Wafer-Scale, Centimeter-Sized, High-Efficiency Metalenses in the Ultraviolet",
+      "year": 2024,
+      "citation_raw": "Kim J., ... Shin J.W., Go D., An J., Rho J. | 8\" Wafer-Scale, Centimeter-Sized, High-Efficiency Metalenses in the Ultraviolet | Materials Today (73, 9) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Hydrogen Plasma-Assisted Atomic Layer Deposition of Ru with Low Oxygen Content",
+      "year": 2024,
+      "citation_raw": "Park G., Kim K., Shin J.W., Han G., Go D., An J. | Hydrogen Plasma-Assisted Atomic Layer Deposition of Ru with Low Oxygen Content | Kor. J. Chem. Eng. (41, 1249) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "PEALD Ru-decorated Ni-SDC Cermet Anode for Utilizing Methane Fuel in Low-temperature SOFCs",
+      "year": 2024,
+      "citation_raw": "Go D., Kim T., Li H., ... Lee M.H., An J. | PEALD Ru-decorated Ni-SDC Cermet Anode for Utilizing Methane Fuel in Low-temperature SOFCs | Surfaces and Interfaces (44, 103657) | 2024",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Optimal Continuous Control of Refrigerator for Electricity Cost Minimization - Reinforcement Learning Approach",
+      "year": 2023,
+      "citation_raw": "Kim B., An J., Sim M.K. | Optimal Continuous Control of Refrigerator for Electricity Cost Minimization - Reinforcement Learning Approach | Sustain. Energy Grids Netw. (36, 101177) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Simultaneous Performance and Stability Enhancement in Intermediate Temperature Solid Oxide Fuel Cells by Powder-Atomic Layer Deposited LSCF@ZrO2 Cathodes",
+      "year": 2023,
+      "citation_raw": "Jo S.E., Jeon S., Kim H.J., ... Jung W.C., An J. | Simultaneous Performance and Stability Enhancement in Intermediate Temperature Solid Oxide Fuel Cells by Powder-Atomic Layer Deposited LSCF@ZrO2 Cathodes | Small Methods (8, 2300790) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Ultralow Loading of Ru as a Bifunctional Catalyst for the Oxygen Electrode of Solid Oxide Cells",
+      "year": 2023,
+      "citation_raw": "Li H., Kim H.J., Garcia T.J., ... An J., Lee M.H. | Ultralow Loading of Ru as a Bifunctional Catalyst for the Oxygen Electrode of Solid Oxide Cells | ACS Catalysis (13, 11172) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Machine learning filters out efficient electrocatalysts in the massive ternary alloy space for fuel cells",
+      "year": 2023,
+      "citation_raw": "Park Y., Hwang C.K., Bang K., ... An J., ... Lee H.M. | Machine learning filters out efficient electrocatalysts in the massive ternary alloy space for fuel cells | Applied Catalysis B (339, 123128) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Thermal conductivity of yttria-stabilized zirconia thin films grown by plasma-enhanced atomic layer deposition",
+      "year": 2023,
+      "citation_raw": "Park S.I., Yang B.C., Kim J., ... An J., Cho J. | Thermal conductivity of yttria-stabilized zirconia thin films grown by plasma-enhanced atomic layer deposition | J. Am. Ceram. Soc. (106, 5454) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Nanometer Yttria-doped Ceria Shell by Atomic Layer Deposition over Porous Pt for Improved Oxygen Reduction Reactions",
+      "year": 2023,
+      "citation_raw": "Shin J.W., Lee S., Go D., ... Su P.C., An J. | Nanometer Yttria-doped Ceria Shell by Atomic Layer Deposition over Porous Pt for Improved Oxygen Reduction Reactions | IJPEM-GT (10, 773) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "High-Performance Graphene-Dielectric Interface by UV-Assisted Atomic Layer Deposition for Graphene Field Effect Transistor",
+      "year": 2023,
+      "citation_raw": "Park G., Go D., Jo S., Lee T.H., Shin J.W., An J. | High-Performance Graphene-Dielectric Interface by UV-Assisted Atomic Layer Deposition for Graphene Field Effect Transistor | Advanced Electronic Materials (9, 2300074) | 2023",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Conformal three-dimensional platinum coating using rotary-type atomic layer deposition for a diesel oxidation catalyst application",
+      "year": 2022,
+      "citation_raw": "Yoon S.H., Kil M.J., Jeon J.H., ... An J., ... Kim H. | Conformal three-dimensional platinum coating using rotary-type atomic layer deposition for a diesel oxidation catalyst application | IJPEM-GT (10, 1249) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "High Performance Nanostructured Flexible Capacitor by Plasma-Induced Low Temperature Atomic Layer Annealing",
+      "year": 2022,
+      "citation_raw": "Lee J., Go D., Lee U., ... Ok J.G., An J. | High Performance Nanostructured Flexible Capacitor by Plasma-Induced Low Temperature Atomic Layer Annealing | Advanced Materials Technologies (8, 2201134) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Metal-Oxide Nanocomposite Catalysts Simultaneously Boosts the Oxygen Reduction Reactivity and Chemical Stability of Solid Oxide Fuel Cell Cathode",
+      "year": 2022,
+      "citation_raw": "Jeon S.H., Seo J., Shin J.W., ... An J., Jung W.C. | Metal-Oxide Nanocomposite Catalysts Simultaneously Boosts the Oxygen Reduction Reactivity and Chemical Stability of Solid Oxide Fuel Cell Cathode | Chemical Engineering Journal (455, 140611) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Pt-SDC Alloy Anode for Methanol Fueled Solid Oxide Fuel Cell",
+      "year": 2022,
+      "citation_raw": "Yang B.C., Jo S.E., Kim T., ... Gur T.M., An J. | Pt-SDC Alloy Anode for Methanol Fueled Solid Oxide Fuel Cell | Ceramics International (921, 166078) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Reactive Sputtered Ni-SDC Cermet Alloy Anode for Low-Temperature Solid Oxide Fuel Cell",
+      "year": 2022,
+      "citation_raw": "Kim T., Kim H.J., Cho G.Y., Gur T.M., An J. | Reactive Sputtered Ni-SDC Cermet Alloy Anode for Low-Temperature Solid Oxide Fuel Cell | Journal of Alloys and Compounds (924, 166332) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Effect of Nitrogen Plasma on the Mechanical and Electrical Properties of Plasma-Enhanced Atomic Layer Deposited TiN Films",
+      "year": 2022,
+      "citation_raw": "Shin J.W., Lee J., Kim K.H., ... Shim D., An J. | Effect of Nitrogen Plasma on the Mechanical and Electrical Properties of Plasma-Enhanced Atomic Layer Deposited TiN Films | Ceramics International (48, 25651-25655) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Atomic Layer Deposition for Thin Film Solid-State Battery and Capacitor: A Review",
+      "year": 2022,
+      "citation_raw": "Go D., Shin J.W., Lee S., ... Motoyama M., An J. | Atomic Layer Deposition for Thin Film Solid-State Battery and Capacitor: A Review | IJPEM-GT (accepted) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Co-sputtered Pt/Ti alloy cathode for low temperature solid oxide fuel cell",
+      "year": 2022,
+      "citation_raw": "Lee J., Go D., Kim H., ... Ok J.G., An J. | Co-sputtered Pt/Ti alloy cathode for low temperature solid oxide fuel cell | Journal of Alloys and Compounds (900, 163407) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Atomic Layer Deposited Pt Nanoparticles on Functionalized MoS2 as Highly Sensitive H2 Sensor",
+      "year": 2022,
+      "citation_raw": "Lee S., Kang Y., Lee J., ... Kim J., An J. | Atomic Layer Deposited Pt Nanoparticles on Functionalized MoS2 as Highly Sensitive H2 Sensor | Applied Surface Science (571, 151256) | 2022",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Phase-Gradient Atomic Layer Deposition of TiO2 Thin Films by Plasma-Induced Local Crystallization",
+      "year": 2021,
+      "citation_raw": "Go D., Lee J., Shin J.W., ... Han J.H., An J. | Phase-Gradient Atomic Layer Deposition of TiO2 Thin Films by Plasma-Induced Local Crystallization | Ceramics International (47, 28770-28777) | 2021",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "The Effect of the Carbon Felt Surface Modification by Plasma Treatment on the Performance of Quinone Based Organic Redox Flow Battery",
+      "year": 2021,
+      "citation_raw": "Permatasari A., Shin J.W., An J., Kwon Y. | The Effect of the Carbon Felt Surface Modification by Plasma Treatment on the Performance of Quinone Based Organic Redox Flow Battery | Int. J. Energy Res. (45, 17878-17887) | 2021",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "ALD CeO2-Coated Pt Anode for Thin-Film Solid Oxide Fuel Cells",
+      "year": 2021,
+      "citation_raw": "Shin J.W., Oh S., Lee S., ... Cho G.Y., An J. | ALD CeO2-Coated Pt Anode for Thin-Film Solid Oxide Fuel Cells | Int. J. Hydrogen Energy (46, 20087-20092) | 2021",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Ultra-Low Loading Ruthenium Catalysts by Plasma Enhanced Atomic Layer Deposition for Solid Oxide Fuel Cell",
+      "year": 2021,
+      "citation_raw": "Kye S., Kim H.J., Go D., ... Shin J.W., An J. | Ultra-Low Loading Ruthenium Catalysts by Plasma Enhanced Atomic Layer Deposition for Solid Oxide Fuel Cell | ACS Catalysis (11, 3523-3529) | 2021",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Thermal Conductivity of Plasma-Enhanced Atomic Layer Deposited Hafnium Zirconium Oxide Dielectric Thin Films",
+      "year": 2021,
+      "citation_raw": "Kim J., Lee S., Song Y., Choi S., An J., Cho J. | Thermal Conductivity of Plasma-Enhanced Atomic Layer Deposited Hafnium Zirconium Oxide Dielectric Thin Films | Journal of the European Ceramic Society (41, 3397-3403) | 2021",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Ru/Samaria-doped Ceria Gradient Cermet Anode for Direct Methane Solid Oxide Fuel Cell",
+      "year": 2021,
+      "citation_raw": "Kim H.J., Kil M.J., Lee J., ... Kim Y.B., An J. | Ru/Samaria-doped Ceria Gradient Cermet Anode for Direct Methane Solid Oxide Fuel Cell | Applied Surface Science (538, 148105) | 2021",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Doping-Level Control of Atomic Layer Deposited YSZ Surface Layer on Platinum Catalyst",
+      "year": 2020,
+      "citation_raw": "Yang B.C., Kye S., Go D., ... Cho G.Y., An J. | Doping-Level Control of Atomic Layer Deposited YSZ Surface Layer on Platinum Catalyst | Ceramics International (47, 11372-11378) | 2020",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Atomic layer deposited YSZ overlayer on Ru for direct methane utilization in solid oxide fuel cell",
+      "year": 2019,
+      "citation_raw": "Go D., Yang B.C., Shin J.W., Lee S., Kye S.H., Kim S., An J. | Atomic layer deposited YSZ overlayer on Ru for direct methane utilization in solid oxide fuel cell | Ceramics International (46, 1705-1710) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Review on Process-Microstructure-Performance Relationship in ALD-Engineered SOFCs",
+      "year": 2019,
+      "citation_raw": "Shin J.W., Go D., Kye S.H., Lee S., An J. | Review on Process-Microstructure-Performance Relationship in ALD-Engineered SOFCs | J. Phys. Energy (1, 042002) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Ultrathin Atomic Layer Deposited CeO2 Overlayer for High-Performance Fuel Cell Electrodes",
+      "year": 2019,
+      "citation_raw": "Shin J.W., Oh S., Lee S., ... Kim H.J., An J. | Ultrathin Atomic Layer Deposited CeO2 Overlayer for High-Performance Fuel Cell Electrodes | ACS Appl. Mater. Interfaces (11, 46651-46657) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Optimization of Y2O3 Dopant Concentration of Yttria Stabilized Zirconia Thin Film Electrolyte Prepared by Plasma-Enhanced Atomic Layer Deposition for High Performance Thin Film Solid Oxide Fuel Cells",
+      "year": 2019,
+      "citation_raw": "Cho G.Y., Lee Y.H., Noh S., ... An J., Cha S.W. | Optimization of Y2O3 Dopant Concentration of Yttria Stabilized Zirconia Thin Film Electrolyte Prepared by Plasma-Enhanced Atomic Layer Deposition for High Performance Thin Film Solid Oxide Fuel Cells | Energy (173, 436-442) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Atomic Layer Deposition for Surface Engineering of Solid Oxide Fuel Cell Electrodes",
+      "year": 2019,
+      "citation_raw": "Shim J.H., Han G.D., Choi H.J., ... An J., Prinz F.B. | Atomic Layer Deposition for Surface Engineering of Solid Oxide Fuel Cell Electrodes | IJPEM-GT (6, 1-18) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Atomic-Layer-Deposited ZrO2-Doped CeO2 Thin Film for Facilitating Oxygen Exchange in Solid Oxide Fuel Cell",
+      "year": 2019,
+      "citation_raw": "Yang B.C., Go D., Oh S., Shin J.W., Kim H.J., An J. | Atomic-Layer-Deposited ZrO2-Doped CeO2 Thin Film for Facilitating Oxygen Exchange in Solid Oxide Fuel Cell | Applied Surface Science (463, 102-106) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Direct Alcohol-Fueled Low-Temperature Solid Oxide Fuel Cells: A Review",
+      "year": 2019,
+      "citation_raw": "Yang B.C., Koo J., Shin J.W., Go D., Shim J.H., An J. | Direct Alcohol-Fueled Low-Temperature Solid Oxide Fuel Cells: A Review | Energy Technology (7, 5-19) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Thickness-dependent thermal conductivity of ultrathin (< 100 nm) barium titanate films",
+      "year": 2019,
+      "citation_raw": "Kim Y., Park J., Shin J.W., An J., Cho J. | Thickness-dependent thermal conductivity of ultrathin (< 100 nm) barium titanate films | Ceramics International (45, 681-685) | 2019",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "High Growth-Rate Atomic Layer Deposition Process of Cerium Oxide Thin Film for Solid Oxide Fuel Cell",
+      "year": 2018,
+      "citation_raw": "Yu J.G., Yang B.C., Shin J.W., ... Noh W., An J. | High Growth-Rate Atomic Layer Deposition Process of Cerium Oxide Thin Film for Solid Oxide Fuel Cell | Ceramics International (accepted) | 2018",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Thermal Conductivity of Ultrathin BaTiO3 Films Grown by Plasma-Assisted Atomic Layer Deposition",
+      "year": 2018,
+      "citation_raw": "Cho J., Park J., Prinz F.B., An J. | Thermal Conductivity of Ultrathin BaTiO3 Films Grown by Plasma-Assisted Atomic Layer Deposition | Scripta Mater. (154, 225-229) | 2018",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    },
+    {
+      "title": "Atomic Layer Deposited High-k Dielectric on Graphene by Functionalization through Atmospheric Plasma Treatment",
+      "year": 2018,
+      "citation_raw": "Shin J.W., Kang M.H., Oh S., Yang B.C., Seong K., Ahn H.-S., Lee T.H., An J. | Atomic Layer Deposited High-k Dielectric on Graphene by Functionalization through Atmospheric Plasma Treatment | Nanotechnology (29, 195602) | 2018",
+      "source_url": "https://enterlab.postech.ac.kr/publications/academic-journal"
+    }
+  ]
 }

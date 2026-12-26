@@ -11,29 +11,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
-    {
-      "discovered_links": [
-        {
-          "text": "High Speed Turbomachinery Group",
-          "url": "https://oti.eng.ox.ac.uk/research/research-groups/high-speed-turbomachinery-group"
-        }
-      ]
-    },
-    {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/ben-williams",
-        "visible_name_line": "Ben Williams MPhys DPhil MInstP",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Professor of Engineering Science"
-        ]
-      }
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부·칼리지 프로필과 관련 그룹(열추진시스템) 최근 논문 목록 어디에도 본인 논문 목록이 없음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/ben-williams",
+        "result": "no list"
+      },
+      {
+        "url": "https://eng.ox.ac.uk/tpsrg/publications",
+        "result": "Thermal Propulsion Systems 그룹 최근 20건, Williams 저자 항목 없음"
+      },
+      {
+        "url": "https://www.jesus.ox.ac.uk/?p=1949",
+        "result": "no list (지저스 칼리지 프로필)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

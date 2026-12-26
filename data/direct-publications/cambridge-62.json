@@ -2,19 +2,74 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Florian Urmetzer",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/ftu20",
+  "lab_name": "Ecosystems, Platforms & Strategy (IfM research group)",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/",
   "publication_urls": [
+    "https://www.ifm.eng.cam.ac.uk/people/ftu20/",
     "https://www.eng.cam.ac.uk/profiles/ftu20"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: https://www.eng.cam.ac.uk/profiles/ftu20"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 6건을 옮김(화면 문구 기준, 사람 검수 전). IfM 프로필(산업경영 교수)에 실린 논문 6편(2015~2021)을 그대로 옮김. 전체 목록이 아니라 대표 논문만 있음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/",
+        "kind": "department_profile",
+        "total_on_page": 6,
+        "copied": 6,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/ftu20",
+        "result": "no list (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Introducing platform ecosystem resilience: leveraging mobility platforms and their ecosystems for the new normal during COVID-19",
+      "year": 2021,
+      "citation_raw": "Introducing platform ecosystem resilience: leveraging mobility platforms and their ecosystems for the new normal during COVID-19 (2021) RJ Floetgen, J Strauss, J Weking, A Hein, F Urmetzer, M Böhm, H Krcmar - European Journal of Information Systems 30 (3), 304-321",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/"
+    },
+    {
+      "title": "Managing ecosystems for service innovation: A dynamic capability view",
+      "year": 2019,
+      "citation_raw": "Managing ecosystems for service innovation: A dynamic capability view (2019) H Lütjen, C Schultz, F Tietze, F Urmetzer - Journal of Business Research 104, 506-519",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/"
+    },
+    {
+      "title": "Gaining customer experience insights that matter",
+      "year": 2019,
+      "citation_raw": "Gaining customer experience insights that matter (2019) JR McColl-Kennedy, M Zaki, KN Lemon, F Urmetzer, A Neely - Journal of service research 22 (1), 8-26",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/"
+    },
+    {
+      "title": "Data and analytics-data-driven business models: A Blueprint for Innovation",
+      "year": 2015,
+      "citation_raw": "Data and analytics-data-driven business models: A Blueprint for Innovation (2015) J Brownlow, M Zaki, A Neely, F Urmetzer - Cambridge Service Alliance 7 (February), 1-17",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/"
+    },
+    {
+      "title": "The future of servitization: Technologies that will make a difference",
+      "year": 2015,
+      "citation_raw": "The future of servitization: Technologies that will make a difference (2015) V Dinges, F Urmetzer, V Martinez, M Zaki, A Neely - Cambridge Service Alliance, University of Cambridge, Cambridge",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/"
+    },
+    {
+      "title": "From goods to services consumption: A social network analysis on sharing economy and servitization research",
+      "year": 2018,
+      "citation_raw": "From goods to services consumption: A social network analysis on sharing economy and servitization research (2018) MP Fritze, F Urmetzer, GF Khan, M Sarstedt, A Neely, T Schäfers - Journal of Service Management Research 2 (3), 3-16",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/ftu20/"
+    }
+  ]
 }

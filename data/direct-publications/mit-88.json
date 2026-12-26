@@ -2,9 +2,10 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Russ Tedrake",
-  "lab_name": null,
-  "lab_url": "https://meche.mit.edu/people/faculty/russt@mit.edu",
+  "lab_name": "Robot Locomotion Group (MIT CSAIL)",
+  "lab_url": "https://locomotion.csail.mit.edu",
   "publication_urls": [
+    "https://locomotion.csail.mit.edu/pubs.shtml",
     "https://meche.mit.edu/people/faculty/russt@mit.edu"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/russt@mit.edu",
@@ -15,13 +16,631 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 100건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Tedrake 교수의 Robot Locomotion Group(CSAIL) 논문 페이지(약 268건, 학위논문 포함)에서 최신 100건(2025~2016)을 수집(truncated). 6명 초과 저자는 'et al.'로 줄임.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://locomotion.csail.mit.edu/pubs.shtml",
+        "kind": "lab_site",
+        "total_on_page": 268,
+        "copied": 100,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/russt@mit.edu",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Superfast configuration-space convex set computation on GPUs for online motion planning",
+      "year": 2025,
+      "citation_raw": "Peter Werner, Richard Cheng, Tom Stewart, Russ Tedrake, and Daniela Rus. \"Superfast configuration-space convex set computation on GPUs for online motion planning.\" arXiv:2504.10783 (preprint); 2025.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Empirical analysis of sim-and-real cotraining of diffusion policies for planar pushing from pixels",
+      "year": 2025,
+      "citation_raw": "Adam Wei, Abhinav Agarwal, Boyuan Chen, Rohan Bosworth, Nicholas Pfaff, and Russ Tedrake. \"Empirical analysis of sim-and-real cotraining of diffusion policies for planar pushing from pixels.\" arXiv:2503.22634 (preprint); 2025.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Sampling-based motion planning with discrete configuration-space symmetries",
+      "year": 2025,
+      "citation_raw": "Thomas Cohn and Russ Tedrake. \"Sampling-based motion planning with discrete configuration-space symmetries.\" arXiv:2503.00614 (preprint); 2025.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Planning shorter paths in graphs of convex sets by undistorting parametrized configuration spaces",
+      "year": 2025,
+      "citation_raw": "Shruti Garg, Thomas Cohn, and Russ Tedrake. \"Planning shorter paths in graphs of convex sets by undistorting parametrized configuration spaces.\" IEEE Robotics and Automation Letters 10(6); 2025.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Faster algorithms for growing collision-free convex polytopes in robot configuration space",
+      "year": 2024,
+      "citation_raw": "Peter Werner, Thomas Cohn, Rebecca H. Jiang, et al. \"Faster algorithms for growing collision-free convex polytopes in robot configuration space.\" ISRR (accepted); 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Diffusion forcing: Next-token prediction meets full-sequence diffusion",
+      "year": 2024,
+      "citation_raw": "Boyuan Chen, Diego Marti Monso, Yilun Du, Max Simchowitz, Russ Tedrake, and Vincent Sitzmann. \"Diffusion forcing: Next-token prediction meets full-sequence diffusion.\" arXiv:2407.01392 (preprint); 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Faster algorithms for growing collision-free regions of constrained bimanual configuration spaces",
+      "year": 2025,
+      "citation_raw": "Thomas Cohn, Peter Werner, and Russ Tedrake. \"Faster algorithms for growing collision-free regions of constrained bimanual configuration spaces.\" IROS 2025 Workshop on Frontiers in Dynamic, Intelligent, and Adaptive Multi-Arm Manipulation; 2025.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Non-euclidean motion planning with graphs of geodesically convex sets",
+      "year": 2025,
+      "citation_raw": "Thomas Cohn, Mark Petersen, Max Simchowitz, and Russ Tedrake. \"Non-euclidean motion planning with graphs of geodesically convex sets.\" International Journal of Robotics Research 44(10-11); 2025.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Multi-query shortest-path problem in graphs of convex sets",
+      "year": 2024,
+      "citation_raw": "Savva Morozov, Tobia Marcucci, Alexandre Amice, et al. \"Multi-query shortest-path problem in graphs of convex sets.\" International Workshop on the Algorithmic Foundations of Robotics; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Gcs*: Forward heuristic search on implicit graphs of convex sets",
+      "year": 2024,
+      "citation_raw": "Shao Yuan Chew Chia, Rebecca H. Jiang, Bernhard Paus Graesdal, Leslie Pack Kaelbling, and Russ Tedrake. \"Gcs*: Forward heuristic search on implicit graphs of convex sets.\" WAFR; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Using graphs of convex sets to guide nonconvex trajectory optimization",
+      "year": 2024,
+      "citation_raw": "David von Wrangel and Russ Tedrake. \"Using graphs of convex sets to guide nonconvex trajectory optimization.\" IEEE/RSJ IROS; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Towards tight convex relaxations for contact-rich manipulation",
+      "year": 2024,
+      "citation_raw": "Bernhard P Graesdal, Shao Yuan Chew Chia, Tobia Marcucci, et al. \"Towards tight convex relaxations for contact-rich manipulation.\" Robotics: Science and Systems; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+      "year": 2024,
+      "citation_raw": "Cheng Chi, Zhenjia Xu, Siyuan Feng, et al. \"Diffusion policy: Visuomotor policy learning via action diffusion.\" arXiv:2303.04137; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Shortest paths in graphs of convex sets",
+      "year": 2024,
+      "citation_raw": "Tobia Marcucci, Jack Umenberger, Pablo Parrilo, and Russ Tedrake. \"Shortest paths in graphs of convex sets.\" SIAM Journal on Optimization 34(1); 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Approximating robot configuration spaces with few convex sets using clique covers of visibility graphs",
+      "year": 2024,
+      "citation_raw": "Peter Werner, Alexandre Amice, Tobia Marcucci, Daniela Rus, and Russ Tedrake. \"Approximating robot configuration spaces with few convex sets using clique covers of visibility graphs.\" arXiv:2310.02875; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Fighting uncertainty with gradients: Offline reinforcement learning via diffusion score matching",
+      "year": 2023,
+      "citation_raw": "H. J. Terry Suh, Glen Chou, Hongkai Dai, Lujie Yang, Abhishek Gupta, and Russ Tedrake. \"Fighting uncertainty with gradients: Offline reinforcement learning via diffusion score matching.\" arXiv:2306.14079; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Approximate optimal controller synthesis for cart-poles and quadrotors via sums-of-squares",
+      "year": 2023,
+      "citation_raw": "Lujie Yang, Hongkai Dai, Alexandre Amice, and Russ Tedrake. \"Approximate optimal controller synthesis for cart-poles and quadrotors via sums-of-squares.\" IEEE Robotics and Automation Letters 8(11); 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Synthesizing stable reduced-order visuomotor policies for nonlinear systems via sums-of-squares optimization",
+      "year": 2023,
+      "citation_raw": "Glen Chou and Russ Tedrake. \"Synthesizing stable reduced-order visuomotor policies for nonlinear systems via sums-of-squares optimization.\" IEEE CDC; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Smoothed online learning for prediction in piecewise affine systems",
+      "year": 2023,
+      "citation_raw": "Adam Block, Max Simchowitz, and Russ Tedrake. \"Smoothed online learning for prediction in piecewise affine systems.\" arXiv:2301.11187; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Certified polyhedral decompositions of collision-free configuration space",
+      "year": 2023,
+      "citation_raw": "Hongkai Dai, Alexandre Amice, Peter Werner, Annan Zhang, and Russ Tedrake. \"Certified polyhedral decompositions of collision-free configuration space.\" International Journal of Robotics Research 43(9); 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Global planning for contact-rich manipulation via local smoothing of quasi-dynamic contact models",
+      "year": 2023,
+      "citation_raw": "Tao Pang, H.J. Terry Suh, Lujie Yang, and Russ Tedrake. \"Global planning for contact-rich manipulation via local smoothing of quasi-dynamic contact models.\" IEEE Transactions on Robotics 39(6); 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Constrained bimanual planning with analytic inverse kinematics",
+      "year": 2024,
+      "citation_raw": "Thomas Cohn, Seiji Shaw, Max Simchowitz, and Russ Tedrake. \"Constrained bimanual planning with analytic inverse kinematics.\" IEEE ICRA, Yokohama; 2024.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Provable guarantees for generative behavior cloning: Bridging low-level stability and high-level behavior",
+      "year": 2023,
+      "citation_raw": "Adam Block, Ali Jadbabaie, Daniel Pfrommer, Max Simchowitz, and Russ Tedrake. \"Provable guarantees for generative behavior cloning: Bridging low-level stability and high-level behavior.\" NeurIPS; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Motion planning around obstacles with convex optimization",
+      "year": 2023,
+      "citation_raw": "Tobia Marcucci, Mark Petersen, David von Wrangel, and Russ Tedrake. \"Motion planning around obstacles with convex optimization.\" Science Robotics 8(84); 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Non-euclidean motion planning with graphs of geodesically-convex sets",
+      "year": 2023,
+      "citation_raw": "Thomas Cohn, Mark Petersen, Max Simchowitz, and Russ Tedrake. \"Non-euclidean motion planning with graphs of geodesically-convex sets.\" Robotics: Science and Systems; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Does learning from decentralized non-iid unlabeled data benefit from self-supervision?",
+      "year": 2023,
+      "citation_raw": "Lirui Wang, Kaiqing Zhang, Yunzhu Li, Yonglong Tian, and Russ Tedrake. \"Does learning from decentralized non-iid unlabeled data benefit from self-supervision?\" ICLR; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Can direct latent model learning solve linear quadratic gaussian control?",
+      "year": 2023,
+      "citation_raw": "Yi Tian, Kaiqing Zhang, Russ Tedrake, and Suvrit Sra. \"Can direct latent model learning solve linear quadratic gaussian control?\" L4DC; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Learning multi-object dynamics with compositional neural radiance fields",
+      "year": 2022,
+      "citation_raw": "Danny Driess, Zhiao Huang, Yunzhu Li, et al. \"Learning multi-object dynamics with compositional neural radiance fields.\" CoRL, PMLR vol. 205; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Finding and optimizing certified, collision-free regions in configuration space for robot manipulators",
+      "year": 2022,
+      "citation_raw": "Alexandre Amice, Hongkai Dai, Peter Werner, Annan Zhang, and Russ Tedrake. \"Finding and optimizing certified, collision-free regions in configuration space for robot manipulators.\" WAFR; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Elliptical slice sampling for probabilistic verification of stochastic systems with signal temporal logic specifications",
+      "year": 2022,
+      "citation_raw": "Guy Scher, Sadra Sadraddini, Russ Tedrake, and Hadas Kress-Gazit. \"Elliptical slice sampling for probabilistic verification of stochastic systems with signal temporal logic specifications.\" HSCC; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Globally convergent policy search for output estimation",
+      "year": 2022,
+      "citation_raw": "Jack Umenberger, Max Simchowitz, Juan Perdomo, Kaiqing Zhang, and Russ Tedrake. \"Globally convergent policy search for output estimation.\" NeurIPS vol. 35; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Globally convergent policy search over dynamic filters for output estimation",
+      "year": 2022,
+      "citation_raw": "Jack Umenberger, Max Simchowitz, Juan C. Perdomo, et al. \"Globally convergent policy search over dynamic filters for output estimation.\" arXiv:2202.11659; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Do differentiable simulators give better policy gradients?",
+      "year": 2022,
+      "citation_raw": "H. J. Terry Suh, Max Simchowitz, Kaiqing Zhang, and Russ Tedrake. \"Do differentiable simulators give better policy gradients?\" ICML, vol. 162; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Bundled gradients through contact via randomized smoothing",
+      "year": 2022,
+      "citation_raw": "H.J. Terry Suh, Tao Pang, and Russ Tedrake. \"Bundled gradients through contact via randomized smoothing.\" IEEE Robotics and Automation Letters 7(2); 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Discrete approximate information states in partially observable environments",
+      "year": 2022,
+      "citation_raw": "Lujie Yang, Kaiqing Zhang, Alexandre Amice, Yunzhu Li, and Russ Tedrake. \"Discrete approximate information states in partially observable environments.\" American Control Conference; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Shortest paths in graphs of convex sets",
+      "year": 2023,
+      "citation_raw": "Tobia Marcucci, Jack Umenberger, Pablo A. Parrilo, and Russ Tedrake. \"Shortest paths in graphs of convex sets.\" arXiv; 2023.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Easing reliance on collision-free planning with contact-aware control",
+      "year": 2022,
+      "citation_raw": "Tao Pang and Russ Tedrake. \"Easing reliance on collision-free planning with contact-aware control.\" IEEE ICRA; 2022.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Learning models as functionals of signed-distance fields for manipulation planning",
+      "year": 2021,
+      "citation_raw": "Danny Driess, Jung-Su Ha, Marc Toussaint, and Russ Tedrake. \"Learning models as functionals of signed-distance fields for manipulation planning.\" CoRL; 2021.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Lyapunov-stable neural-network control",
+      "year": 2021,
+      "citation_raw": "Hongkai Dai, Benoit Landry, Lujie Yang, Marco Pavone, and Russ Tedrake. \"Lyapunov-stable neural-network control.\" Robotics: Science and Systems; 2021.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Identifying external contacts from joint torque measurements on serial robotic arms and its limitations",
+      "year": 2021,
+      "citation_raw": "Tao Pang, Jack Umenberger, and Russ Tedrake. \"Identifying external contacts from joint torque measurements on serial robotic arms and its limitations.\" IEEE ICRA; 2021.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "A convex quasistatic time-stepping scheme for rigid multibody systems with contact and friction",
+      "year": 2021,
+      "citation_raw": "Tao Pang and Russ Tedrake. \"A convex quasistatic time-stepping scheme for rigid multibody systems with contact and friction.\" IEEE ICRA; 2021.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "kpam 2.0: Feedback control for generalizable manipulation",
+      "year": 2020,
+      "citation_raw": "Wei Gao and Russ Tedrake. \"kpam 2.0: Feedback control for generalizable manipulation.\" IEEE Robotics and Automation Letters; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Learning geometric reasoning and control for long-horizon tasks from visual input",
+      "year": 2021,
+      "citation_raw": "Danny Driess, Jung-Su Ha, Russ Tedrake, and Marc Toussaint. \"Learning geometric reasoning and control for long-horizon tasks from visual input.\" IEEE ICRA; 2021.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Counter-example guided synthesis of neural network lyapunov functions for piecewise linear systems",
+      "year": 2020,
+      "citation_raw": "Hongkai Dai, Benoit Landry, Marco Pavone, and Russ Tedrake. \"Counter-example guided synthesis of neural network lyapunov functions for piecewise linear systems.\" IEEE CDC; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Keypoints into the future: Self-supervised correspondence in model-based reinforcement learning",
+      "year": 2020,
+      "citation_raw": "Lucas Manuelli, Yunzhu Li, Pete Florence, and Russ Tedrake. \"Keypoints into the future: Self-supervised correspondence in model-based reinforcement learning.\" CoRL; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Neural bridge sampling for evaluating safety-critical autonomous systems",
+      "year": 2020,
+      "citation_raw": "Aman Sinha, Matthew O'Kelly, John Duchi, and Russ Tedrake. \"Neural bridge sampling for evaluating safety-critical autonomous systems.\" NeurIPS 2020 pre-proceedings; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Sampling quotient-ring sum-of-squares programs for scalable verification of nonlinear systems",
+      "year": 2020,
+      "citation_raw": "Shen Shen and Russ Tedrake. \"Sampling quotient-ring sum-of-squares programs for scalable verification of nonlinear systems.\" IEEE CDC; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Formulazero: Distributionally robust online adaptation via offline population synthesis",
+      "year": 2020,
+      "citation_raw": "Aman Sinha, Matthew O'Kelly, Hongrui Zheng, Rahul Mangharam, John Duchi, and Russ Tedrake. \"Formulazero: Distributionally robust online adaptation via offline population synthesis.\" ICML; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Optimistic robust linear quadratic dual control",
+      "year": 2020,
+      "citation_raw": "Jack Umenberger and Thomas B Schon. \"Optimistic robust linear quadratic dual control.\" Learning for Dynamics and Control (PMLR); 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "The surprising effectiveness of linear models for visual foresight in object pile manipulation",
+      "year": 2020,
+      "citation_raw": "H.J. Terry Suh and Russ Tedrake. \"The surprising effectiveness of linear models for visual foresight in object pile manipulation.\" WAFR; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Robust output feedback control with guaranteed constraint satisfaction",
+      "year": 2020,
+      "citation_raw": "Sadra Sadraddini and Russ Tedrake. \"Robust output feedback control with guaranteed constraint satisfaction.\" HSCC; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Soft-bubble grippers for robust and perceptive manipulation",
+      "year": 2020,
+      "citation_raw": "Naveen Kuppuswamy, Alex Alspach, Avinash Uttamchandani, Sam Creasey, Takuya Ikeda, and Russ Tedrake. \"Soft-bubble grippers for robust and perceptive manipulation.\" IEEE/RSJ IROS; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "The nearest polytope problem: Algorithms and application to controlling hybrid systems",
+      "year": 2020,
+      "citation_raw": "Albert Wu, Sadra Sadraddini, and Russ Tedrake. \"The nearest polytope problem: Algorithms and application to controlling hybrid systems.\" American Control Conference; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "kPAM 2.0: Feedback control for category-level robotic manipulation",
+      "year": 2020,
+      "citation_raw": "Wei Gao and Russ Tedrake. \"kPAM 2.0: Feedback control for category-level robotic manipulation.\" RSS 2020 Workshop on Visual Learning and Reasoning for Robotic Manipulation; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Self-supervised correspondence in visuomotor policy learning",
+      "year": 2020,
+      "citation_raw": "Peter Florence, Lucas Manuelli, and Russ Tedrake. \"Self-supervised correspondence in visuomotor policy learning.\" IEEE Robotics and Automation Letters 5(2); 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Generative modeling of environments with scene grammars and variational inference",
+      "year": 2020,
+      "citation_raw": "Gregory Izatt and Russ Tedrake. \"Generative modeling of environments with scene grammars and variational inference.\" IEEE ICRA; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "R3t: Rapidly-exploring random reachable set tree for optimal kinodynamic planning of nonlinear hybrid systems",
+      "year": 2020,
+      "citation_raw": "Albert Wu, Sadra Sadraddini, and Russ Tedrake. \"R3t: Rapidly-exploring random reachable set tree for optimal kinodynamic planning of nonlinear hybrid systems.\" IEEE ICRA; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Fast model-based contact patch and pose estimation for highly deformable dense-geometry tactile sensors",
+      "year": 2020,
+      "citation_raw": "Naveen Kuppuswamy, Alejandro Castro, Calder Phillips-Grafflin, Alex Alspach, and Russ Tedrake. \"Fast model-based contact patch and pose estimation for highly deformable dense-geometry tactile sensors.\" IEEE Robotics and Automation Letters 5(2); 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Local trajectory stabilization for dexterous manipulation via piecewise affine approximations",
+      "year": 2020,
+      "citation_raw": "Weiqiao Han and Russ Tedrake. \"Local trajectory stabilization for dexterous manipulation via piecewise affine approximations.\" IEEE ICRA; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Warm start of mixed-integer programs for model predictive control of hybrid systems",
+      "year": 2020,
+      "citation_raw": "Tobia Marcucci and Russ Tedrake. \"Warm start of mixed-integer programs for model predictive control of hybrid systems.\" IEEE Transactions on Automatic Control; 2020.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "kPAM: KeyPoint Affordances for Category-Level Robotic Manipulation",
+      "year": 2019,
+      "citation_raw": "Lucas Manuelli, Wei Gao, Peter Florence, and Russ Tedrake. \"kPAM: KeyPoint Affordances for Category-Level Robotic Manipulation.\" International Symposium of Robotics Research; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Linear encodings for polytope containment problems",
+      "year": 2019,
+      "citation_raw": "Sadra Sadraddini and Russ Tedrake. \"Linear encodings for polytope containment problems.\" IEEE CDC; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Connecting touch and vision via cross-modal prediction",
+      "year": 2019,
+      "citation_raw": "Yunzhu Li, Jun-Yan Zhu, Russ Tedrake, and Antonio Torralba. \"Connecting touch and vision via cross-modal prediction.\" CVPR; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Learning particle dynamics for manipulating rigid bodies, deformable objects, and fluids",
+      "year": 2019,
+      "citation_raw": "Yunzhu Li, Jiajun Wu, Russ Tedrake, Joshua B. Tenenbaum, and Antonio Torralba. \"Learning particle dynamics for manipulating rigid bodies, deformable objects, and fluids.\" ICLR; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Mixed-integer formulations for optimal control of piecewise-affine systems",
+      "year": 2019,
+      "citation_raw": "Tobia Marcucci and Russ Tedrake. \"Mixed-integer formulations for optimal control of piecewise-affine systems.\" HSCC '19; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "LVIS: Learning from value function intervals for contact-aware robot controllers",
+      "year": 2019,
+      "citation_raw": "Robin Deits, Twan Koolen, and Russ Tedrake. \"LVIS: Learning from value function intervals for contact-aware robot controllers.\" IEEE ICRA; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Propagation networks for model-based control under partial observation",
+      "year": 2019,
+      "citation_raw": "Yunzhu Li, Jiajun Wu, Jun-Yan Zhu, Joshua B. Tenenbaum, Antonio Torralba, and Russ Tedrake. \"Propagation networks for model-based control under partial observation.\" IEEE ICRA; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "A supervised approach to predicting noise in depth images",
+      "year": 2019,
+      "citation_raw": "Chris Sweeney, Greg Izatt, and Russ Tedrake. \"A supervised approach to predicting noise in depth images.\" IEEE ICRA; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Sampling-based polytopic trees for approximate optimal control of piecewise affine systems",
+      "year": 2019,
+      "citation_raw": "Sadra Sadraddini and Russ Tedrake. \"Sampling-based polytopic trees for approximate optimal control of piecewise affine systems.\" IEEE ICRA; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Controller synthesis for discrete-time hybrid polynomial systems via occupation measures",
+      "year": 2019,
+      "citation_raw": "Weiqiao Han and Russ Tedrake. \"Controller synthesis for discrete-time hybrid polynomial systems via occupation measures.\" IEEE ICRA; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "DeepSDF: Learning continuous signed distance functions for shape representation",
+      "year": 2019,
+      "citation_raw": "Jeong Joon Park, Peter Florence, Julian Straub, Richard Newcombe, and Steven Lovegrove. \"DeepSDF: Learning continuous signed distance functions for shape representation.\" CVPR; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Global inverse kinematics via mixed-integer convex optimization",
+      "year": 2019,
+      "citation_raw": "Hongkai Dai, Gregory Izatt, and Russ Tedrake. \"Global inverse kinematics via mixed-integer convex optimization.\" International Journal of Robotics Research; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Soft-bubble: A highly compliant dense geometry tactile sensor for robot manipulation",
+      "year": 2019,
+      "citation_raw": "Alex Alspach, Kunimatsu Hashimoto, Naveen Kuppuswamy, and Russ Tedrake. \"Soft-bubble: A highly compliant dense geometry tactile sensor for robot manipulation.\" RoboSoft; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Counterexample-Guided Safety Contracts for Autonomous Driving",
+      "year": 2018,
+      "citation_raw": "Jonathan A. DeCastro, Lucas Liebenwein, Cristian Ioan Vasile, Russ Tedrake, Sertac Karaman, and Daniela Rus. \"Counterexample-Guided Safety Contracts for Autonomous Driving.\" WAFR; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Filterreg: Robust and efficient probabilistic point-set registration using gaussian filter and twist parameterization",
+      "year": 2019,
+      "citation_raw": "Wei Gao and Russ Tedrake. \"Filterreg: Robust and efficient probabilistic point-set registration using gaussian filter and twist parameterization.\" CVPR; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Dense object nets: Learning dense visual object descriptors by and for robotic manipulation",
+      "year": 2018,
+      "citation_raw": "Peter R. Florence, Lucas Manuelli, and Russ Tedrake. \"Dense object nets: Learning dense visual object descriptors by and for robotic manipulation.\" CoRL; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Scalable end-to-end autonomous vehicle testing via rare-event simulation",
+      "year": 2018,
+      "citation_raw": "Matthew O'Kelly, Aman Sinha, Hongseok Namkoong, Russ Tedrake, and John Duchi. \"Scalable end-to-end autonomous vehicle testing via rare-event simulation.\" NeurIPS; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Controller synthesis for discrete-time polynomial systems via occupation measures",
+      "year": 2018,
+      "citation_raw": "Weiqiao Han and Russ Tedrake. \"Controller synthesis for discrete-time polynomial systems via occupation measures.\" IEEE/RSJ IROS; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "A robust time-stepping scheme for quasistatic rigid multibody systems",
+      "year": 2018,
+      "citation_raw": "Tao Pang and Russ Tedrake. \"A robust time-stepping scheme for quasistatic rigid multibody systems.\" IEEE/RSJ IROS; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Surfelwarp: Efficient non-volumetric single view dynamic reconstruction",
+      "year": 2018,
+      "citation_raw": "Wei Gao and Russ Tedrake. \"Surfelwarp: Efficient non-volumetric single view dynamic reconstruction.\" Robotics: Science and Systems; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Functional co-optimization of articulated robots",
+      "year": 2018,
+      "citation_raw": "Andrew Spielberg, Brandon Araki, Cynthia Sung, Russ Tedrake, and Daniela Rus. \"Functional co-optimization of articulated robots.\" IEEE ICRA; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Evaluating robustness of neural networks with mixed integer programming",
+      "year": 2019,
+      "citation_raw": "Vincent Tjeng, Kai Xiao, and Russ Tedrake. \"Evaluating robustness of neural networks with mixed integer programming.\" ICLR; 2019.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Compositional verification of large-scale nonlinear systems via sums-of-squares optimization",
+      "year": 2018,
+      "citation_raw": "Shen Shen and Russ Tedrake. \"Compositional verification of large-scale nonlinear systems via sums-of-squares optimization.\" American Control Conference; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Nanomap: Fast, uncertainty-aware proximity queries with lazy search over local 3d data",
+      "year": 2018,
+      "citation_raw": "Peter R. Florence, John Carter, Jake Ware, and Russ Tedrake. \"Nanomap: Fast, uncertainty-aware proximity queries with lazy search over local 3d data.\" IEEE ICRA; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "A pipeline for generating ground truth labels for real RGBD data of cluttered scenes",
+      "year": 2018,
+      "citation_raw": "Pat Marion, Peter R. Florence, Lucas Manuelli, and Russ Tedrake. \"A pipeline for generating ground truth labels for real RGBD data of cluttered scenes.\" IEEE ICRA; 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Globally optimal object pose estimation in point clouds with mixed-integer programming",
+      "year": 2017,
+      "citation_raw": "Gregory Izatt, Hongkai Dai, and Russ Tedrake. \"Globally optimal object pose estimation in point clouds with mixed-integer programming.\" International Symposium on Robotics Research; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Global inverse kinematics via mixed-integer convex optimization",
+      "year": 2017,
+      "citation_raw": "Hongkai Dai, Gregory Izatt, and Russ Tedrake. \"Global inverse kinematics via mixed-integer convex optimization.\" International Symposium on Robotics Research; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Identifiability analysis of planar rigid-body frictional contact",
+      "year": 2017,
+      "citation_raw": "Nima Fazeli, Russ Tedrake, and Alberto Rodriguez. \"Identifiability analysis of planar rigid-body frictional contact.\" International Symposium on Robotics Research; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Parameter and contact force estimation of planar rigid-bodies undergoing frictional contact",
+      "year": 2017,
+      "citation_raw": "Nima Fazeli, Roman Kolbert, Russ Tedrake, and Alberto Rodriguez. \"Parameter and contact force estimation of planar rigid-bodies undergoing frictional contact.\" International Journal of Robotics Research 36(13-14); 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Approximate hybrid model predictive control for multi-contact push recovery in complex environments",
+      "year": 2017,
+      "citation_raw": "Tobia Marcucci, Robin Deits, Marco Gabiccini, Antonio Bicchi, and Russ Tedrake. \"Approximate hybrid model predictive control for multi-contact push recovery in complex environments.\" IEEE-RAS Humanoids; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Feedback design for multi-contact push recovery via LMI approximation of the piecewise-affine quadratic regulator",
+      "year": 2017,
+      "citation_raw": "Weiqiao Han and Russ Tedrake. \"Feedback design for multi-contact push recovery via LMI approximation of the piecewise-affine quadratic regulator.\" IEEE-RAS Humanoids; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Balancing and step recovery capturability via sums-of-squares optimization",
+      "year": 2017,
+      "citation_raw": "Michael Posa, Twan Koolen, and Russ Tedrake. \"Balancing and step recovery capturability via sums-of-squares optimization.\" Robotics: Science and Systems; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "A parallel autonomy research platform",
+      "year": 2017,
+      "citation_raw": "Felix Naser, David Dorhout, Stephen Proulx, et al. \"A parallel autonomy research platform.\" Intelligent Vehicles Symposium; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Funnel libraries for real-time robust feedback motion planning",
+      "year": 2017,
+      "citation_raw": "Anirudha Majumdar and Russ Tedrake. \"Funnel libraries for real-time robust feedback motion planning.\" International Journal of Robotics Research 36(8); 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "High-speed autonomous obstacle avoidance with pushbroom stereo",
+      "year": 2018,
+      "citation_raw": "Andrew J. Barry, Peter R. Florence, and Russ Tedrake. \"High-speed autonomous obstacle avoidance with pushbroom stereo.\" Journal of Field Robotics 35(1); 2018.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Tracking objects with point clouds from vision and touch",
+      "year": 2017,
+      "citation_raw": "Gregory Izatt, Geronimo Mirano, Edward Adelson, and Russ Tedrake. \"Tracking objects with point clouds from vision and touch.\" IEEE ICRA; 2017.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Planning robust walking motion on uneven terrain via convex optimization",
+      "year": 2016,
+      "citation_raw": "Hongkai Dai and Russ Tedrake. \"Planning robust walking motion on uneven terrain via convex optimization.\" IEEE-RAS Humanoids; 2016.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Balance control using center of mass height variation: limitations imposed by unilateral contact",
+      "year": 2016,
+      "citation_raw": "Twan Koolen, Michael Posa, and Russ Tedrake. \"Balance control using center of mass height variation: limitations imposed by unilateral contact.\" IEEE-RAS Humanoids; 2016.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Integrated perception and control at high speed: Evaluating collision avoidance maneuvers without maps",
+      "year": 2016,
+      "citation_raw": "Peter R. Florence, John Carter, and Russ Tedrake. \"Integrated perception and control at high speed: Evaluating collision avoidance maneuvers without maps.\" WAFR 2016; 2016.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    },
+    {
+      "title": "Localizing external contact using proprioceptive sensors: The contact particle filter",
+      "year": 2016,
+      "citation_raw": "Lucas Manuelli and Russ Tedrake. \"Localizing external contact using proprioceptive sensors: The contact particle filter.\" IEEE/RSJ IROS; 2016.",
+      "source_url": "https://locomotion.csail.mit.edu/pubs.shtml"
+    }
+  ]
 }

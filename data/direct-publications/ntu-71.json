@@ -10,18 +10,25 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00819",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Xiao-Zhongmin",
-      "identity_evidence": "Assoc Prof Xiao Zhongmin",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공식 개인·연구실 페이지를 찾지 못함(비공식 집계 사이트만 존재). SC3DP 논문 페이지의 'Xiao Z' 항목은 연구 분야(금속 AM)가 달라 동일인으로 보기 어려워 제외함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00819",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/research/faculty-directory/detail/Xiao-Zhongmin",
+        "result": "not fetched (directory pages render no content)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

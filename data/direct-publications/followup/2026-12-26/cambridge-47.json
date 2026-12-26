@@ -1,0 +1,33 @@
+{
+ "id": "cambridge-47",
+ "pi": "Ronan Daly",
+ "status": "blocked",
+ "identity_ok": true,
+ "lab_name": "Fluids in Advanced Manufacturing (FIAM), Institute for Manufacturing",
+ "lab_url": "https://www.ifm.eng.cam.ac.uk/research/fiam/",
+ "tried": [
+  {
+   "url": "https://www.ifm.eng.cam.ac.uk/people/rd439/",
+   "result": "no list"
+  },
+  {
+   "url": "https://www.ifm.eng.cam.ac.uk/research/fiam/",
+   "result": "no publications page in group navigation"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/rd439",
+   "result": "not fetched; research_db host returned client_error for every PI tried in this batch"
+  },
+  {
+   "url": "http://publications.eng.cam.ac.uk/",
+   "result": "robots.txt unreachable (CUED Publications database)"
+  },
+  {
+   "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+   "result": "browser: 403 Forbidden (same server for all research_db pages)"
+  }
+ ],
+ "note": "IfM 프로필과 FIAM 그룹 사이트 모두 논문 목록이 없음. 공학과 논문 DB에 'Publications by Dr Ronan Daly' 페이지(research_db/rd439)가 있으나 이 DB 서버는 이 환경에서 모두 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+ "papers": [],
+ "sources": []
+}

@@ -3,7 +3,7 @@
   "university_key": "postech",
   "pi": "김준원",
   "lab_name": "초소형기전공학연구실",
-  "lab_url": "https://me.postech.ac.kr/ko/page/professor06",
+  "lab_url": "http://mnt.postech.ac.kr",
   "publication_urls": [
     "https://me.postech.ac.kr/ko/page/professor06",
     "https://mnt.postech.ac.kr/web/",
@@ -23,13 +23,29 @@
     }
   ],
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Attempted https://mnt.postech.ac.kr/web/ error Error: Selector \"body\" not found",
-    "Official department profile linked mnt.postech.ac.kr; actual lab website navigation attempted. See captured response; no publication records extracted.",
-    "Audit: uncertain metadata left null rather than inferred; year only populated when a single distinct year occurs in citation block. Raw source preserved for further parsing. All records remain partial."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필(김준원, Joonwon Kim)에는 논문 목록이 없고, 연결된 연구실 사이트 mnt.postech.ac.kr은 본문이 비어 있게 읽혀(JavaScript/프레임 추정) 목록 존재 여부를 확인하지 못함. 브라우저로 연구실 사이트를 열어보면 확인 가능할 수 있음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://me.postech.ac.kr/ko/page/professor06",
+        "result": "no list (research achievements only; links to lab site)"
+      },
+      {
+        "url": "https://me.postech.ac.kr/page/professor06_en",
+        "result": "no list"
+      },
+      {
+        "url": "http://mnt.postech.ac.kr",
+        "result": "js_only (page text empty)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

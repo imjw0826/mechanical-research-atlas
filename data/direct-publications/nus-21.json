@@ -2,20 +2,98 @@
   "university": "National University of Singapore",
   "university_key": "nus",
   "pi": "LI Rong",
-  "lab_name": null,
-  "lab_url": "https://cde.nus.edu.sg/me/staff/rong-li/",
+  "lab_name": "Rong Li Lab (Mechanobiology Institute)",
+  "lab_url": "https://www.mbi.nus.edu.sg/rong-li/",
   "publication_urls": [
+    "https://www.mbi.nus.edu.sg/rong-li/",
     "https://cde.nus.edu.sg/me/staff/rong-li/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: LI Rong",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). NUS 기계공학과 겸임 교수로, 본 소속인 Mechanobiology Institute(MBI) 프로필·연구실 페이지의 'Recent Publications' 10편을 옮김. 전체 목록은 페이지에 링크된 CV PDF(2021)에 있으나 읽지 않음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.mbi.nus.edu.sg/rong-li/",
+        "kind": "lab_site",
+        "total_on_page": 10,
+        "copied": 10,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/rong-li/",
+        "result": "no list (courtesy appointment profile; Google Scholar link only)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Interpenetrating bottlebrush elastomer for low-loss soft ultrasonic interfaces.",
+      "year": 2026,
+      "citation_raw": "Wang S, Li R, Tang Z, Li Y, Gong C, Song WJ, Lim CT, Chen X, and Zhao X. Interpenetrating bottlebrush elastomer for low-loss soft ultrasonic interfaces. Science 2026; 394(6826):895-900.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Author Correction: Spatiotemporal coordination of actin regulators generates invasive protrusions in cell-cell fusion.",
+      "year": 2026,
+      "citation_raw": "Lu Y, Walji T, Ravaux B, Pandey P, Yang C, Li B, Luvsanjav D, Lam KH, Zhang R, Luo Z, Zhou C, Habela CW, Snapper SB, Li R, Goldhamer DJ, Schmidtke DW, Pan D, Svitkina TM, and Chen EH. Author Correction: Spatiotemporal coordination of actin regulators generates invasive protrusions in cell-cell fusion. Nat Cell Biol 2026;.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Ovarian Extracellular Matrix Mechanics Regulate Oocyte-Follicle Interactions During Female Reproductive Aging.",
+      "year": 2026,
+      "citation_raw": "Shen X, Wang H, Cao G, Lee Y, Zhu J, Wang LC, Zhao T, Ler SG, Sobota RM, Li R, and Young JL. Ovarian Extracellular Matrix Mechanics Regulate Oocyte-Follicle Interactions During Female Reproductive Aging. Aging Cell 2026; 25(8):e70668.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "The scaffold protein PRR14L is linked to mitotic fidelity and sensitivity to MPS1 inhibition.",
+      "year": 2026,
+      "citation_raw": "Liu AZ, Narkar A, Li K, Bertomeu T, Johnson BA, Coulombe-Huntington J, Dong Y, Zhu J, Tyers M, and Li R. The scaffold protein PRR14L is linked to mitotic fidelity and sensitivity to MPS1 inhibition. Mol Biol Cell 2026;:mbcE25120634.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Branched actin polymerization drives invasive protrusion formation to promote myoblast fusion during mouse skeletal muscle regeneration.",
+      "year": 2026,
+      "citation_raw": "Lu Y, Walji T, Pandey P, Zhou C, Habela CW, Snapper SB, Li R, and Chen EH. Branched actin polymerization drives invasive protrusion formation to promote myoblast fusion during mouse skeletal muscle regeneration. Elife 2026; 14.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "The scaffold protein PRR14L links the PP2A-TACC3 axis to mitotic fidelity and sensitivity to MPS1 inhibition.",
+      "year": 2025,
+      "citation_raw": "Liu AZ, Narkar A, Li K, Bertomeu T, Johnson BA, Coulombe-Huntington J, Dong Y, Zhu J, Tyers M, and Li R. The scaffold protein PRR14L links the PP2A-TACC3 axis to mitotic fidelity and sensitivity to MPS1 inhibition. bioRxiv 2025;.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Publisher Correction: Rejuvenation of aged oocyte through exposure to young follicular microenvironment.",
+      "year": 2025,
+      "citation_raw": "Wang H, Huang Z, Shen X, Lee Y, Song X, Shu C, Wu LH, Pakkiri LS, Lim PL, Zhang X, Drum CL, Zhu J, and Li R. Publisher Correction: Rejuvenation of aged oocyte through exposure to young follicular microenvironment. Nat Aging 2025;.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Dysregulation of Extracellular Fibronectin and 5-integrin in Dermal Aging.",
+      "year": 2025,
+      "citation_raw": "Lee Y, Shen X, Dreesen O, Zhua J, and Li R. Dysregulation of Extracellular Fibronectin and 5-integrin in Dermal Aging. Mol Biol Cell 2025;:mbcE25020074.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Mechanosensitive Conjugated Oligoelectrolytes for Visualizing Temporal Changes in Live Cells.",
+      "year": 2025,
+      "citation_raw": "Zhu J, Chan SJW, Cui H, Mikhalovsky AA, Garcia FL, Goh BYW, Soh WWM, Moreland AS, Limwongyut J, Shyamasundar S, Wu Y, Liang F, Li R, and Bazan GC. Mechanosensitive Conjugated Oligoelectrolytes for Visualizing Temporal Changes in Live Cells. Angew Chem Int Ed Engl 2025;:e202506396.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    },
+    {
+      "title": "Ground-state pluripotent stem cells are characterized by Rac1-dependent Cadherin-enriched F-actin Complexes.",
+      "year": 2025,
+      "citation_raw": "Liu S, Meng Y, Lan X, Li R, and Kanchanawong P. Ground-state pluripotent stem cells are characterized by Rac1-dependent Cadherin-enriched F-actin Complexes. J Cell Sci 2025;.",
+      "source_url": "https://www.mbi.nus.edu.sg/rong-li/"
+    }
+  ]
 }

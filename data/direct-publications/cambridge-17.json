@@ -2,19 +2,162 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Eugene Shwageraus",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/es607",
+  "lab_name": "Cambridge Nuclear Energy group",
+  "lab_url": "https://nuclear.eng.cam.ac.uk/",
   "publication_urls": [
+    "https://nuclear.eng.cam.ac.uk/publications",
     "https://www.eng.cam.ac.uk/profiles/es607"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). Shwageraus가 교수진으로 있는 케임브리지 원자력 그룹 사이트(nuclear.eng.cam.ac.uk) 논문 목록 20편 전부 복사(2020~2023년, 대부분 Shwageraus 공저). 목록이 2023년 이후 갱신되지 않은 것으로 보임.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://nuclear.eng.cam.ac.uk/publications",
+        "kind": "lab_site",
+        "total_on_page": 20,
+        "copied": 20,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/es607",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://nuclear.eng.cam.ac.uk/team",
+        "result": "lists Shwageraus as 'Professor of Nuclear Energy Systems' (staff); no explicit group head"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Towards preliminary design calculations with TRANSURANUS for application of Hastelloy cladding material",
+      "year": 2023,
+      "citation_raw": "A. de Lara, A. Schubert, E. Shwageraus, P. Van Uffelen: Towards preliminary design calculations with TRANSURANUS for application of Hastelloy cladding material. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Megawatt class space fission power system mass modelling",
+      "year": 2023,
+      "citation_raw": "N. Read, E. Shwageraus: Megawatt class space fission power system mass modelling. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "An Inline Burn-up Algorithm",
+      "year": 2022,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, J. Leppänen: An Inline Burn-up Algorithm. Nuclear Science and Engineering",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Impact of Thermal-Hydraulic Feedback and Differential Thermal Expansion on European Sodium-Cooled Fast Reactor Core Power Distribution",
+      "year": 2023,
+      "citation_raw": "B. Lindley, F. Á. Velarde, U. Baker, J. Bodi, P. Cosgrove, A. Charles, C. Fiorina, E. Fridman, J. Krepel, J. Lavarenne, K. Mikityuk, E. Nikitin, A. Ponomarev, S. Radman, E. Shwageraus, B. Tollit: Impact of Thermal-Hydraulic Feedback and Differential Thermal Expansion on European Sodium-Cooled Fast Reactor Core Power Distribution. Journal of Nuclear Engineering and Radiation Science",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Monte Carlo Source Convergence Acceleration by Hybrid Multigroup and Continuous Energy Neutron Transport",
+      "year": 2022,
+      "citation_raw": "V. Raffuzzi, L. Morgan, E. Shwageraus, P. Cosgrove: Monte Carlo Source Convergence Acceleration by Hybrid Multigroup and Continuous Energy Neutron Transport. Nuclear Science and Engineering",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Evaluation of the ESFR End of Equilibrium Cycle State: Spatial Distributions of Reactivity Coefficients",
+      "year": 2022,
+      "citation_raw": "U. Baker, M. Margulis, E. Shwageraus, E. Fridman, A. Jiménez Carrascosa, N. García Herranz, O. Cabellos, R. Gregg, J. Krepel: Evaluation of the ESFR End of Equilibrium Cycle State: Spatial Distributions of Reactivity Coefficients. Journal of Nuclear Engineering and Radiation Science",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Decay Heat Characterization for the European Sodium Fast Reactor",
+      "year": 2022,
+      "citation_raw": "A. Jiménez Carrascosa, N. García Herranz, J. Krepel, M. Margulis, U. Baker, E. Shwageraus, E. Fridman, R. Gregg: Decay Heat Characterization for the European Sodium Fast Reactor. Journal of Nuclear Engineering and Radiation Science",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "The British Steam Generating Heavy Water Reactor: A reassessment with thermal hydraulic-neutronic coupling",
+      "year": 2022,
+      "citation_raw": "S. Billiet, P. Cosgrove, N. Read: The British Steam Generating Heavy Water Reactor: A reassessment with thermal hydraulic-neutronic coupling. Nuclear Engineering and Design",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Design space exploration for salt-cooled reactor system: Part I–Thermal hydraulic design",
+      "year": 2022,
+      "citation_raw": "Z. Xing, P. Cosgrove, M. Margulis, E. Shwageraus: Design space exploration for salt-cooled reactor system: Part I–Thermal hydraulic design. Nuclear Engineering and Design",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Rapid neutronic and thermal hydraulic analysis of LEU space reactor core",
+      "year": 2022,
+      "citation_raw": "N. Read, E. Shwageraus: Rapid neutronic and thermal hydraulic analysis of LEU space reactor core. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "On the stability of algorithms for enforcing xenon equilibrium",
+      "year": 2022,
+      "citation_raw": "P. Cosgrove, E. Shwageraus: On the stability of algorithms for enforcing xenon equilibrium. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Stability analysis of higher-order neutronics-depletion coupling schemes and Bateman operators",
+      "year": 2022,
+      "citation_raw": "P. Cosgrove, E. Shwageraus: Stability analysis of higher-order neutronics-depletion coupling schemes and Bateman operators. Journal of Computational Physics",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Accelerating Monte Carlo neutron transport by approximating thermal cross sections with functional forms",
+      "year": 2022,
+      "citation_raw": "V. Raffuzzi, L. Morgan, E. Shwageraus: Accelerating Monte Carlo neutron transport by approximating thermal cross sections with functional forms. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Impact of molybdenum cross sections on FHR analysis",
+      "year": 2021,
+      "citation_raw": "K.M. Ramey, M. Margulis, N. Read, E. Shwageraus, B. Petrovic: Impact of molybdenum cross sections on FHR analysis. Nuclear Engineering and Technology",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "SCONE: a student-oriented modifiable Monte Carlo particle transport framework",
+      "year": 2021,
+      "citation_raw": "M.A. Kowalski, P. Cosgrove, J. Broman, E. Shwageraus: SCONE: a student-oriented modifiable Monte Carlo particle transport framework. Journal of Nuclear Engineering",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Acceleration of surface tracking in Monte Carlo transport via distance caching",
+      "year": 2021,
+      "citation_raw": "M.A. Kowalski, P. Cosgrove: Acceleration of surface tracking in Monte Carlo transport via distance caching. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "A hybrid continuous energy and multi-group Monte Carlo method",
+      "year": 2020,
+      "citation_raw": "M.A. Kowalski, E. Shwageraus: A hybrid continuous energy and multi-group Monte Carlo method. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Stability analysis of predictor-corrector schemes for coupling neutronics and depletion",
+      "year": 2020,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, G.T. Parks: Stability analysis of predictor-corrector schemes for coupling neutronics and depletion. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "A simple implicit coupling scheme for Monte Carlo neutronics and isotopic depletion",
+      "year": 2020,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, G.T. Parks: A simple implicit coupling scheme for Monte Carlo neutronics and isotopic depletion. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Neutron clustering as a driver of Monte Carlo burn-up instability",
+      "year": 2020,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, G.T. Parks: Neutron clustering as a driver of Monte Carlo burn-up instability. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    }
+  ]
 }

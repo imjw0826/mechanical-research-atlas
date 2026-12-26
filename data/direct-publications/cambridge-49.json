@@ -2,19 +2,161 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Cyrille Dunant",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/cfd30",
+  "lab_name": "Use Less group (member; group led by Prof. Julian Allwood)",
+  "lab_url": "https://www.eng.cam.ac.uk/node/3382",
   "publication_urls": [
+    "https://orcid.org/0000-0001-5176-4439",
     "https://www.eng.cam.ac.uk/profiles/cfd30"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Publications: https://orcid.org/0000-0001-5176-4439"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_browser_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 프로필이 연결한 ORCID 기록에서 논문 19건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Cambridge 공학과 프로필의 'Publications' 링크가 가리키는 ORCID 기록(자바스크립트, 48건)을 브라우저로 열어 앞쪽 19건을 옮김. ORCID는 본인이 관리하는 기록이며 학과 프로필이 공식 논문 목록으로 연결함. 일부 수집.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0001-5176-4439",
+        "kind": "orcid_linked_from_official_profile",
+        "total_on_page": 48,
+        "copied": 19,
+        "truncated": true,
+        "via": "browser"
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/node/3382",
+        "result": "no list; 'Publications' link goes to ORCID"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-5176-4439",
+        "result": "js_only (ORCID; not readable without browser)"
+      },
+      {
+        "url": "https://www.useless.group.cam.ac.uk/impact-0/browse-below-publications",
+        "result": "group page lists only 2 Allwood items, none by Dunant"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Hierarchical enumeration of factory configurations from reaction pathways",
+      "year": 2026,
+      "citation_raw": "James Walsh; Cyrille Dunant. Hierarchical enumeration of factory configurations from reaction pathways. Computers & Chemical Engineering, 2026-10, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Recovered cement paste for recycling and production of cement in different countries",
+      "year": 2026,
+      "citation_raw": "Rohit Prajapati; Shiju Joseph; Patricio A. Burdiles; Julian M. Allwood; Cyrille F. Dunant. Recovered cement paste for recycling and production of cement in different countries. Resources, Conservation and Recycling, 2026-01, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Timely deployment of best-in-class technologies to enable development and decarbonise construction",
+      "year": 2025,
+      "citation_raw": "Cyrille Dunant; Hisham Hafez; Alastair T. M. Marsh; Sabbie A. Miller; Martin Röck; Wolfram Schmidt; Karen L. Scrivener; Franco Zunino. Timely deployment of best-in-class technologies to enable development and decarbonise construction. Nature Communications, 2025-12-24, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "What is the embodied CO 2 cost of getting building design wrong?",
+      "year": 2024,
+      "citation_raw": "Cyrille F. Dunant. What is the embodied CO 2 cost of getting building design wrong?. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 2024-12-02, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "What investments in material production are needed to achieve net-zero construction in the UK by 2050?",
+      "year": 2024,
+      "citation_raw": "Cyrille F. Dunant; Julian M. Allwood. What investments in material production are needed to achieve net-zero construction in the UK by 2050?. Journal of Cleaner Production, 2024-07, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Electric recycling of Portland cement at scale",
+      "year": 2024,
+      "citation_raw": "Cyrille F. Dunant; Shiju Joseph; Rohit Prajapati; Julian M. Allwood. Electric recycling of Portland cement at scale. Nature, 2024-05-30, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Cost, range anxiety and future electricity supply: A review of how today's technology trends may influence the future uptake of BEVs",
+      "year": 2023,
+      "citation_raw": "Wenbin Zhou; Christopher J. Cleaver; Cyrille F. Dunant; Julian M. Allwood; Jianguo Lin. Cost, range anxiety and future electricity supply: A review of how today's technology trends may influence the future uptake of BEVs. Renewable and Sustainable Energy Reviews, 2023-03, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Modelling the embodied carbon cost of UK domestic building construction: Today to 2050",
+      "year": 2023,
+      "citation_raw": "Michał P. Drewniok; Cyrille F. Dunant; Julian M. Allwood; Tim Ibell; Will Hawkins. Modelling the embodied carbon cost of UK domestic building construction: Today to 2050. Ecological Economics, 2023-03, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Effects of temperature on expansion of concrete due to the alkali-silica reaction: A simplified numerical approach",
+      "year": 2022,
+      "citation_raw": "Y. Kawabata; C. Dunant; S. Nakamura; K. Yamada; T. Kawakami. Effects of temperature on expansion of concrete due to the alkali-silica reaction: A simplified numerical approach. Materiales de Construcción, 2022-04-26, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "A new method to estimate the lifetime of long‐life product categories",
+      "year": 2021,
+      "citation_raw": "Cyrille F. Dunant; Trishla Shah; Michał P. Drewniok; Matteo Craglia; Jonathan M. Cullen. A new method to estimate the lifetime of long‐life product categories. Journal of Industrial Ecology, 2021-04, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Microstructural simulation and measurement of elastic modulus evolution of hydrating cement pastes",
+      "year": 2020,
+      "citation_raw": "Dunant, C.F.; Granja, J.; Muller, A.; Azenha, M.; Scrivener, K.L.. Microstructural simulation and measurement of elastic modulus evolution of hydrating cement pastes. Cement and Concrete Research, 2020, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "A marginal abatement cost curve for material efficiency accounting for uncertainty",
+      "year": 2019,
+      "citation_raw": "Dunant, C.F.; Skelton, A.C.H.; Drewniok, M.P.; Cullen, J.M.; Allwood, J.M.. A marginal abatement cost curve for material efficiency accounting for uncertainty. Resources, Conservation and Recycling, 2019, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Impact of temperature on expansive behavior of concrete with a highly reactive andesite due to the alkali–silica reaction",
+      "year": 2019,
+      "citation_raw": "Kawabata, Y.; Dunant, C.; Yamada, K.; Scrivener, K.. Impact of temperature on expansive behavior of concrete with a highly reactive andesite due to the alkali–silica reaction. Cement and Concrete Research, 2019, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Testing the greenhouse gas emissions reduction potential of alternative strategies for the english housing stock",
+      "year": 2019,
+      "citation_raw": "André Cabrera Serrenho; Michał Drewniok; Cyrille Dunant; Julian M. Allwood. Testing the greenhouse gas emissions reduction potential of alternative strategies for the english housing stock. Resources, Conservation and Recycling, 2019-05, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "How much cement can we do without? Lessons from cement material flows in the UK",
+      "year": 2019,
+      "citation_raw": "W. Shanks; C.F. Dunant; Michał P. Drewniok; R.C. Lupton; A. Serrenho; Julian M. Allwood. How much cement can we do without? Lessons from cement material flows in the UK. Resources, Conservation and Recycling, 2019-02, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Characterization of fly ashes by a novel method in the scanning electron microscope",
+      "year": 2018,
+      "citation_raw": "Durdziński, P.T.; Dunant, C.F.; Ben Haha, M.; Scrivener, K.L.. Characterization of fly ashes by a novel method in the scanning electron microscope. ASTM Special Technical Publication, 2018, Conference paper",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Comparative numerical analysis for cost and embodied carbon optimisation of steel building structures",
+      "year": 2018,
+      "citation_raw": "Eleftheriadis, S.; Dunant, C.F.; Drewniok, M.P.; Rogers-Tizard, W.; Kyprianou, C.. Comparative numerical analysis for cost and embodied carbon optimisation of steel building structures. Advances in Computational Design, 2018, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Microstructural effects in the simulation of creep of concrete",
+      "year": 2018,
+      "citation_raw": "Giorla, A.B.; Dunant, C.F.. Microstructural effects in the simulation of creep of concrete. Cement and Concrete Research, 2018, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    },
+    {
+      "title": "Options to make steel reuse profitable: An analysis of cost and risk distribution across the UK construction value chain",
+      "year": 2018,
+      "citation_raw": "Dunant, C.F.; Drewniok, M.P.; Sansom, M.; Corbey, S.; Cullen, J.M.; Allwood, J.M.. Options to make steel reuse profitable: An analysis of cost and risk distribution across the UK construction value chain. Journal of Cleaner Production, 2018, Journal article",
+      "source_url": "https://orcid.org/0000-0001-5176-4439"
+    }
+  ]
 }

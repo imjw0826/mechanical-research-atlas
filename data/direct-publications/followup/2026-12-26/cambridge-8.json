@@ -1,0 +1,62 @@
+{
+ "id": "cambridge-8",
+ "pi": "Chez Hall",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "Whittle Laboratory",
+ "lab_url": "https://whittle.eng.cam.ac.uk/?p=395",
+ "sources": [
+  {
+   "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/5/",
+   "kind": "lab_site",
+   "total_on_page": 9,
+   "copied": 1,
+   "truncated": false
+  },
+  {
+   "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/7/",
+   "kind": "lab_site",
+   "total_on_page": 9,
+   "copied": 1,
+   "truncated": false
+  },
+  {
+   "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/8/",
+   "kind": "lab_site",
+   "total_on_page": 9,
+   "copied": 1,
+   "truncated": false
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://www.eng.cam.ac.uk/profiles/cah1003",
+   "result": "no list (previous pass)"
+  },
+  {
+   "url": "https://whittle.eng.cam.ac.uk/?p=395",
+   "result": "Whittle Lab team profile (Professor Chez Hall), no list"
+  }
+ ],
+ "note": "Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽)에서 'Hall, C. A.'(Cesare A. Hall)가 저자인 3편만 확인됨(Chez Hall과 동일인으로 보았으나 페이지에 명시되진 않음). 1편은 제목 대신 URL이 적혀 있어 title을 비움. 전체 업적과는 거리가 멂.",
+ "papers": [
+  {
+   "citation_raw": "Loss and Deviation in Windmilling Fans — Gunn, Ewan J.; Hall, Cesare A. — DOI: 10.1115/1.4033163",
+   "title": "Loss and Deviation in Windmilling Fans",
+   "year": null,
+   "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/5/"
+  },
+  {
+   "citation_raw": "http://turbomachinery.asmedigitalcollection.asme.org/pdfaccess.ashx?resourceid=14342458&pdfsource=13 — Gunn, E. J.; Hall, C. A. — DOI: 10.1115/GT2017-63082 — 2017",
+   "title": null,
+   "year": 2017,
+   "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/7/"
+  },
+  {
+   "citation_raw": "Predicting the Operability of Damaged Compressors Using Machine Learning — Taylor, J., Conduit, B., Dickens, A., Hall, C., Hillel, M., & Miller, R. — DOI: 10.17863/CAM.38691",
+   "title": "Predicting the Operability of Damaged Compressors Using Machine Learning",
+   "year": null,
+   "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/8/"
+  }
+ ]
+}

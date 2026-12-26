@@ -3,8 +3,9 @@
   "university_key": "stanford",
   "pi": "Eric Darve",
   "lab_name": "Darve Research Group",
-  "lab_url": "https://meintranet.stanford.edu/user/login?destination=/student-intranet",
+  "lab_url": "https://profiles.stanford.edu/eric-darve",
   "publication_urls": [
+    "https://profiles.stanford.edu/eric-darve?tab=publications",
     "https://meintranet.stanford.edu/user/login?destination=/student-intranet",
     "https://meintranet.stanford.edu/faculty/darbeloff-undergraduate-research-and-teaching-lab"
   ],
@@ -16,15 +17,917 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official department lab directory separates d’Arbeloff Undergraduate Research and Teaching Lab from Darve Research Group; roster incorrectly associates Eric Darve with teaching lab. Evidence: https://me.stanford.edu/research-impact/labs",
-    "Publication links discovered: ",
-    "PARTIAL: visited official profile and available lab/publication page; raw visible text preserved. Structured paper extraction and subordinate year/category/pagination pages remain pending.",
-    "Official roster destination redirects to authenticated intranet login; publication list not reached."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 147건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 로스터 URL은 학부 실습실·인트라넷 로그인 페이지라 Darve 교수와 무관. Stanford Profiles 논문 탭에서 최신순 147건(2026~2006)을 복사했고, 그 이전 항목은 페이지가 길어 생략함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://profiles.stanford.edu/eric-darve?tab=publications",
+        "kind": "institutional_repository",
+        "total_on_page": null,
+        "copied": 147,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meintranet.stanford.edu/faculty/darbeloff-undergraduate-research-and-teaching-lab",
+        "result": "wrong page (DARBELOFF teaching lab / intranet login)"
+      },
+      {
+        "url": "https://profiles.stanford.edu/eric-darve",
+        "result": "list present (same as publications tab)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Physically interpretable representation learning with Gaussian Mixture Variational AutoEncoder (GM-VAE)",
+      "year": 2026,
+      "citation_raw": "Physically interpretable representation learning with Gaussian Mixture Variational AutoEncoder (GM-VAE) COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Fan, T., Cutforth, M., D'Elia, M., Cortiella, A., Doostan, A., Darve, E. 2026; 462",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Discrete wavelet transform for serial X-ray crystallography image segmentation",
+      "year": 2026,
+      "citation_raw": "Discrete wavelet transform for serial X-ray crystallography image segmentation JOURNAL OF INSTRUMENTATION Doering, D., Claret, N., Paulino, G., Scomparin, L., Poitevin, F., Darve, E., Hansson, C., Russell, J., Dave, A., Rota, L., Miceli, A., Herbst, R., Dragone, A. 2026; 21 (8)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Bi-fidelity interpolative decomposition for multimodal data",
+      "year": 2026,
+      "citation_raw": "Bi-fidelity interpolative decomposition for multimodal data COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Cutforth, M., Fan, T., Zahtila, T., Doostan, A., Darve, E. 2026; 451",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Interpolative Bayesian Formulation to Improve Transfer Learning for Anomaly Detection in Rotating Machinery",
+      "year": 2026,
+      "citation_raw": "Interpolative Bayesian Formulation to Improve Transfer Learning for Anomaly Detection in Rotating Machinery INTERNATIONAL JOURNAL OF PROGNOSTICS AND HEALTH MANAGEMENT Liang, J., Gupta, R., Shui, H., Upadhyay, D., Darve, E. 2026; 17 (1)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Data-driven bifurcation handling in physics-based reduced-order vascular hemodynamic models.",
+      "year": 2025,
+      "citation_raw": "Data-driven bifurcation handling in physics-based reduced-order vascular hemodynamic models. Computer methods and programs in biomedicine Rubio, N. L., Darve, E. F., Marsden, A. L. 2025; 276: 109230",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Coincident learning for beam-based rf station fault identification using phase information at the SLAC linac coherent light source",
+      "year": 2025,
+      "citation_raw": "Coincident learning for beam-based rf station fault identification using phase information at the SLAC linac coherent light source PHYSICAL REVIEW ACCELERATORS AND BEAMS Liang, J., Colocho, W., Decker, F., Humble, R., Morris, B., O'Shea, F. H., Steele, D. A., Zhang, Z., Darve, E., Ratner, D. 2025; 28 (12)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Reinforced ridges in Thwaites Glacier yield insights into resolution requirements for coupled ice sheet and solid Earth models",
+      "year": 2025,
+      "citation_raw": "Reinforced ridges in Thwaites Glacier yield insights into resolution requirements for coupled ice sheet and solid Earth models CRYOSPHERE Houriez, L., Larour, E., Caron, L., Schlegel, N., Adhikari, S., Ivins, E., Pelle, T., Seroussi, H., Darve, E., Fischer, M. 2025; 19 (10): 4355-4372",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Transfer Learning for Anomaly Detection in Rotating Machinery Using Data-Driven Key Order Estimation",
+      "year": 2025,
+      "citation_raw": "Transfer Learning for Anomaly Detection in Rotating Machinery Using Data-Driven Key Order Estimation IEEE TRANSACTIONS ON AUTOMATION SCIENCE AND ENGINEERING Liang, J., Shui, H., Gupta, R., Upadhyay, D., Darve, E. 2025; 22: 13310-13326",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Unsupervised Learning Techniques for Identification of Anomalous LZ Waveform Data",
+      "year": 2025,
+      "citation_raw": "Unsupervised Learning Techniques for Identification of Anomalous LZ Waveform Data E D P SCIENCES Winnicki, J., Arthurs, M., Anderson, T., O'Shea, F. H., Monzani, M., Darve, E., LZ Collaboration 2025",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Physically Interpretable Representation and Controlled Generation for Turbulence Data",
+      "year": 2025,
+      "citation_raw": "Physically Interpretable Representation and Controlled Generation for Turbulence Data IEEE COMPUTER SOC Fan, T., Cutforth, M., D'Elia, M., Cortiella, A., Doostan, A., Darve, E. 2025: 1084-1085",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Hybrid physics-based and data-driven modeling of vascular bifurcation pressure differences.",
+      "year": 2024,
+      "citation_raw": "Hybrid physics-based and data-driven modeling of vascular bifurcation pressure differences. Computers in biology and medicine Rubio, N. L., Pegolotti, L., Pfaller, M. R., Darve, E. F., Marsden, A. L. 2024; 184: 109420",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Coincident learning for unsupervised anomaly detection of scientific instruments",
+      "year": 2024,
+      "citation_raw": "Coincident learning for unsupervised anomaly detection of scientific instruments MACHINE LEARNING-SCIENCE AND TECHNOLOGY Humble, R., Zhang, Z., OShea, F., Darve, E., Ratner, D. 2024; 5 (3)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A NUMERICALLY STABLE COMMUNICATION-AVOIDING s- STEP GMRES ALGORITHM",
+      "year": 2074,
+      "citation_raw": "A NUMERICALLY STABLE COMMUNICATION-AVOIDING s- STEP GMRES ALGORITHM SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Xu, Z., Alonso, J., Darve, E. 2024; 45 (4): 2039-2074",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Matrix Sketching for Online Analysis of LCLS Imaging Datasets",
+      "year": 2024,
+      "citation_raw": "Matrix Sketching for Online Analysis of LCLS Imaging Datasets ASSOC COMPUTING MACHINERY IEEE Winnicki, J., Poitevin, F., Li, H., Darve, E. 2024: 2144-2153",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Resilient VAE: Unsupervised Anomaly Detection at the SLAC Linac Coherent Light Source",
+      "year": 2024,
+      "citation_raw": "Resilient VAE: Unsupervised Anomaly Detection at the SLAC Linac Coherent Light Source E D P SCIENCES Humble, R., Colocho, W., O'Shea, F., Ratner, D., Darve, E. 2024",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Learning reduced-order models for cardiovascular simulations with graph neural networks.",
+      "year": 2023,
+      "citation_raw": "Learning reduced-order models for cardiovascular simulations with graph neural networks. Computers in biology and medicine Pegolotti, L., Pfaller, M. R., Rubio, N. L., Ding, K., Brugarolas Brufau, R., Darve, E., Marsden, A. L. 2023; 168: 107676",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Temperature field optimization for laser powder bed fusion as a traveling salesperson problem with history",
+      "year": 2023,
+      "citation_raw": "Temperature field optimization for laser powder bed fusion as a traveling salesperson problem with history INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Wang, G., Darve, E., Lew, A. J. 2023",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Probabilistic partition of unity networks for high-dimensional regression problems",
+      "year": 2023,
+      "citation_raw": "Probabilistic partition of unity networks for high-dimensional regression problems INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Fan, T., Trask, N., D'Elia, M., Darve, E. 2023",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Beam-based rf station fault identification at the SLAC Linac Coherent Light Source",
+      "year": 2022,
+      "citation_raw": "Beam-based rf station fault identification at the SLAC Linac Coherent Light Source PHYSICAL REVIEW ACCELERATORS AND BEAMS Humble, R., O'Shea, F. H., Colocho, W., Gibbs, M., Chaffee, H., Darve, E., Ratner, D. 2022; 25 (12)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Variational encoder geostatistical analysis (VEGAS) with an application to large scale riverine bathymetry",
+      "year": 2022,
+      "citation_raw": "Variational encoder geostatistical analysis (VEGAS) with an application to large scale riverine bathymetry ADVANCES IN WATER RESOURCES Forghani, M., Qian, Y., Lee, J., Farthing, M., Hesser, T., Kitanidis, P. K., Darve, E. F. 2022; 170",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "HyKKT: a hybrid direct-iterative method for solving KKT linear systems",
+      "year": 2022,
+      "citation_raw": "HyKKT: a hybrid direct-iterative method for solving KKT linear systems OPTIMIZATION METHODS & SOFTWARE Regev, S., Chiang, N., Darve, E., Petra, C. G., Saunders, M. A., Swirydowicz, K., Peles, S. 2022",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Second-order accurate hierarchical approximate factorizations for solving sparse linear systems",
+      "year": 2022,
+      "citation_raw": "Second-order accurate hierarchical approximate factorizations for solving sparse linear systems INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Klockiewicz, B., Cambier, L., Humble, R., Tchelepi, H., Darve, E. 2022",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Linear solvers for power grid optimization problems: A review of GPU-accelerated linear solvers",
+      "year": 2022,
+      "citation_raw": "Linear solvers for power grid optimization problems: A review of GPU-accelerated linear solvers PARALLEL COMPUTING Swirydowicz, K., Darve, E., Jones, W., Maack, J., Regev, S., Saunders, M. A., Thomas, S. J., Peles, S. 2022; 111",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Learning generative neural networks with physics knowledge",
+      "year": 2022,
+      "citation_raw": "Learning generative neural networks with physics knowledge RESEARCH IN THE MATHEMATICAL SCIENCES Xu, K., Zhu, W., Darve, E. 2022; 9 (2)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Hierarchical Orthogonal Factorization: Sparse Least Squares Problems",
+      "year": 2022,
+      "citation_raw": "Hierarchical Orthogonal Factorization: Sparse Least Squares Problems JOURNAL OF SCIENTIFIC COMPUTING Gnanasekaran, A., Darve, E. 2022; 91 (2)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Physics constrained learning for data-driven inverse modeling from sparse observations",
+      "year": 2022,
+      "citation_raw": "Physics constrained learning for data-driven inverse modeling from sparse observations JOURNAL OF COMPUTATIONAL PHYSICS Xu, K., Darve, E. 2022; 453",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "On the fractional Laplacian of variable order",
+      "year": 2022,
+      "citation_raw": "On the fractional Laplacian of variable order FRACTIONAL CALCULUS AND APPLIED ANALYSIS Darve, E., D'Elia, M., Garrappa, R., Giusti, A., Rubio, N. L. 2022; 25 (1): 15-28",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Integrating deep neural networks with full-waveform inversion: Reparameterization, regularization, and uncertainty quantification",
+      "year": 2022,
+      "citation_raw": "Integrating deep neural networks with full-waveform inversion: Reparameterization, regularization, and uncertainty quantification GEOPHYSICS Zhu, W., Xu, K., Darve, E., Biondi, B., Beroza, G. C. 2022; 87 (1): R93-R109",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Soft Masking for Cost-Constrained Channel Pruning",
+      "year": 2022,
+      "citation_raw": "Soft Masking for Cost-Constrained Channel Pruning SPRINGER INTERNATIONAL PUBLISHING AG Humble, R., Shen, M., Latorre, J., Darve, E., Alvarez, J. 2022: 641-657",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "HIERARCHICAL ORTHOGONAL FACTORIZATION: SPARSE SQUARE MATRICES",
+      "year": 2022,
+      "citation_raw": "HIERARCHICAL ORTHOGONAL FACTORIZATION: SPARSE SQUARE MATRICES SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Gnanasekaran, A., Darve, E. 2022; 43 (1): 94-123",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Memory-Augmented Generative Adversarial Networks for Anomaly Detection",
+      "year": 2021,
+      "citation_raw": "Memory-Augmented Generative Adversarial Networks for Anomaly Detection IEEE TRANSACTIONS ON NEURAL NETWORKS AND LEARNING SYSTEMS Yang, Z., Zhang, T., Bozchalooi, I., Darve, E. 2021",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Learning viscoelasticity models from indirect data using deep neural networks",
+      "year": 2021,
+      "citation_raw": "Learning viscoelasticity models from indirect data using deep neural networks COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Xu, K., Tartakovsky, A. M., Burghardt, J., Darve, E. 2021; 387",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Solving inverse problems in stochastic models using deep neural networks and adversarial training",
+      "year": 2021,
+      "citation_raw": "Solving inverse problems in stochastic models using deep neural networks and adversarial training COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Xu, K., Darve, E. 2021; 384",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "PBBFMM3D: A parallel black-box algorithm for kernel matrix-vector multiplication",
+      "year": 2021,
+      "citation_raw": "PBBFMM3D: A parallel black-box algorithm for kernel matrix-vector multiplication JOURNAL OF PARALLEL AND DISTRIBUTED COMPUTING Wang, R., Chen, C., Lee, J., Darve, E. 2021; 154: 64-73",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A general approach to seismic inversion with automatic differentiation",
+      "year": 2021,
+      "citation_raw": "A general approach to seismic inversion with automatic differentiation COMPUTERS & GEOSCIENCES Zhu, W., Xu, K., Darve, E., Beroza, G. C. 2021; 151",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Learning constitutive relations using symmetric positive definite neural networks",
+      "year": 2021,
+      "citation_raw": "Learning constitutive relations using symmetric positive definite neural networks JOURNAL OF COMPUTATIONAL PHYSICS Xu, K., Huang, D. Z., Darve, E. 2021; 428",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Application of deep learning to large scale riverine flow velocity estimation",
+      "year": 2021,
+      "citation_raw": "Application of deep learning to large scale riverine flow velocity estimation STOCHASTIC ENVIRONMENTAL RESEARCH AND RISK ASSESSMENT Forghani, M., Qian, Y., Lee, J., Farthing, M. W., Hesser, T., Kitanidis, P. K., Darve, E. F. 2021",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Deep learning technique for fast inference of large-scale riverine bathymetry",
+      "year": 2021,
+      "citation_raw": "Deep learning technique for fast inference of large-scale riverine bathymetry ADVANCES IN WATER RESOURCES Ghorbanidehno, H., Lee, J., Farthing, M., Hesser, T., Darve, E. F., Kitanidis, P. K. 2021; 147",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Universal Sentence Representation Learning with Conditional Masked Language Model",
+      "year": 2021,
+      "citation_raw": "Universal Sentence Representation Learning with Conditional Masked Language Model ASSOC COMPUTATIONAL LINGUISTICS-ACL Yang, Z., Yang, Y., Cer, D., Law, J., Darve, E. 2021: 6216-6228",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A Task-Based Distributed Parallel Sparsified Nested Dissection Algorithm",
+      "year": 2021,
+      "citation_raw": "A Task-Based Distributed Parallel Sparsified Nested Dissection Algorithm ACM ASSOC COMPUTING MACHINERY Cambier, L., Darve, E. 2021",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A Simple and Effective Method To Eliminate the Self Language Bias in Multilingual Representations",
+      "year": 2021,
+      "citation_raw": "A Simple and Effective Method To Eliminate the Self Language Bias in Multilingual Representations ASSOC COMPUTATIONAL LINGUISTICS-ACL Yang, Z., Yang, Y., Cer, D., Darve, E. 2021: 5825-5832",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Recent developments in fast and scalable inverse modeling and data assimilation methods in hydrology",
+      "year": 2020,
+      "citation_raw": "Recent developments in fast and scalable inverse modeling and data assimilation methods in hydrology JOURNAL OF HYDROLOGY Ghorbanidehno, H., Kokkinaki, A., Lee, J., Darve, E. 2020; 591",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Learning constitutive relations from indirect observations using deep neural networks",
+      "year": 2020,
+      "citation_raw": "Learning constitutive relations from indirect observations using deep neural networks JOURNAL OF COMPUTATIONAL PHYSICS Huang, D. Z., Xu, K., Farhat, C., Darve, E. 2020; 416",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Coupled Time-Lapse Full-Waveform Inversion for Subsurface Flow Problems Using Intrusive Automatic Differentiation",
+      "year": 2020,
+      "citation_raw": "Coupled Time-Lapse Full-Waveform Inversion for Subsurface Flow Problems Using Intrusive Automatic Differentiation WATER RESOURCES RESEARCH Li, D., Xu, K., Harris, J. M., Darve, E. 2020; 56 (8)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Isogeometric collocation method for the fractional Laplacian in the 2D bounded domain",
+      "year": 2020,
+      "citation_raw": "Isogeometric collocation method for the fractional Laplacian in the 2D bounded domain COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Xu, K., Darve, E. 2020; 364",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Parallelization of the inverse fast multipole method with an application to boundary element method",
+      "year": 2020,
+      "citation_raw": "Parallelization of the inverse fast multipole method with an application to boundary element method COMPUTER PHYSICS COMMUNICATIONS Takahashi, T., Chen, C., Darve, E. 2020; 247",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "AN ALGEBRAIC SPARSIFIED NESTED DISSECTION ALGORITHM USING LOW-RANK APPROXIMATIONS",
+      "year": 2020,
+      "citation_raw": "AN ALGEBRAIC SPARSIFIED NESTED DISSECTION ALGORITHM USING LOW-RANK APPROXIMATIONS SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Cambier, L., Chen, C., Boman, E. G., Rajamanickam, S., Tuminaro, R. S., Darve, E. 2020; 41 (2): 715–46",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Regularized Cycle Consistent Generative Adversarial Network for Anomaly Detection",
+      "year": 2020,
+      "citation_raw": "Regularized Cycle Consistent Generative Adversarial Network for Anomaly Detection IOS PRESS Yang, Z., Bozchalooi, I., Darve, E. 2020: 1618-1625",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "TaskTorrent: a Lightweight Distributed Task-Based Runtime System in C plus",
+      "year": 2020,
+      "citation_raw": "TaskTorrent: a Lightweight Distributed Task-Based Runtime System in C plus IEEE COMPUTER SOC Cambier, L., Qian, Y., Darve, E. 2020: 16-26",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "SPARSE HIERARCHICAL PRECONDITIONERS USING PIECEWISE SMOOTH APPROXIMATIONS OF EIGENVECTORS",
+      "year": 2020,
+      "citation_raw": "SPARSE HIERARCHICAL PRECONDITIONERS USING PIECEWISE SMOOTH APPROXIMATIONS OF EIGENVECTORS SIAM JOURNAL ON SCIENTIFIC COMPUTING Klockiewicz, B., Darve, E. 2020; 42 (6): A3907–A3931",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A robust hierarchical solver for ill-conditioned systems with applications to ice sheet modeling",
+      "year": 2019,
+      "citation_raw": "A robust hierarchical solver for ill-conditioned systems with applications to ice sheet modeling JOURNAL OF COMPUTATIONAL PHYSICS Chen, C., Cambier, L., Boman, E. G., Rajamanickam, S., Tuminaro, R. S., Darve, E. 2019; 396: 819–36",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Sparse hierarchical solvers with guaranteed convergence",
+      "year": 2019,
+      "citation_raw": "Sparse hierarchical solvers with guaranteed convergence INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Yang, K., Pouransari, H., Darve, E. 2019",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Erratum: \"Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers\" [J. Chem. Phys. 149, 072330 (2018)].",
+      "year": 2019,
+      "citation_raw": "Erratum: \"Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers\" [J. Chem. Phys. 149, 072330 (2018)]. The Journal of chemical physics Ahn, S., Grate, J. W., Darve, E. F. 2019; 150 (17): 179901",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers (vol 149, 072330, 2018)",
+      "year": 2019,
+      "citation_raw": "Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers (vol 149, 072330, 2018) JOURNAL OF CHEMICAL PHYSICS Ahn, S., Grate, J. W., Darve, E. F. 2019; 150 (17)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The multi-dimensional generalized Langevin equation for conformational motion of proteins",
+      "year": 2019,
+      "citation_raw": "The multi-dimensional generalized Langevin equation for conformational motion of proteins JOURNAL OF CHEMICAL PHYSICS Lee, H., Ahn, S., Darve, E. F. 2019; 150 (17)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Novel Data Assimilation Algorithm for Nearshore Bathymetry",
+      "year": 2019,
+      "citation_raw": "Novel Data Assimilation Algorithm for Nearshore Bathymetry JOURNAL OF ATMOSPHERIC AND OCEANIC TECHNOLOGY Ghorbanidehno, H., Lee, J., Farthing, M., Hesser, T., Kitanidis, P. K., Darve, E. F. 2019; 36 (4): 699–715",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The multi-dimensional generalized Langevin equation for conformational motion of proteins.",
+      "year": 2019,
+      "citation_raw": "The multi-dimensional generalized Langevin equation for conformational motion of proteins. The Journal of chemical physics Lee, H. S., Ahn, S. H., Darve, E. F. 2019; 150 (17): 174113",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Embedding Imputation with Grounded Language Information",
+      "year": 2019,
+      "citation_raw": "Embedding Imputation with Grounded Language Information ACL Yang, Z., Zhu, C., Sachidananda, V., Darve, E. 2019: 3356–61",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "BLOCK BASIS FACTORIZATION FOR SCALABLE KERNEL EVALUATION",
+      "year": 2019,
+      "citation_raw": "BLOCK BASIS FACTORIZATION FOR SCALABLE KERNEL EVALUATION SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Wang, R., Li, Y., Mahoney, M. W., Darve, E. 2019; 40 (4): 1497–1526",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "FAST LOW-RANK KERNEL MATRIX FACTORIZATION USING SKELETONIZED INTERPOLATION",
+      "year": 2019,
+      "citation_raw": "FAST LOW-RANK KERNEL MATRIX FACTORIZATION USING SKELETONIZED INTERPOLATION SIAM JOURNAL ON SCIENTIFIC COMPUTING Cambier, L., Darve, E. 2019; 41 (3): A1652–A1680",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers.",
+      "year": 2018,
+      "citation_raw": "Investigating the role of non-covalent interactions in conformation and assembly of triazine-based sequence-defined polymers. The Journal of chemical physics Ahn, S., Grate, J. W., Darve, E. F. 2018; 149 (7): 072330",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Sparse supernodal solver using block low-rank compression: Design, performance and analysis",
+      "year": 2018,
+      "citation_raw": "Sparse supernodal solver using block low-rank compression: Design, performance and analysis JOURNAL OF COMPUTATIONAL SCIENCE Pichon, G., Darve, E., Faverge, M., Ramet, P., Roman, J. 2018; 27: 255–70",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A distributed-memory hierarchical solver for general sparse linear systems",
+      "year": 2018,
+      "citation_raw": "A distributed-memory hierarchical solver for general sparse linear systems ELSEVIER SCIENCE BV Chen, C., Pouransari, H., Rajamanickam, S., Boman, E. G., Darve, E. 2018: 49–64",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Riverine Bathymetry Imaging With Indirect Observations",
+      "year": 2018,
+      "citation_raw": "Riverine Bathymetry Imaging With Indirect Observations WATER RESOURCES RESEARCH Lee, J., Ghorbanidehno, H., Farthing, M. W., Hesser, T. J., Darve, E. F., Kitanidis, P. K. 2018; 54 (5): 3704–27",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "An efficient preconditioner for the fast simulation of a 2D stokes flow in porous media",
+      "year": 2018,
+      "citation_raw": "An efficient preconditioner for the fast simulation of a 2D stokes flow in porous media INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Quaife, B., Coulier, P., Darve, E. 2018; 113 (4): 561–80",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "ON THE NUMERICAL RANK OF RADIAL BASIS FUNCTION KERNELS IN HIGH DIMENSIONS",
+      "year": 2018,
+      "citation_raw": "ON THE NUMERICAL RANK OF RADIAL BASIS FUNCTION KERNELS IN HIGH DIMENSIONS SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Wang, R., Li, Y., Darve, E. 2018; 39 (4): 1810–35",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "LOW-RANK FACTORIZATIONS IN DATA SPARSE HIERARCHICAL ALGORITHMS FOR PRECONDITIONING SYMMETRIC POSITIVE DEFINITE MATRICES",
+      "year": 2018,
+      "citation_raw": "LOW-RANK FACTORIZATIONS IN DATA SPARSE HIERARCHICAL ALGORITHMS FOR PRECONDITIONING SYMMETRIC POSITIVE DEFINITE MATRICES SIAM JOURNAL ON MATRIX ANALYSIS AND APPLICATIONS Agullo, E., Darve, E., Giraud, L., Harness, Y. 2018; 39 (4): 1701–25",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Optimal estimation and scheduling in aquifer management using the rapid feedback control method",
+      "year": 2017,
+      "citation_raw": "Optimal estimation and scheduling in aquifer management using the rapid feedback control method ADVANCES IN WATER RESOURCES Ghorbanidehno, H., Kokkinaki, A., Kitanidis, P. K., Darve, E. 2017; 110: 310–18",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Efficiently sampling conformations and pathways using the concurrent adaptive sampling (CAS) algorithm.",
+      "year": 2017,
+      "citation_raw": "Efficiently sampling conformations and pathways using the concurrent adaptive sampling (CAS) algorithm. The Journal of chemical physics Ahn, S. H., Grate, J. W., Darve, E. F. 2017; 147 (7): 074115",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Smoothing-based compressed state Kalman filter for joint state-parameter estimation: Applications in reservoir characterization and CO2 storage monitoring",
+      "year": 2017,
+      "citation_raw": "Smoothing-based compressed state Kalman filter for joint state-parameter estimation: Applications in reservoir characterization and CO2 storage monitoring WATER RESOURCES RESEARCH Li, Y. J., Kokkinaki, A., Darve, E. F., Kitanidis, P. K. 2017; 53 (8): 7190–7207",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A numerical study of super-resolution through fast 3D wideband algorithm for scattering in highly-heterogeneous media",
+      "year": 2017,
+      "citation_raw": "A numerical study of super-resolution through fast 3D wideband algorithm for scattering in highly-heterogeneous media WAVE MOTION Letourneau, P., Wu, Y., Papanicolaou, G., Garnier, J., Darve, E. 2017; 70: 113-134",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Computing the non-Markovian coarse-grained interactions derived from the Mori-Zwanzig formalism in molecular systems: Application to polymer melts",
+      "year": 2017,
+      "citation_raw": "Computing the non-Markovian coarse-grained interactions derived from the Mori-Zwanzig formalism in molecular systems: Application to polymer melts JOURNAL OF CHEMICAL PHYSICS Li, Z., Lee, H. S., Darve, E., Karniadakis, G. E. 2017; 146 (1)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Sparse Supernodal Solver Using Block Low-Rank Compression",
+      "year": 2017,
+      "citation_raw": "Sparse Supernodal Solver Using Block Low-Rank Compression IEEE Pichon, G., Darve, E., Faverge, M., Ramet, P., Roman, J. 2017: 1138–47",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Efficient mesh deformation based on radial basis function interpolation by means of the inverse fast multipole method",
+      "year": 2016,
+      "citation_raw": "Efficient mesh deformation based on radial basis function interpolation by means of the inverse fast multipole method COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING Coulier, P., Darve, E. 2016; 308: 286-309",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A fast, memory efficient and robust sparse preconditioner based on a multifrontal approach with applications to finite-element matrices",
+      "year": 2016,
+      "citation_raw": "A fast, memory efficient and robust sparse preconditioner based on a multifrontal approach with applications to finite-element matrices INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Aminfar, A., Darve, E. 2016; 107 (6): 520-540",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Task-based FMM for heterogeneous architectures",
+      "year": 2016,
+      "citation_raw": "Task-based FMM for heterogeneous architectures CONCURRENCY AND COMPUTATION-PRACTICE & EXPERIENCE Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2016; 28 (9): 2608-2629",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A fast block low-rank dense solver with applications to finite-element matrices",
+      "year": 2016,
+      "citation_raw": "A fast block low-rank dense solver with applications to finite-element matrices JOURNAL OF COMPUTATIONAL PHYSICS Aminfar, A., Ambikasaran, S., Darve, E. 2016; 304: 170-188",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Real-time data assimilation for large-scale systems: The spectral Kalman filter",
+      "year": 2015,
+      "citation_raw": "Real-time data assimilation for large-scale systems: The spectral Kalman filter ADVANCES IN WATER RESOURCES Ghorbanidehno, H., Kokkinaki, A., Li, J. Y., Darve, E., Kitanidis, P. K. 2015; 86: 260-272",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The compressed state Kalman filter for nonlinear state estimation: Application to large-scale reservoir monitoring",
+      "year": 2015,
+      "citation_raw": "The compressed state Kalman filter for nonlinear state estimation: Application to large-scale reservoir monitoring WATER RESOURCES RESEARCH Li, J. Y., Kokkinaki, A., Ghorbanidehno, H., Darve, E. F., Kitanidis, P. K. 2015; 51 (12): 9942-9963",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A new sparse matrix vector multiplication graphics processing unit algorithm designed for finite element problems",
+      "year": 2015,
+      "citation_raw": "A new sparse matrix vector multiplication graphics processing unit algorithm designed for finite element problems INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Wong, J., Kuhl, E., Darve, E. 2015; 102 (12): 1784-1814",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A comparison of weighted ensemble and Markov state model methodologies",
+      "year": 2015,
+      "citation_raw": "A comparison of weighted ensemble and Markov state model methodologies JOURNAL OF CHEMICAL PHYSICS Feng, H., Costaouec, R., Darve, E., Izaguirre, J. A. 2015; 142 (21)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "OPTIMIZING THE ADAPTIVE FAST MULTIPOLE METHOD FOR FRACTAL SETS",
+      "year": 2015,
+      "citation_raw": "OPTIMIZING THE ADAPTIVE FAST MULTIPOLE METHOD FOR FRACTAL SETS SIAM JOURNAL ON SCIENTIFIC COMPUTING Pouransari, H., Darve, E. 2015; 37 (2): A1040-A1066",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "AWE-WQ: Fast-Forwarding Molecular Dynamics Using the Accelerated Weighted Ensemble",
+      "year": 2014,
+      "citation_raw": "AWE-WQ: Fast-Forwarding Molecular Dynamics Using the Accelerated Weighted Ensemble JOURNAL OF CHEMICAL INFORMATION AND MODELING Abdul-Wahid, B., Feng, H., Rajan, D., Costaouec, R., Darve, E., Thain, D., Izaguirre, J. A. 2014; 54 (10): 3033-3043",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A Kalman filter powered by H-2-matrices for quasi-continuous data assimilation problems",
+      "year": 2014,
+      "citation_raw": "A Kalman filter powered by H-2-matrices for quasi-continuous data assimilation problems WATER RESOURCES RESEARCH Li, J. Y., Ambikasaran, S., Darve, E. F., Kitanidis, P. K. 2014; 50 (5): 3734-3749",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Method and advantages of genetic algorithms in parameterization of interatomic potentials: Metal oxides",
+      "year": 2014,
+      "citation_raw": "Method and advantages of genetic algorithms in parameterization of interatomic potentials: Metal oxides COMPUTATIONAL MATERIALS SCIENCE Solomon, J., Chung, P., Srivastava, D., Darve, E. 2014; 81: 453-465",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "CAUCHY FAST MULTIPOLE METHOD FOR GENERAL ANALYTIC KERNELS",
+      "year": 2014,
+      "citation_raw": "CAUCHY FAST MULTIPOLE METHOD FOR GENERAL ANALYTIC KERNELS SIAM JOURNAL ON SCIENTIFIC COMPUTING Letourneau, P., Cecka, C., Darve, E. 2014; 36 (2): A396-A426",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "TASK-BASED FMM FOR MULTICORE ARCHITECTURES",
+      "year": 2014,
+      "citation_raw": "TASK-BASED FMM FOR MULTICORE ARCHITECTURES SIAM JOURNAL ON SCIENTIFIC COMPUTING Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2014; 36 (1): C66-C93",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "An Fast Direct Solver for Partial Hierarchically Semi-Separable Matrices",
+      "year": 2013,
+      "citation_raw": "An Fast Direct Solver for Partial Hierarchically Semi-Separable Matrices JOURNAL OF SCIENTIFIC COMPUTING Ambikasaran, S., Darve, E. 2013; 57 (3): 477-501",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Large-scale stochastic linear inversion using hierarchical matrices",
+      "year": 2013,
+      "citation_raw": "Large-scale stochastic linear inversion using hierarchical matrices COMPUTATIONAL GEOSCIENCES Ambikasaran, S., Li, J. Y., Kitanidis, P. K., Darve, E. 2013; 17 (6): 913-927",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "ANALYSIS OF THE ACCELERATED WEIGHTED ENSEMBLE METHODOLOGY",
+      "year": 2013,
+      "citation_raw": "ANALYSIS OF THE ACCELERATED WEIGHTED ENSEMBLE METHODOLOGY DISCRETE AND CONTINUOUS DYNAMICAL SYSTEMS Costaouec, R., Feng, H., Izaguirre, J., Darve, E. 2013: 171-181",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The accuracy of the CHARMM22/CMAP and AMBER ff99SB force fields for modelling the antimicrobial peptide cecropin P1",
+      "year": 2013,
+      "citation_raw": "The accuracy of the CHARMM22/CMAP and AMBER ff99SB force fields for modelling the antimicrobial peptide cecropin P1 MOLECULAR SIMULATION Kia, A., Darve, E. 2013; 39 (11): 922-936",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A fast algorithm for sparse matrix computations related to inversion",
+      "year": 2013,
+      "citation_raw": "A fast algorithm for sparse matrix computations related to inversion JOURNAL OF COMPUTATIONAL PHYSICS Li, S., Wu, W., Darve, E. 2013; 242: 915-945",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "FOURIER-BASED FAST MULTIPOLE METHOD FOR THE HELMHOLTZ EQUATION",
+      "year": 2013,
+      "citation_raw": "FOURIER-BASED FAST MULTIPOLE METHOD FOR THE HELMHOLTZ EQUATION SIAM JOURNAL ON SCIENTIFIC COMPUTING Cecka, C., Darve, E. 2013; 35 (1): A79-A103",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Accuracy in One-way and Two-way Algorithms for Computing Desired Entries in the Inverse of Sparse Matrices",
+      "year": 2013,
+      "citation_raw": "Accuracy in One-way and Two-way Algorithms for Computing Desired Entries in the Inverse of Sparse Matrices 11th International Conference of Numerical Analysis and Applied Mathematics (ICNAAM) Li, S., Darve, E. AMER INST PHYSICS 2013: 1501–1504",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Task-based FMM for multicore architectures",
+      "year": 2013,
+      "citation_raw": "Task-based FMM for multicore architectures Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2013",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "An\\ mathcal O (N\\ log N) Fast Direct Solver for Partial Hierarchically Semi-Separable Matrices",
+      "year": 2013,
+      "citation_raw": "An\\ mathcal O (N\\ log N) Fast Direct Solver for Partial Hierarchically Semi-Separable Matrices Journal of Scientific Computing Ambikasaran, S., Darve, E. 2013; 57 (3): 477-501",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Fast Algorithms for Bayesian Inversion",
+      "year": 2013,
+      "citation_raw": "Fast Algorithms for Bayesian Inversion Computational Challenges in the Geosciences Ambikasaran, S., Saibaba, A. K., Darve, E. F., Kitanidis, Peter, K. 2013; 156: 101-142",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Task-based Parallelization of the Fast Multipole Method on NVIDIA GPUs and Multicore Processors",
+      "year": 2013,
+      "citation_raw": "Task-based Parallelization of the Fast Multipole Method on NVIDIA GPUs and Multicore Processors Agullo, E., Bramas, B., Coulaud, O., Darve, E., Messner, M., Takahashi, T. 2013",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Optimizing the Black-box FMM for Smooth and Oscillatory Kernels",
+      "year": 2013,
+      "citation_raw": "Optimizing the Black-box FMM for Smooth and Oscillatory Kernels Darve, E., Messner, M., Schanz, M., Coulaud, O. 2013",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Composition and reuse with compiled domain-specific languages",
+      "year": 2013,
+      "citation_raw": "Composition and reuse with compiled domain-specific languages Darve, E., Sujeeth, Arvind, K., Rompf, T., Brown, Kevin, J., Lee, H., Chafi, H. 2013",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Folding Proteins at 500 ns/hour with Work Queue.",
+      "year": 2012,
+      "citation_raw": "Folding Proteins at 500 ns/hour with Work Queue. Proceedings ... IEEE International Conference on eScience Abdul-Wahid, B., Yu, L., Rajan, D., Feng, H., Darve, E., Thain, D., Izaguirre, J. A. 2012; 2012: 1-8",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Application of Hierarchical Matrices to Linear Inverse Problems in Geostatistics",
+      "year": 2012,
+      "citation_raw": "Application of Hierarchical Matrices to Linear Inverse Problems in Geostatistics OIL & GAS SCIENCE AND TECHNOLOGY-REVUE D IFP ENERGIES NOUVELLES Saibaba, A. K., Ambikasaran, S., Li, J. Y., Kitanidis, P. K., Darve, E. F. 2012; 67 (5): 857-875",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Fast directional multilevel summation for oscillatory kernels based on Chebyshev interpolation",
+      "year": 2012,
+      "citation_raw": "Fast directional multilevel summation for oscillatory kernels based on Chebyshev interpolation JOURNAL OF COMPUTATIONAL PHYSICS Messner, M., Schanz, M., Darve, E. 2012; 231 (4): 1175-1196",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Extension and optimization of the FIND algorithm: Computing Green's and less-than Green's functions",
+      "year": 2012,
+      "citation_raw": "Extension and optimization of the FIND algorithm: Computing Green's and less-than Green's functions JOURNAL OF COMPUTATIONAL PHYSICS Li, S., Darve, E. 2012; 231 (4): 1121-1139",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Optimizing the multipole-to-local operator in the fast multipole method for graphical processing units",
+      "year": 2012,
+      "citation_raw": "Optimizing the multipole-to-local operator in the fast multipole method for graphical processing units INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Takahashi, T., Cecka, C., Fong, W., Darve, E. 2012; 89 (1): 105-133",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Time integrators based on approximate discontinuous Hamiltonians",
+      "year": 2012,
+      "citation_raw": "Time integrators based on approximate discontinuous Hamiltonians INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Dharmaraja, S., Kesari, H., Darve, E., Lew, A. J. 2012; 89 (1): 71-104",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Fast Multipole Method Using the Cauchy Integral Formula",
+      "year": 2012,
+      "citation_raw": "Fast Multipole Method Using the Cauchy Integral Formula Workshop on Numerical Analysis and Multiscale Computations Cecka, C., Letourneau, P., Darve, E. SPRINGER-VERLAG BERLIN 2012: 127–144",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Optimization of the parallel black-box fast multipole method on CUDA",
+      "year": 2012,
+      "citation_raw": "Optimization of the parallel black-box fast multipole method on CUDA Innovative Parallel Computing (InPar) Takahashi, T., Cecka, C., Darve, E. 2012: 1-14",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Poster: Matrices over Runtime Systems at Exascale",
+      "year": 2012,
+      "citation_raw": "Poster: Matrices over Runtime Systems at Exascale Darve, E., Agullo, E., Bosilca, G., Bramas, B., Castagnede, C., Coulaud, O. 2012",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Folding Proteins at 500 ns/hour with Work Queue",
+      "year": 2012,
+      "citation_raw": "Folding Proteins at 500 ns/hour with Work Queue IEEE 8th International Conference on E-Science (e-Science) Abdul-Wahid, B., Yu, L., Rajan, D., Feng, H., Darve, E., Thain, D., Izaguirre, J. A. IEEE 2012",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Folding Proteins at 500 ns/hour with Work Queue",
+      "year": 2012,
+      "citation_raw": "Folding Proteins at 500 ns/hour with Work Queue Abdul-Wahid, B., Yu, L., Rajan, D., Feng, H., Darve, E., Thain, D. 2012",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "EFFICIENT DATA ASSIMILATION TOOL IN CONJUNCTION WITH TOUGH2 FOR CO2 MONITORING",
+      "year": 2012,
+      "citation_raw": "EFFICIENT DATA ASSIMILATION TOOL IN CONJUNCTION WITH TOUGH2 FOR CO2 MONITORING Li, J. Y., Ambikasaran, S., Kitanidis, P. K., Darve, E. 2012",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Matrices Over Runtime Systems at Exascale",
+      "year": 2012,
+      "citation_raw": "Matrices Over Runtime Systems at Exascale Agullo, E., Bosilca, G., Bramas, B., Castagnede, C., Coulaud, O., Darve, E. 2012",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Matrices Over Runtime Systems @ Exascale",
+      "year": 2012,
+      "citation_raw": "Matrices Over Runtime Systems @ Exascale 25th ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis (SC) Agullo, E., Bosilca, G., Bramas, B., Castagnede, C., Coulaud, O., Darve, E., Dongarra, J., Faverge, M., Furmento, N., Giraud, L., Lacoste, X., Langou, J., Ltaief, H., Messner, M., Namyst, R., Ramet, P., Takahashi, T., Thibault, S., Tomov, S., Yamazaki, I. IEEE 2012: 1330–1331",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Assembly of finite element methods on graphics processors",
+      "year": 2011,
+      "citation_raw": "Assembly of finite element methods on graphics processors INTERNATIONAL JOURNAL FOR NUMERICAL METHODS IN ENGINEERING Cecka, C., Lew, A. J., Darve, E. 2011; 85 (5): 640-669",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The fast multipole method on parallel clusters, multicore processors, and graphics processing units",
+      "year": 2011,
+      "citation_raw": "The fast multipole method on parallel clusters, multicore processors, and graphics processing units COMPTES RENDUS MECANIQUE Darve, E., Cecka, C., Takahashi, T. 2011; 339 (2-3): 185-193",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Liszt: a domain specific language for building portable mesh-based PDE solvers",
+      "year": 2011,
+      "citation_raw": "Liszt: a domain specific language for building portable mesh-based PDE solvers DeVito, Z., Joubert, N., Palacios, F., Oakley, S., Medina, M., Barrientos, M., Darve, E. 2011",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Generalized Fast Multipole Method",
+      "year": 2010,
+      "citation_raw": "Generalized Fast Multipole Method 9th World Congress on Computational Mechanics/4th Asian Pacific Congress on Computational Mechanics Letourneau, P., Cecka, C., Darve, E. IOP PUBLISHING LTD. 2010",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The CUDA codes to perform M2L operation in FMM",
+      "year": 2010,
+      "citation_raw": "The CUDA codes to perform M2L operation in FMM Takahashi, T., Cecka, C., Fong, W., Darve, E. 2010",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Generalized fast multipole method",
+      "year": 2010,
+      "citation_raw": "Generalized fast multipole method Létourneau, P. D., Cecka, C., Darve, E. 2010",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "An implementation of low-frequency fast multipole BIEM for Helmholtz'equation on GPU",
+      "year": 2010,
+      "citation_raw": "An implementation of low-frequency fast multipole BIEM for Helmholtz'equation on GPU Takahashi, T., Cecka, C., Darve, E. 2010",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Application of assembly of finite element methods on graphics processors for real-time elastodynamics",
+      "year": 2010,
+      "citation_raw": "Application of assembly of finite element methods on graphics processors for real-time elastodynamics GPU Computing Gems Cecka, C., Lew, A., Darve, E. Elsevier 2010: 1",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Introduction to Assembly of Finite Element Methods on Graphics Processors",
+      "year": 2010,
+      "citation_raw": "Introduction to Assembly of Finite Element Methods on Graphics Processors 9th World Congress on Computational Mechanics/4th Asian Pacific Congress on Computational Mechanics Cecka, C., Lew, A., Darve, E. IOP PUBLISHING LTD. 2010",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The black-box fast multipole method",
+      "year": 2009,
+      "citation_raw": "The black-box fast multipole method JOURNAL OF COMPUTATIONAL PHYSICS Fong, W., Darve, E. 2009; 228 (23): 8712-8725",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A hybrid method for the parallel computation of Green's functions",
+      "year": 2009,
+      "citation_raw": "A hybrid method for the parallel computation of Green's functions JOURNAL OF COMPUTATIONAL PHYSICS Petersen, D. E., Li, S., Stokbro, K., Sorensen, H. H., Hansen, P. C., Skelboe, S., Darve, E. 2009; 228 (14): 5020-5039",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Computing generalized Langevin equations and generalized Fokker-Planck equations",
+      "year": 2009,
+      "citation_raw": "Computing generalized Langevin equations and generalized Fokker-Planck equations PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA Darve, E., Solomon, J., Kia, A. 2009; 106 (27): 10884-10889",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "High-ionic-strength electroosmotic flows in uncharged hydrophobic nanochannels",
+      "year": 2009,
+      "citation_raw": "High-ionic-strength electroosmotic flows in uncharged hydrophobic nanochannels JOURNAL OF COLLOID AND INTERFACE SCIENCE Kim, D., Darve, E. 2009; 330 (1): 194-200",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Optimization of the FIND Algorithm to Compute the Inverse of a Sparse Matrix",
+      "year": 2009,
+      "citation_raw": "Optimization of the FIND Algorithm to Compute the Inverse of a Sparse Matrix 13th International Workshop on Computational Electronics Li, S., Darve, E. IEEE 2009: 285–288",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Concentration distributions of arbitrary shaped particles in microfluidic channel flows",
+      "year": 2009,
+      "citation_raw": "Concentration distributions of arbitrary shaped particles in microfluidic channel flows Bulletin of the American Physical Society Saibaba, A., Shaqfeh, E., Darve, E. 2009; 54 (19)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Optimization of the FIND algorithm to compute the inverse of a sparse matrix",
+      "year": 2009,
+      "citation_raw": "Optimization of the FIND algorithm to compute the inverse of a sparse matrix Li, S., Darve, E. 2009",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Computing generalized Langevin equations and generalized Fokker–Planck equations",
+      "year": 2009,
+      "citation_raw": "Computing generalized Langevin equations and generalized Fokker–Planck equations Darve, E., Solomon, J., Kia, A. 2009",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Large calculation of the flow over a hypersonic vehicle using a GPU",
+      "year": 2008,
+      "citation_raw": "Large calculation of the flow over a hypersonic vehicle using a GPU JOURNAL OF COMPUTATIONAL PHYSICS Elsen, E., LeGresley, P., Darve, E. 2008; 227 (24): 10148-10161",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Computing entries of the inverse of a sparse matrix using the FIND algorithm",
+      "year": 2008,
+      "citation_raw": "Computing entries of the inverse of a sparse matrix using the FIND algorithm JOURNAL OF COMPUTATIONAL PHYSICS Li, S., Ahmed, S., Klimeck, G., Darve, E. 2008; 227 (22): 9408-9427",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Fast electrostatic force calculation on parallel computer clusters",
+      "year": 2008,
+      "citation_raw": "Fast electrostatic force calculation on parallel computer clusters JOURNAL OF COMPUTATIONAL PHYSICS Kia, A., Kim, D., Darve, E. 2008; 227 (19): 8551-8567",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Stability of asynchronous variational integrators",
+      "year": 2008,
+      "citation_raw": "Stability of asynchronous variational integrators JOURNAL OF COMPUTATIONAL PHYSICS Fong, W., Darve, E., Lew, A. 2008; 227 (18): 8367-8394",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Adaptive biasing force method for scalar and vector free energy calculations",
+      "year": 2008,
+      "citation_raw": "Adaptive biasing force method for scalar and vector free energy calculations JOURNAL OF CHEMICAL PHYSICS Darve, E., Rodriguez-Gomez, D., Pohorille, A. 2008; 128 (14)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "A black-box Fast Multipole Method",
+      "year": 2008,
+      "citation_raw": "A black-box Fast Multipole Method Darve, E., Fong, W. 2008",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "BIRS 08w5074: Mathematical and numerical methods for free energy calculations in molecular systems",
+      "year": 2008,
+      "citation_raw": "BIRS 08w5074: Mathematical and numerical methods for free energy calculations in molecular systems Darve, E., Chipot, C. 2008",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Fast inverse using nested dissection for NEGF",
+      "year": 2007,
+      "citation_raw": "Fast inverse using nested dissection for NEGF JOURNAL OF COMPUTATIONAL ELECTRONICS Li, S., Ahmed, S., Darve, E. 2007; 6 (1-3): 187-190",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Stability of asynchronous variational integrators",
+      "year": 2007,
+      "citation_raw": "Stability of asynchronous variational integrators 21st International Workshop on Principles of Advanced and Distributed Simulation (PADS 2007) Fong, W., Darve, E., Lew, A. IEEE COMPUTER SOC 2007: 38–44",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Thermodynamic integration using constrained and unconstrained dynamics",
+      "year": 2007,
+      "citation_raw": "Thermodynamic integration using constrained and unconstrained dynamics Free Energy Calculations Darve, E. 2007; 86: 119-170",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The effect of stratification on the wave number selection in the instability of sedimenting spheroids",
+      "year": 2006,
+      "citation_raw": "The effect of stratification on the wave number selection in the instability of sedimenting spheroids PHYSICS OF FLUIDS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 18 (12)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Stabilization of a suspension of sedimenting rods by induced-charge electrophoresis",
+      "year": 2006,
+      "citation_raw": "Stabilization of a suspension of sedimenting rods by induced-charge electrophoresis PHYSICS OF FLUIDS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 18 (12)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Hydrodynamic interactions in the induced-charge electrophoresis of colloidal rod dispersions",
+      "year": 2006,
+      "citation_raw": "Hydrodynamic interactions in the induced-charge electrophoresis of colloidal rod dispersions JOURNAL OF FLUID MECHANICS Saintillan, D., Darve, E., Shaqfeh, E. S. 2006; 563: 223-259",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Effect of flexibility on the shear-induced migration of short-chain polymers in parabolic channel flow",
+      "year": 2006,
+      "citation_raw": "Effect of flexibility on the shear-induced migration of short-chain polymers in parabolic channel flow JOURNAL OF FLUID MECHANICS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 557: 297-306",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "Molecular dynamics simulation of electro-osmotic flows in rough wall nanochannels",
+      "year": 2006,
+      "citation_raw": "Molecular dynamics simulation of electro-osmotic flows in rough wall nanochannels PHYSICAL REVIEW E Kim, D., Darve, E. 2006; 73 (5)",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    },
+    {
+      "title": "The growth of concentration fluctuations in dilute dispersions of orientable and deformable particles under sedimentation",
+      "year": 2006,
+      "citation_raw": "The growth of concentration fluctuations in dilute dispersions of orientable and deformable particles under sedimentation JOURNAL OF FLUID MECHANICS Saintillan, D., Shaqfeh, E. S., Darve, E. 2006; 553: 347-388",
+      "source_url": "https://profiles.stanford.edu/eric-darve?tab=publications"
+    }
+  ]
 }

@@ -3,8 +3,9 @@
   "university_key": "stanford",
   "pi": "Dr. Arun Majumdar",
   "lab_name": "Magic Laboratory",
-  "lab_url": "https://web.stanford.edu/group/magiclab/home.html",
+  "lab_url": "https://profiles.stanford.edu/arun-majumdar",
   "publication_urls": [
+    "https://profiles.stanford.edu/arun-majumdar",
     "https://ieeexplore.ieee.org/document/10342763"
   ],
   "source_page_manifest": [
@@ -15,10 +16,331 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": "공식 연구실 논문 페이지 4개(페이지네이션 포함)를 Aside 브라우저로 열어 화면 텍스트를 저장하고 parse_visible_text.py로 인용 항목을 자동 분리함. 제목·연도는 자동 추출값이며 원문 인용(citation_raw)을 보존. 항목별 사람 검수 전이므로 partial.",
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). Stanford Profiles(Arun Majumdar, 기계공학과)에 실린 대표 논문 50건(2026~1991)을 모두 복사함. 로스터의 magiclab 주소는 확인하지 않았고 Majumdar 연구실로 검증되지 않음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://profiles.stanford.edu/arun-majumdar",
+        "kind": "institutional_repository",
+        "total_on_page": 50,
+        "copied": 50,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://ieeexplore.ieee.org/document/10342763",
+        "result": "not official source"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Autothermal methane pyrolysis: Scalable heat integration for hydrogen and graphite production.",
+      "year": 2026,
+      "citation_raw": "Autothermal methane pyrolysis: Scalable heat integration for hydrogen and graphite production. Science (New York, N.Y.) Moise, H., Moll, S., Pathak, S., Martinez-Navarro, J., Varanasi, S., Xu, K., McFarland, E., Majumdar, A., Cargnello, M. 2026; 393 (6815): 1014-1020",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "The Efficiencies and Products of Dilute Methane Oxidation in a Chlorine Radical Photoreactor.",
+      "year": 2026,
+      "citation_raw": "The Efficiencies and Products of Dilute Methane Oxidation in a Chlorine Radical Photoreactor. Environmental science & technology Randall, R., Kessler, M. I., Jackson, R. B., Majumdar, A. 2026",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Cooperativity Between Free Radicals Promotes Selective Methane Oxidation.",
+      "year": 2026,
+      "citation_raw": "Cooperativity Between Free Radicals Promotes Selective Methane Oxidation. Joule Wan, G., Heyer, A. J., Sun, E., Xie, C., Solomon, E. I., Majumdar, A. 2026; 10 (4)",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "A Humidity-Tolerant Photocatalyst for Methane Removal.",
+      "year": 2026,
+      "citation_raw": "A Humidity-Tolerant Photocatalyst for Methane Removal. Environmental science & technology Kessler, M. I., Randall, R., Wan, G., Xu, K., Zhang, Y., Dionne, J. A., Jackson, R. B., Majumdar, A. 2026",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Atmospheric-pressure ammonia synthesis on AuRu catalysts enabled by plasmon-controlled hydrogenation and nitrogen-species desorption",
+      "year": 2025,
+      "citation_raw": "Atmospheric-pressure ammonia synthesis on AuRu catalysts enabled by plasmon-controlled hydrogenation and nitrogen-species desorption NATURE ENERGY Yuan, L., Bourgeois, B. B., Begin, E., Zhang, Y., Dai, A. X., Cheng, Z., Mckeown-Green, A. S., Xue, Z., Cui, Y., Xu, K., Wang, Y., Jones, M. R., Majumdar, A., Bao, J., Dionne, J. A. 2025",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Solar and batteries are affordable options for US households",
+      "year": 2025,
+      "citation_raw": "Solar and batteries are affordable options for US households NATURE ENERGY Sun, T., Feng, Y., Zanocco, C., Flora, J., Majumdar, A., Rajagopal, R. 2025",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Solar and battery can reduce energy costs and provide affordable outage backup for US households",
+      "year": 2025,
+      "citation_raw": "Solar and battery can reduce energy costs and provide affordable outage backup for US households NATURE ENERGY Sun, T., Feng, Y., Zanocco, C., Flora, J., Majumdar, A., Rajagopal, R. 2025",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "PyOpticon: An Open-Source Python Package for Laboratory Control, Automation, and Visualization",
+      "year": 2025,
+      "citation_raw": "PyOpticon: An Open-Source Python Package for Laboratory Control, Automation, and Visualization CHEMISTRY OF MATERIALS Randall, R., Majumdar, A. 2025",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Simultaneous Characterization of In-Plane and Cross-Plane Resistivities in Highly Anisotropic 2D Layered Heterostructures.",
+      "year": 2024,
+      "citation_raw": "Simultaneous Characterization of In-Plane and Cross-Plane Resistivities in Highly Anisotropic 2D Layered Heterostructures. ACS nano Weng, S., Wang, Y., Price, C., Blackwood, H. R., Choffel, M., Miller, A., Li, R., Chen, M., Lu, P., Ilkhani, S., Majumdar, A., Johnson, D. C., Cronin, S. B. 2024",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Requirements for CO2-free hydrogen production at scale",
+      "year": 2024,
+      "citation_raw": "Requirements for CO2-free hydrogen production at scale JOULE Sun, E., Sarkar, A., Gigantino, M., Randall, R., Jaffer, S., Rojas, J., Zhai, S., Majumdar, A. 2024; 8 (6)",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Cost modeling of photocatalytic decomposition of atmospheric methane and nitrous oxide",
+      "year": 2024,
+      "citation_raw": "Cost modeling of photocatalytic decomposition of atmospheric methane and nitrous oxide ENVIRONMENTAL RESEARCH LETTERS Randall, R., Jackson, R. B., Majumdar, A. 2024; 19 (6)",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Spin disorder control of topological spin texture.",
+      "year": 2024,
+      "citation_raw": "Spin disorder control of topological spin texture. Nature communications Zhang, H., Shao, Y. T., Chen, X., Zhang, B., Wang, T., Meng, F., Xu, K., Meisenheimer, P., Chen, X., Huang, X., Behera, P., Husain, S., Zhu, T., Pan, H., Jia, Y., Settineri, N., Giles-Donovan, N., He, Z., Scholl, A., N'Diaye, A., Shafer, P., Raja, A., Xu, C., Martin, L. W., Crommie, M. F., Yao, J., Qiu, Z., Majumdar, A., Bellaiche, L., Muller, D. A., Birgeneau, R. J., Ramesh, R. 2024; 15 (1): 3828",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Exploring the potential of non-residential solar to tackle energy injustice",
+      "year": 2024,
+      "citation_raw": "Exploring the potential of non-residential solar to tackle energy injustice NATURE ENERGY Wussow, M., Zanocco, C., Wang, Z., Prabha, R., Flora, J., Neumann, D., Majumdar, A., Rajagopal, R. 2024",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Geospatial mapping of distribution grid with machine learning and publicly-accessible multi-modal data.",
+      "year": 2023,
+      "citation_raw": "Geospatial mapping of distribution grid with machine learning and publicly-accessible multi-modal data. Nature communications Wang, Z., Majumdar, A., Rajagopal, R. 2023; 14 (1): 5006",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Local and utility-wide cost allocations for a more equitable wildfire-resilient distribution grid",
+      "year": 2023,
+      "citation_raw": "Local and utility-wide cost allocations for a more equitable wildfire-resilient distribution grid NATURE ENERGY Wang, Z., Wara, M., Majumdar, A., Rajagopal, R. 2023",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Imaging the electron charge density in monolayer MoS2 at the Ångstrom scale.",
+      "year": 2023,
+      "citation_raw": "Imaging the electron charge density in monolayer MoS2 at the Ångstrom scale. Nature communications Martis, J., Susarla, S., Rayabharam, A., Su, C., Paule, T., Pelz, P., Huff, C., Xu, X., Li, H. K., Jaikissoon, M., Chen, V., Pop, E., Saraswat, K., Zettl, A., Aluru, N. R., Ramesh, R., Ercius, P., Majumdar, A. 2023; 14 (1): 4363",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Fluids and Electrolytes under Confinement in Single-Digit Nanopores.",
+      "year": 2023,
+      "citation_raw": "Fluids and Electrolytes under Confinement in Single-Digit Nanopores. Chemical reviews Aluru, N. R., Aydin, F., Bazant, M. Z., Blankschtein, D., Brozena, A. H., de Souza, J. P., Elimelech, M., Faucher, S., Fourkas, J. T., Koman, V. B., Kuehne, M., Kulik, H. J., Li, H., Li, Y., Li, Z., Majumdar, A., Martis, J., Misra, R. P., Noy, A., Pham, T. A., Qu, H., Rayabharam, A., Reed, M. A., Ritt, C. L., Schwegler, E., Siwy, Z., Strano, M. S., Wang, Y., Yao, Y., Zhan, C., Zhang, Z. 2023",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Transport Mediating Core-Shell Photocatalyst Architecture for Selective Alkane Oxidation.",
+      "year": 2023,
+      "citation_raw": "Transport Mediating Core-Shell Photocatalyst Architecture for Selective Alkane Oxidation. Nano letters Xie, C., Sun, E., Wan, G., Zheng, J., Gupta, R., Majumdar, A. 2023",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Iron-Poor Ferrites for Low-Temperature CO2 Conversion via Reverse Water-Gas Shift Thermochemical Looping",
+      "year": 2022,
+      "citation_raw": "Iron-Poor Ferrites for Low-Temperature CO2 Conversion via Reverse Water-Gas Shift Thermochemical Looping ACS SUSTAINABLE CHEMISTRY & ENGINEERING Rojas, J., Sun, E., Wan, G., Oh, J., Randall, R., Haribal, V., Jung, I., Gupta, R., Majumdar, A. 2022",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermodynamic guiding principles of high-capacity phase transformation materials for splitting H2O and CO2 by thermochemical looping",
+      "year": 2022,
+      "citation_raw": "Thermodynamic guiding principles of high-capacity phase transformation materials for splitting H2O and CO2 by thermochemical looping JOURNAL OF MATERIALS CHEMISTRY A Zhai, S., Nam, J., Sai Gautam, G., Lim, K., Rojas, J., Toney, M. F., Carter, E. A., Jung, I., Chueh, W. C., Majumdar, A. 2022",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "The use of poly-cation oxides to lower the temperature of two-step thermochemical water splitting",
+      "year": 2018,
+      "citation_raw": "The use of poly-cation oxides to lower the temperature of two-step thermochemical water splitting ENERGY & ENVIRONMENTAL SCIENCE Zhai, S., Rojas, J., Ahlborg, N., Lim, K., Toney, M. F., Jin, H., Chueh, W. C., Majumdar, A. 2018; 11 (8): 2172–78",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "A dual-mode textile for human body radiative heating and cooling",
+      "year": 2017,
+      "citation_raw": "A dual-mode textile for human body radiative heating and cooling SCIENCE ADVANCES Hsu, P., Liu, C., Song, A. Y., Zhang, Z., Peng, Y., Xie, J., Liu, K., Wu, C., Catrysse, P. B., Cai, L., Zhai, S., Majumdar, A., Fan, S., Cui, Y. 2017; 3 (11): e1700895",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Heterodyne x-ray diffuse scattering from coherent phonons",
+      "year": 2017,
+      "citation_raw": "Heterodyne x-ray diffuse scattering from coherent phonons STRUCTURAL DYNAMICS Kozina, M., Trigo, M., Chollet, M., Clark, J. N., Glownia, J. M., Gossard, A. C., Henighan, T., Jiang, M. P., Lu, H., Majumdar, A., Zhu, D., Reis, D. A. 2017; 4 (5): 054305",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Evaluation of a Silicon Sr-90 Betavoltaic Power Source",
+      "year": 2016,
+      "citation_raw": "Evaluation of a Silicon Sr-90 Betavoltaic Power Source SCIENTIFIC REPORTS Dixon, J., Rajan, A., Bohlemann, S., Coso, D., Upadhyaya, A. D., Rohatgi, A., Chu, S., Majumdar, A., Yee, S. 2016; 6",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Sr Betavoltaic Power Source.",
+      "year": 2016,
+      "citation_raw": "Sr Betavoltaic Power Source. Scientific reports Dixon, J., Rajan, A., Bohlemann, S., Coso, D., Upadhyaya, A. D., Rohatgi, A., Chu, S., Majumdar, A., Yee, S. 2016; 6: 38182-?",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Elucidating the synergistic mechanism of nickel-molybdenum electrocatalysts for the hydrogen evolution reaction",
+      "year": 2016,
+      "citation_raw": "Elucidating the synergistic mechanism of nickel-molybdenum electrocatalysts for the hydrogen evolution reaction MRS COMMUNICATIONS Mckay, I. S., Schwalbe, J. A., Goodman, E. D., Willis, J. J., Majumdar, A., Cargnello, M. 2016; 6 (3): 241-246",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Label-Free Electrical Detection of Enzymatic Reactions in Nanochannels.",
+      "year": 2016,
+      "citation_raw": "Label-Free Electrical Detection of Enzymatic Reactions in Nanochannels. ACS nano Duan, C., Alibakhshi, M. A., Kim, D., Brown, C. M., Craik, C. S., Majumdar, A. 2016; 10 (8): 7476-7484",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Nanoscale thermal transport. II. 2003-2012",
+      "year": 2014,
+      "citation_raw": "Nanoscale thermal transport. II. 2003-2012 APPLIED PHYSICS REVIEWS Cahill, D. G., Braun, P. V., Chen, G., Clarke, D. R., Fan, S., Goodson, K. E., Keblinski, P., King, W. P., Mahan, G. D., Majumdar, A., Maris, H. J., Phillpot, S. R., Pop, E., Shi, L. 2014; 1 (1)",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Crossover from incoherent to coherent phonon scattering in epitaxial oxide superlattices",
+      "year": 2014,
+      "citation_raw": "Crossover from incoherent to coherent phonon scattering in epitaxial oxide superlattices NATURE MATERIALS Ravichandran, J., Yadav, A. K., Cheaito, R., Rossen, P. B., Soukiassian, A., Suresha, S. J., Duda, J. C., Foley, B. M., Lee, C., Zhu, Y., Lichtenberger, A. W., Moore, J. E., Muller, D. A., Schlom, D. G., Hopkins, P. E., Majumdar, A., Ramesh, R., Zurbuchen, M. A. 2014; 13 (2): 168-172",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Opportunities and challenges for a sustainable energy future",
+      "year": 2012,
+      "citation_raw": "Opportunities and challenges for a sustainable energy future NATURE Chu, S., Majumdar, A. 2012; 488 (7411): 294-303",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Nanostructured Thermoelectrics: Big Efficiency Gains from Small Features",
+      "year": 2010,
+      "citation_raw": "Nanostructured Thermoelectrics: Big Efficiency Gains from Small Features ADVANCED MATERIALS Vineis, C. J., Shakouri, A., Majumdar, A., Kanatzidis, M. G. 2010; 22 (36): 3970-3980",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Nanowires for Enhanced Boiling Heat Transfer",
+      "year": 2009,
+      "citation_raw": "Nanowires for Enhanced Boiling Heat Transfer NANO LETTERS Chen, R., Lu, M., Srinivasan, V., Wang, Z., Cho, H. H., Majumdar, A. 2009; 9 (2): 548-553",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Enhanced thermoelectric performance of rough silicon nanowires",
+      "year": 2008,
+      "citation_raw": "Enhanced thermoelectric performance of rough silicon nanowires NATURE Hochbaum, A. I., Chen, R., Delgado, R. D., Liang, W., Garnett, E. C., Najarian, M., Majumdar, A., Yang, P. 2008; 451 (7175): 163-U5",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermoelectricity in molecular junctions",
+      "year": 2007,
+      "citation_raw": "Thermoelectricity in molecular junctions SCIENCE Reddy, P., Jang, S., Segalman, R. A., Majumdar, A. 2007; 315 (5818): 1568-1571",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Rectification of ionic current in a nanofluidic diode",
+      "year": 2007,
+      "citation_raw": "Rectification of ionic current in a nanofluidic diode NANO LETTERS Karnik, R., Duan, C., Castelino, K., Daiguji, H., Majumdar, A. 2007; 7 (3): 547-551",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Solid-state thermal rectifier",
+      "year": 2006,
+      "citation_raw": "Solid-state thermal rectifier SCIENCE Chang, C. W., Okawa, D., Majumdar, A., Zettl, A. 2006; 314 (5802): 1121-1124",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermal conductivity reduction and thermoelectric figure of merit increase by embedding nanoparticles in crystalline semiconductors",
+      "year": 2006,
+      "citation_raw": "Thermal conductivity reduction and thermoelectric figure of merit increase by embedding nanoparticles in crystalline semiconductors PHYSICAL REVIEW LETTERS Kim, W., Zide, J., Gossard, A., Klenov, D., Stemmer, S., Shakouri, A., Majumdar, A. 2006; 96 (4)",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermal conductance and thermopower of an individual single-wall carbon nanotube",
+      "year": 2005,
+      "citation_raw": "Thermal conductance and thermopower of an individual single-wall carbon nanotube NANO LETTERS Yu, C. H., Shi, L., Yao, Z., Li, D. Y., Majumdar, A. 2005; 5 (9): 1842-1846",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "DNA translocation in inorganic nanotubes",
+      "year": 2005,
+      "citation_raw": "DNA translocation in inorganic nanotubes NANO LETTERS Fan, R., Karnik, R., Yue, M., Li, D. Y., Majumdar, A., Yang, P. D. 2005; 5 (9): 1633-1637",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Electrostatic control of ions and molecules in nanofluidic transistors",
+      "year": 2005,
+      "citation_raw": "Electrostatic control of ions and molecules in nanofluidic transistors NANO LETTERS Karnik, R., Fan, R., Yue, M., Li, D. Y., Yang, P. D., Majumdar, A. 2005; 5 (5): 943-948",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "A 2-D microcantilever array for multiplexed biomolecular analysis",
+      "year": 2004,
+      "citation_raw": "A 2-D microcantilever array for multiplexed biomolecular analysis JOURNAL OF MICROELECTROMECHANICAL SYSTEMS Yue, M., Lin, H., Dedrick, D. E., Satyanarayana, S., Majumdar, A., Bedekar, A. S., Jenkins, J. W., Sundaram, S. 2004; 13 (2): 290-299",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermoelectricity in semiconductor nanostructures",
+      "year": 2004,
+      "citation_raw": "Thermoelectricity in semiconductor nanostructures SCIENCE Majumdar, A. 2004; 303 (5659): 777-778",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermal conductivity of individual silicon nanowires",
+      "year": 2003,
+      "citation_raw": "Thermal conductivity of individual silicon nanowires APPLIED PHYSICS LETTERS Li, D. Y., Wu, Y. Y., Kim, P., Shi, L., Yang, P. D., Majumdar, A. 2003; 83 (14): 2934-2936",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Nanoscale thermal transport",
+      "year": 2003,
+      "citation_raw": "Nanoscale thermal transport JOURNAL OF APPLIED PHYSICS Cahill, D. G., FORD, W. K., Goodson, K. E., Mahan, G. D., Majumdar, A., Maris, H. J., Merlin, R., Phillpot, S. R. 2003; 93 (2): 793-818",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermometry and thermal transport in micro/nanoscale solid-state devices and structures",
+      "year": 2002,
+      "citation_raw": "Thermometry and thermal transport in micro/nanoscale solid-state devices and structures JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Cahill, D. G., Goodson, K. E., Majumdar, A. 2002; 124 (2): 223-241",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Thermal transport measurements of individual multiwalled nanotubes",
+      "year": 2001,
+      "citation_raw": "Thermal transport measurements of individual multiwalled nanotubes PHYSICAL REVIEW LETTERS Kim, P., Shi, L., Majumdar, A., McEuen, P. L. 2001; 87 (21)",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Bioassay of prostate-specific antigen (PSA) using microcantilevers",
+      "year": 2001,
+      "citation_raw": "Bioassay of prostate-specific antigen (PSA) using microcantilevers NATURE BIOTECHNOLOGY Wu, G. H., Datar, R. H., Hansen, K. M., Thundat, T., Cote, R. J., Majumdar, A. 2001; 19 (9): 856-860",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "Scanning thermal microscopy",
+      "year": 1999,
+      "citation_raw": "Scanning thermal microscopy ANNUAL REVIEW OF MATERIALS SCIENCE Majumdar, A. 1999; 29: 505-585",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "MICROSCALE HEAT-CONDUCTION IN DIELECTRIC THIN-FILMS",
+      "year": 1993,
+      "citation_raw": "MICROSCALE HEAT-CONDUCTION IN DIELECTRIC THIN-FILMS JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Majumdar, A. 1993; 115 (1): 7-16",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    },
+    {
+      "title": "FRACTAL MODEL OF ELASTIC-PLASTIC CONTACT BETWEEN ROUGH SURFACES",
+      "year": 1991,
+      "citation_raw": "FRACTAL MODEL OF ELASTIC-PLASTIC CONTACT BETWEEN ROUGH SURFACES JOURNAL OF TRIBOLOGY-TRANSACTIONS OF THE ASME Majumdar, A., BHUSHAN, B. 1991; 113 (1): 1-11",
+      "source_url": "https://profiles.stanford.edu/arun-majumdar"
+    }
+  ]
 }

@@ -16,12 +16,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 기계과·CCSE·ILP 프로필 모두 논문 목록이 없고, 연구실/개인 논문 페이지를 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/patera@mit.edu",
+        "result": "no list"
+      },
+      {
+        "url": "https://cse.mit.edu/people/anthony-t-patera",
+        "result": "MIT CCSE profile, no list"
+      },
+      {
+        "url": "https://ilp.mit.edu/node/12653",
+        "result": "MIT ILP profile, projects only"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

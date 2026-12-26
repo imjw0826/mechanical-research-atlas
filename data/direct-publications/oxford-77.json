@@ -2,38 +2,86 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Malcolm McCulloch",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/malcolm-mcculloch",
+  "lab_name": "Energy and Power Group",
+  "lab_url": "https://epg.eng.ox.ac.uk/",
   "publication_urls": [
+    "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/",
     "https://eng.ox.ac.uk/people/malcolm-mcculloch",
     "https://epg.eng.ox.ac.uk/",
     "https://eng.ox.ac.uk/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 재생에너지 프로그램(renewableenergy.ox.ac.uk)의 McCulloch 교수 프로필에 실린 논문 제목 7건만 복사함(저자·저널·연도 표기 없음). 공학부 프로필에는 2026년 6월 별세 소식이 있음.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/",
+        "kind": "department_profile",
+        "total_on_page": 7,
+        "truncated": false,
+        "copied": 7
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/malcolm-mcculloch",
+        "result": "no list (그룹 사이트 링크만)"
+      },
+      {
+        "url": "https://epg.eng.ox.ac.uk/",
+        "result": "이전 시도에서 목록 없음"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": [
-        {
-          "text": "Energy and Power Group",
-          "url": "https://epg.eng.ox.ac.uk/"
-        }
-      ]
+      "title": "The opportunity for smart charging to mitigate the impact of electric vehicles on transmission and distribution systems.",
+      "year": null,
+      "citation_raw": "The opportunity for smart charging to mitigate the impact of electric vehicles on transmission and distribution systems.",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/malcolm-mcculloch",
-        "visible_name_line": "Malcolm McCulloch PhD",
-        "following_lines": [
-          "PROFESSOR",
-          "Professor of Energy Systems"
-        ]
-      }
+      "title": "Potential for domestic thermal storage to absorb excess renewable energy in a low carbon future",
+      "year": null,
+      "citation_raw": "Potential for domestic thermal storage to absorb excess renewable energy in a low carbon future",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
+    },
+    {
+      "title": "Integrating P2P Energy Trading With Probabilistic Distribution Locational Marginal Pricin",
+      "year": null,
+      "citation_raw": "Integrating P2P Energy Trading With Probabilistic Distribution Locational Marginal Pricin",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
+    },
+    {
+      "title": "Conic Optimization for Electric Vehicle Station Smart Charging With Battery Voltage Constraints",
+      "year": null,
+      "citation_raw": "Conic Optimization for Electric Vehicle Station Smart Charging With Battery Voltage Constraints",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
+    },
+    {
+      "title": "The case for Bi-directional charging of electric vehicles in low voltage distribution networks",
+      "year": null,
+      "citation_raw": "The case for Bi-directional charging of electric vehicles in low voltage distribution networks",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
+    },
+    {
+      "title": "Designing decentralized markets for distribution system flexibility",
+      "year": null,
+      "citation_raw": "Designing decentralized markets for distribution system flexibility",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
+    },
+    {
+      "title": "Bilateral contract networks for peer-to-peer energy trading",
+      "year": null,
+      "citation_raw": "Bilateral contract networks for peer-to-peer energy trading",
+      "source_url": "https://renewableenergy.ox.ac.uk/malcolm-mcculloch/"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

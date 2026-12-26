@@ -9,13 +9,25 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: SHU Chang",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필에 Google Scholar 링크만 있고, 검색으로도 공식 연구실·논문 목록 페이지를 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/shu-chang/",
+        "result": "no list (Google Scholar link only)"
+      },
+      {
+        "url": "https://temasek-labs.nus.edu.sg/publication/researchpub_AP.html",
+        "result": "no entries by Shu (49 entries checked)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

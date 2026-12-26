@@ -2,8 +2,8 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Tran Anh Tuan",
-  "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00438",
+  "lab_name": "Tran Group",
+  "lab_url": "https://www3.ntu.edu.sg/home/ttran/Home.html",
   "publication_urls": [
     "https://dr.ntu.edu.sg/cris/rp/rp00438",
     "https://dr.ntu.edu.sg/entities/person/Tuan-TRAN",
@@ -12,23 +12,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00438",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Tuan-TRAN",
-      "identity_evidence": "Assoc Prof Tuan TRAN",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://www.ctfluids.com"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Tuan Tran 교수의 Tran Group 홈페이지(www3.ntu.edu.sg/home/ttran)는 확인했으나 논문 목록이나 그 링크가 없음; 다른 공식 목록도 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00438",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://www3.ntu.edu.sg/home/ttran/Home.html",
+        "result": "no list (lab home; nav only About/Contact/Join us)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/nti-ntu-corp-lab/publication",
+        "result": "no entries by this PI"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

@@ -9,36 +9,115 @@
     "https://ibme.ox.ac.uk/research/tissue-engineering/publications/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
-    {
-      "discovered_links": []
-    },
-    {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/zhanfeng-cui",
-        "visible_name_line": "Zhanfeng Cui PhD, DSc, FIChemE, FAIMBE, FREng, FMedSci",
-        "following_lines": [
-          "PROFESSOR",
-          "Donald Pollock Professor of Chemical Engineering"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-12T13:54:46.225Z",
-      "note": "Navigated official research group to IBME Tissue Engineering publication archive page 1. Pagination page 2 and detail links identified. CSS scope selector failed after navigation despite snapshot showing content; this is an automation limitation, not site blocked. Extraction and page 2 remain pending.",
-      "source_page_manifest": [
-        {
-          "url": "https://ibme.ox.ac.uk/research/tissue-engineering/publications/",
-          "category": "Tissue Engineering publication archive page 1 accessibility snapshot",
-          "record_count": null
-        }
-      ]
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 공학부 프로필 페이지의 'Recent Publications' 14건(2020–2022)을 그대로 복사함. 별도 연구실 논문 목록은 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://eng.ox.ac.uk/people/zhanfeng-cui",
+        "kind": "department_profile",
+        "total_on_page": 14,
+        "truncated": false,
+        "copied": 14
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/zhanfeng-cui",
+        "result": "Recent Publications 14건 읽음"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Reprogramming Synthetic Cells for Targeted Cancer Therapy",
+      "year": 2022,
+      "citation_raw": "Lim B, Yin Y, Ye H, Cui Z, Papachristodoulou A, Huang WE. Reprogramming Synthetic Cells for Targeted Cancer Therapy. ACS Synth Biol. 2022 Mar 18;11(3):1349-1360. https://doi: 10.1021/acssynbio.1c00631.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Membrane Applications in Autologous Cell Therapy",
+      "year": 2022,
+      "citation_raw": "Martin, R.; Lei, R.; Zeng, Y.; Zhu, J.; Chang, H.; Ye, H.; Cui, Z. Membrane Applications in Autologous Cell Therapy. Membranes 2022, 12, 1182. https://doi.org/10.3390/membranes12121182",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "A quantitative RT-qLAMP for the detection of SARS-CoV-2 and human gene in clinical application",
+      "year": 2022,
+      "citation_raw": "Yu, Y., Zhou, J.X.Y., Li, B., Ji, M., Wang, Y., Carnaby, E. et al. (2022) A quantitative RT-qLAMP for the detection of SARS-CoV-2 and human gene in clinical application. Microbial Biotechnology, 2022, 15 (10): 2619-2630. https://doi.org/10.1111/1751-7915.14112.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Validation and scalability of homemade polycaprolactone macrobeads grafted with thermo-responsive poly(N-isopropylacrylamide) for mesenchymal stem cell expansion and harvesting",
+      "year": 2022,
+      "citation_raw": "Nguyen, L. T. B., Baudequin, T., Cui, Z., & Ye, H. (2022) Validation and scalability of homemade polycaprolactone macrobeads grafted with thermo-responsive poly(N-isopropylacrylamide) for mesenchymal stem cell expansion and harvesting. Biotechnology and Bioengineering, 119, 2345– 2358. https://doi.org/10.1002/bit.28133",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Impact of fast-track regulatory designations on strategic commercialization decisions for autologous cell therapies",
+      "year": 2022,
+      "citation_raw": "Lam C, Meinert E, Yang A, Cui Z. (2022) Impact of fast-track regulatory designations on strategic commercialization decisions for autologous cell therapies. Regen Med. 17(3):155-174. https://doi: 10.2217/rme-2021-0061.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Increased connectivity of hiPSC-derived neural networks in multiphase granular hydrogel scaffolds",
+      "year": 2022,
+      "citation_raw": "Hsu, C.C., Julian H George, Sharlayne Waller, Cyril Besnard, David A Nagel, Eric J Hill, Michael D Coleman, Alexander M Korsunsky, Zhanfeng Cui, Hua Ye (2022), Increased connectivity of hiPSC-derived neural networks in multiphase granular hydrogel scaffolds, Bioreactive Materials, 9:358-372, published online on 15/7/2021. doi:10.1016/j.bioactmat.2021.07.008.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Clinical validation of optimised RT-LAMP for the diagnosis of SARS-CoV-2 infection",
+      "year": 2021,
+      "citation_raw": "Lim, B., Jeremy Ratcliff, Dorota A Nawrot, Yejiong Yu, Harshmeena R Sanghani, Chia-Chen Hsu, Leon Peto, Simon Evans, Susanne H Hodgson, Aikaterini Skeva, Maria Adam, Maria Panopoulou, Christos E Zois, Katy Poncin, Sridhar R Vasudevan, Siqi Dai, Shuai Ren, Hong Chang, Zhanfeng Cui, Peter Simmonds, Wei E Huang, Monique I Andersson (2021), Clinical validation of optimised RT-LAMP for the diagnosis of SARS-CoV-2 infection, Sci Rep 11: 1-11. doi:10.1038/s41598-021-95607-1.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "A single-cell Raman-based platform to identify developmental stages of human pluripotent stem cells-derived neurons",
+      "year": 2020,
+      "citation_raw": "Hsu, C C, Xu, J, Bas, B, Wang, H, Cui, Z F，Huang, W, Ye, H (2020), A single-cell Raman-based platform to identify developmental stages of human pluripotent stem cells-derived neurons, PNAS, 117 (31) 18412-18423. doi:10.1073/pnas.2001906117",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Comparison between centralized and decentralized supply chains of autologous chimeric antigen receptor T-cell therapies: a UK case study based on discrete event simulation",
+      "year": 2021,
+      "citation_raw": "Lam, C, E. Meinert, A. Yang, Z. Cui (2021), Comparison between centralized and decentralized supply chains of autologous chimeric antigen receptor T-cell therapies: a UK case study based on discrete event simulation, Cytotherapy, 23(5):433-451. Available online 2 Mar 2021. doi:10.1016/j.jcyt.2020.08.007",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Neural tissue engineering with structured hydrogels in CNS models and therapies",
+      "year": 2020,
+      "citation_raw": "George, J., Hsu, C.C., Nguyen, L.T.B., Ye, H. and Cui, Z. (2020). Neural tissue engineering with structured hydrogels in CNS models and therapies. Biotechnology Advances. 42: 107370 doi: 10.1016/j.biotechadv.2019.03.009.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "A tri-component knee plug for the 3rd generation of autologous chondrocyte implantation",
+      "year": 2020,
+      "citation_raw": "Tayebi, L., Cui, Z. & Ye, H (2020). A tri-component knee plug for the 3rd generation of autologous chondrocyte implantation. Sci Rep 10, 17048. doi:10.1038/s41598-020-73863-x",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Development of a rapid test kit for SARS-CoV-2: an example of product design",
+      "year": 2020,
+      "citation_raw": "Cui Z, Chang H, Wang H, Lim B, Hsu CC, Yu Y, Jia H, Wang Y, Zeng Y, Ji M, Liu W (2020), Inverarity C, Huang WE. Development of a rapid test kit for SARS-CoV-2: an example of product design. Biodes Manuf. 11:1-4. doi: 10.1007/s42242-020-00075-7.",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "RT-LAMP for rapid diagnosis of coronavirus SARS-CoV-2",
+      "year": 2020,
+      "citation_raw": "Huang WE, Lim B, Hsu CC, Xiong D, Wu W, Yu Y, Jia H, Wang Y, Zeng Y, Ji M, Chang H, Zhang X, Wang H, Cui Z (2020). RT-LAMP for rapid diagnosis of coronavirus SARS-CoV-2. Microb Biotechnol. 13(4):950-961. doi: 10.1111/1751-7915.13586. (Wiley Top Downloaded Article in 2021)",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    },
+    {
+      "title": "Chromosome-free bacterial cells are safe and programmable platforms for synthetic biology",
+      "year": 2020,
+      "citation_raw": "Fan, C, Davison, P A, Habgood, R, Zeng, H, Decker, C M, Salazar, M G, Lueangwattanapong, K, Townley, H E, Yang, A, Thompson, I P, Ye, H, Cui Z F， Schmidt, F, Hunter, C N, Huang, W E (2020), Chromosome-free bacterial cells are safe and programmable platforms for synthetic biology PNAS, 117 (12) 6752-6761. doi:10.1073/pnas.1918859117",
+      "source_url": "https://eng.ox.ac.uk/people/zhanfeng-cui"
+    }
+  ]
 }

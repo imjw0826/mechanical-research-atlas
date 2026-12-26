@@ -2,31 +2,499 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Wang Yifan",
-  "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp01291",
+  "lab_name": "Robotic Materials Group",
+  "lab_url": "https://www.yifanwangntu.com/",
   "publication_urls": [
+    "https://www.yifanwangntu.com/publications",
     "https://dr.ntu.edu.sg/cris/rp/rp01291",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp01291",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Wang-Yifan",
-      "identity_evidence": "Assoc Prof Wang Yifan",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://www.yifanwangntu.com/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 76건을 옮김(화면 문구 기준, 사람 검수 전). NTU 로봇연구센터 그룹 페이지에서 Wang Yifan 교수의 Robotic Materials Group 사이트(yifanwangntu.com)를 확인하고 Publications 페이지 전체(76건, 2010–2026)를 복사함. 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.yifanwangntu.com/publications",
+        "kind": "lab_site",
+        "total_on_page": 76,
+        "copied": 76,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp01291",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/robotic-materials-group",
+        "result": "no list (links to lab site)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Suture-Inspired Interlocking Metamaterials for Energy-Efficient Morphing.",
+      "year": 2026,
+      "citation_raw": "Suture-Inspired Interlocking Metamaterials for Energy-Efficient Morphing. | Advanced Functional Materials, e78343 (2026)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Transition of snap-through and snap-back bistability in curvature-discontinuous thin shells.",
+      "year": 2026,
+      "citation_raw": "Transition of snap-through and snap-back bistability in curvature-discontinuous thin shells. | Journal of the Mechanics and Physics of Solids, 106782 (2026)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Programming fracture resistance in metamaterials via elastic instabilities.",
+      "year": 2026,
+      "citation_raw": "Programming fracture resistance in metamaterials via elastic instabilities. | Nature 655, 1167–1173 (2026)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Muscle coactivation-inspired stiffness-driven control strategy for antagonistic soft robots.",
+      "year": 2026,
+      "citation_raw": "Muscle coactivation-inspired stiffness-driven control strategy for antagonistic soft robots. | Science Advances 12, eaeg3346 (2026)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Rate dependence in granular matter with application to tunable metamaterials.",
+      "year": 2026,
+      "citation_raw": "Rate dependence in granular matter with application to tunable metamaterials. | Matter, 9(3), (2026)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Cellular materials with tunable bistability integrating prominent soft and stiff properties.",
+      "year": 2026,
+      "citation_raw": "Cellular materials with tunable bistability integrating prominent soft and stiff properties. | Materials Horizons. 13, 3001-3012 (2026)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "A Simplified Convolutional Block Attention Module for Robust Hand Gesture Recognition with High Density Surface Electromyography.",
+      "year": 2025,
+      "citation_raw": "A Simplified Convolutional Block Attention Module for Robust Hand Gesture Recognition with High Density Surface Electromyography. | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), 1–7 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "3D Printed Hydrogels for Soft Robotic Applications.",
+      "year": 2025,
+      "citation_raw": "3D Printed Hydrogels for Soft Robotic Applications. | Journal of Polymer Materials 42(2), 277–305 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Dual-bond fracture metamaterials with full-field extrinsic toughening.",
+      "year": 2025,
+      "citation_raw": "Dual-bond fracture metamaterials with full-field extrinsic toughening. | Nature Communications, 16(1), 6891 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "3D printing of electrostatic actuation and adhesion devices: future opportunities and challenges.",
+      "year": 2025,
+      "citation_raw": "3D printing of electrostatic actuation and adhesion devices: future opportunities and challenges. | Journal of Applied Physics, 138(9) (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Robotic materials with bioinspired microstructures for high sensitivity and fast actuation.",
+      "year": 2025,
+      "citation_raw": "Robotic materials with bioinspired microstructures for high sensitivity and fast actuation. | Advanced Science, e09739 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Self-locking multistable metamaterials with programmable mechanical properties and static non-reciprocity.",
+      "year": 2025,
+      "citation_raw": "Self-locking multistable metamaterials with programmable mechanical properties and static non-reciprocity. | Advanced Functional Materials, e07732 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Lace 3D printing deployable mechanical metamaterials.",
+      "year": 2025,
+      "citation_raw": "Lace 3D printing deployable mechanical metamaterials. | Virtual and Physical Prototyping, 20(1), e2590577 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Thermally responsive multistable metanet with enhanced energy absorption capacity.",
+      "year": 2025,
+      "citation_raw": "Thermally responsive multistable metanet with enhanced energy absorption capacity. | Advanced Functional Materials, e10749 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Flexible multichannel muscle impedance sensors for collaborative human-machine interfaces.",
+      "year": 2025,
+      "citation_raw": "Flexible multichannel muscle impedance sensors for collaborative human-machine interfaces. | Science Advances, 11(26) eadv3359 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Thermally responsive architected actuators with programmable shape morphing and tunable stiffness.",
+      "year": 2025,
+      "citation_raw": "Thermally responsive architected actuators with programmable shape morphing and tunable stiffness. | Advanced Intelligent Systems, 2500123 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "3D printable supramolecular Viologen-Cationic Polyurethane ionotronics for multimodal sensing and displays.",
+      "year": 2025,
+      "citation_raw": "3D printable supramolecular Viologen-Cationic Polyurethane ionotronics for multimodal sensing and displays. | Small, 21(20) 2412798 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Negative-pressure soft pneumatic actuators enabled by asymmetrically distributed bending units.",
+      "year": 2025,
+      "citation_raw": "Negative-pressure soft pneumatic actuators enabled by asymmetrically distributed bending units. | Extreme Mechanics Letters, 102340 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Direct ink writing of coaxial electrostatic fibers with customizable cross-sections and functional properties.",
+      "year": 2025,
+      "citation_raw": "Direct ink writing of coaxial electrostatic fibers with customizable cross-sections and functional properties. | Additive Manufacturing, 100, 104679 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Bioelectronic sensors for neuromuscular perception in human-machine interfaces.",
+      "year": 2025,
+      "citation_raw": "Bioelectronic sensors for neuromuscular perception in human-machine interfaces. | Advanced Robotics Research, 202500047 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Multilayer assembly of dielectric actuators based on a reversibly crosslinkable silicone elastomer.",
+      "year": 2025,
+      "citation_raw": "Multilayer assembly of dielectric actuators based on a reversibly crosslinkable silicone elastomer. | Advanced Functional Materials, e09974 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "3D auxetic metamaterials with tunable multistable mechanical properties.",
+      "year": 2025,
+      "citation_raw": "3D auxetic metamaterials with tunable multistable mechanical properties. | Mechanics of Materials, 201, 105217 (2025). Editor Invited Article.",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Corrugated sheets with loading-position-dependent bistability.",
+      "year": 2025,
+      "citation_raw": "Corrugated sheets with loading-position-dependent bistability. | Journal of the Mechanics and Physics of Solids, 106042 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Versatile adhesive skin enhances robotic interactions with the environment.",
+      "year": 2025,
+      "citation_raw": "Versatile adhesive skin enhances robotic interactions with the environment. | Science Advances 11 (3), eadt4765 (2025)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "New frontiers in acoustic and elastic metamaterials and metasurfaces.",
+      "year": 2024,
+      "citation_raw": "New frontiers in acoustic and elastic metamaterials and metasurfaces. | APL Materials 12(12), 120401 (2024). Editorial.",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "MMG-based real-time wrist tremor detection for exoskeleton integration.",
+      "year": 2024,
+      "citation_raw": "MMG-based real-time wrist tremor detection for exoskeleton integration. | IEEE International Conference on Cyborg and Bionic Systems (CBS), 154–159 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Tunable stiffness glove for tremor suppression based on 3D printed structured fabrics.",
+      "year": 2024,
+      "citation_raw": "Tunable stiffness glove for tremor suppression based on 3D printed structured fabrics. | IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 10543–10549 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Self-contact snapping metamaterial for tensile energy dissipation.",
+      "year": 2024,
+      "citation_raw": "Self-contact snapping metamaterial for tensile energy dissipation. | Materials Horizons 11, 6352–6360 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Fibrillar adhesives with unprecedented adhesion strength, switchability and scalability.",
+      "year": 2024,
+      "citation_raw": "Fibrillar adhesives with unprecedented adhesion strength, switchability and scalability. | National Science Review 11(10), nwae106 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Granular metamaterials with dynamic bond reconfiguration.",
+      "year": 2024,
+      "citation_raw": "Granular metamaterials with dynamic bond reconfiguration. | Science Advances, 10(49), eadq7933 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Nucleobase-driven wearable ionogel electronics for long-term human motion detection and electrophysiological signal monitoring.",
+      "year": 2024,
+      "citation_raw": "Nucleobase-driven wearable ionogel electronics for long-term human motion detection and electrophysiological signal monitoring. | Advanced Functional Materials, 2412244 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Superior fracture resistance and topology-induced intrinsic toughening mechanism in 3D shell-based lattice metamaterials.",
+      "year": 2024,
+      "citation_raw": "Superior fracture resistance and topology-induced intrinsic toughening mechanism in 3D shell-based lattice metamaterials. | Science Advances, 10(35), eadq2664 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Design and modeling of a programmable morphing structure with variable stiffness capability.",
+      "year": 2024,
+      "citation_raw": "Design and modeling of a programmable morphing structure with variable stiffness capability. | International Journal of Mechanical Sciences, 109699 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Multistable soft robots assembled from bistable auxetic building blocks.",
+      "year": 2024,
+      "citation_raw": "Multistable soft robots assembled from bistable auxetic building blocks. | Advanced Intelligent Systems, 2400529 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Scale-inspired programmable robotic structures with concurrent shape morphing and stiffness variation.",
+      "year": 2024,
+      "citation_raw": "Scale-inspired programmable robotic structures with concurrent shape morphing and stiffness variation. | Science Robotics, 9(92), eadl0307 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "3D printed silk-fibroin-based hydrogels with tunable adhesion and stretchability for wearable sensing.",
+      "year": 2024,
+      "citation_raw": "3D printed silk-fibroin-based hydrogels with tunable adhesion and stretchability for wearable sensing. | Advanced Functional Materials, 2404451 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Active fabrics with controllable stiffness for robotic assistive interfaces.",
+      "year": 2024,
+      "citation_raw": "Active fabrics with controllable stiffness for robotic assistive interfaces. | Advanced Materials, 2404502 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Electrochemical pneumatic battery for untethered robotics.",
+      "year": 2024,
+      "citation_raw": "Electrochemical pneumatic battery for untethered robotics. | Device, 2 (9), 100460 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Negative refraction of elastic waves in two-dimensional inertial amplification metamaterials.",
+      "year": 2024,
+      "citation_raw": "Negative refraction of elastic waves in two-dimensional inertial amplification metamaterials. | International Journal of Mechanical Sciences, 209325 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Pneumatic back exoskeleton for lifting posture detection and correction.",
+      "year": 2024,
+      "citation_raw": "Pneumatic back exoskeleton for lifting posture detection and correction. | IEEE International Conference on Robotics and Automation (ICRA), 17594-17500 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Ultrastiff metamaterials generated through a multilayer strategy and topology optimization.",
+      "year": 2024,
+      "citation_raw": "Ultrastiff metamaterials generated through a multilayer strategy and topology optimization. | Nature Communications, 15, 1 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Tunable mechanics of architectured composites from particle assemblies.",
+      "year": 2024,
+      "citation_raw": "Tunable mechanics of architectured composites from particle assemblies. | Extreme Mechanics Letters, 67, 102121 (2024). Featured in the cover!",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Elasticity-controlled jamming criticality in soft composite solids.",
+      "year": 2024,
+      "citation_raw": "Elasticity-controlled jamming criticality in soft composite solids. | Nature Communications, 15(1), 1691 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Hierarchical tessellation enables programmable morphing matter.",
+      "year": 2024,
+      "citation_raw": "Hierarchical tessellation enables programmable morphing matter. | Matter, 7(2), 603-619 (2024)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Multifunctional conductive double-network hydrogel sensors for multiscale motion detection and temperature monitoring.",
+      "year": 2023,
+      "citation_raw": "Multifunctional conductive double-network hydrogel sensors for multiscale motion detection and temperature monitoring. | ACS Applied Materials & Interfaces, 15(51), 59854-59865 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Touchless artificial perception beyond fingertip probing.",
+      "year": 2023,
+      "citation_raw": "Touchless artificial perception beyond fingertip probing. | ACS Nano, 17(21) (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Morphing matter: from mechanical properties to robotic applications.",
+      "year": 2023,
+      "citation_raw": "Morphing matter: from mechanical properties to robotic applications. | Soft Science, 3(4), 38 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "High-efficiency single-droplet energy harvester for self-sustainable environmental intelligent networks.",
+      "year": 2023,
+      "citation_raw": "High-efficiency single-droplet energy harvester for self-sustainable environmental intelligent networks. | Advanced Energy Materials, 2302858 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Programmable and Variable-Stiffness Robotic Skins for Pneumatic Actuation.",
+      "year": 2023,
+      "citation_raw": "Programmable and Variable-Stiffness Robotic Skins for Pneumatic Actuation. | Advanced Intelligent Systems, 2300285 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Musculoskeletal Model Construction of Deep Squat Using Low-Cost Inertial Measurement Units.",
+      "year": 2023,
+      "citation_raw": "Musculoskeletal Model Construction of Deep Squat Using Low-Cost Inertial Measurement Units. | IEEE/ASME (AIM) International Conference on Advanced Intelligent Mechatronics, link (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Dynamics of time-modulated, nonlinear phononic lattices.",
+      "year": 2023,
+      "citation_raw": "Dynamics of time-modulated, nonlinear phononic lattices. | Physical Review E, 107, 034211 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Additively manufactured dual-faced structured fabric for shape-adaptive protection.",
+      "year": 2023,
+      "citation_raw": "Additively manufactured dual-faced structured fabric for shape-adaptive protection. | Advanced Science, 10, 21, 2301567 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Jamming enabled variable stiffness wrist exoskeleton for tremor suppression.",
+      "year": 2023,
+      "citation_raw": "Jamming enabled variable stiffness wrist exoskeleton for tremor suppression. | IEEE Robotics and Automation Letters, 8, 6, 3693-3700 (2023). Presented at IROS 2023.",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "A palm-shape variable-stiffness gripper based on 3D-printed fabric jamming.",
+      "year": 2023,
+      "citation_raw": "A palm-shape variable-stiffness gripper based on 3D-printed fabric jamming. | IEEE Robotics and Automation Letters, 8, 6, 3238-3245 (2023). Presented at IROS 2023.",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Measuring a soft resistive strain sensor array by solving the resistor network inverse problem.",
+      "year": 2023,
+      "citation_raw": "Measuring a soft resistive strain sensor array by solving the resistor network inverse problem. | IEEE-RAS International Conference on Soft Robotics (RoboSoft), link (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "A dual-responsive artificial skin for tactile and touchless interfaces.",
+      "year": 2023,
+      "citation_raw": "A dual-responsive artificial skin for tactile and touchless interfaces. | Small, 19, 21, 2206830 (2023). Featured on the back cover.",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Modified polymer 3D printing enables the formation of functionalized micro-metallic architectures.",
+      "year": 2023,
+      "citation_raw": "Modified polymer 3D printing enables the formation of functionalized micro-metallic architectures. | Additive Manufacturing, 61, 103317 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Self-sensing robotic structures from architected particle assemblies.",
+      "year": 2023,
+      "citation_raw": "Self-sensing robotic structures from architected particle assemblies. | Advanced Intelligent Systems, 5(1), 2200250 (2023)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Structured fabrics with tunable mechanical properties.",
+      "year": 2021,
+      "citation_raw": "Structured fabrics with tunable mechanical properties. | Nature, 596, 238-243 (2021).",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Nonlinear localized modes in two-dimensional hexagonally-packed magnetic lattices.",
+      "year": 2021,
+      "citation_raw": "Nonlinear localized modes in two-dimensional hexagonally-packed magnetic lattices. | New Journal of Physics, 23, 043008 (2021)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Parametric oscillation of electromagnetic waves in momentum band gaps of a spatiotemporal crystal.",
+      "year": 2021,
+      "citation_raw": "Parametric oscillation of electromagnetic waves in momentum band gaps of a spatiotemporal crystal. | Photonics Research, 9, 2, 142-150 (2021)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Architected lattices with adaptive energy absorption.",
+      "year": 2019,
+      "citation_raw": "Architected lattices with adaptive energy absorption. | Extreme Mechanics Letters, 33, 100557 (2019)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Tuning of surface-acoustic-wave dispersion via magnetically modulated contact resonances.",
+      "year": 2019,
+      "citation_raw": "Tuning of surface-acoustic-wave dispersion via magnetically modulated contact resonances. | Physical Review Applied, 11, 044057 (2019)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Observation of nonreciprocal wave propagation in a dynamic phononic lattice.",
+      "year": 2018,
+      "citation_raw": "Observation of nonreciprocal wave propagation in a dynamic phononic lattice. | Physical Review Letters, 121, 194301 (2018)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Conforming nanoparticle sheets to surfaces with Gaussian curvature.",
+      "year": 2018,
+      "citation_raw": "Conforming nanoparticle sheets to surfaces with Gaussian curvature. | Soft Matter, 14, 9107 (2018)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Modeling and Measuring Viscoelasticity with Dynamic Atomic Force Microscopy.",
+      "year": 2018,
+      "citation_raw": "Modeling and Measuring Viscoelasticity with Dynamic Atomic Force Microscopy. | Physical Review Applied, 10, 024017 (2018)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Thermomechanical Response of Self-Assembled Nanoparticle Membranes.",
+      "year": 2017,
+      "citation_raw": "Thermomechanical Response of Self-Assembled Nanoparticle Membranes. | ACS Nano, 11, 8026 (2017)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Soft, Ultrathin Frameworks Nonlinearly Organized in Tandem for Reversible and Pluripotent Wetting on Topographic Surfaces.",
+      "year": 2017,
+      "citation_raw": "Soft, Ultrathin Frameworks Nonlinearly Organized in Tandem for Reversible and Pluripotent Wetting on Topographic Surfaces. | Advanced Materials, 29, 1605078 (2017)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Non-affine bending mode of thin cylindrical tubes.",
+      "year": 2016,
+      "citation_raw": "Non-affine bending mode of thin cylindrical tubes. | arXiv: 1603.01808 (2016). Preprint.",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Subnanometre Ligand-shell Asymmetry Leads to Janus-like Nanoparticle Membranes.",
+      "year": 2015,
+      "citation_raw": "Subnanometre Ligand-shell Asymmetry Leads to Janus-like Nanoparticle Membranes. | Nature Materials, 14, 912-917 (2015)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Strong Resistance to Bending Observed for Nanoparticle Membranes.",
+      "year": 2015,
+      "citation_raw": "Strong Resistance to Bending Observed for Nanoparticle Membranes. | Nano Letters, 15, 6732-6737 (2015)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Mechanical Properties of Self-Assembled Nanoparticle Membranes: Stretching and Bending.",
+      "year": 2015,
+      "citation_raw": "Mechanical Properties of Self-Assembled Nanoparticle Membranes: Stretching and Bending. | Faraday Discussions, 181, 325-338 (2015)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Properties of Self-Assembled Nanostructures: General Discussion.",
+      "year": 2015,
+      "citation_raw": "Properties of Self-Assembled Nanostructures: General Discussion. | Faraday Discussions, 181, 365-381 (2015)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Fracture and Failure of Nanoparticle Monolayers and Multilayers.",
+      "year": 2014,
+      "citation_raw": "Fracture and Failure of Nanoparticle Monolayers and Multilayers. | Nano Letters, 14, 826-830 (2014)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Stretch-induced Stiffness Enhancement of Graphene Grown by Chemical Vapor Deposition.",
+      "year": 2013,
+      "citation_raw": "Stretch-induced Stiffness Enhancement of Graphene Grown by Chemical Vapor Deposition. | ACS Nano, 7(2), 1171-1177 (2013)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    },
+    {
+      "title": "Ion Irradiation Induced Structural and Electrical Transition in Graphene.",
+      "year": 2010,
+      "citation_raw": "Ion Irradiation Induced Structural and Electrical Transition in Graphene. | The Journal of Chemical Physics, 133, 234703 (2010)",
+      "source_url": "https://www.yifanwangntu.com/publications"
+    }
+  ]
 }

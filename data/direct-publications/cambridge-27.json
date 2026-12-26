@@ -2,21 +2,123 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Vikram Deshpande",
-  "lab_name": null,
-  "lab_url": "http://cambridgesolidmechanics.co.uk/",
+  "lab_name": "Cambridge Solid Mechanics Group",
+  "lab_url": "https://cam-solidmech.github.io/",
   "publication_urls": [
+    "https://www.ccm.eng.cam.ac.uk/publications",
     "http://cambridgesolidmechanics.co.uk/",
     "https://www.eng.cam.ac.uk/profiles/vsd20"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://cambridgesolidmechanics.co.uk/",
-    "Followed profile-linked official/personal site: http://cambridgesolidmechanics.co.uk/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Deshpande의 그룹 사이트(cam-solidmech.github.io)는 논문 목록 없이 CV PDF만 있어 읽지 않았고, 소속 Micromechanics 연구그룹 공식 페이지의 최근 논문 20편 중 Deshpande 공저 12편(2017~2019)만 복사함. 전체 목록은 그룹 CV PDF 또는 학과 EPrints 검색에 있음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ccm.eng.cam.ac.uk/publications",
+        "kind": "lab_site",
+        "total_on_page": 20,
+        "copied": 12,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://cambridgesolidmechanics.co.uk/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/vsd20",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://cam-solidmech.github.io/",
+        "result": "group site led by Deshpande; no publications page, only a CV PDF (https://cam-solidmech.github.io/CV_Deshpande2021.pdf) not read (file download)"
+      },
+      {
+        "url": "http://publications.eng.cam.ac.uk/cgi/search/advanced?...creators_name=...Deshpande...",
+        "result": "not fetched: URL too long for fetch proxy (department EPrints repository search linked from Micromechanics page)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A microscopically motivated model for the remodeling of cardiomyocytes.",
+      "year": 2019,
+      "citation_raw": "Cohen, N and Deshpande, VS and Holmes, JW and McMeeking, RM: A microscopically motivated model for the remodeling of cardiomyocytes.. Biomechanics and Modeling in Mechanobiology, 18. pp. 1233-1245. ISSN 1617-7959",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Transient active force generation and stress fibre remodelling in cells under cyclic loading.",
+      "year": 2019,
+      "citation_raw": "McEvoy, E and Deshpande, VS and McGarry, P: Transient active force generation and stress fibre remodelling in cells under cyclic loading.. Biomechanics and Modeling in Mechanobiology, 18. pp. 921-937. ISSN 1617-7959",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Impulse transfer during granular matter impact with inclined sliding surfaces.",
+      "year": 2019,
+      "citation_raw": "Kyner, A and Deshpande, VS and Wadley, HNG: Impulse transfer during granular matter impact with inclined sliding surfaces.. International Journal of Impact Engineering, 130. pp. 79-96. ISSN 0734-743X",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Entropic Forces Drive Cellular Contact Guidance.",
+      "year": 2019,
+      "citation_raw": "Buskermolen, ABC and Suresh, H and Shishvan, SS and Vigliotti, A and DeSimone, A and Kurniawan, NA and Bouten, CVC and Deshpande, VS: Entropic Forces Drive Cellular Contact Guidance.. Biophysical Journal, 116. pp. 1994-2008. ISSN 0006-3495",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "The role of plastic strain gradients in the crack growth resistance of metals.",
+      "year": 2019,
+      "citation_raw": "Martínez-Pañeda, E and Deshpande, VS and Niordson, CF and Fleck, NA: The role of plastic strain gradients in the crack growth resistance of metals.. Journal of the Mechanics and Physics of Solids (2019), 126. pp. 136-150. ISSN 0022-5096 (Unpublished)",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Shear response of 3D non-woven carbon fibre reinforced composites.",
+      "year": 2019,
+      "citation_raw": "Meza, LR and Schormans, JMJ and Remmers, JJC and Deshpande, VS: Shear response of 3D non-woven carbon fibre reinforced composites.. Journal of the Mechanics and Physics of Solids, 125. pp. 276-297. ISSN 0022-5096",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "An exploration of the ballistic resistance of multilayer graphene polymer composites",
+      "year": 2017,
+      "citation_raw": "O'Masta, MR and Russell, BP and Deshpande, VS: An exploration of the ballistic resistance of multilayer graphene polymer composites.. Extreme Mechanics Letters, 11. pp. 49-58.",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Water rise in a cellulose foam: By capillary or diffusional flow?",
+      "year": 2019,
+      "citation_raw": "Mirzajanzadeh, M and Deshpande, VS and Fleck, NA: Water rise in a cellulose foam: By capillary or diffusional flow?. Journal of the Mechanics and Physics of Solids, 124. pp. 206-219. ISSN 0022-5096",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Deep penetration of ultra-high molecular weight polyethylene composites by a sharp-tipped punch.",
+      "year": 2019,
+      "citation_raw": "Liu, BG and Kandan, K and Wadley, HNG and Deshpande, VS: Deep penetration of ultra-high molecular weight polyethylene composites by a sharp-tipped punch.. Journal of the Mechanics and Physics of Solids, 123. pp. 80-102. ISSN 0022-5096",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Preface-Norman Andrew Fleck.",
+      "year": 2019,
+      "citation_raw": "Willis, JR and Deshpande, VS: Preface-Norman Andrew Fleck.. Journal of the Mechanics and Physics of Solids, 123. pp. 1-2. ISSN 0022-5096",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Failure mechanism maps for ultra-high molecular weight polyethylene fibre composite beams impacted by blunt projectiles.",
+      "year": 2019,
+      "citation_raw": "Liu, BG and Wadley, HNG and Deshpande, VS: Failure mechanism maps for ultra-high molecular weight polyethylene fibre composite beams impacted by blunt projectiles.. International Journal of Solids and Structures, 178-17. pp. 180-198. ISSN 0020-7683",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "High strength metallic wood from nanostructured nickel inverse opal materials",
+      "year": 2019,
+      "citation_raw": "Pikul, JH and Özerinç, S and Liu, B and Zhang, R and Braun, PV and Deshpande, VS and King, WP: High strength metallic wood from nanostructured nickel inverse opal materials.. Scientific Reports, 9. 719-.",
+      "source_url": "https://www.ccm.eng.cam.ac.uk/publications"
+    }
+  ]
 }

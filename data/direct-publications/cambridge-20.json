@@ -10,12 +10,37 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered website for the course: https://healthcare.eng.cam.ac.uk/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필은 Google Scholar 링크만 있고, 그가 이끄는 Biomechanics 그룹 페이지·Cardiovascular·CATHS 프로필에도 논문 목록이 없음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/mpfs1",
+        "result": "no list; publications link goes only to Google Scholar (not acceptable)"
+      },
+      {
+        "url": "https://healthcare.eng.cam.ac.uk/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www.eng.cam.ac.uk/research/academic-divisions/mechanics-materials-and-design/research-groups/biomechanics",
+        "result": "Biomechanics group page (he is head), no list"
+      },
+      {
+        "url": "https://www.cardiovascular.cam.ac.uk/node/576",
+        "result": "no list"
+      },
+      {
+        "url": "https://caths.cam.ac.uk/directory/professor-michael-sutcliffe",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

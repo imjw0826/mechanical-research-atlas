@@ -2,20 +2,57 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Andy Neely",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/adn1000",
+  "lab_name": "Cambridge Service Alliance (Founding Director)",
+  "lab_url": "https://cambridgeservicealliance.eng.cam.ac.uk/About/directory/AndyNeely",
   "publication_urls": [
     "https://www.eng.cam.ac.uk/profiles/adn1000",
     "http://www.ifm.eng.cam.ac.uk/people/adn1000"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://www.ifm.eng.cam.ac.uk/people/adn1000"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. IfM·Cambridge Service Alliance 프로필에는 논문 목록이 없고 센터 논문 페이지에도 Neely 논문이 없음. 공학과 논문 DB에 'Publications by Prof. Andy Neely' 페이지(research_db/adn1000)가 있으나 이 환경에서는 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+  "status": "blocked",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "blocked",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/adn1000/",
+        "result": "no list"
+      },
+      {
+        "url": "https://cambridgeservicealliance.eng.cam.ac.uk/About/directory/AndyNeely",
+        "result": "no list"
+      },
+      {
+        "url": "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications",
+        "result": "only 5 recent 2026 items, none by Neely"
+      },
+      {
+        "url": "https://cambridgeservicealliance.eng.cam.ac.uk/subject/papers",
+        "result": "news-style paper announcements, titles only"
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/csp/publications/pubs11-15/",
+        "result": "no Neely entries"
+      },
+      {
+        "url": "http://www3.eng.cam.ac.uk/research_db/publications/adn1000",
+        "result": "not fetched; research_db host returned client_error for every PI tried in this batch"
+      },
+      {
+        "url": "http://publications.eng.cam.ac.uk/",
+        "result": "robots.txt unreachable (CUED Publications database)"
+      },
+      {
+        "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+        "result": "browser: 403 Forbidden (same server for all research_db pages)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

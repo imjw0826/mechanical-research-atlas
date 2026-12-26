@@ -2,7 +2,7 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Joseph Darcy",
-  "lab_name": null,
+  "lab_name": "Naval Construction and Engineering (2N) Program (director)",
   "lab_url": "https://meche.mit.edu/people/faculty/joedarcy@mit.edu",
   "publication_urls": [
     "https://meche.mit.edu/people/faculty/joedarcy@mit.edu"
@@ -16,12 +16,21 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 교수(실무 겸임, 2N 해군건조 프로그램 책임자)로 MIT 프로필에 논문 목록이 없고, 검색으로도 연구실·개인 논문 페이지를 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/joedarcy@mit.edu",
+        "result": "no list (Professor of the Practice, 2N program director)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

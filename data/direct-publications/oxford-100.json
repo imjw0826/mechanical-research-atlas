@@ -2,42 +2,128 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Dan Rogers",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/dan-rogers",
+  "lab_name": "Power Electronics Group",
+  "lab_url": "https://eng.ox.ac.uk/power-electronics-group",
   "publication_urls": [
+    "https://www.some.ox.ac.uk/?p=10267",
     "https://eng.ox.ac.uk/people/dan-rogers",
     "https://eng.ox.ac.uk/power-electronics-group",
     "https://eng.ox.ac.uk/control"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 서머빌 칼리지 공식 프로필의 논문 14건(대략 2022–2023, 특허 1건 포함)을 복사함. 각 항목에 붙은 Google Scholar 링크는 뺐고, 대부분 연도 표기가 없음.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.some.ox.ac.uk/?p=10267",
+        "kind": "department_profile",
+        "total_on_page": 14,
+        "truncated": false,
+        "copied": 14
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/dan-rogers",
+        "result": "no list"
+      },
+      {
+        "url": "https://eng.ox.ac.uk/power-electronics-group",
+        "result": "이전 시도에서 목록 없음"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": [
-        {
-          "text": "Power Electronics Group",
-          "url": "https://eng.ox.ac.uk/power-electronics-group"
-        },
-        {
-          "text": "Control Group",
-          "url": "https://eng.ox.ac.uk/control"
-        }
-      ]
+      "title": "A Comparison of the Hard-switching Performance of 650V Power Transistors with Calorimetric Verification",
+      "year": null,
+      "citation_raw": "A Comparison of the Hard-switching Performance of 650V Power Transistors with Calorimetric Verification. DJ Rogers, J Bruford, A Ristic-Smith, K Ali, P Palmer, E Shelton. IEEE Open Journal of Power Electronics.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/dan-rogers",
-        "visible_name_line": "Dan Rogers MEng PhD",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Professor of Engineering Science"
-        ]
-      }
+      "title": "Distributed Secondary Control Based on Dynamic Diffusion Algorithm for Current Sharing and Average Voltage Regulation in DC Microgrids",
+      "year": null,
+      "citation_raw": "Distributed Secondary Control Based on Dynamic Diffusion Algorithm for Current Sharing and Average Voltage Regulation in DC Microgrids. D Liao, F Gao, DJ Rogers, W Huang, D Liu, H Tang. Journal of Modern Power Systems and Clean Energy.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "Fast Switching of High Power GaN Transistors",
+      "year": 2023,
+      "citation_raw": "Fast Switching of High Power GaN Transistors. E Shelton, D Rogers, L Lu, L Kou, J Castellino, P Palmer. PCIM Europe 2023; International Exhibition and Conference for PowerElectronics, Intelligent Motion, Renewable Energy and Energy Management.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "Generation of controllable magnetic stimuli",
+      "year": null,
+      "citation_raw": "Generation of controllable magnetic stimuli. T Denison, DJ Rogers, MM SORKHABI. US Patent App. 17/801,012.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "xTMS: A Pulse Generator for Exploring Transcranial Magnetic Stimulation Therapies",
+      "year": 2023,
+      "citation_raw": "xTMS: A Pulse Generator for Exploring Transcranial Magnetic Stimulation Therapies. K Ali, K Wendt, MM Sorkhabi, M Benjaber, T Denison, DJ Rogers. 2023 IEEE Applied Power Electronics Conference and Exposition (APEC), 1875-1880.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "Cryogenic rds (on) of a GaN power transistor at high currents",
+      "year": null,
+      "citation_raw": "Cryogenic rds (on) of a GaN power transistor at high currents. J Bruford, DJ Rogers, T Rodriguez. IEEE.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "A discrete-time algorithm for real time energy management in DC microgrids",
+      "year": null,
+      "citation_raw": "A discrete-time algorithm for real time energy management in DC microgrids. F Gao, J Yu, DJ Rogers. IEEE Transactions on Power Electronics 38 (3), 2896-2909.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "A linear regression data compression algorithm for an islanded DC microgrid",
+      "year": null,
+      "citation_raw": "A linear regression data compression algorithm for an islanded DC microgrid. IA Bello, MD McCulloch, DJ Rogers. Sustainable Energy, Grids and Networks 32, 100901.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "A compact auxiliary power supply design for a medium frequency solid state transformer",
+      "year": null,
+      "citation_raw": "A compact auxiliary power supply design for a medium frequency solid state transformer. X Liu, F Gao, J Xu, Y Liu, MM Khan, X Yang, DJ Rogers, D Liu. IEEE Transactions on Transportation Electrification 9 (1), 1443-1457.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "A Multi-Inverter High-Power Wireless Power Transfer System With Wide ZVS Operation Range",
+      "year": null,
+      "citation_raw": "A Multi-Inverter High-Power Wireless Power Transfer System With Wide ZVS Operation Range. X Liu, F Gao, Y Zhang, MM Khan, Y Zhang, T Wang, DJ Rogers. IEEE Transactions on Power Electronics 37 (12), 14082-14095.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "Zero-additional-hardware power line communication for DC–DC converters",
+      "year": null,
+      "citation_raw": "Zero-additional-hardware power line communication for DC–DC converters. R Han, DJ Rogers. IEEE Transactions on Power Electronics 37 (11), 13107-13118.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "A resonant inductor integrated-transformer-based receiver for wireless power transfer systems",
+      "year": null,
+      "citation_raw": "A resonant inductor integrated-transformer-based receiver for wireless power transfer systems. X Liu, T Wang, F Gao, MM Khan, X Yang, DJ Rogers. IEEE Transactions on Industrial Electronics 70 (4), 3616-3626.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "Fast Switching of High Current WBG Power Devices",
+      "year": 2022,
+      "citation_raw": "Fast Switching of High Current WBG Power Devices. E Shelton, A Ristic-Smith, J Bruford, D Rogers, J Carter, L Louco, …. PCIM Europe 2022; International Exhibition and Conference for Power …",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
+    },
+    {
+      "title": "Modified Minimum Spanning Tree for Optimised DC Microgrid Cabling Design",
+      "year": null,
+      "citation_raw": "Modified Minimum Spanning Tree for Optimised DC Microgrid Cabling Design. N Kebir, A Ahsan, M McCulloch, DJ Rogers. IEEE Transactions on Smart Grid 13 (4), 2523-2532.",
+      "source_url": "https://www.some.ox.ac.uk/?p=10267"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

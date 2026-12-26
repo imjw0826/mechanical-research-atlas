@@ -1,0 +1,21 @@
+{
+ "id": "ntu-52",
+ "pi": "Seah Leong Keey",
+ "status": "not_found",
+ "identity_ok": true,
+ "lab_name": null,
+ "lab_url": null,
+ "sources": [],
+ "papers": [],
+ "tried": [
+  {
+   "url": "https://dr.ntu.edu.sg/cris/rp/rp00717",
+   "result": "client_error"
+  },
+  {
+   "url": "https://www.ntu.edu.sg/research/faculty-directory/detail/rp00717",
+   "result": "no content (NTU faculty directory page renders without profile/publications; JS-only)"
+  }
+ ],
+ "note": "DR-NTU는 불러오지 못했고 NTU 교수 디렉터리는 내용이 비어 있으며, 검색으로도 개인·연구실 홈페이지나 공식 논문 목록을 찾지 못함(비공식 집계 사이트만 존재)."
+}

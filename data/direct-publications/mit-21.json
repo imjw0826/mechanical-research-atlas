@@ -2,7 +2,7 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Tonio Buonassisi",
-  "lab_name": null,
+  "lab_name": "Accelerated Materials Lab for Sustainability (AMLS)",
   "lab_url": "https://meche.mit.edu/people/faculty/buonassi@mit.edu",
   "publication_urls": [
     "https://meche.mit.edu/people/faculty/buonassi@mit.edu"
@@ -24,11 +24,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·학과 게시 CV·ILP 프로필 모두 논문 목록이 없고(CV는 Google Scholar만 안내), 연구실(AMLS) 사이트 링크도 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/buonassi@mit.edu",
+        "result": "no list (Publications anchor empty)"
+      },
+      {
+        "url": "https://meche.mit.edu/sites/default/files/cv/20231118%20Buonassisi%20CV.pdf",
+        "result": "CV without publication list (links Google Scholar only)"
+      },
+      {
+        "url": "https://ilp.mit.edu/node/12896",
+        "result": "MIT ILP profile, projects only"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

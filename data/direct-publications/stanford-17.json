@@ -3,8 +3,9 @@
   "university_key": "stanford",
   "pi": "Reginald Mitchell",
   "lab_name": "Heterogeneous Combustion Lab",
-  "lab_url": "https://hanson.stanford.edu/",
+  "lab_url": "https://profiles.stanford.edu/reginald-mitchell",
   "publication_urls": [
+    "https://profiles.stanford.edu/reginald-mitchell?tab=publications",
     "https://hanson.stanford.edu/",
     "https://hanson.stanford.edu/publications-0",
     "https://me.stanford.edu/groups/thermosciences-group",
@@ -19,16 +20,457 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official department lab directory lists R.E. Mitchell under Heterogeneous Combustion Lab, not Hanson Research Group. Evidence: https://me.stanford.edu/research-impact/labs",
-    "Verified lab website not identified on official profile; lab discovery pending.",
-    "PARTIAL: visited official profile and available lab/publication page; raw visible text preserved. Structured paper extraction and subordinate year/category/pagination pages remain pending.",
-    "Actual publication page inspected in browser. All visible source text saved; conservative citation containers extracted. Remaining nested pages, pagination and field parsing not yet fully verified.",
-    "PI/lab identity mismatch: roster points to a different PI lab. Captured source retained but no papers attributed to this PI."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 71건을 옮김(화면 문구 기준, 사람 검수 전). 로스터의 hanson.stanford.edu는 Ronald Hanson 교수 연구실이라 다른 사람. Stanford Profiles(Reginald E. Mitchell) 논문 탭에서 목록을 복사함. 목록 중 'Symptomatic Myocardial Bridging…'(Mitchell, R. S.)은 프로필에 잘못 연결된 의학 논문으로 보임.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications",
+        "kind": "institutional_repository",
+        "total_on_page": null,
+        "copied": 72,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://hanson.stanford.edu/",
+        "result": "wrong person (Hanson lab)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Numerical approaches for thermochemical conversion of char",
+      "year": 2022,
+      "citation_raw": "Numerical approaches for thermochemical conversion of char PROGRESS IN ENERGY AND COMBUSTION SCIENCE Haugen, N. L., Loong, B., Mitchell, R. E. 2022; 91",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "High Heating Rate Devolatilization Kinetics of Pulverized Biomass Fuels",
+      "year": 2018,
+      "citation_raw": "High Heating Rate Devolatilization Kinetics of Pulverized Biomass Fuels ENERGY & FUELS Johansen, J. M., Jensen, P. A., Glarborg, P., De Martini, N., Ek, P., Mitchell, R. E. 2018; 32 (12): 12955–61",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Insights into Sulfur Uptake by Solid Sorbents from Fossil Fuels and Biomass: Revisiting C-H-O Ternary Diagrams",
+      "year": 2018,
+      "citation_raw": "Insights into Sulfur Uptake by Solid Sorbents from Fossil Fuels and Biomass: Revisiting C-H-O Ternary Diagrams ENERGY & FUELS Johnson, D. U., Mitchell, R. E., Gur, T. M. 2018; 32 (12): 12066–80",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Comprehensive Char Particle Gasification Model Adequate for Entrained-Flow and Fluidized-Bed Gasifiers",
+      "year": 2017,
+      "citation_raw": "Comprehensive Char Particle Gasification Model Adequate for Entrained-Flow and Fluidized-Bed Gasifiers ENERGY & FUELS Tilghman, M. B., Haugen, N. E., Mitchell, R. E. 2017; 31 (3): 2164-2174",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Impact of Co-firing Coal and Biomass on Mixed Char Reactivity under Gasification Conditions",
+      "year": 2016,
+      "citation_raw": "Impact of Co-firing Coal and Biomass on Mixed Char Reactivity under Gasification Conditions ENERGY & FUELS Tilghman, M. B., Mitchell, R. E. 2016; 30 (3): 1708-1719",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Symptomatic Myocardial Bridging in D-Transposition of the Great Arteries Post-Arterial Switch",
+      "year": 2023,
+      "citation_raw": "Symptomatic Myocardial Bridging in D-Transposition of the Great Arteries Post-Arterial Switch JACC: Case Reports, Vol 8, Iss , Pp 101730- (2023) Vaikunth, S. S., Murphy, D. J., Tremmel, J. A., Schnittger, I., Mitchell, R. S., Maeda, K., Rogers, I. S. 2023",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Extension of apparent devolatilization kinetics from thermally thin to thermally thick particles in zero dimensions for woody biomass",
+      "year": 2016,
+      "citation_raw": "Extension of apparent devolatilization kinetics from thermally thin to thermally thick particles in zero dimensions for woody biomass ENERGY Johansen, J. M., Jensen, P. A., Glarborg, P., Mancini, M., Weber, R., Mitchell, R. E. 2016; 95: 279-290",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Devolatilization kinetics of woody biomass at short residence times and high heating rates and peak temperatures",
+      "year": 2016,
+      "citation_raw": "Devolatilization kinetics of woody biomass at short residence times and high heating rates and peak temperatures APPLIED ENERGY Johansen, J. M., Gadsboll, R., Thomsen, J., Jensen, P. A., Glarborg, P., Ek, P., De Martini, N., Mancini, M., Weber, R., Mitchell, R. E. 2016; 162: 245-256",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling defect transport during Cu oxidation",
+      "year": 2015,
+      "citation_raw": "Modeling defect transport during Cu oxidation CORROSION SCIENCE Goldstein, E. A., Guer, T. M., Mitchell, R. E. 2015; 99: 53-65",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Coal and biomass char reactivities in gasification and combustion environments",
+      "year": 2015,
+      "citation_raw": "Coal and biomass char reactivities in gasification and combustion environments COMBUSTION AND FLAME Tilghman, M. B., Mitchell, R. E. 2015; 162 (9): 3220-3235",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling radiation in particle clouds: on the importance of inter-particle radiation for pulverized solid fuel combustion",
+      "year": 2015,
+      "citation_raw": "Modeling radiation in particle clouds: on the importance of inter-particle radiation for pulverized solid fuel combustion HEAT AND MASS TRANSFER Haugen, N. E., Mitchell, R. E. 2015; 51 (7): 991-999",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "A comprehensive model for char particle conversion in environments containing O-2 and CO2",
+      "year": 2015,
+      "citation_raw": "A comprehensive model for char particle conversion in environments containing O-2 and CO2 COMBUSTION AND FLAME Haugen, N. E., Mitchell, R. E., Tilghman, M. B. 2015; 162 (4): 1455-1463",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "An experimental study of the reactivity of cellulosic-based chars from wastes",
+      "year": 2014,
+      "citation_raw": "An experimental study of the reactivity of cellulosic-based chars from wastes FUEL Sorum, L., Campbell, P. A., Haugen, N. E., Mitchell, R. E. 2014; 130: 306-314",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "The conversion mode of a porous carbon particle during oxidation and gasification",
+      "year": 2014,
+      "citation_raw": "The conversion mode of a porous carbon particle during oxidation and gasification COMBUSTION AND FLAME Haugen, N. E., Tilghman, M. B., Mitchell, R. E. 2014; 161 (2): 612-619",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling Power Production in a Tubular Carbon Fuel Cell",
+      "year": 2014,
+      "citation_raw": "Modeling Power Production in a Tubular Carbon Fuel Cell IONIC AND MIXED CONDUCTING CERAMICS 9 Johnson, D. U., Mitchell, R. E., Guer, T. M. 2014; 61 (1): 235-243",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling of experimental results for carbon utilization in a carbon fuel cell",
+      "year": 2013,
+      "citation_raw": "Modeling of experimental results for carbon utilization in a carbon fuel cell JOURNAL OF POWER SOURCES Alexander, B. R., Mitchell, R. E., Guer, T. M. 2013; 228: 132-140",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Characterizing char particle fragmentation during pulverized coal combustion",
+      "year": 2013,
+      "citation_raw": "Characterizing char particle fragmentation during pulverized coal combustion PROCEEDINGS OF THE COMBUSTION INSTITUTE Tilghman, M. B., Mitchell, R. E. 2013; 34: 2461-2469",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling Heat Transfer Effects In a Solid Oxide Carbon Fuel Cell",
+      "year": 2013,
+      "citation_raw": "Modeling Heat Transfer Effects In a Solid Oxide Carbon Fuel Cell Symposium on Batteries and Energy Technol Joint Gen Sess in Honor of James McBreen held during the PRiME Joint Int Meeting of the Electrochem-Soc and the Electrochem-Soc-of-Japan ARMSTRONG, G. J., Alexander, B. R., Mitchell, R. E., Guer, T. M. 2013: 143–50",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "DEVELOPMENT OF A SYSTEM FOR THE STUDY OF SOLID FUEL CONVERSION UNDER SUPERCRITICAL WATER CONDITIONS",
+      "year": 2013,
+      "citation_raw": "DEVELOPMENT OF A SYSTEM FOR THE STUDY OF SOLID FUEL CONVERSION UNDER SUPERCRITICAL WATER CONDITIONS ASME International Mechanical Engineering Congress and Exposition Kim, B., Mitchell, R. E. 2013: 993–1003",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Oxy-combustion of solid fuels in a carbon fuel cell",
+      "year": 2013,
+      "citation_raw": "Oxy-combustion of solid fuels in a carbon fuel cell PROCEEDINGS OF THE COMBUSTION INSTITUTE Alexander, B. R., Mitchell, R. E., Guer, T. M. 2013; 34: 3445-3452",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Experimental and Modeling Study of Biomass Conversion in a Solid Carbon Fuel Cell",
+      "year": 2012,
+      "citation_raw": "Experimental and Modeling Study of Biomass Conversion in a Solid Carbon Fuel Cell JOURNAL OF THE ELECTROCHEMICAL SOCIETY Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012; 159 (3): B347-B354",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Coal and Biomass Utilization in Solid Oxide Fuel Cells",
+      "year": 2012,
+      "citation_raw": "Coal and Biomass Utilization in Solid Oxide Fuel Cells International Symposia on Electrochemical Utilization of Solid Fuels Mitchell, R. E. 2012: 3–28",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Hydrogen and Electricity from Carbon in a Coupled Steam-Carbon-Air Fuel Cell",
+      "year": 2012,
+      "citation_raw": "Hydrogen and Electricity from Carbon in a Coupled Steam-Carbon-Air Fuel Cell International Symposia on Electrochemical Utilization of Solid Fuels Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012: 69–80",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Viability of Coupled Steam-Carbon-Air Fuel Cell Concept for Spontaneous Co-Production of Hydrogen and Electrical Power",
+      "year": 2012,
+      "citation_raw": "Viability of Coupled Steam-Carbon-Air Fuel Cell Concept for Spontaneous Co-Production of Hydrogen and Electrical Power JOURNAL OF THE ELECTROCHEMICAL SOCIETY Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012; 159 (12): F810-F818",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Model of Carbon Utilization in a Carbon Fuel Cell",
+      "year": 2012,
+      "citation_raw": "Model of Carbon Utilization in a Carbon Fuel Cell International Symposia on Electrochemical Utilization of Solid Fuels Alexander, B. R., Mitchell, R. E., Guer, T. M. 2012: 45–55",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Feasibility of hydrogen production in a steam-carbon electrochemical cell",
+      "year": 2011,
+      "citation_raw": "Feasibility of hydrogen production in a steam-carbon electrochemical cell 17th International Conference on Solid State Ionics Lee, A. C., Mitchell, R. E., Guer, T. M. 2011: 607–10",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Steam-Carbon Fuel Cell Concept for Cogeneration of Hydrogen and Electrical Power",
+      "year": 2011,
+      "citation_raw": "Steam-Carbon Fuel Cell Concept for Cogeneration of Hydrogen and Electrical Power JOURNAL OF THE ELECTROCHEMICAL SOCIETY Alexander, B. R., Mitchell, R. E., Guer, T. M. 2011; 158 (5): B505-B513",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Biomass Conversion in a Solid Oxide Fuel Cell",
+      "year": 2011,
+      "citation_raw": "Biomass Conversion in a Solid Oxide Fuel Cell 12th International Symposium on Solid Oxide Fuel Cells (SOFC) Alexander, B. R., Mitchell, R. E., Guer, T. M. 2011: 2685–92",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Chemical kinetics of copper oxide reduction with carbon monoxide",
+      "year": 2011,
+      "citation_raw": "Chemical kinetics of copper oxide reduction with carbon monoxide PROCEEDINGS OF THE COMBUSTION INSTITUTE Goldstein, E. A., Mitchell, R. E. 2011; 33: 2803-2810",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Carbon-Free Hydrogen Production in a Steam-Carbon Electrochemical Cell",
+      "year": 2010,
+      "citation_raw": "Carbon-Free Hydrogen Production in a Steam-Carbon Electrochemical Cell Symposium on Electrochemical Technologies for Hydrogen Production held during the 217th Meeting of the Electrochemical-Society Alexander, B. R., Lee, A. C., Mitchell, R. E., Guer, T. M. 2010: 67–76",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Thermodynamic analysis of gasification-driven direct carbon fuel cells",
+      "year": 2009,
+      "citation_raw": "Thermodynamic analysis of gasification-driven direct carbon fuel cells JOURNAL OF POWER SOURCES Lee, A. C., Mitchell, R. E., Gur, T. M. 2009; 194 (2): 774-785",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling of CO2 Gasification of Carbon for Integration with Solid Oxide Fuel Cells",
+      "year": 2009,
+      "citation_raw": "Modeling of CO2 Gasification of Carbon for Integration with Solid Oxide Fuel Cells AICHE JOURNAL Lee, A. C., Mitchell, R. E., Guer, T. M. 2009; 55 (4): 983-992",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Modeling char oxidation behavior under Zone II burning conditions at elevated pressures",
+      "year": 2009,
+      "citation_raw": "Modeling char oxidation behavior under Zone II burning conditions at elevated pressures COMBUSTION AND FLAME Ma, L., Mitchell, R. 2009; 156 (1): 37-50",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Direct carbon conversion in a helium fluidized bed fuel cell",
+      "year": 2008,
+      "citation_raw": "Direct carbon conversion in a helium fluidized bed fuel cell 16th International Conference on Solid State Ionics Li, S., Lee, A. C., Mitchell, R. E., Guer, T. M. 2008: 1549–52",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "The impact of the distributions of surface oxides and their migration on characterization of the heterogeneous carbon-oxygen reaction",
+      "year": 2008,
+      "citation_raw": "The impact of the distributions of surface oxides and their migration on characterization of the heterogeneous carbon-oxygen reaction COMBUSTION AND FLAME Campbell, P. A., Mitchell, R. E. 2008; 154 (1-2): 47-66",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Conversion of solid carbonaceous fuels in a fluidized bed fuel cell",
+      "year": 2008,
+      "citation_raw": "Conversion of solid carbonaceous fuels in a fluidized bed fuel cell ELECTROCHEMICAL AND SOLID STATE LETTERS Lee, A. C., Li, S., Mitchell, R. E., Guer, T. M. 2008; 11 (2): B20-B23",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "On the burning behavior of pulverized coal chars",
+      "year": 2007,
+      "citation_raw": "On the burning behavior of pulverized coal chars COMBUSTION AND FLAME Mitchell, R. E., Ma, L., Kim, B. 2007; 151 (3): 426-436",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Characterization of coal char and biomass char reactivities to oxygen",
+      "year": 2002,
+      "citation_raw": "Characterization of coal char and biomass char reactivities to oxygen 29th International Combustion Symposium Campbell, P. A., Mitchell, R. E., Ma, L. Q. 2002: 519–526",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "An intrinsic kinetics-based, particle-population balance model for char oxidation during pulverized coal combustion",
+      "year": 2000,
+      "citation_raw": "An intrinsic kinetics-based, particle-population balance model for char oxidation during pulverized coal combustion 28th International Symposium on Combustion Mitchell, R. E. 2000: 2261–2270",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Release of inorganic material during coal devolatilization",
+      "year": 1997,
+      "citation_raw": "Release of inorganic material during coal devolatilization COMBUSTION AND FLAME Baxter, L. L., Mitchell, R. E., Fletcher, T. H. 1997; 108 (4): 494-502",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Nitrogen release during coal combustion",
+      "year": 1996,
+      "citation_raw": "Nitrogen release during coal combustion ENERGY & FUELS Baxter, L. L., Mitchell, R. E., Fletcher, T. H., Hurt, R. H. 1996; 10 (1): 188-196",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "The impact of fragmentation on char conversion during pulverized coal combustion",
+      "year": 1996,
+      "citation_raw": "The impact of fragmentation on char conversion during pulverized coal combustion TWENTY-SIXTH SYMPOSIUM (INTERNATIONAL) ON COMBUSTION, VOLS 1 AND 2 Mitchell, R. E., Akanetuk, A. E. 1996: 3137-3144",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "The temperature, burning rates and char character of pulverised coal particles prepared from maceral concentrates",
+      "year": 1992,
+      "citation_raw": "The temperature, burning rates and char character of pulverised coal particles prepared from maceral concentrates Twenty-Fourth Symposium on Combustion Wall, T. F., Tate, A. G., Bailey, J. G., Jeness, L. G., Mitchell, R. E., Hurt, R. H. 1992: 1207–1215",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "THE RELEASE OF IRON DURING THE COMBUSTION OF ILLINOIS NO-6 COAL",
+      "year": 1992,
+      "citation_raw": "THE RELEASE OF IRON DURING THE COMBUSTION OF ILLINOIS NO-6 COAL COMBUSTION AND FLAME Baxter, L. L., Mitchell, R. E. 1992; 88 (1): 1-14",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "On the combustion kinetics of heterogeneous char particle populations",
+      "year": 1992,
+      "citation_raw": "On the combustion kinetics of heterogeneous char particle populations Twenty-Fourth Symposium on Combustion Hurt, R. H., Mitchell, R. E. 1992: 1233–1241",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Unified high-temperature char combustion kinetics for a suite of coals of various rank",
+      "year": 1992,
+      "citation_raw": "Unified high-temperature char combustion kinetics for a suite of coals of various rank Twenty-Fourth Symposium on Combustion Hurt, R. H., Mitchell, R. E. 1992: 1243–1250",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "ON THE COMBUSTION KINETICS OF HETEROGENEOUS CHAR PARTICLE-POPULATIONS",
+      "year": 1991,
+      "citation_raw": "ON THE COMBUSTION KINETICS OF HETEROGENEOUS CHAR PARTICLE-POPULATIONS AMER CHEMICAL SOC Hurt, R. H., Mitchell, R. E. 1991: 26-FUEL",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "The effect of CO conversion in the boundary layers surrounding pulverized-coal char particles",
+      "year": 1991,
+      "citation_raw": "The effect of CO conversion in the boundary layers surrounding pulverized-coal char particles Twenty-Third Symposium (International) on Combustion Mitchell, R. E., Kee, R. J., Glarborg, P., Coltrin, M. E. 1991: 1169–1176",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Variations in the temperatures of coal-char particles during combustion: A consequence of particle-to-particle variations in ASH-content",
+      "year": 1991,
+      "citation_raw": "Variations in the temperatures of coal-char particles during combustion: A consequence of particle-to-particle variations in ASH-content Twenty-Third Symposium (International) on Combustion Mitchell, R. E. 1991: 297–1304",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "NUMERICAL-SOLUTION OF CONFINED AXISYMMETRIC LAMINAR DIFFUSION FLAMES",
+      "year": 1989,
+      "citation_raw": "NUMERICAL-SOLUTION OF CONFINED AXISYMMETRIC LAMINAR DIFFUSION FLAMES 2ND WORKSHOP ON ADAPTIVE COMPUTATIONAL METHODS FOR PARTIAL DIFFERENTIAL EQUATIONS Smooke, M. D., Mitchell, R. E., Keyes, D. E. SIAM 1989: 125–150",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "THE INFLUENCE OF THE MINERAL MATTER CONTENT OF COAL ON THE TEMPERATURES AND BURNING RATES OF CHAR PARTICLES DURING PULVERIZED COAL COMBUSTION",
+      "year": 1989,
+      "citation_raw": "THE INFLUENCE OF THE MINERAL MATTER CONTENT OF COAL ON THE TEMPERATURES AND BURNING RATES OF CHAR PARTICLES DURING PULVERIZED COAL COMBUSTION 6TH ANNUAL INTERNATIONAL PITTSBURGH COAL CONF Mitchell, R. E. 1989: 32–41",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "THE RELEASE OF IRON DURING THE COMBUSTION OF ILLINOIS =6 COAL",
+      "year": 1989,
+      "citation_raw": "THE RELEASE OF IRON DURING THE COMBUSTION OF ILLINOIS =6 COAL 6TH ANNUAL INTERNATIONAL PITTSBURGH COAL CONF Baxter, L. L., Mitchell, R. E. 1989: 64–73",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "NUMERICAL-SOLUTION OF 2-DIMENSIONAL AXISYMMETRIC LAMINAR DIFFUSION FLAMES",
+      "year": 1989,
+      "citation_raw": "NUMERICAL-SOLUTION OF 2-DIMENSIONAL AXISYMMETRIC LAMINAR DIFFUSION FLAMES COMBUSTION SCIENCE AND TECHNOLOGY Smooke, M. D., Mitchell, R. E., Keyes, D. E. 1989; 67 (4-6): 85-122",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "RATES AND MECHANISMS OF COMBUSTION OF PULVERIZED COAL CHARS",
+      "year": 1989,
+      "citation_raw": "RATES AND MECHANISMS OF COMBUSTION OF PULVERIZED COAL CHARS 1989 REVIEW MEETING OF THE ADVANCED RESEARCH AND TECHNOLOGY DEVELOPMENT DIRECT UTILIZATION, AND INSTRUMENTATION AND DIAGNOSTICS CONTRACTORS Mitchell, R. E., HARDESTY, D. R. 1989: 33–42",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "EVIDENCE FOR FORMATION OF CO2 IN THE VICINITY OF BURNING PULVERIZED CARBON PARTICLES",
+      "year": 1988,
+      "citation_raw": "EVIDENCE FOR FORMATION OF CO2 IN THE VICINITY OF BURNING PULVERIZED CARBON PARTICLES COMBUSTION AND FLAME WATERS, B. J., Squires, R. G., Laurendeau, N. M., Mitchell, R. E. 1988; 74 (1): 91-106",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Experimentally determined overall burning rates of pulverized-coal chars in specified O2 and CO2 environments",
+      "year": 1988,
+      "citation_raw": "Experimentally determined overall burning rates of pulverized-coal chars in specified O2 and CO2 environments Twenty-First Symposuim (International on Combustion) Mitchell, R. E. 1988: 173–181",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Solution of Two-Dimensional Axisymmetric Laminar Diffusion Flames by Adaptive Boundary Value Methods",
+      "year": 1988,
+      "citation_raw": "Solution of Two-Dimensional Axisymmetric Laminar Diffusion Flames by Adaptive Boundary Value Methods Mathematical Modeling in Combustion and Related Topics Smooke, M. D., Turnbull, A. A., Mitchell, R. E., Keyes, D. E. 1988: 261–300",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "EXPERIMENTALLY DETERMINED OVERALL BURNING RATES OF COAL CHARS",
+      "year": 1987,
+      "citation_raw": "EXPERIMENTALLY DETERMINED OVERALL BURNING RATES OF COAL CHARS COMBUSTION SCIENCE AND TECHNOLOGY Mitchell, R. E. 1987; 53 (2-3): 165-186",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "DETERMINATION OF OVERALL KINETIC RATES AND OXYGEN REACTION ORDER FOR SARAN CHAR COMBUSTION",
+      "year": 1986,
+      "citation_raw": "DETERMINATION OF OVERALL KINETIC RATES AND OXYGEN REACTION ORDER FOR SARAN CHAR COMBUSTION AMER CHEMICAL SOC Mitchell, R. E., WATERS, B. J., Squires, R. G., Laurendeau, N. M. 1986: 2-FUEL",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Simultaneous in situ measurement of the size, temperature and velocity of particles in a combustion environment",
+      "year": 1985,
+      "citation_raw": "Simultaneous in situ measurement of the size, temperature and velocity of particles in a combustion environment Twentieth Symposium (International) on Combustion Tichenor, D. A., Mitchell, R. E., Hencken, K. R., Niksa, S. 1985: 1213–1221",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "OPTICALLY DETERMINED TEMPERATURES, SIZES, AND VELOCITIES OF INDIVIDUAL CARBON PARTICLES UNDER TYPICAL COMBUSTION CONDITIONS",
+      "year": 1985,
+      "citation_raw": "OPTICALLY DETERMINED TEMPERATURES, SIZES, AND VELOCITIES OF INDIVIDUAL CARBON PARTICLES UNDER TYPICAL COMBUSTION CONDITIONS COMBUSTION AND FLAME Niksa, S., Mitchell, R. E., Hencken, K. R., Tichenor, D. A. 1985; 60 (2): 183-193",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "TEMPERATURE-MEASUREMENTS OF SINGLE PULVERIZED-FUEL PARTICLES BY 2-COLOR PYROMETRY",
+      "year": 1983,
+      "citation_raw": "TEMPERATURE-MEASUREMENTS OF SINGLE PULVERIZED-FUEL PARTICLES BY 2-COLOR PYROMETRY ELECTROCHEMICAL SOC INC Mitchell, R. E., Niksa, S., McLean, W. J. 1983: C106–C106",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Toward a comprehensive chemical kinetic mechanism for the oxidation of acetylene: Comparison of model predictions with results from flame and shock tube experiments",
+      "year": 1982,
+      "citation_raw": "Toward a comprehensive chemical kinetic mechanism for the oxidation of acetylene: Comparison of model predictions with results from flame and shock tube experiments Nineteenth Symposium (International) on Combustion Miller, J. A., Mitchell, R. E., Smooke, M. D., Kee, R. J. 1982",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "On the temperature and reaction rate of burning pulverized fuels",
+      "year": 1982,
+      "citation_raw": "On the temperature and reaction rate of burning pulverized fuels Nineteenth Symposium (International) on Combustion Mitchell, R. E., McLean, W. J. 1982: 1113–1122",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "NITRIC-OXIDE AND HYDROGEN-CYANIDE FORMATION IN LAMINAR METHANE-AIR DIFFUSION FLAMES",
+      "year": 1980,
+      "citation_raw": "NITRIC-OXIDE AND HYDROGEN-CYANIDE FORMATION IN LAMINAR METHANE-AIR DIFFUSION FLAMES COMBUSTION SCIENCE AND TECHNOLOGY Mitchell, R. E., SAROFIM, A. F., Yu, R. 1980; 21 (3-4): 157-167",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "PARTIAL EQUILIBRIUM IN THE REACTION ZONE OF METHANE-AIR DIFFUSION FLAMES",
+      "year": 1980,
+      "citation_raw": "PARTIAL EQUILIBRIUM IN THE REACTION ZONE OF METHANE-AIR DIFFUSION FLAMES COMBUSTION AND FLAME Mitchell, R. E., SAROFIM, A. F., CLOMBURG, L. A. 1980; 37 (2): 201-206",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "EXPERIMENTAL AND NUMERICAL INVESTIGATION OF CONFINED LAMINAR DIFFUSION FLAMES",
+      "year": 1980,
+      "citation_raw": "EXPERIMENTAL AND NUMERICAL INVESTIGATION OF CONFINED LAMINAR DIFFUSION FLAMES COMBUSTION AND FLAME Mitchell, R. E., SAROFIM, A. F., CLOMBURG, L. A. 1980; 37 (3): 227-244",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "COMPARISON OF RAMAN AND THERMOCOUPLE TEMPERATURE-MEASUREMENTS IN FLAMES",
+      "year": 1979,
+      "citation_raw": "COMPARISON OF RAMAN AND THERMOCOUPLE TEMPERATURE-MEASUREMENTS IN FLAMES COMBUSTION AND FLAME SCHOENUNG, S. M., Mitchell, R. E. 1979; 35 (2): 207-211",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "Overall kinetic parameters for combustion of a highly non-spherical carbon char",
+      "year": null,
+      "citation_raw": "Overall kinetic parameters for combustion of a highly non-spherical carbon char Twenty-Second Symposium (International) on Combustion Walters, B. J., Mitchell, R. E., Squires, R. G., Laurendeau, N. M. : 17–27",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "On the products of the heterogeneous oxidation reaction at the surfaces of burning coal char particles",
+      "year": null,
+      "citation_raw": "On the products of the heterogeneous oxidation reaction at the surfaces of burning coal char particles Twenty-Second Symposium (International) on Combustion Mitchell, R. E. : 69–78",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    },
+    {
+      "title": "NUMERICAL SOLUTION OF A CONFINED LAMINAR DIFFUSION FLAME",
+      "year": 1984,
+      "citation_raw": "NUMERICAL SOLUTION OF A CONFINED LAMINAR DIFFUSION FLAME Elliptic Problem Solvers Conference Smooke, M. D., Mitchell, R. E., Grcar, J. F. 1984: 557–568",
+      "source_url": "https://profiles.stanford.edu/reginald-mitchell?tab=publications"
+    }
+  ]
 }

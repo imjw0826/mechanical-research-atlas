@@ -2,21 +2,232 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Linda Griffith",
-  "lab_name": null,
-  "lab_url": "https://meche.mit.edu/people/faculty/GRIFF@MIT.EDU",
+  "lab_name": "Integration of Tissue Engineering and Systems Biology / Functional Biomaterials / Drug Development (Griffith lab site)",
+  "lab_url": "https://lgglab.mit.edu/",
   "publication_urls": [
+    "https://lgglab.mit.edu/publications",
     "https://meche.mit.edu/people/faculty/GRIFF@MIT.EDU"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/GRIFF@MIT.EDU",
   "discovered_links": [],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official profile heading records PI as Linda Griffith; original roster PI Linda G Griffith. Official source: https://meche.mit.edu/people/faculty/GRIFF@MIT.EDU"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 32건을 옮김(화면 문구 기준, 사람 검수 전). Griffith 교수 연구실 사이트 Publications 페이지에서 32건 수집(1990~2007년만 있고 이후 갱신 안 됨; 1990년대 초 논문은 'L.G. Cima' 이름). 6명 초과 저자는 읽기 도구가 '외(et al.)'로 줄였고 긴 제목 2건은 말줄임됨.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://lgglab.mit.edu/publications",
+        "kind": "lab_site",
+        "total_on_page": 32,
+        "copied": 32,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/GRIFF@MIT.EDU",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A theoretical and experimental evaluation of a novel radial-flow hollow fiber reactor for mammalian cell culture",
+      "year": 1990,
+      "citation_raw": "Cima, L.G., C.R. Wilke and H.W. Blanch; \"A theoretical and experimental evaluation of a novel radial-flow hollow fiber reactor for mammalian cell culture\"; Bioprocess Eng.; 1990",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Studies in rat liver perfusion for optimal harvest of hepatocytes",
+      "year": 1990,
+      "citation_raw": "Aiken, J., L.G. Cima, B. Schloo, et al.; \"Studies in rat liver perfusion for optimal harvest of hepatocytes\"; J. Pediatr. Surg.; 1990",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Medical reactors",
+      "year": 1990,
+      "citation_raw": "Langer, R., H. Bernstein, L. Brown and L.G. Cima; \"Medical reactors\"; Chem. Eng. Sci.; 1990",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Polymers for tissue and organ culture",
+      "year": 1991,
+      "citation_raw": "Cima, L.G., J.P. Vacanti, and R. Langer; \"Polymers for tissue and organ culture\"; J. Bioactive Comp. Pol.; 1991",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Principles of tissue engineering and reconstruction using cell-polymer constructs",
+      "year": 1992,
+      "citation_raw": "Mooney, D.J., L. Johnson, L.G. Cima, D.E. Ingber, R. Langer, and J.P. Vacanti; \"Principles of tissue engineering and reconstruction using cell-polymer constructs\"; MRS Proceedings; 1992",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Bilayer composite hydrogels for corneal epithelial cell growth",
+      "year": 1992,
+      "citation_raw": "Perez, E., L.G. Cima, E.W. Merrill; \"Bilayer composite hydrogels for corneal epithelial cell growth\"; MRS Proceedings; 1992",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Tissue engineering of new cartilage in the shape of a human ear using specially configured polymers seeded with chondrocytes",
+      "year": 1992,
+      "citation_raw": "Vacanti, C.A., Cima, L.G., Rodkowski, D., and Upton, J.; \"Tissue engineering of new cartilage in the shape of a human ear using specially configured polymers seeded with chondrocytes\"; MRS Proceedings; 1992",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Tissue Engineering",
+      "year": 1993,
+      "citation_raw": "Cima, L.G. and Langer, R.; \"Tissue Engineering\"; Chem. Eng. Progr.; 1993",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Synthesis and characterization of linear and star polyethylene oxide hydrogels for tissue engineering applications",
+      "year": 1994,
+      "citation_raw": "Royappa, A.T., S.T. Lopina, and L.G. Cima; \"Synthesis and characterization of linear and star polyethylene oxide hydrogels for tissue engineering applications\"; MRS Proceedings; 1994",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Macromolecule diffusion limitations for encapsulated cells",
+      "year": 1994,
+      "citation_raw": "Hancock, E., and L.G. Cima; \"Macromolecule diffusion limitations for encapsulated cells\"; MRS Proceedings; 1994",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "The development of an in situ assay for b-FGF release",
+      "year": 1994,
+      "citation_raw": "Hobbs, S.K., L.G. Cima, M. Nugent, and R. Jain; \"The development of an in situ assay for b-FGF release\"; MRS Proceedings; 1994",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Characterization of biodegradable polyester films and their interactions with hepatocytes",
+      "year": 1994,
+      "citation_raw": "Park, A., and L.G. Cima; \"Characterization of biodegradable polyester films and their interactions with hepatocytes\"; MRS Proceedings; 1994",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Network structures of radiation-crosslinked star polymer gels",
+      "year": 1995,
+      "citation_raw": "Cima, L.G. and S.T. Lopina; \"Network structures of radiation-crosslinked star polymer gels\"; Macromolecules; 1995",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Self-consistent field analysis of grafted star polymers",
+      "year": 1996,
+      "citation_raw": "D.J. Irvine, A.M. Mayes, and L.G. Griffith-Cima; \"Self-consistent field analysis of grafted star polymers\"; Macromolecules; 1996",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Creation of stable hydrophilic surfaces with branched copolymers",
+      "year": 1997,
+      "citation_raw": "Walton, D.G., P.P. Soo, A.M. Mayes, et al.; \"Creation of stable hydrophilic surfaces with branched copolymers\"; Macromolecules; 1997",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Tailoring polymer surfaces for controlled cell behavior",
+      "year": 1998,
+      "citation_raw": "Mayes, A.M., D.J. Irivine, and L.G. Griffith; \"Tailoring polymer surfaces for controlled cell behavior\"; MRS Proceedings; 1998",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Polymeric Biomaterials",
+      "year": 2000,
+      "citation_raw": "Griffith, L.G.; \"Polymeric Biomaterials\"; Acta Materialia; 2000",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Control and Prediction of Gelation Kinetics in Enzymatically Crosslinked Poly(ethylene Glycol) Hydrogels",
+      "year": 2000,
+      "citation_raw": "Sperinde, J.J., and L.G. Griffith; \"Control and Prediction of Gelation Kinetics in Enzymatically Crosslinked Poly(ethylene Glycol) Hydrogels\"; Macromolecules; 2000",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Role of simulation in understanding biological systems",
+      "year": 2003,
+      "citation_raw": "Kaazempur-Mofrad, M.R., M. Bathe, H. Karcher, et al.; \"Role of simulation in understanding biological systems\"; Computers and Structures; 2003",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Clonal expansion of adult rat hepatic stem cell lines by suppression of asymmetric cell kinetics (SACK)",
+      "year": 2003,
+      "citation_raw": "Lee, H.S., Crane, G.G., Merok, J.R., et al.; \"Clonal expansion of adult rat hepatic stem cell lines by suppression of asymmetric cell kinetics (SACK)\"; Biotech. Bioeng.; 2003",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Osteoblast response to PLGA tissue engineering scaffolds with PEO modified surface chemistries and demonstration of patterned cell response…",
+      "year": 2004,
+      "citation_raw": "Koegler, W.S., and Griffith L.G.; \"Osteoblast response to PLGA tissue engineering scaffolds with PEO modified surface chemistries and demonstration of patterned cell response…\"; Biomaterials; 2004",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Micromachined bioreactor for in vitro cell self-assembly and 3D tissue formation",
+      "year": 2004,
+      "citation_raw": "Domansky, K., Sivaraman, A and Griffith, L.G.; \"Micromachined bioreactor for in vitro cell self-assembly and 3D tissue formation\"; Lab-on-a-chips for Cellomics: Micro and Nanotechnologies for Life Science (book chapter); 2004",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "A chemoselective approach to grafting biodegradable polyesters",
+      "year": 2005,
+      "citation_raw": "Taniguchi I, Mayes AM, Chan EWL, Griffith, L.G.; \"A chemoselective approach to grafting biodegradable polyesters\"; Macromolecules; 2005",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Education for Careers in Tissue Engineering and Regenerative Medicine",
+      "year": 2006,
+      "citation_raw": "Griffith, L.G., Swartz, M. Tranquillo, R.; \"Education for Careers in Tissue Engineering and Regenerative Medicine\"; Ann. Biomed. Eng.; 2006",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Macromonomer purification strategy for well-defined polymer amphiphiles incorporating poly(ethylene glycol) monomethacrylate…",
+      "year": 2006,
+      "citation_raw": "Taniguchi, I., Kuhlman, W.A., Griffith, L.G. and Mayes, A.M.; \"Macromonomer purification strategy for well-defined polymer amphiphiles incorporating poly(ethylene glycol) monomethacrylate…\"; Macromol. Rapid Comm.; 2006",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "3D Perfused Liver Microreactor Array in the Multiwell Cell Culture Plate Format",
+      "year": 2005,
+      "citation_raw": "Domansky, K., Inman, W., Serdy J., Griffith, L.G.; \"3D Perfused Liver Microreactor Array in the Multiwell Cell Culture Plate Format\"; Proceedings of the Ninth International Conference on Miniturized Systems for Chemistry and Life Sciences (µTAS); 2005",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Perfused Microreactors for Liver Tissue Engineering",
+      "year": null,
+      "citation_raw": "Domansky, K., Inman, W., Serdy J., Griffith, L.G.; \"Perfused Microreactors for Liver Tissue Engineering\"; Proceedings of the 27th International Conference of the IEEE Engineering in Medicine and Biology Society (EMBS)",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Chain conformations at the surface of a polydisperse comb co-polymer film",
+      "year": 2006,
+      "citation_raw": "Kuhlman, W., Olivetti, E.A., Griffith, L.G., Mayes, A.M.; \"Chain conformations at the surface of a polydisperse comb co-polymer film\"; Macromolecules; 2006",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Perfused Multiwell Tissue Culture Plates with Integrated Microfluidic System",
+      "year": 2006,
+      "citation_raw": "K. Domansky, W. Inman, J. Serdy, et al.; \"Perfused Multiwell Tissue Culture Plates with Integrated Microfluidic System\"; Proceedings of the 10th International Conference on Miniturized Systems for Chemistry and Life Sciences (µTAS); 2006",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Multiwell Cell Culture Plate Format with Integrated Microfluidic Perfusion System",
+      "year": 2006,
+      "citation_raw": "K. Domansky, W. Inman, J. Serdy, and L. G. Griffith; \"Multiwell Cell Culture Plate Format with Integrated Microfluidic Perfusion System\"; Proceedings of SPIE, Microfluidics, BioMEMS, and Medical Microsystems IV; 2006",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Design, modeling and fabrication of a constant-flow pneumatic pump",
+      "year": 2007,
+      "citation_raw": "W. Inman, K. Domansky, J. Serdy, B. Owens, D. Trumper, L.G. Griffith; \"Design, modeling and fabrication of a constant-flow pneumatic pump\"; J. Micromech. Microeng.; 2007",
+      "source_url": "https://lgglab.mit.edu/publications"
+    },
+    {
+      "title": "Tissue-Inducing Biomaterials",
+      "year": 1992,
+      "citation_raw": "Cima, L.G. and E.S. Ron, editors; \"Tissue-Inducing Biomaterials\" (book); MRS Symposium Proceedings, vol. 252; 1992",
+      "source_url": "https://lgglab.mit.edu/publications"
+    }
+  ]
 }

@@ -56,7 +56,7 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": "게시 목록 후보 페이지에서 인용 형태 항목이 5건 미만이라 논문 목록으로 쓰지 않음(프로필 경력·뉴스 문구 혼입 가능). 원본은 dropped_low_confidence에 보존.",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
   "dropped_low_confidence": [
     {
       "title": "11th International Congress on Advances in Civil Engineering, Istanbul, Turkey",
@@ -77,8 +77,24 @@
       "source_url": "https://meche.mit.edu/people/faculty/rohan@mit.edu"
     }
   ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 기계공학과 프로필의 Publications 항목이 비어 있고, 개인 페이지(web.mit.edu/abeyaratne)는 강의노트만 있어 공식 논문 목록을 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/rohan@mit.edu",
+        "result": "no list (Publications section empty)"
+      },
+      {
+        "url": "http://web.mit.edu/abeyaratne/lecture_notes.html",
+        "result": "no list (lecture notes only)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

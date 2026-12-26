@@ -2,22 +2,384 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Ajith Parlikad",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/aknp2",
+  "lab_name": "Distributed Information and Automation Laboratory (DIAL), Institute for Manufacturing",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/research/dial/",
   "publication_urls": [
+    "https://www.ifm.eng.cam.ac.uk/research/dial/publications",
     "https://www.eng.cam.ac.uk/profiles/aknp2",
     "http://www.ifm.eng.cam.ac.uk/people/aknp2/",
     "https://www.ifm.eng.cam.ac.uk/research/asset-management/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://www.ifm.eng.cam.ac.uk/people/aknp2/",
-    "Discovered Asset Management research group: https://www.ifm.eng.cam.ac.uk/research/asset-management/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 56건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. IfM의 DIAL 연구실 통합 논문 페이지(2003~2020)에서 Parlikad가 저자로 들어간 항목만 골라 2016~2020년 56편을 원문 그대로 옮김. 페이지 전체에서 Parlikad 항목은 약 126편 이상(추정)이며 2015년 이전 분량은 원문 그대로 받지 못해 제외했고, 2021년 이후 논문은 페이지에 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications",
+        "kind": "lab_site",
+        "total_on_page": 126,
+        "copied": 56,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/aknp2/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/aknp2/aknp2_publications.pdf",
+        "result": "no list; points to Google Scholar only"
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/asset-management/",
+        "result": "no list (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Hadjidemetriou, G.M., Xie, X., Parlikad, A. K. (2020) Predictive Group Maintenance Model for Networks of Bridges, Transportation Research Record: Journal of the Transportation Research Board",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "G.M, Sasidharan. M, Kouyialis. G, Parlikad, A.K (2020)The impact of government measures and human mobility trend on COVID-19 related deaths in the UK, Transportation Research Interdisciplinary Perspectives",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Herrera, M., Perez-Hernandez, M., Parlikad, A.K., Izquierdo, J. (2020) Multi-Agent Systems and Complex Networks: Review and Applications in Systems Engineering",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Ranasinghe, G., Lindgren, T., Girolami, M., Parlikad, A.K. (2020) A methodology for prognostics under the conditions of limited failure data availability, IEEE Access",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Petchrompo, S., Li, H., Erguido, A., Riches, C., & Parlikad, A. K. (2020) A value-based approach to optimising long-term maintenance plans for a multi-asset k-out-of-N system, Reliability Engineering & System Safety",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Proselkov Y., Herera M., Parlikad A., Brintrup A. (2020) Distributed Dynamic Measures of Criticality for Telecommunication Networks, SOHOMA, IFAC",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Proselkov, Y., Herera, M., Parlikad, A., Brintrup, A. (2020) Predicting criticality of agents using distributed weighted measures, International Workshop on Service Orientation in Holonic and Multi-Agent Manufacturing (SOHOMA), 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Herrera, M., Perez-Hernandez, M., Jain, A. K., Parlikad, A. K. (2020) Critical link analysis of a national internet backbone via dynamic perturbation, AMEST 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Jain, A.K., Chouksey, P., Parlikad, A.K., Lad, B.K. (2020) Distributed Diagnostics, Prognostics and Maintenance Planning: Realizing Industry 4.0, AMEST 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Lu, Q., Xie, X., Parlikad, A.K., Schooling, J., Konstantinou, E. (2020) From BIM Towards Digital Twin: The Motivation from Building Asset Management in O&M Phase, Institution of Civil Engineers: Smart Infrastructure and Construction",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Perez Hernandez, M., McFarlane, D., Herrera, M., Jain, A. K., Parlikad, A. K. (2020) Comparing Agent-based Control Architectures for Next Generation Telecommunication Network Infrastructures, 21st IFAC World Congress, Berlin, July 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Lu, Q., Xie, X., Rodenas-Herraiz, D., Parlikad, A.K., Schooling, J., An AR-based Inspection System for Monitoring Temperature Abnormalities in Daily O&M Management, ASCE Construction Research Congress 2020, Tempe, March 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Xie, X., Lu, Q., Parlikad, A.K., Puri, R., Reinforcement Learning Based Monitoring and Control of Indoor Carbon Dioxide Concentration Considering Occupation, ASCE Construction Research Congress 2020, Tempe, March 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "Hadjidemetriou, G., Xie, X., Parlikad, A.K., Predictive group maintenance for bridge portfolios, Transportation Research Board (TRB) 2020 Annual Meeting, Washington, D.C., January 12-16 2020",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Lu, Q., Parlikad, A.K., Woodall, P., Ranasinghe, G., Xie, X., Liang, Z., Konstantinou, E., Heaton, J., Schooling, J., Developing a dynamic digital twin at building and city levels: A case study of the West Cambridge campus, Journal of Management in Engineering, 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Liang, Z., Parlikad, A.K., Predictive group maintenance for multi-component multi-system networks, Reliability Engineering & System Safety, 2019, doi:10.1016/j.ress.2019.106704",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Heaton, J., Parlikad, A. K., & Schooling, J., Design and development of BIM models to support operations and maintenance, Computers in Industry, 111 (2019) 172-186, doi:10.1016/j.compind.2019.08.001",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Liang, Z., Liu, B., Xie, M., Parlikad, A.K., Condition-based Maintenance for Long-Life Assets with Exposure to Operational and Environmental Risks, International Journal of Production Economics, 2019, doi:10.1016/j.ijpe.2019.09.003",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Nochta, T., Wan, L., Lemanski, C., Schooling, J., Parlikad, A.K., Jin, Y., Digitalisation for Smarter Cities – Moving from a static to a dynamic view, Smart Infrastructure and Construction, 2019, doi:10.1680/jsmic.19.00001",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Salvador-Palau, A., Dhada, M.H., Bakliwal, K., Parlikad, A.K., An Industrial Multi-Agent System for real-time distributed collaborative prognostics, Engineering Applications of Artificial Intelligence, 85 (2019) 590-606, doi:10.1016/j.engappai.2019.07.013",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Salvador Palau, A., Dhada, M., Parlikad, A. K., Multi-Agent System architectures for collaborative prognostics, Journal of Intelligent Manufacturing, 30 (2019) 2999–3013, doi:10.1007/s10845-019-01478-9",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Heaton J., Parlikad A. K., Schooling J., A Building Information Modelling approach to the alignment of organisational objectives to Asset Information Requirements, Automation in Construction, 104 (2019) 14-26, doi:10.1016/j.autcon.2019.03.022",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Petchrompo, S., Parlikad, A.K., A review of asset management literature on multi-asset systems, Reliability Engineering & System Safety, 181 (2019) 181–201, doi:10.1016/j.ress.2018.09.009",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Heaton J., Parlikad A.K., A conceptual framework for the alignment of infrastructure assets to citizen requirements within a Smart Cities framework, Cities, 90 (2019) 32–41, doi:10.1016/j.cities.2019.01.041",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Crespo-Marquez, A., Macchi, M., Parlikad, A.K., Value-based and Intelligent Asset Management: Mastering the Asset Management Transformation in Industrial Plants and Equipment, Springer, 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Dhada, M.H., Salvador-Palau, A., Parlikad, A.K., Federated learning for collaborative prognosis, International Conference on Precision, Meso, Micro and Nano Engineering, Indore, December 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Jain, A.K., Dhada, M.H., Hernandez, M.P., Herrera, M., Parlikad, A.K., Influence of Imperfect Prognostics on Maintenance Decisions, International Conference on Precision, Meso, Micro and Nano Engineering, Indore, December 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Xie, X., Parlikad, A.K., Puri, R., A Neural Ordinary Differential Equations Based Approach to Demand Forecasting in Smart Grids, 10th IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids, Beijing, October 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Petchrompo, S., Parlikad, A. K., A Maintenance Scheduling Optimisation Model for Fleet Management, WCEAM, Singapore, 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Wang, X., Parlikad, A.K., Li, L., Imperfect Preventive Maintenance Models with Unpunctual Execution, 11th International Conference on Mathematical Methods in Reliability, Hong Kong, 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Lu, Q., Xie., X., Heaton, J., Parlikad, A.K., Schooling, J., From BIM towards Digital Twin: Strategy and Future Development for Smart Asset Management, 9th SOHOMA Workshop, Valencia, 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Lu, Q., Parlikad, A. K., Woodall, P., Don Ranasinghe, G., Heaton, J., Developing a Dynamic Digital Twin at a Building Level: Using Cambridge Campus as a Case Study, International Conference on Smart Infrastructure and Construction (ICSIC), 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "Don Ranasinghe G., Parlikad A. K., Generating Real-valued Failure Data for Prognostics Under the Conditions of Limited Data Availability, IEEE International Conference on Prognostics and Health Management, 2019",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "A Markovian Model for Power Transformer Maintenance",
+      "year": null,
+      "citation_raw": "Liang, Z., Parlikad, A.K., \"A Markovian Model for Power Transformer Maintenance,\" International Journal of Electrical Power and Energy Systems (Accepted).",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "A Social Network of Collaborating Industrial Assets",
+      "year": null,
+      "citation_raw": "Li, H., Salvador-Palau, A., Parlikad, A.K., \"A Social Network of Collaborating Industrial Assets,\" Proceedings of the IMechE Part O: Journal of Risk and Reliability (Accepted).",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "Salvador-Palau, A., Liang, Z., Lutgehetmann, D., Parlikad, A.K., Collaborative Prognostics in Social Asset Networks, Future Generation Computer Systems, 2018. https://doi.org/10.1016/j.future.2018.02.011",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "A Bibliographic Review of Trends in the Application of 'Criticality' Towards the Management of Engineered Assets",
+      "year": 2018,
+      "citation_raw": "J. Adams, A. Parlikad, J. Amadi-Echendu, A Bibliographic Review of Trends in the Application of 'Criticality' Towards the Management of Engineered Assets, in: J. Mathew, C.W. Lim, L. Ma, D. Sands, M.E. Cholette, P. Borghesani (Eds.), Lecture Notes in Mechanical Engineering, Springer, Cham, 2018: pp. 11–21. doi:10.1007/978-3-319-95711-1_2.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Structuring data for intelligent predictive maintenance in asset management",
+      "year": 2018,
+      "citation_raw": "Aremu, O., Salvador-Palau, A., Hyland-Wood, D., McAree, P.R., Parlikad, A.K., \"Structuring data for intelligent predictive maintenance in asset management,\" In Proc. 16th IFAC Symposium on Information Control Problems in Manufacturing (INCOM), Bergamo, June 2018.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "A multi-agent system architecture to implement collaborative learning for social industrial assets",
+      "year": 2018,
+      "citation_raw": "Dhada, M.H., Bakliwal, K.K., Salvador-Palau, A., Parlikad, A.K., Lad, B.K., \"A multi-agent system architecture to implement collaborative learning for social industrial assets,\" In Proc. 16th IFAC Symposium on Information Control Problems in Manufacturing (INCOM), Bergamo, June 2018.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "Salvador-Palau, A., Bakliwal, K.K., Dhada, M.H., Pearce, T., Parlikad, A.K., Recurrent Neural Networks for real-time distributed collaborative prognostics, In Proc. IEEE International Conference on Prognostics and Health Management, Seattle, June 2018.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": null,
+      "year": null,
+      "citation_raw": "Heaton, J., Parlikad, A.K., Top-down Practical Methodology for the Development of Asset Information Requirements, In Proc. 13th World Congress in Engineering Asset Management, Stavanger, 201.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Condition-based maintenance for systems with aging and cumulative damage based on proportional hazards model",
+      "year": 2017,
+      "citation_raw": "Liu, B., Xie, M., Liang, Z., Parlikad, A.K., \"Condition-based maintenance for systems with aging and cumulative damage based on proportional hazards model,\" Reliability Engineering and System Safety, Volume 168, pp. 200-209, 2017.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "On fault propagation in deterioration of multi-component systems",
+      "year": 2017,
+      "citation_raw": "Liang, Z., Rasmekomen, N., Srinivasan, R., Parlikad, A.K., \"On fault propagation in deterioration of multi-component systems,\" Reliability Engineering and System Safety, Volume 162, pp. 72-80, 2017.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Capability Assessment of Army Spare Parts Replenishment System: Suitability for a Dynamic Time Separated Lean-Agile Supply",
+      "year": 2017,
+      "citation_raw": "Sharma, P., Kulkarni, M., Parlikad, A.K., \"Capability Assessment of Army Spare Parts Replenishment System: Suitability for a Dynamic Time Separated Lean-Agile Supply,\" Benchmarking: an International Journal, Volume 24, Issue 5, 2017.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "An approach to value based infrastructure asset management",
+      "year": 2017,
+      "citation_raw": "Srinivasan, R., Parlikad, A.K., \"An approach to value based infrastructure asset management,\" Infrastructure Asset Management, Volume 4, Issue 3, 2017.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "A bibliographic review of trends in the application of 'criticality' towards the management of engineered assets",
+      "year": 2017,
+      "citation_raw": "Adams, J., Parlikad, A.K., Amadi-Echendu, J., \"A bibliographic review of trends in the application of 'criticality' towards the management of engineered assets,\" In Proc. 12th World Congress in Engineering Asset Management, Brisbane, August 2017.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Study of dynamic workload assignment strategies on production performance",
+      "year": 2017,
+      "citation_raw": "Li, H., Parlikad, A.K., \"Study of dynamic workload assignment strategies on production performance,\" In Proc. 20th IFAC World Congress, Toulouse, July 2017.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Towards the futureproofing of UK infrastructure",
+      "year": 2016,
+      "citation_raw": "Masood, T., McFarlane, D.C., Parlikad, A.K., Ellis, A., Dora, J., Schooling, J., \"Towards the futureproofing of UK infrastructure,\" Infrastructure Asset Management, 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Condition-Based Maintenance of Multi-Component Systems with Degradation State-Rate Interactions",
+      "year": 2016,
+      "citation_raw": "Rasmekomen, N., Parlikad, A.K., \"Condition-Based Maintenance of Multi-Component Systems with Degradation State-Rate Interactions,\" Reliability Engineering and System Safety, Volume 148, pp. 1-10, 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Evaluation Criteria for Information Quality Research",
+      "year": 2016,
+      "citation_raw": "Woodall, P., Borek, A., Parlikad, A.K., \"Evaluation Criteria for Information Quality Research,\" International Journal of Information Quality, Volume 4, Issue 2, pp. 124-148, 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Notion and Discussion of a Dynamic Criticality Concept",
+      "year": 2016,
+      "citation_raw": "Adams, J., González-Prida, V., Parlikad, A., Shambhu, J., Guillen, A., Crespo, A.; \"Notion and Discussion of a Dynamic Criticality Concept,\" In Proc. 50th ESReDA Seminar on Safety and reliability enhancement throughout Europe, Sevilla, May 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Towards dynamic criticality-based maintenance strategy for industrial assets",
+      "year": 2016,
+      "citation_raw": "Adams, J., Srinivasan, R., Parlikad, A.K., Gonzalez-Prida, V., Crespo, A.M., \"Towards dynamic criticality-based maintenance strategy for industrial assets,\" 3rd IFAC Workshop on Advanced Maintenance Engineering, Service and Technology, Biarritz, Oct 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Social Internet of Industrial Things for Industrial and Manufacturing Assets",
+      "year": 2016,
+      "citation_raw": "Li, H., Parlikad, A.K., \"Social Internet of Industrial Things for Industrial and Manufacturing Assets,\" 3rd IFAC Workshop on Advanced Maintenance Engineering, Service and Technology, Biarritz, Oct 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Information futureproofing assessment for infrastructure assets",
+      "year": 2016,
+      "citation_raw": "Masood, T., Yilmaz, G., McFarlane, D.C., Parlikad, A.K., Harwood, K., Dunn, R., \"Information futureproofing assessment for infrastructure assets,\" 1st International conference on Smart Infrastructure and Construction, Cambridge, June 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Challenges in Infrastructure Asset Management",
+      "year": 2016,
+      "citation_raw": "Parlikad, A.K., Jafari, M., \"Challenges in Infrastructure Asset Management,\" 3rd IFAC Workshop on Advanced Maintenance Engineering, Service and Technology, Biarritz, Oct 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    },
+    {
+      "title": "Value-based maintenance prioritization for a portfolio of bridges",
+      "year": 2016,
+      "citation_raw": "Srinivasan, R., Parlikad, A.K., \"Value-based maintenance prioritization for a portfolio of bridges,\" 1st International conference on Smart Infrastructure and Construction, Cambridge, June 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/dial/publications"
+    }
+  ]
 }

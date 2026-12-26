@@ -10,18 +10,21 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00734?ST_EMAILID=james.wang",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/James-Wang",
-      "identity_evidence": "Prof James Wang",
-      "affiliation_evidence": "Professor (Practice), School of Mechanical & Aerospace Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Prof James Wang, MAE 실무교수, eVTOL·드론)은 '논문 40편 이상'만 언급하고 목록이 없음. 검색 결과는 뉴스 기사뿐이라 공식 논문 목록을 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00734?ST_EMAILID=james.wang",
+        "result": "profile only (Professor (Practice), eVTOL; says 40+ technical papers, 6 patents; no list)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

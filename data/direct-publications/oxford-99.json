@@ -2,37 +2,119 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Stephen Roberts",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/stephen-roberts",
+  "lab_name": "Machine Learning Research Group",
+  "lab_url": "https://www.robots.ox.ac.uk/~parg/",
   "publication_urls": [
+    "https://www.some.ox.ac.uk/?p=2008",
     "https://eng.ox.ac.uk/people/stephen-roberts",
     "https://www.robots.ox.ac.uk/~parg/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 서머빌 칼리지 공식 프로필의 논문 12건(모두 2021년)을 복사함. 연구그룹 사이트(robots.ox.ac.uk/~parg)는 robots.txt 때문에 읽지 못함. 원문이 항목을 붙여 써서 저자/제목 경계로 나눔.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.some.ox.ac.uk/?p=2008",
+        "kind": "department_profile",
+        "total_on_page": 12,
+        "truncated": false,
+        "copied": 12
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/stephen-roberts",
+        "result": "no list"
+      },
+      {
+        "url": "https://www.robots.ox.ac.uk/~parg/",
+        "result": "robots.txt로 읽기 도구 차단"
+      },
+      {
+        "url": "https://www.research.ox.ac.uk/researchers/stephen-roberts",
+        "result": "no list (뉴스 기사 0건)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": [
-        {
-          "text": "Machine Learning Research Group",
-          "url": "https://www.robots.ox.ac.uk/~parg/"
-        }
-      ]
+      "title": "Slow Momentum with Fast Reversion: A Trading Strategy Using Deep Learning and Changepoint Detection",
+      "year": 2021,
+      "citation_raw": "Kieran Wood, Stephen Roberts, Stefan Zohren (2021). Slow Momentum with Fast Reversion: A Trading Strategy Using Deep Learning and Changepoint Detection. https://arxiv.org/abs/2105.13727",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/stephen-roberts",
-        "visible_name_line": "Stephen Roberts FIET FREng CEng CPhys",
-        "following_lines": [
-          "PROFESSOR",
-          "Professor of Machine Learning"
-        ]
-      }
+      "title": "Enhancing Cross-Sectional Currency Strategies by Ranking Refinement with Transformer-based Architectures",
+      "year": 2021,
+      "citation_raw": "Daniel Poh, Bryan Lim, Stefan Zohren and Stephen Roberts. (2021). Enhancing Cross-Sectional Currency Strategies by Ranking Refinement with Transformer-based Architectures. https://arxiv.org/abs/2105.10019",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Hierarchical Indian Buffet Neural Networks for Bayesian Continual Learning",
+      "year": 2021,
+      "citation_raw": "Samuel Kessler, Vu Nguyen, Stefan Zohren, Stephen Roberts (2021). Hierarchical Indian Buffet Neural Networks for Bayesian Continual Learning. Proceedings of UAI 2021. (to appear). https://arxiv.org/pdf/1912.02290.pdf",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Towards Tractable Optimism in Model-Based Reinforcement Learning",
+      "year": 2021,
+      "citation_raw": "Aldo Pacchiano, Philip Ball, Jack Parker-Holder, Krzysztof Choromanski, Stephen Roberts (2021). Towards Tractable Optimism in Model-Based Reinforcement Learning. Proceedings of UAI 2021. (to appear). https://arxiv.org/abs/2006.11911",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Augmented World Models Facilitate Zero-Shot Dynamics Generalization From a Single Offline Environment",
+      "year": 2021,
+      "citation_raw": "Philip J. Ball, Cong Lu, Jack Parker-Holder, Stephen Roberts (2021). Augmented World Models Facilitate Zero-Shot Dynamics Generalization From a Single Offline Environment. ICML (to appear). https://arxiv.org/abs/2104.05632",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Broad Learning Robust Semi-active Structural Control: a Nonparametric Approach",
+      "year": 2021,
+      "citation_raw": "Kuok, S.C., and Roberts S.J. and Girolami, M. and Yuen, K.-V. (2021). Broad Learning Robust Semi-active Structural Control: a Nonparametric Approach. Mechanical Systems and Signal Processing, (in press).",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Cumulation, Crash, Coherency: A Cryptocurrency Bubble Wavelet Analysis",
+      "year": 2021,
+      "citation_raw": "Wolfgang Fruehwirt, Leonhard Hochfilzer, Leonard Weydemann, Stephen Roberts (2021). Cumulation, Crash, Coherency: A Cryptocurrency Bubble Wavelet Analysis. Finance Research Letters.",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Recurrent neural network structures for learning control valve behaviour",
+      "year": 2021,
+      "citation_raw": "Camilla Sterud, Signe Moe, Mads Valentin Bram, Stephen Roberts and Jan Calliess (2021). Recurrent neural network structures for learning control valve behaviour. Automation, Robotics & Communications for Industry 4.0 (ARCI' 2021)",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Learning Bijective Feature Maps for Linear ICA",
+      "year": 2021,
+      "citation_raw": "Alexander Camuto, Matthew Willetts, Brooks Paige, Chris Holmes and Stephen Roberts (2021). Learning Bijective Feature Maps for Linear ICA. Proceedings of AISTATS 2021 (to appear). https://arxiv.org/pdf/2002.07766.pdf",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Towards a Theoretical Understanding of the Robustness of Variational Autoencoders",
+      "year": 2021,
+      "citation_raw": "Alexander Camuto, Matthew Willetts, Stephen Roberts, Chris Holmes, Tom Rainforth (2021). Towards a Theoretical Understanding of the Robustness of Variational Autoencoders. Proceedings of AISTATS 2021 (to appear). https://arxiv.org/pdf/2007.07365.pdf",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Improving VAEs' Robustness to Adversarial Attack",
+      "year": 2021,
+      "citation_raw": "Matthew Willetts, Alexander Camuto, Tom Rainforth, Stephen Roberts, Chris Holmes (2021). Improving VAEs' Robustness to Adversarial Attack. Proceedings of ICLR 2021 (to appear), https://arxiv.org/abs/1906.00230",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
+    },
+    {
+      "title": "Optimal pricing in black box producer-consumer Stackelberg games using revealed preference feedback",
+      "year": 2021,
+      "citation_raw": "A. Aprem and S. Roberts (2021). Optimal pricing in black box producer-consumer Stackelberg games using revealed preference feedback. Neurocomputing. (to appear)",
+      "source_url": "https://www.some.ox.ac.uk/?p=2008"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

@@ -5,19 +5,83 @@
   "lab_name": null,
   "lab_url": "https://cde.nus.edu.sg/me/staff/kumar-a-senthil-2/",
   "publication_urls": [
+    "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
     "https://cde.nus.edu.sg/me/staff/kumar-a-senthil-2/"
   ],
   "source_page_manifest": [],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: A Senthil KUMAR",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile.",
-    "Candidate official CORE lab rejected after People identifies Zhang Hongying as PI. A Senthil Kumar own lab publication site remains unresolved; not a completed full-site attempt."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_browser_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 6건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NUS 대학원 지도교수 페이지의 논문 목록(자바스크립트, 494건·83쪽)을 브라우저로 열어 첫 쪽 6건을 옮김. 첫 쪽 논문은 화학 주제가 많아 같은 이름의 다른 연구자 논문이 섞였을 가능성이 있음(페이지에 실린 그대로 기록). 일부 수집.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+        "kind": "institutional_repository",
+        "total_on_page": 494,
+        "copied": 6,
+        "truncated": true,
+        "via": "browser"
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/kumar-a-senthil-2/",
+        "result": "no list (Google Scholar link only)"
+      },
+      {
+        "url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+        "result": "js_only (NUS Graduate School advisor page shows 'Publications (494)' heading but entries not in static HTML)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Green synthesis of carbon quantum dots from teak leaves biomass for in situ precipitation and regenerative-removal of methylene blue-dye.",
+      "year": 2025,
+      "citation_raw": "Basha Zakriya Waseem, Kumar Annamalai Senthil, Muniraj Sarangapani. Green synthesis of carbon quantum dots from teak leaves biomass for in situ precipitation and regenerative-removal of methylene blue-dye.. Environmental science and pollution research international ·32(49):28143-28158 (Oct 2025)",
+      "source_url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+      "publication_type": "Journal Article"
+    },
+    {
+      "title": "Bioengineered Nickel Oxide Nanofabrication for Energy Storage Systems, Degradation of Refractory Water Toxicity, and Antibacterial Study",
+      "year": 2024,
+      "citation_raw": "Meena Jayaprakash, Dinakaran Anusha, Kumaraguru N, veerappa N Sami, Shin Paik‐kyun, Tatsugi Jiro, Kumar Annamalai Senthil, Santhakumar Kannappan. Bioengineered Nickel Oxide Nanofabrication for Energy Storage Systems, Degradation of Refractory Water Toxicity, and Antibacterial Study. ChemistrySelect ·9(37) ·Wiley (Oct 2024)",
+      "source_url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+      "publication_type": "Journal Article"
+    },
+    {
+      "title": "Optimization of the dosage of ZnO photocatalyst for the degradation of sunlight driven multi dose organic dye brilliant green",
+      "year": 2024,
+      "citation_raw": "Vinodha S, Suganya M, Shanmugam N, Senthil Kumar Annamalai, Rajarajan M. Optimization of the dosage of ZnO photocatalyst for the degradation of sunlight driven multi dose organic dye brilliant green. Journal of the Indian Chemical Society ·101(10):101328-101328 ·Elsevier BV (Oct 2024)",
+      "source_url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+      "publication_type": "Journal Article"
+    },
+    {
+      "title": "A sustainable redox-active electrocatalyst utilizing natural quercetin-infused MWCNT for ultra-sensitive detection of environmental Cr(VI) contaminants",
+      "year": 2024,
+      "citation_raw": "Monisha Sugumar, Kumar Annamalai Senthil. A sustainable redox-active electrocatalyst utilizing natural quercetin-infused MWCNT for ultra-sensitive detection of environmental Cr(VI) contaminants. Chemical Engineering Journal ·487:150381-150381 ·Elsevier BV (May 2024)",
+      "source_url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+      "publication_type": "Journal Article"
+    },
+    {
+      "title": "FEM simulation of porous TiO2 nanotube electrodes for supercapacitors",
+      "year": 2024,
+      "citation_raw": "Harish S, Keerthika R, Kumar A Senthil, Sathyakam P Uma. FEM simulation of porous TiO2 nanotube electrodes for supercapacitors. AIP Conference Proceedings ·3031(1) ·AIP Publishing (Apr 2024)",
+      "source_url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+      "publication_type": "Conference Paper"
+    },
+    {
+      "title": "Redox-active green-electrode: Plant-extract based rutin and caffeic acid functionalized MWCNT for scanning electrochemical microscopy imaging and selective electrocatalytic oxidative sensing of dopamine",
+      "year": 2024,
+      "citation_raw": "Monisha Sugumar, Kumar Annamalai Senthil. Redox-active green-electrode: Plant-extract based rutin and caffeic acid functionalized MWCNT for scanning electrochemical microscopy imaging and selective electrocatalytic oxidative sensing of dopamine. Green Analytical Chemistry ·8:100099-100099 ·Elsevier BV (Mar 2024)",
+      "source_url": "https://nusgs.nus.edu.sg/thesis-advisors/mpeask",
+      "publication_type": "Journal Article"
+    }
+  ]
 }

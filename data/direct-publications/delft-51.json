@@ -3,13 +3,31 @@
   "university_key": "delft",
   "pi": "J. Klein",
   "lab_name": null,
-  "lab_url": null,
+  "lab_url": "https://www.tudelft.nl/staff/j.klein/",
   "publication_urls": [],
-  "accessed_at": "2026-11-11T13:56:24.293Z",
-  "coverage_notes": [
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 직원 페이지 404. 이니셜만으로는 3mE 소속 J. Klein을 특정할 수 없었고(검색에선 S.A. Klein 등 다른 인물만 나옴), 공식 목록을 찾지 못함.",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.tudelft.nl/staff/j.klein/",
+        "result": "404 (per batch)"
+      },
+      {
+        "url": "WebSearch: tudelft.nl staff j.klein Klein 3mE professor",
+        "result": "only other Kleins found (e.g. S.A. Klein); no J. Klein in 3mE identified"
+      }
+    ],
+    "identity_ok": false
+  },
+  "papers": [],
+  "previous_coverage_notes": [
     "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
     "Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL."
-  ],
-  "status": "blocked",
-  "papers": []
+  ]
 }

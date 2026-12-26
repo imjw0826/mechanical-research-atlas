@@ -10066,11 +10066,11 @@ AI-based Design Optimization Laboratory · 논문·원고 269건 · 기타 성�
 
 ## KAIST — 이필승 LEE, Phill-Seung
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+CMSS (Computational Mechanics and Structural Systems) Laboratory · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-12T14:25:28.765068+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 연구실 사이트 접속 불가(서버 무응답)
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. 이필승 교수 CMSS 연구실 사이트에 논문 118건짜리 Publications 페이지가 있으나, 글 가져오기와 브라우저 모두 연결 시간 초과로 열리지 않음(2026-12-26).
 
 출처: <http://cmss.kaist.ac.kr/>
 
@@ -10911,13 +10911,95 @@ Applied Fluid Mechanics Laboratory · 논문·원고 81건 · 기타 성과 0건
 
 ## KAIST — 경기욱 KYUNG, Ki-Uk
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+HRI Lab · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T14:25:28.765068+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 연구실 사이트가 403 Forbidden 반환
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 이전에 403이던 경기욱 교수 HRI Lab 사이트가 이번엔 읽혀서, International Journal 게시판 1/5쪽의 20건(2026~2024)을 복사함. 나머지 2~5쪽은 주소를 확인하지 못해 미수집.
+
+출처: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
 
 출처: <http://irobot.kaist.ac.kr/>
+
+1. Kim, JS; Ma. JH; Lee. NH; Kyung, KU | Hybrid Haptic Simulator for Virtual Car Door Interactions: Development and Evaluation | IEEE Transactions on Systems, Man, and Cybernetics: Systems | 2026
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Chung,C; Lim, S; Kyung, KU | PofTac: A Robust Plastic Optical Fiber-based Tactile Sensor for Shared Human-Robot Tactile Sensing | IEEE Robotics and Automation Letters | 2026
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Ma, JH; Nam, JS; Lee, NH; Kyung, KU | Thin-film dynamic friction modulator interfaced with PVC-gel charge accumulator for variable clutching of robotic systems | Advanced Composites and Hybrid Materials | 2026
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Youn, JH; Kyung, KU | Compact 3-DOF Flexible Milli-Manipulator Driven by Dielectric Elastomer Actuators | IEEE Robotics and Automation Letters | 2026
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Yi, Y; Kim, J; Kim, Y; Kyung, KU | A Ceiling Mobile Robot for Exploring Corrugated Shipping Container | IEEE/ASME Transactions on Mechatronics | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Chung, C; Mun, H; Atashzar, SF; Kyung, KU | Optical Fiber-Based Versatile Wearable Force Myography System: Application to Human–Robot Interaction | Advanced Intelligent Systems | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Mun, H; Jeong, SM; Lim, S; Jung S; Kyung, KU | STEM: A Soft Tactile Electromagnetic Actuator for Multimodal Haptic Feedback in Virtual Environments | IEEE Robotics and Automation Letters | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Awan, M. I; Raza, A; Hassan, W; Kyung, KU; Jeon, SH | Quantifying Haptic Affection of Car Door through Data-Driven Analysis of Force Profile | IEEE Access | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Park, J; Han, J; Yang, TH; Kyung, KU | Programmable Localized Surface Haptic Feedback Achieved Through Seamless Transparent Panel | IEEE Transactions on Industrial Electronics | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Han, JM; Kwon, DS; Kyung, KU | A Novel Hybrid Ureteroscope Tracking for Robotic-assisted Retrograde Intrarenal Surgery via Recognition of Pathway with Lumen Identification | IEEE Robotics and Automation Letters | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Youn, JH; Jang, SY; Hwang IW; Qibing PEI; Yun, SR; Kyung, KU | Skin-attached haptic patch for versatile and augmented tactile interaction | Science Advances | 2025
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Jang, SY; Cho, MJ; Kim, H; Choi, MJ; Mun, SC; Youn, JH; Park, JH; Hwang, GW; Hwang, IW; Yun, SR; Kyung, KU | Dynamically reconfigurable shape-morphing and tactile display via hydraulically coupled mergeable and splittable PVC gel actuator | Science Advances | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Kim, M; Cho, MJ; Chung, C; Kyung, KU | Stretchable, transparent and multifunctional PVC-gel heater: a novel approach to skin-mountable, wearable thermal devices | npj Flexible Electronics | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Cho, MJ; Yi, Y; Kyung, KU | Tension Maintenance Mechanism for Control Consistency of Twisted String Actuation-Based Hyper-Redundant Manipulator | IEEE Robotics and Automation Letters | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Ma, J; Kim, JS; Kyung, KU | A Hybrid Haptic Device for Virtual Car Door Interactions: Design and Implementation | IEEE Robotics and Automation Letters | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Hwang, G; Nam, J; Kim, M; Diaz Cortes, DS; Kyung, KU | Protective and Collision-Sensitive Gel-Skin: Visco-Elastomeric Polyvinyl Chloride Gel Rapidly Detects Robot Collision by Breaking Electrical Charge Accumulation Stability | Advanced Intelligent Systems | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Yi, Y; Youn, JH; Kim, JS; Kwon, DS; Kyung, KU | Real-Time Shape Estimation of Hyper-Redundant Manipulator using Coiled Fiber Sensors | Soft Robotics | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Mun, H; Cortes DSD; Youn, JH; Kyung, KU | Multi-Degree-of-Freedom Force Sensor Incorporated into Soft Robotic Gripper for Improved Grasping Stability | Soft Robotics | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Youn, JH; *Koh, JS; *Kyung, KU | Soft polymer-actuated compliant microgripper with adaptive vibration-controlled grasp and release | Soft Robotics | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
+
+1. Jeong, J; Cho, M; Kyung, KU | Soft Artificial Muscle based on Pre-detwinned Shape Memory Alloy Spring Actuator achieving High Passive Assistive Torque for Wearable Robot | Soft Robotics | 2024
+
+    게시 페이지: <https://irobot.kaist.ac.kr/bbs/board.php?bo_table=INTERNATIONAL_JOURNAL>
 
 ## KAIST — 공경철 KONG, Kyoungchul
 
@@ -11617,13 +11699,215 @@ Applied Fluid Mechanics Laboratory · 논문·원고 81건 · 기타 성과 0건
 
 ## KAIST — 박용화 PARK, Yong-Hwa
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Human-Machine Interaction Laboratory (HUMAN LAB) · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T14:25:28.765068+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 연구실 사이트 접속 불가(서버 무응답)
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 이전에 응답이 없던 박용화 교수 HUMAN LAB 사이트가 이번엔 읽혀서, International Journal 페이지 66건 중 번호 66~17번 50건(2026~2015)을 복사함.
+
+출처: <https://human.kaist.ac.kr/sub04_01.html>
 
 출처: <https://human.kaist.ac.kr/>
+
+1. Junki Hong, Bomi Lee, Adelle Ria Persad, Hyunwoo Song, Changhee Min, Jae-Hak Jeong, Alireza Doostan, Yong-Hwa Park | Robust prediction of parameterized cardiovascular hemodynamics using deep operator networks with time normalization | Computer Methods and Programs in Biomedicine | 2026
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jeongmin Kim, Jin Kim, Manhee Cho, Yeonghwan Kim, Bong-gook Kang, Yong-Hwa Park | Three-dimensional measurement of ship blocks using a multi-vision system with weighted generic calibration | Ocean Engineering | 2026
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. K.C. Park, J.A. Gonzaelez, S.J. Shin, S.H. Kang, M.H. Hwang, J.G. Kim, M.F. Baqir, J.H. Hang, R.W. Hagos, S.C. Lee, Y.H. Park, H.J. Kim, K.K. Maute, C.A. Felippa | Solving FEM models without assembly: Its promise and challenge | Computer Methods in Applied Mechanics and Engineering | 2026
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Wonjun Yi, Wonho Jung, Heyonu Nam, Kangmin Jang, Yong-Hwa Park | Multi-output classification using a cross-talk architecture for compound fault diagnosis of motors in partially labeled condition | Mechanical Systems and Signal Processing | 2026
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Wonho Jung, Junho Kim, Kangmin Jang, Sung-Hyun Yun, Daeguen Lim, Minje Jin, Yong-Hwa Park | Vibration, current, torque, RPM dataset for multiple fault conditions in industrial-scale electric motors under randomized speed and load variations | Data in Brief | 2025
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Hyeonuk Nam, Seong-Hu Kim, Deokki Min, Byeong-Yun Ko, Yong-Hwa Park | Towards Understanding of Frequency Dependence on Sound Event Detection | IEEE Transactions on Audio, Speech and Language Processing | 2025
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Byeong-Yun Ko, Deokki Min, Hyeonuk Nam, Yong-Hwa Park | DNN-Based HRIRs Identification With a Continuously Rotating Speaker Array | IEEE Transactions on Instrumentation and Measurement | 2025
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Junki Hong, Bomi Lee, Adelle Ria Persad, Hyunwoo Song, Changhee Min, Jae-Hak Jeong, Yong-Hwa Park | Correlation analysis of arterial pressure waveform morphology similarity and relative pulse transit time using cardiovascular hardware simulator and hemodynamic model | Computers in Biology and Medicine | 2025
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Dae-Guen Lim, Gil-Yong Lee, Yong-Hwa Park | Application of DeepONet to predict transient drop motion of the control rod in real-time | Nuclear Engineering and Technology | 2025
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Hyeonuk Nam, Yong-Hwa Park | Coherence-based phonemic analysis on the effect on reverberation to practical automatic speech recognition | Applied Acoustics | 2025
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Sungjin Cheong, Wonho Jung, Yoon Seop Lim, Yong-Hwa Park | Thermal-Infrared Remote-Target Detection System for Maritime Rescue Using 3-D Game-Based Data Augmentation With GAN | IEEE Transactions on Geoscience and Remote Sensing | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. K.C. Park, C.A. Felippa, S.H. Kang, J.A. González, S.J. Shin, Y.H. Park, J.G. Kim | A partitioned flexibility (PartFlex) method for structural analysis | Computer Methods in Applied Mechanics and Engineering | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Dae-Guen Lim, Gil-Yong Lee, Nam-Gyu Park, Yong-Hwa Park | A computational framework for drop time assessment of a control element assembly under fuel assembly deformations with fluid-structure interaction and frictional contact | Nuclear Engineering and Technology | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Kang-Jae Park, Gil-Yong Lee, Jae-Hak Jeong, Yong-Hwa Park | Validation of the added mass effect in the narrow gaps of nuclear reactor pressure vessels | Journal of Sound and Vibration | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jeongmin Kim, Jaeduck Lee, Yong-Hwa Park | Highly accurate three-dimensional measurement of large structures using multiple stereo vision with improved two-step calibration algorithm | Measurement | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Gil-Yong Lee, Kang-Jae Park, Dae-Guen Lim, Yong-Hwa Park | Model order reduction based on low-rank approximation for parameterized eigenvalue problems in structural dynamics | Journal of Sound and Vibration | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Wonho Jung, Sung-Hyun Yun, Yong-Hwa Park | Vibration, and temperature run-to-failure dataset of ball bearing for prognostics | Data in Brief | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Kun Woo Ko, Taehoon Lee, Jae-Hak Jeong, Yeonteak Lee, Ikjin Kim, Jungmok Seo, Yong-Hwa Park, Jin-Oh Kim, Steve Park | Hydrogel Ink for 3D Printing with High and Widely Tunable Mechanical Properties via the Salting-Out Effect | Advanced Materials Technologies | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jae-Hak Jeong, Bomi Lee, Junki Hong, Changhee Min, Adelle Ria Persad, Tae-Heon Yang, Yong-Hwa Park | Cardiovascular hardware simulator and artificial aorta-generated central blood pressure waveform database according to various vascular age for cardiovascular health monitoring applications | Computers in Biology and Medicine | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jaeduck Lee, Kang-Jae Park, Yong-Hwa Park | Enhanced video motion magnification utilizing envelop shift for vision-based vibration measurements | IEEE Transactions on Instrumentation and Measurement | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Dae-Guen Lim, Gil-Yong Lee, Yong-Hwa Park | Proper generalized decomposition-based iterative enrichment process combined with shooting method for steady-state forced response analysis of nonlinear dynamical systems | Computational Mechanics | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Seong-Hu Kim, Hyeonuk Nam, Sang-Min Choi, Yong-Hwa Park | Real-Time Sound Recognition System for Human Care Robot Considering Custom Sound Events | IEEE Access | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Hyewon Yoo, Jae Woong Bae, Jae-Hak Jeong, Yong-Hwa Park | Feasibility study on person identification utilizing frequency response functions of human fingers | Journal of Sound and Vibration | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Dong-Geun Lee, Kwan Chul Lee, J.-W. Juhn, Jae-seok Lee, Jayhyun Kim, SooHwan Park, Michael Lehnen, Yong-Hwa Park, Jae-Hak Jeong, aebeom Yim | Development of the upgraded single crystal dispersion interferometer (SCDI-U) and its first measurements of the line integrated electron densities in KSTAR during shattered pellet injections | Nuclear Fusion | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Sung-Hyun Lee, Yoon-Seop Lim, Wook-Hyeon Kown, Yong-Hwa Park | Automatic Internal Stray Light Calibration of AMCW Coaxial Scanning LiDAR Using Black and White Image Patterns | IEEE Transactions on Instrumentation and Measurement | 2024
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. K. C. Park, J. A. González, Y. H. Park, S. J. Shin, J. G. Kim, K. K. Maute, C. Farhat, C. A. Felippa | Displacement-based partitioned equations of motion for structures: Formulation and proof-of-concept applications | International Journal for Numerical Methods in Engineering | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Byeong-Yun Ko, Gyeong-Tae Lee, Hyeonuk Nam, Yong-Hwa Park | PRTFNet: HRTF Individualization for Accurate Spectral Cues Using a Compact PRTF | IEEE Access | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Sung-Hyun Lee, Yoon-Seop Lim, Wook-Hyeon Kwon, Yong-Hwa Park | Multipath Interference Suppression of Amplitude-Modulated Continuous Wave Coaxial-Scanning LiDAR Using Model-Based Synthetic Data Learning | IEEE Sensors Journal | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Seong-Hu Kim, Hyeonuk Nam, Yong-Hwa Park | Analysis-Based Optimization of Temporal Dynamic Convolutional Neural Network for Text-Independent Speaker Verification | IEEE Access | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Wonho Jung, Seong-Hu Kim, Sung-Hyun Yun, Jaewoong Bae, Yong-Hwa Park | Vibration, acoustic, temperature, and motor current dataset of rotating machine under varying operating conditions for fault diagnosis | Data in Brief | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Wonho Jung, Sung-Hyun Yun, Yoon-Seop Lim, Sungjin Cheong, Yong-Hwa Park | Vibration and current dataset of three-phase permanent magnet synchronous motors with stator faults | Data in Brief | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Peter Risby Andersen, Gyeong-Tae Lee, Daniel Gert Nielsen, Junghwan Kook, Vicente Cutanda Henriquez, Niels Aage, Yong-Hwa Park | Experimental characterization of a shape optimized acoustic lens: Application to compact speakerphone design | Journal of the Acoustical Society of America | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Gil-Yong Lee, Yong-Hwa Park | A proper generalized decomposition-based harmonic balance method with arc-length continuation for nonlinear frequency response analysis | Computers & Structures | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Sung-Hyun Lee, Wook-Hyeon Kown, Yoon-Seop Lim, Yong-Hwa Park | Highly precise AMCW time-of-flight scanning sensor based on parallel-phase demodulation | Measurement | 2022
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Gyeong-Tae Lee, Hyeonuk Nam, Seong-Hu Kim, Sang-Min Choi, Youngkey Kim, Yong-Hwa Park | Deep learning based cough detection camera using enhanced features | Expert Systems with Applications | 2022
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Gil-Yong Lee, K.C. Park, Yong-Hwa Park | Reduced-order modeling via proper generalized decomposition for uncertainty quantification of frequency response functions | Computer Methods in Applied Mechanics and Engineering | 2022
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Bomi Lee, Jae-Hak Jeong, Junki Hong, Yong-Hwa Park | Correlation analysis of human upper arm parameters to oscillometric signal in automatic blood pressure measurement | Scientific Reports | 2022
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jaewoong Bae, Wonho Jung, Yong-Hwa Park | Normal data based rotating machine anomaly detection using CNN with self-labelling | Smart Structures and Systems | 2022
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Daehee Park, Yong-Hwa Park | Identifying Reflected Images From Object Detector in Indoor Environment Utilizing Depth Information | IEEE Robotics and Automation Letters | 2021
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Yugang Chen, Kang-Jae Park, Bomi Lee, Yong-Hwa Park | A method for identification of analyte concentration in aqueous solution by using a mistuned fluid-structure coupled vibration | Journal of Mechanical Science and Technology | 2021
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Gil-Yong Lee, Seung-Seop Jin, Yong-Hwa Park | A natural frequency sensitivity-based stabilization in spectral stochastic finite element method for frequency response analysis | Structural Engineering and Mechanics | 2020
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Yugang Chen, Yong-Hwa Park | A Helmholtz resonator on elastic foundation for measurement of the elastic coefficient of human skin | Journal of the Mechanical Behavior of Biomedical Materials | 2020
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jae-Hak Jeong, Bo-Mi Lee, Jun-Ki Hong, Tae-Heon Yang, Yong-Hwa Park | Reproduction of human blood pressure waveform using physiology-based cardiovascular simulator | Scientific Reports (Vol. 13, No. 1) | 2023
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jae-Hak Jeong, Young-Min Kim, Bomi Lee, Junki Hong, Jaeuk Kim, Sam-Yong Woo, Tae-Heon Yang, Yong-Hwa Park | Design and Evaluation of Enhanced Mock Circulatory Platform Simulating Cardiovascular Physiology for Medical Palpation Training | Applied Sciences-BASEL (Vol. 10, No. 16, pp. 1-17) | 2020
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Seong-Hu Kim, Yong-Hwa Park | Interaural Coherence Estimation for Speech Processing in Reverberant Environment | Applied Sciences-BASEL (Vol. 10, No. 3, pp. 1-14) | 2020
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Gil-Yong, Lee, Yong-Hwa Park | A Combined Nonstationary Kriging and Support Vector Machine Method for Stochastic Eigenvalue Analysis of Brake Systems | Applied Sciences-BASEL (Vol. 10, No. 1, pp. 1-18) | 2020
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. In-Gyu Jang, Sung-Hyun Lee, Yong-Hwa Park | A Parallel-Phase Demodulation-Based Distance-Measurement Method Using Dual-Frequency Modulation | Applied Sciences-BASEL (Vol. 10, No. 1, pp. 1-15) | 2020
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Yugang Chen, Yong-Hwa Park | Measurement of an Analyte Concentration in Test Solution by Using Helmholtz Resonator for Biosensor Applications | Sensors (Vol. 19, No. 5, pp. 1-9) | 2019
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Jeongjae Ryu, Hanbert Jeong, Yugang Chen, Chungik Oh, Jaegyu Kim, Hongjun Kim, Seongwoo Cho, Kwangsoo No, Yong-Hwa Park, Steve Park, Seungbum Hong | Flexible Piezoelectric Liquid Volume Sensor | Sensors and Actuators A: Physical (Vol. 276, pp. 219-225) | 2018
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
+
+1. Byung-Hoon Na, Gun-Wu Ju, Chang-Young Park, Soo-Kyung Lee, Hee-Ju Choi, Yong-Chul Cho, Yong-Hwa Park, Yong-Tak Lee | Electro-Absorption Modulator with an Asymmetric Coupled Triple Quantum Well for Low-Voltage Operation | Optics Letters (Vol. 40, No. 14, pp. 3376-3379) | 2015
+
+    게시 페이지: <https://human.kaist.ac.kr/sub04_01.html>
 
 ## KAIST — 박해원 PARK, Hae-Won
 
@@ -14390,11 +14674,11 @@ Smart Materials & Energy Laboratory (SMILE Lab) · 논문·원고 87건 · 기�
 
 ## KAIST — 이두용 LEE, Doo Yong
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+RSLAB · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 이두용 교수 RSLAB 구글 사이트에 Publications 메뉴가 없고 교수 소개 페이지에도 논문 목록이 없어 찾지 못함.
 
 출처: <https://sites.google.com/view/rslab-kaist/>
 
@@ -17072,11 +17356,11 @@ Smart Materials & Energy Laboratory (SMILE Lab) · 논문·원고 87건 · 기�
 
 ## KAIST — 김성용 KIM, Sung Yong
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Environmental Fluid Mechanics Laboratory (EFML) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T14:25:28.765068+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 연구실 사이트 접속 불가(서버 무응답)
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 이전에 응답이 없던 EFML 사이트가 이번엔 읽혔지만, 교수 페이지(Sung Yong Kim)에는 논문 목록 없이 CV PDF 링크만 있고 별도 논문 페이지를 찾지 못함.
 
 출처: <https://efml.kaist.ac.kr/>
 

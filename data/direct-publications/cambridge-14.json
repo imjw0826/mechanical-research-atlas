@@ -3,19 +3,133 @@
   "university_key": "cambridge",
   "pi": "Geoff Parks",
   "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/gtp10",
+  "lab_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks",
   "publication_urls": [
+    "https://www-edc.eng.cam.ac.uk/people/geoff-parks",
+    "https://nuclear.eng.cam.ac.uk/publications",
     "https://www.eng.cam.ac.uk/profiles/gtp10"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Discovered Publications: https://www.researchgate.net/profile/Geoffrey-Parks/publications"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필, 연구실 사이트에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). Engineering Design Centre 공식 프로필의 'Selected publications' 11편(1990~2009)과, 원자력 그룹 사이트 목록 중 Parks 공저 3편(2020)을 복사함. EDC 페이지가 연결한 전체 목록(research_db)은 접속 실패.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks",
+        "kind": "department_profile",
+        "total_on_page": 11,
+        "copied": 11,
+        "truncated": false
+      },
+      {
+        "url": "https://nuclear.eng.cam.ac.uk/publications",
+        "kind": "lab_site",
+        "total_on_page": 20,
+        "copied": 3,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/gtp10",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "http://www3.eng.cam.ac.uk/research_db/publications/gtp10",
+        "result": "client_error (linked 'full list' from EDC page, dead)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Comparison of submarine drive topologies using multiobjective genetic algorithms",
+      "year": 2009,
+      "citation_raw": "SKINNER, B.A., PARKS, G.T. and PALMER, P.R.: Comparison of submarine drive topologies using multiobjective genetic algorithms. IEEE T. Veh. Technol. 58, 57-68",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "The development of a multi-objective tabu search algorithm for continuous optimisation problems",
+      "year": 2008,
+      "citation_raw": "JAEGGI, D.M., PARKS, G.T., KIPOUROS, T. and CLARKSON, P.J.: The development of a multi-objective tabu search algorithm for continuous optimisation problems. Eur. J. Oper. Res. 185, 1192-1212",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Transmutation of nuclear waste in accelerator-driven systems: thermal spectrum",
+      "year": 2007,
+      "citation_raw": "HERRERA-MARTINEZ, A., KADI, Y. and PARKS, G.T.: Transmutation of nuclear waste in accelerator-driven systems: thermal spectrum. Ann. Nucl. Energy, 34, 550-563",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Transmutation of nuclear waste in accelerator-driven systems: fast spectrum",
+      "year": 2007,
+      "citation_raw": "HERRERA-MARTINEZ, A., KADI, Y., PARKS, G.T. and DAHLFORS, M.: Transmutation of nuclear waste in accelerator-driven systems: fast spectrum. Ann. Nucl. Energy, 34, 564-578",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Multi-criteria material selection in engineering design",
+      "year": 2004,
+      "citation_raw": "SIRISALEE, P., ASHBY, M.F., PARKS, G.T. and CLARKSON, P.J.: Multi-criteria material selection in engineering design. Adv. Eng. Mater., 6, 84-92",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Conceptual design of bicycle frames by multiobjective shape annealing",
+      "year": 2004,
+      "citation_raw": "SUPPAPITNARM, A., PARKS, G.T., SHEA, K. and CLARKSON, P.J.: Conceptual design of bicycle frames by multiobjective shape annealing. Eng. Opt., 36, 165-188",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "A species conserving genetic algorithm for multimodal function optimization",
+      "year": 2002,
+      "citation_raw": "LI, J., BALAZS, M.E., PARKS, G.T. and CLARKSON, P.J.: A species conserving genetic algorithm for multimodal function optimization. Evol. Comp., 10, 207-234",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "A simulated annealing algorithm for multiobjective optimization",
+      "year": 2000,
+      "citation_raw": "SUPPAPITNARM, A., SEFFEN, K.A., PARKS, G.T. and CLARKSON, P.J.: A simulated annealing algorithm for multiobjective optimization. Eng. Opt., 33, 59-85",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Multiobjective PWR reload core design by nondominated genetic algorithm search",
+      "year": 1996,
+      "citation_raw": "PARKS, G.T.: Multiobjective PWR reload core design by nondominated genetic algorithm search. Nucl. Sci. Eng., 124, 178-187",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Solving the PWR reload core optimization problem",
+      "year": 1992,
+      "citation_raw": "PARKS, G.T., TURINSKY, P.J. and MALDONADO, G.I.: Solving the PWR reload core optimization problem. Scientific Excellence in Supercomputing, The IBM 1990 Contest Prize Papers, Baldwin Press, Athens GA, 1, 281-310",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "An exact transient solution for the forward Kolmogorov equation under the zero prompt lifetime assumption",
+      "year": 1990,
+      "citation_raw": "PARKS, G.T.: An exact transient solution for the forward Kolmogorov equation under the zero prompt lifetime assumption. Ann. Nucl. Energy, 17, 259-270",
+      "source_url": "https://www-edc.eng.cam.ac.uk/people/geoff-parks"
+    },
+    {
+      "title": "Stability analysis of predictor-corrector schemes for coupling neutronics and depletion",
+      "year": 2020,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, G.T. Parks: Stability analysis of predictor-corrector schemes for coupling neutronics and depletion. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "A simple implicit coupling scheme for Monte Carlo neutronics and isotopic depletion",
+      "year": 2020,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, G.T. Parks: A simple implicit coupling scheme for Monte Carlo neutronics and isotopic depletion. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    },
+    {
+      "title": "Neutron clustering as a driver of Monte Carlo burn-up instability",
+      "year": 2020,
+      "citation_raw": "P. Cosgrove, E. Shwageraus, G.T. Parks: Neutron clustering as a driver of Monte Carlo burn-up instability. Annals of Nuclear Energy",
+      "source_url": "https://nuclear.eng.cam.ac.uk/publications"
+    }
+  ]
 }

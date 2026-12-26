@@ -2,18 +2,109 @@
   "university": "ETH Zurich",
   "university_key": "eth",
   "pi": "Anthony Straub",
-  "lab_name": null,
-  "lab_url": "https://ghe.ethz.ch/",
+  "lab_name": "Membrane and Interfacial Science Laboratory (추정)",
+  "lab_url": "https://misl.ethz.ch/",
   "publication_urls": [
+    "https://misl.ethz.ch/publications.html",
     "https://ghe.ethz.ch/",
     "https://misl.ethz.ch/",
-    "https://misl.ethz.ch/publications.html",
     "https://ghe.ethz.ch/publications.html"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_browser_v1",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. MISL 연구실 논문 페이지(자바스크립트로 표시, 46건)를 브라우저로 열어 첫 화면 10건을 옮김. 10건 모두 Anthony P. Straub가 저자여서 Straub 연구실로 판단. 나머지 36건은 다음 쪽에 있음(일부 수집).",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://misl.ethz.ch/publications.html",
+        "kind": "lab_site",
+        "total_on_page": 46,
+        "copied": 10,
+        "truncated": true,
+        "via": "browser"
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://misl.ethz.ch/publications.html",
+        "result": "js_only (목록이 JavaScript로만 뜸)"
+      },
+      {
+        "url": "https://misl.ethz.ch/",
+        "result": "홈에 책임자 이름 없음"
+      },
+      {
+        "url": "https://ghe.ethz.ch/",
+        "result": "이전 시도에서 목록 없음"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Organic Fouling Behavior and Mitigation Strategies in Pressure-Driven Distillation",
+      "year": 2026,
+      "citation_raw": "Kian P. Lopez, Hannah T. Cairney, Trisha R. Nickerson, Jacqueline Hall, Lewis C. Salveson, Elizabeth A. Hjelvik and Anthony P. Straub. Organic Fouling Behavior and Mitigation Strategies in Pressure-Driven Distillation. ACS ES&T Engineering, vol. 6: no. 10, pp. 2961-2969, American Chemical Society, 2026.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Evaluating the fundamental limits of carbon dioxide separation membranes",
+      "year": 2026,
+      "citation_raw": "Max Saffer-Meng, Kian P. Lopez and Anthony P. Straub. Evaluating the fundamental limits of carbon dioxide separation membranes. Nature Chemical Engineering, vol. 3: no. 9, pp. 498-508, Nature, 2026.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "222 nm UV Pretreatment to Mitigate Organic Fouling of Reverse Osmosis Membranes in Wastewater Reuse",
+      "year": 2026,
+      "citation_raw": "Trisha R. Nickerson, Joshua N. Sherritt, Emma M. Payne, Akash P. Bhat, Sasha R. Neefe, Keith P. White, Michael F. Toney, Daniel L. Mccurry, Karl G. Linden and Anthony P. Straub. 222 nm UV Pretreatment to Mitigate Organic Fouling of Reverse Osmosis Membranes in Wastewater Reuse. ACS ES&T Engineering, vol. 6: no. 2, pp. 920-930, American Chemical Society, 2026.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Ion transport against the gradient",
+      "year": 2025,
+      "citation_raw": "Anthony P. Straub. Ion transport against the gradient. Nature Chemical Engineering, vol. 2: no. 12, pp. 728-729, Nature, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Molecular details of ion de-coordination at elevated salinity and pressure and consequences for membrane separations",
+      "year": 2025,
+      "citation_raw": "Nathanael S. Schwindt, Razi Epsztein, Anthony P. Straub, Shuwen Yue and Michael R. Shirts. Molecular details of ion de-coordination at elevated salinity and pressure and consequences for membrane separations. Journal of Membrane Science, vol. 734, pp. 124358, Elsevier, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Synergistic solutions: reverse osmosis and nanofiltration configurations for efficient brackish water desalination",
+      "year": 2025,
+      "citation_raw": "Arianna Q. Tariqi, Luis Cruzado, Anthony P. Straub, Kerri L. Hickenbottom and Vasiliki Karanikola. Synergistic solutions: reverse osmosis and nanofiltration configurations for efficient brackish water desalination. npj Clean Water, vol. 8, pp. 83, Nature, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Liquid Water Membranes for Carbon Dioxide Removal and Humidity Condensation in Spaceflight Systems",
+      "year": 2025,
+      "citation_raw": "Max Saffer-Meng, Anthony P. Straub and Kian P. Lopez. Liquid Water Membranes for Carbon Dioxide Removal and Humidity Condensation in Spaceflight Systems. 54th International Conference on Environmental Systems (ICES 2025), Prague, Czech Republic, pp.391 s.l.: International Conference on Environmental Systems, July 13-17, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Reliable methods to determine experimental energy barriers for transport in salt-rejecting membranes",
+      "year": 2025,
+      "citation_raw": "Mohammad Allouzi, Mor Avidar, Liat Birnhack, Razi Epsztein and Anthony P. Straub. Reliable methods to determine experimental energy barriers for transport in salt-rejecting membranes. Journal of Membrane Science Letters, vol. 5: no. 1, pp. 100090, Elsevier, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "High Pressure Resistance in Omniphobic Distillation Membranes with Re-entrant Nanostructures",
+      "year": 2025,
+      "citation_raw": "Sangsuk Lee, Omar A. Laris, Elizabeth A. Hjelvik, Eric M.V. Hoek and Anthony P. Straub. High Pressure Resistance in Omniphobic Distillation Membranes with Re-entrant Nanostructures. Nano Letters, vol. 25: no. 17, pp. 7170-7177, American Chemical Society, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    },
+    {
+      "title": "Pore Wetting and Compaction in Pressure-Driven Distillation: Insights from Impedance Spectroscopy",
+      "year": 2025,
+      "citation_raw": "Kian P. Lopez, Martin Nguyen, Dylan P. McNally, Sasha R. Neefe, Chunmei Ban and Anthony P. Straub. Pore Wetting and Compaction in Pressure-Driven Distillation: Insights from Impedance Spectroscopy. ACS ES&T Engineering, vol. 5: no. 3, pp. 714-723, American Chemical Society, 2025.",
+      "source_url": "https://misl.ethz.ch/publications.html"
+    }
+  ],
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인)."
 }

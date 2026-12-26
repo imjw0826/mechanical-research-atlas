@@ -2,7 +2,7 @@
   "university": "Harvard University",
   "university_key": "harvard",
   "pi": "David Brooks",
-  "lab_name": null,
+  "lab_name": "Harvard Architecture, Circuits and Compilers",
   "lab_url": "https://davidbrooks.seas.harvard.edu/",
   "publication_urls": [
     "https://davidbrooks.seas.harvard.edu/",
@@ -11,12 +11,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Publication landing page preserved. Full extraction, year/category subpages and pagination remain pending; no inferred paper values recorded.",
-    "Official identity/affiliation visible text preserved; roster identity not auto-corrected."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Brooks 교수 개인 사이트의 Publications 페이지는 Google Scholar로만 안내하고, 그룹(vlsiarch) 논문 페이지는 항목이 표시되지 않음. 개인 사이트에 CV PDF(2024)가 있어 논문 목록이 필요하면 그 파일을 열어 확인할 수 있음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://davidbrooks.seas.harvard.edu/publications/",
+        "result": "no list (points to Google Scholar)"
+      },
+      {
+        "url": "https://vlsiarch.eecs.harvard.edu/publications-0",
+        "result": "no entries rendered (heading only; possibly js_only)"
+      },
+      {
+        "url": "https://davidbrooks.seas.harvard.edu/files/2024/04/Brooks_CV_Mar2024-49ecadc5dc794953.pdf",
+        "result": "not opened (CV PDF file)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

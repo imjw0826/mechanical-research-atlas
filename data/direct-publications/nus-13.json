@@ -2,14 +2,266 @@
   "university": "National University of Singapore",
   "university_key": "nus",
   "pi": "James Utama SURJADI",
-  "lab_name": null,
-  "lab_url": null,
-  "publication_urls": [],
-  "accessed_at": "2026-11-11T13:55:58.150Z",
-  "coverage_notes": [
+  "lab_name": "SUMMIT Research Group",
+  "lab_url": "https://www.summit-research-group.com/",
+  "publication_urls": [
+    "https://www.summit-research-group.com/publications/all-publications"
+  ],
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 37건을 옮김(화면 문구 기준, 사람 검수 전). SUMMIT Research Group(NUS 기계공학과) 사이트의 All Publications 37건(특허 3건·심사 중 1건 포함)을 필드별로 옮겨 합침. People 페이지 맨 위에 Surjadi 교수가 있어 PI로 판단. 특허 연도는 페이지의 연도 구분 제목 기준.",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "extraction": "followup_fetch_fields_v1",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.summit-research-group.com/publications/all-publications",
+        "kind": "lab_site",
+        "total_on_page": 37,
+        "copied": 37,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://www.summit-research-group.com/",
+        "result": "lab home (NUS ME); links Selected/All Publications"
+      },
+      {
+        "url": "https://www.summit-research-group.com/people",
+        "result": "People page lists James Utama Surjadi first as Presidential Young Professorship Assistant Professor, NUS ME"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Hierarchical granular metamaterials",
+      "year": null,
+      "citation_raw": "Surjadi, J.U.#, Aymon, B.F.G.#, Kumar, A., Wu, L., Lem, J., Kamrin, K.N., and Portela, C.M*. Hierarchical granular metamaterials. Nature Materials (Under Review)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Topology-enhanced sensitivity of architected hybrid-response pressure sensors",
+      "year": 2026,
+      "citation_raw": "Sun, S., Gu, L., Wang, Z., Surjadi, J.U., Portela, C.M., Lu, N*. Topology-enhanced sensitivity of architected hybrid-response pressure sensors. Matter (2026)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Entanglement-driven responses through multiscale 3D-printed knits",
+      "year": 2026,
+      "citation_raw": "Cline, B., Bai, C., Jeong, S., Xu, L., Wang, Y., Surjadi, J.U., Portela, C.M., and Chen, T*. Entanglement-driven responses through multiscale 3D-printed knits. PNAS (2026)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Design framework for programmable three-dimensional woven metamaterials",
+      "year": 2026,
+      "citation_raw": "Carton, M.A., Surjadi, J.U., Aymon, B.F.G., and Portela, C.M*. Design framework for programmable three-dimensional woven metamaterials. Nature Communications (2026)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Harnessing screw dislocations in shell-lattice metamaterials for efficient, stable electrocatalysts",
+      "year": 2025,
+      "citation_raw": "Wang, L.#, Yin, D.#, Surjadi, J.U.#, Ding, J., Fu, H., Zhou, X.*, Li, R., Xiong, T., Song, X.*, Ho, J.C.*, and Lu, Y*. Harnessing screw dislocations in shell-lattice metamaterials for efficient, stable electrocatalysts. Nature Communications (2025)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Exploiting multiscale dynamic toughening in multicomponent alloy metamaterials for extreme impact mitigation",
+      "year": 2025,
+      "citation_raw": "Surjadi, J.U.#, Wang, L.#, Qu, S., Aymon, B.F.G., Ding, J., Yang, H., Fan, R., Zhao, Q., Song, X.*, and Lu, Y*. Exploiting multiscale dynamic toughening in multicomponent alloy metamaterials for extreme impact mitigation. Science Advances (2025) - Front Cover",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Double-network-inspired mechanical metamaterials",
+      "year": 2025,
+      "citation_raw": "Surjadi, J.U., Aymon, B.F.G., Carton, M.A., and Portela, C.M*. Double-network-inspired mechanical metamaterials. Nature Materials (2025) - Front Cover, ESI Highly Cited Paper",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Enabling three-dimensional architected materials across length scales and timescales",
+      "year": 2025,
+      "citation_raw": "Surjadi, J.U. and Portela, C.M*. Enabling three-dimensional architected materials across length scales and timescales. Nature Materials (2025) - ESI Highly Cited Paper",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Methods of preparing a biochar composite panel, and biochar composite panels prepared thereform",
+      "year": 2025,
+      "citation_raw": "Wu, Y., Lu, Y., Ong, A., Cheng, M. K., Hou, S., Chui, C. S., Leung, Y. M., Surjadi, J. U., and Fan, R. Methods of preparing a biochar composite panel, and biochar composite panels prepared thereform. U.S. Patent (U.S. Application No. 63/814,398)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Hierarchical crystalline–amorphous nanocomposites with high strength and large deformability enabled by elemental diffusion",
+      "year": 2024,
+      "citation_raw": "Wang, L., Wang, H., Zhou, X., Fu, H., Surjadi, J.U., Qu, S., Song, X., Fan, R., and Lu, Y*. Hierarchical crystalline–amorphous nanocomposites with high strength and large deformability enabled by elemental diffusion. Journal of Materials Science & Technology (2024)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Thermoelectric device, thermoelectric unit for thermoelectric device, and its method of making",
+      "year": 2024,
+      "citation_raw": "Vaithinathan, K., Surjadi, J.U., Vellaisamy, A.L.R., and Lu, Y. Thermoelectric device, thermoelectric unit for thermoelectric device, and its method of making. U.S. Patent (U.S. Application No. 18/156,621)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Three dimensional architected thermoelectric devices with high toughness and power conversion efficiency",
+      "year": 2023,
+      "citation_raw": "Karthikeyan, V.#, Surjadi, J.U.#, Fan, R., Li, X., Vellaisamy, A.L.R.*, and Lu, Y*. Three dimensional architected thermoelectric devices with high toughness and power conversion efficiency. Nature Communications (2023)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Lightweight, ultra-tough, 3D-architected hybrid carbon microlattices",
+      "year": 2022,
+      "citation_raw": "Surjadi, J.U., Zhou, Y., Huang, S., Fan, S., Li, X., Zhou, J., Lam, R.H.W., Wang, Z., and Lu, Y*. Lightweight, ultra-tough, 3D-architected hybrid carbon microlattices. Matter (2022)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Design criteria for tough metamaterials",
+      "year": 2022,
+      "citation_raw": "Surjadi, J.U. and Lu, Y*. Design criteria for tough metamaterials. Nature Materials (2022)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Hollow medium-entropy alloy nanolattices with ultrahigh energy absorption and resilience",
+      "year": 2021,
+      "citation_raw": "Surjadi, J.U.#, Feng, X.#, Fan, R., Lin, W., Li, X., and Lu, Y*. Hollow medium-entropy alloy nanolattices with ultrahigh energy absorption and resilience. NPG Asia Materials (2021) - Top Page Graphics",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Microalloyed medium-entropy alloy (MEA) composite nanolattices with ultrahigh toughness and cyclability",
+      "year": 2021,
+      "citation_raw": "Feng, X.#, Surjadi, J.U.#, Fan, R., Li, X., Zhou, W., Zhao, S., and Lu, Y*. Microalloyed medium-entropy alloy (MEA) composite nanolattices with ultrahigh toughness and cyclability. Materials Today (2021) - Front Cover",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Optimizing film thickness to delay strut fracture in high-entropy alloy composite microlattices",
+      "year": 2021,
+      "citation_raw": "Surjadi, J.U.#, Feng, X.#, Zhou, W.#, and Lu, Y*. Optimizing film thickness to delay strut fracture in high-entropy alloy composite microlattices. International Journal of Extreme Manufacturing (2021) - Front Cover",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "3D architected temperature-tolerant organohydrogels with ultra-tunable energy absorption",
+      "year": 2021,
+      "citation_raw": "Surjadi, J.U.#, Zhou, Y.#, Wang, T., Yang, Y., Kai, J., Lu, Y.*, and Wang, Z*. 3D architected temperature-tolerant organohydrogels with ultra-tunable energy absorption. iScience (2021)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Magnetically induced micropillar arrays for an ultrasensitive flexible sensor with a wireless recharging system",
+      "year": 2021,
+      "citation_raw": "Gao, L.*, Han, Y., Surjadi, J.U., Cao, K., Zhou, W., ... Wang, W.*, and Espinosa, H.D*. Magnetically induced micropillar arrays for an ultrasensitive flexible sensor with a wireless recharging system. Science China Materials (2021) - Front Cover",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Defect engineering boosted ultrahigh thermoelectric power conversion efficiency in polycrystalline SnSe",
+      "year": 2021,
+      "citation_raw": "Karthikeyan, V., Oo, S. L., Surjadi, J.U., Li, X., Theja, V.C.S., ... Vellaisamy A.L.R*. Defect engineering boosted ultrahigh thermoelectric power conversion efficiency in polycrystalline SnSe. ACS Applied Materials & Interfaces (2021)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "3D printing of dual phase-strengthened microlattices for lightweight micro aerial vehicles",
+      "year": 2021,
+      "citation_raw": "Xiao, R., Li, X., Jia, H., Surjadi, J.U., Li, J., Lin, W., Gao, L., Chirarattananon, P.*, and Lu, Y*. 3D printing of dual phase-strengthened microlattices for lightweight micro aerial vehicles. Materials & Design (2021)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Effect of Zr addition on microstructure and mechanical properties of CoCrFeNiZrx high-entropy alloy thin films",
+      "year": 2021,
+      "citation_raw": "Feng, X., Fan, S., Meng, F., Surjadi, J.U., Cao, K., Liao, W., and Lu, Y*. Effect of Zr addition on microstructure and mechanical properties of CoCrFeNiZrx high-entropy alloy thin films. Applied Nanoscience (2021)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Method for the fabrication of architected 3D high entropy alloy structures",
+      "year": 2021,
+      "citation_raw": "Lu, Y. and Surjadi, J.U. Method for the fabrication of architected 3D high entropy alloy structures. U.S. Patent (U.S. Application No. 15/984,673)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Annealing-induced abnormal hardening in nanocrystalline NbMoTaW high-entropy alloy thin films",
+      "year": 2020,
+      "citation_raw": "Feng, X.#, Surjadi, J.U.#, and Lu, Y*. Annealing-induced abnormal hardening in nanocrystalline NbMoTaW high-entropy alloy thin films. Materials Letters (2020)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Wearable and flexible thin film thermoelectric module for multi-scale energy harvesting",
+      "year": 2020,
+      "citation_raw": "Karthikeyan, V., Surjadi, J.U., Wong, J.C., Kannan, V., Lam, K.-H., Chen, X., Lu, Y., and Vellaisamy, A.L.R*. Wearable and flexible thin film thermoelectric module for multi-scale energy harvesting. Journal of Power Sources (2020)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Size dependency in stacking fault-mediated ultrahard high-entropy alloy thin films",
+      "year": 2020,
+      "citation_raw": "Feng, X., Surjadi, J.U., Li, X., and Lu, Y*. Size dependency in stacking fault-mediated ultrahard high-entropy alloy thin films. Journal of Alloys and Compounds (2020)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Mechanical metamaterials and their engineering applications",
+      "year": 2019,
+      "citation_raw": "Surjadi, J.U., Gao, L., Du, H., Li, X., Xiong, X., Fang, N.X.*, and Lu, Y*. Mechanical metamaterials and their engineering applications. Advanced Engineering Materials (2019) - ESI Highly Cited Paper",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Mechanical enhancement of core-shell microlattices through high-entropy alloy coating",
+      "year": 2018,
+      "citation_raw": "Surjadi, J.U.#, Gao, L.#, Cao, K., Fan, R., and Lu, Y*. Mechanical enhancement of core-shell microlattices through high-entropy alloy coating. Scientific Reports (2018) - 2018 Scientific Reports Top 100, Materials Science",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Mechanical properties of nanostructured CoCrFeNiMn high-entropy alloy (HEA) coating",
+      "year": 2018,
+      "citation_raw": "Dang, C., Surjadi, J.U., Gao, L., and Lu, Y*. Mechanical properties of nanostructured CoCrFeNiMn high-entropy alloy (HEA) coating. Frontiers in Materials (2018)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Graphene-bridged multifunctional flexible fiber supercapacitor with high energy density",
+      "year": 2018,
+      "citation_raw": "Gao, L., Song, J., Surjadi, J.U., Cao, K., Han, Y., Sun, D., Tao, X., and Lu, Y*. Graphene-bridged multifunctional flexible fiber supercapacitor with high energy density. ACS Applied Materials & Interfaces (2018) - Front Cover",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Mechanically stable ternary heterogeneous electrodes for energy storage and conversion",
+      "year": 2018,
+      "citation_raw": "Gao, L., Zhang, H., Surjadi, J.U., Li, P., Han, Y., Sun, D., and Lu, Y*. Mechanically stable ternary heterogeneous electrodes for energy storage and conversion. Nanoscale (2018)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Metal-coated hybrid meso-lattice composites and their mechanical characterizations",
+      "year": 2018,
+      "citation_raw": "Song, J.#, Gao, L.#, Cao, K., Zhang, H., Xu, S., Jiang, C., Surjadi, J.U., Xu, Y., and Lu, Y*. Metal-coated hybrid meso-lattice composites and their mechanical characterizations. Composite Structures (2018)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "High‐entropy alloy (HEA)‐coated nanolattice structures and their mechanical properties",
+      "year": 2019,
+      "citation_raw": "Gao, L.#, Song, J.#, Jiao, Z., Liao, W., Luan, J., Surjadi, J.U., Li, J., Zhang, H., Sun, D., and Liu, C.T, and Lu, Y*. High‐entropy alloy (HEA)‐coated nanolattice structures and their mechanical properties. Advanced Engineering Materials (2019) - Front Cover",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Flexible fiber-shaped supercapacitor based on nickel–cobalt double hydroxide and pen ink electrodes on metallized carbon fiber",
+      "year": 2017,
+      "citation_raw": "Gao, L., Surjadi, J.U., Cao, K., Zhang, H., Li, P., Xu, S., Jiang, C., Song, J., Sun, D., and Lu, Y*. Flexible fiber-shaped supercapacitor based on nickel–cobalt double hydroxide and pen ink electrodes on metallized carbon fiber. ACS Applied Materials & Interfaces (2017)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Fatigue characterization of structural bamboo materials under flexural bending",
+      "year": 2017,
+      "citation_raw": "Song, J., Surjadi, J.U., Hu, D., and Lu, Y*. Fatigue characterization of structural bamboo materials under flexural bending. International Journal of Fatigue (2017)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Microstructure, Mechanical and Corrosion Behaviors of CoCrFeNiAl0.3 High Entropy Alloy (HEA) Films",
+      "year": 2017,
+      "citation_raw": "Gao, L., Liao, W., Zhang, H., Surjadi, J.U., Sun, D., and Lu, Y*. Microstructure, Mechanical and Corrosion Behaviors of CoCrFeNiAl0.3 High Entropy Alloy (HEA) Films. Coatings (2017)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    },
+    {
+      "title": "Rationally designed nickel oxide ravines@ iron cobalt-hydroxides with largely enhanced capacitive performance for asymmetric supercapacitors",
+      "year": 2017,
+      "citation_raw": "Gao, L., Cao, K., Zhang, H., Li, P., Song, J., Surjadi, J.U., Li, Y., Sun, D., and Lu, Y*. Rationally designed nickel oxide ravines@ iron cobalt-hydroxides with largely enhanced capacitive performance for asymmetric supercapacitors. Journal of Materials Chemistry A (2017)",
+      "source_url": "https://www.summit-research-group.com/publications/all-publications"
+    }
+  ],
+  "previous_coverage_notes": [
     "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
     "Attempted http://www.summit-research-group.com/; Error: Invalid url: \"https://\"."
-  ],
-  "status": "blocked",
-  "papers": []
+  ]
 }

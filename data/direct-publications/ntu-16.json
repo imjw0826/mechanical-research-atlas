@@ -12,18 +12,33 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00952",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Hong-Li",
-      "identity_evidence": "Prof Hong Li",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU·ERI@N 프로필(Prof Li Hong/Colin, MAE·EEE)에는 논문 목록이 없고, DR-NTU의 selected publications 탭은 이 도구로 열리지 않음(client_error). 연구실 사이트도 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00952",
+        "result": "profile only (bio, projects, courses; no publications)"
+      },
+      {
+        "url": "https://dr.ntu.edu.sg/entities/person/Hong-Li/selectedpublications",
+        "result": "fetch failed (client_error)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/research/faculty-directory/detail/rp00952",
+        "result": "js_only (no publications in fetched content)"
+      },
+      {
+        "url": "https://ntu.edu.sg/erian/about-us/our-people/cluster-directors/li-hong",
+        "result": "ERI@N profile; no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

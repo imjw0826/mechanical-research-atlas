@@ -2,31 +2,224 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Richard Willden",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/richard-willden",
+  "lab_name": "Environmental Fluid Mechanics Group (Tidal Energy)",
+  "lab_url": "https://eng.ox.ac.uk/efm",
   "publication_urls": [
+    "https://eng.ox.ac.uk/efm/publications",
     "https://eng.ox.ac.uk/people/richard-willden"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 31건을 옮김(화면 문구 기준, 사람 검수 전). Environmental Fluid Mechanics 그룹 논문 페이지(2018–2026 저널 약 230건, 개수는 대략치) 중 Willden이 저자인 31건만 골라 복사함.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://eng.ox.ac.uk/efm/publications",
+        "kind": "lab_site",
+        "total_on_page": 230,
+        "truncated": false,
+        "copied": 31
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/richard-willden",
+        "result": "no list (그룹 링크만)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": []
+      "title": null,
+      "year": 2026,
+      "citation_raw": "ROWE, D.T., VOGEL, C.R., TUCKER HARVEY, S.W. & WILLDEN, R.H.J. (2026) Methodology for the characterisation of a hydraulic flume using acoustic Doppler velocimetry, Ocean Engineering, 368, 128033.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/richard-willden",
-        "visible_name_line": "Richard Willden MEng PhD DIC",
-        "following_lines": [
-          "PROFESSOR",
-          "Deputy Head of Department/Chair of Faculty"
-        ]
-      }
+      "title": null,
+      "year": 2026,
+      "citation_raw": "ZORMPA, M., VOGEL, C.R. & WILLDEN, R.H.J. (2026) Support structure modelling in actuator line method large eddy simulations of wind turbine wakes, Wind Energy, 29(1), e70077.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2025,
+      "citation_raw": "DEHTYRIOV, D., VOGEL, C.R. & WILLDEN, R.H.J. (2025) A two-scale blockage correction for an array of tidal turbines, International Marine Energy Journal, 8(1), 101–108.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2025,
+      "citation_raw": "MCNAUGHTON, J., ZILIC DE ARCOS, F., VOGEL, C.R. & WILLDEN, R.H.J. (2025) Dynamic loading of two side-by-side tidal stream turbines in regular waves, Journal of Fluids and Structures, 133, 104259.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2025,
+      "citation_raw": "ZORMPA, M., ZILIC DE ARCOS, F., CHEN, X., VOGEL, C.R. & WILLDEN, R.H.J. (2025) The Effect of Flow Sampling on the Robustness of the Actuator Line Method, Wind Energy, 28(1), e2965.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2024,
+      "citation_raw": "ZILIC DE ARCOS, F., WIMSHURST, A., WILLDEN, R.H.J., PINON, G & VOGEL, C.R. (2024) A CFD Study on High-Thrust Corrections for Blade Element Momentum Models, Wind Energy, 0:e2937.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2023,
+      "citation_raw": "DEHTYRIOV, D., VOGEL, C.R. & WILLDEN, R.H.J (2023) A head-driven model of turbine fence performance, Journal of Fluid Mechanics, 986, A14.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2023,
+      "citation_raw": "MCNAUGHTON, J., ETTEMA, S., ZILIC DE ARCOS, F., VOGEL, C.R. & WILLDEN, R.H.J. (2023) An experimental investigation of the influence of inter-turbine spacing on the loads and performance of a co-planar tidal turbine fence, Journal of Fluids and Structures, 118, 103844.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2023,
+      "citation_raw": "ZILIC DE ARCOS, VOGEL, C.R. & WILLDEN, R.H.J. (2023) A numerical study on the hydrodynamics of a floating tidal rotor under the combined effects of currents and waves, Ocean Engineering, 286(2), 115612.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2023,
+      "citation_raw": "ZILIC DE ARCOS, VOGEL, C.R. & WILLDEN, R.H.J. (2023) Hydrodynamic independence and passive control application of twist and flapwise deformations of tidal turbine blades, Journal of Fluids and Structures, 18, 103827.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2022,
+      "citation_raw": "KELLY, J., VOGEL, C. & WILLDEN, R. (2022) Impact and mitigation of blade surface roughness effects on wind turbine performance, Wind Energy, 25(4), 660-677.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2022,
+      "citation_raw": "KELLY, J., WILLDEN, R. & VOGEL, C. (2022) Parameterising the Impact of Roughness Evolution on Wind Turbine Performance, Wind, 2(2), 415-42.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2022,
+      "citation_raw": "MCNAUGHTON, J., CAO, B. NAMBIAR, A., VOGEL, C.R. & WILLDEN, R.H.J. (2022) Constructive interference effects for tidal turbine arrays, Journal of Fluid Mechanics, 943, A38.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2022,
+      "citation_raw": "ZILIC DE ARCOS, F., VOGEL, C.R. & WILLDEN, R.H.J. (2022) A parametric study on the hydrodynamics of tidal turbine blade deformation, Journal of Fluids and Structures, 113 103626.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2021,
+      "citation_raw": "ADCOCK, T.A.A., DRAPER, S., WILLDEN, R.H.J. & VOGEL, C.R. (2021) The Fluid Mechanics of Tidal Stream Energy Conversion, Annual Review of Fluid Mechanics, 53(1).",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2021,
+      "citation_raw": "DEHTYRIOV, D., SCHNABL, A.M., VOGEL, C.R., DRAPER, S., ADCOCK, T.A.A. & WILLDEN, R.H.J (2021) Fractal-like actuator disc theory for optimal energy extraction, Journal of Fluid Mechanics, 927, A40.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "HU, J., ZHOU, B., VOGEL, C.R., LIU, P., WILLDEN, R.H.J., SUN, K., ZANG, J., GENG, J., JIN, P., JIANG, B., COLLU, M. (2020) Optimal design and performance analysis of a hybrid system combing a floating wind platform and wave energy converters, Applied Energy, 296, 114998.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "OSMAN, M.H.B., WILLDEN, R.H.J. & VOGEL, C.R. (2020) The effects of surge motion on floating horizontal axis tidal turbines, International Marine Energy Journal 3(2) pp. 45-54",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "VOGEL, C.R . & WILLDEN, R.H.J. (2020) Investigation of wind turbine wake superposition models using Reynolds-averaged Navier-Stokes simulations, Wind Energy. 23(3) pp. 593-607.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "ZHANG, H., ZHOU, B. VOGEL, C. WILLDEN, R. ZANG, J. & ZHANG, L. (2020) Hydrodyanmic performance of a floating breakwater as an oscillating-buoy type wave energy converter, Applied Energy, 257 113996.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "ZHANG, H., ZHOU, B. VOGEL, C. WILLDEN, R. ZANG, J. & GENG, J. (2020) Hydrodynamic performance of a dual-floater hybrid system combining a floating breakwater and an oscillating-buoy type wave energy converter, Applied Energy.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2020,
+      "citation_raw": "ZILLIC DE ARCOS, F., VOGEL, C.R. and WILLDEN, R.H.J. (2020) Extracting angles of attack from blade-resolved rotor CFD simulations, Wind Energy, 23(9) pp. 1868-1885.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "VOGEL, C.R . & WILLDEN, R.H.J. (2019) Improving tidal turbine performance through multi-rotor fence configurations, Journal of Marine Science and Application 18(1), 17–25 .",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "VOGEL, C.R ., WILLDEN, R.H.J. & HOULSBY, G.T. (2019) Tidal stream turbine power capping in a head-driven tidal channel, Renewable Energy, 136, 491-499.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "VOGEL, C.R., TAIRA, D.T., CARMO, B.S., ASSI, G.R.S., WILLDEN, R.H.J. & MENEGHINI, J.R. (2019) Prospects for TIdal Stream Energy in the UK and South America: A Review of Challenges and Opportunities, Polytechnica, 2 97-109.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2019,
+      "citation_raw": "ZHANG, H., ZHOU, B. VOGEL, C. WILLDEN, R. ZANG, J. & GENG, J.. (2019) Hydrodynamic performance of a dual-floater hybrid system combining a floating breakwater and an oscillating-buoy type wave energy converter, Applied Energy.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "MUCHALA, S. & WILLDEN, R.H.J. (2018) Influence of support structures on tidal turbine power output, Journal of Fluids and Structures, 83, 27-39.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "VOGEL, C.R. & WILLDEN, R.H.J. (2018) Designing multi-rotor tidal turbine fences, International Marine Energy Journal 1(1).",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "VOGEL, C.R., WILLDEN, R.H.J. & HOULSBY, G.T. (2018) Blade element theory for a tidal turbine, Ocean Engineering, 169(1), 215-226.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "WIMSHURST, A. & WILLDEN, R.H.J. (2018) Computational observations of the tip loss mechanism experienced by horizontal axis rotors, Wind Energy, 21(7), 544-557.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "WIMSHURST, A. & WILLDEN, R.H.J. (2018) Cavitation limits on tidal turbine performance, Ocean Engineering, 152, 223-233.",
+      "source_url": "https://eng.ox.ac.uk/efm/publications"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

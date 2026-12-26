@@ -2,37 +2,175 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Tim Denison",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/tim-denison",
+  "lab_name": "EPIONE",
+  "lab_url": "https://eng.ox.ac.uk/epione",
   "publication_urls": [
+    "https://ibme.ox.ac.uk/person/tim-denison/",
     "https://eng.ox.ac.uk/people/tim-denison",
     "https://eng.ox.ac.uk/epione"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 IBME(생체의공학연구소) 프로필의 'Key Papers' 22건을 복사함. 전체 목록 페이지(publications-by-person)는 불러오지 못함.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://ibme.ox.ac.uk/person/tim-denison/",
+        "kind": "department_profile",
+        "total_on_page": 22,
+        "truncated": false,
+        "copied": 22
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/tim-denison",
+        "result": "no list (IBME 프로필 링크만 있음)"
+      },
+      {
+        "url": "https://ibme.ox.ac.uk/person/tim-denison/publications-by-person?ID=1463",
+        "result": "server error"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": [
-        {
-          "text": "EPIONE website",
-          "url": "https://eng.ox.ac.uk/epione"
-        }
-      ]
+      "title": "Walking naturally after spinal cord injury using a brain–spine interface",
+      "year": 2023,
+      "citation_raw": "Walking naturally after spinal cord injury using a brain–spine interface, Lorach, H., Galvez, A., Spagnolo, V. et al., Nature 618, 126–133 (2023).",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/tim-denison",
-        "visible_name_line": "Tim Denison PhD FREng",
-        "following_lines": [
-          "PROFESSOR",
-          "RAE Chair in Emerging Technologies"
-        ]
-      }
+      "title": "Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode with Thought-Controlled Digital Switch (SWITCH) Study",
+      "year": 2023,
+      "citation_raw": "Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode with Thought-Controlled Digital Switch (SWITCH) Study, Mitchell, P., Lee, S.C.M., Yoo, P.E., et al., JAMA Neurol. 2023;80(3):270–278. doi:10.1001/jamaneurol.2022.4847",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Towards network-guided neuromodulation for epilepsy",
+      "year": 2022,
+      "citation_raw": "Towards network-guided neuromodulation for epilepsy, Piper, R.J., Richardson, M., Worrell, G., Carmichael, D.W., Baldeweg, T., Litt, B., Denison, T., Tisdall, M.M., Brain, 2022.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Diurnal modulation of subthalamic beta oscillatory power in Parkinson's disease patients during deep brain stimulation",
+      "year": null,
+      "citation_raw": "Diurnal modulation of subthalamic beta oscillatory power in Parkinson's disease patients during deep brain stimulation, van Rheede, J.J., Feldmann, L.K., et. al., In press, npj Parkinson's Disease",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis",
+      "year": 2022,
+      "citation_raw": "Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis, Rowald, A., Komi, S., Demesmaeker, R. et al., Nat Med 28, 260–271 (2022).",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Neuroprosthetic baroreflex controls hemodynamics after spinal cord injury",
+      "year": 2021,
+      "citation_raw": "Neuroprosthetic baroreflex controls hemodynamics after spinal cord injury, Courtine, G. et. al., Nature, 2021.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience",
+      "year": null,
+      "citation_raw": "Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience, OxleyTJ, Yoo PE, Rind GS, et al, Journal of NeuroInterventional Surgery",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Chronic embedded cortico-thalamic closed-loop deep brain stimulation for the treatment of essential tremor",
+      "year": 2020,
+      "citation_raw": "Chronic embedded cortico-thalamic closed-loop deep brain stimulation for the treatment of essential tremor, Opri, E. et al., Science Translational Medicine, 2020.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Targeted neurotechnology restores walking in humans with spinal cord injury",
+      "year": 2018,
+      "citation_raw": "Targeted neurotechnology restores walking in humans with spinal cord injury, FB Wagner, et. al., Nature 563 (7729), 65-71, 2018.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Stimulating at the right time: phase-specific deep brain stimulation",
+      "year": 2017,
+      "citation_raw": "Stimulating at the right time: phase-specific deep brain stimulation. Cagnan, H., Pedrosa, et. al., Brain 140, 132-145 (2017).",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS",
+      "year": 2016,
+      "citation_raw": "Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS, Mariska J. Vansteensel, Ph.D., Elmar G.M. Pels, M.Sc., et. al., New England J Medicine, 375:2060-2066, 2016.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Pulse width modulation based TMS: Primary motor cortex responses compared to conventional monophasic stimuli",
+      "year": null,
+      "citation_raw": "Pulse width modulation based TMS: Primary motor cortex responses compared to conventional monophasic stimuli, Memarian Sorkhabi, M., Wendt, K., O'Shea, J., Denison, T, Brain Stimulation, Jul-Aug;15(4) 980-983",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Concurrent stimulation and sensing in bi-directional brain interfaces: a multi-site translational experience",
+      "year": 2022,
+      "citation_raw": "Concurrent stimulation and sensing in bi-directional brain interfaces: a multi-site translational experience, Ansó J, Benjaber M, et. al., Journal of Neural Engineering, 2022.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Embedding digital chronotherapy into bioelectronic medicines",
+      "year": 2022,
+      "citation_raw": "Embedding digital chronotherapy into bioelectronic medicines, Fleming, J.E., Kremen, V., Gilron, R., Gregg, N.M., Zamora, M., Dijk, D.J., Starr, P.A., Worrell, G.A., Little, S., Denison, T.J., iScience 25(4):104028, 2022.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "DyNeuMo Mk-1: Design and pilot validation of an investigational motion-adaptive neurostimulator with integrated chronotherapy",
+      "year": 2022,
+      "citation_raw": "DyNeuMo Mk-1: Design and pilot validation of an investigational motion-adaptive neurostimulator with integrated chronotherapy, Zamora M, Toth R, et al, Experimental Neurology, 2022.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Chronic wireless streaming of invasive neural recordings at home for circuit discovery and adaptive stimulation",
+      "year": 2021,
+      "citation_raw": "Chronic wireless streaming of invasive neural recordings at home for circuit discovery and adaptive stimulation, Gilron, R. et. al., Nature Biotechnology, 2021.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "The sensitivity of ECG contamination to surgical implantation site in brain computer interfaces",
+      "year": 2021,
+      "citation_raw": "The sensitivity of ECG contamination to surgical implantation site in brain computer interfaces, Wolf-Julian Neumann, Majid Memarian Sorkhabi, et. al., Brain Stimulation, Volume 14, Issue 5, 2021.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "DyNeuMo Mk-2: An Investigational Circadian-Locked Neuromodulator with Responsive Stimulation for Applied Chronobiology",
+      "year": 2020,
+      "citation_raw": "DyNeuMo Mk-2: An Investigational Circadian-Locked Neuromodulator with Responsive Stimulation for Applied Chronobiology, Toth, R. et. al., 2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2020.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Developing Collaborative Platforms to Advance Neurotechnology and Its Translation",
+      "year": 2020,
+      "citation_raw": "Developing Collaborative Platforms to Advance Neurotechnology and Its Translation, Borton, D.A., Dawes, H.E., Worrell, G.A., Starr, P.A., Denison, T.J., Neuron, 108:2, 2020.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Physiological Artifacts and the Implications for Brain-Machine-Interface Design",
+      "year": 2020,
+      "citation_raw": "Physiological Artifacts and the Implications for Brain-Machine-Interface Design, Sorkhabi, M. et al, 2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC).",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "Programmable Transcranial Magnetic Stimulation- A Modulation Approach for the Generation of Controllable Magnetic Stimuli",
+      "year": 2020,
+      "citation_raw": "Programmable Transcranial Magnetic Stimulation- A Modulation Approach for the Generation of Controllable Magnetic Stimuli, Sorkhabi, M. et al, IEEE Transactions on Biomedical Engineering, 2020.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
+    },
+    {
+      "title": "A Chronically-Implantable Neural Coprocessor for Investigating the Treatment of Neurological Disorders",
+      "year": 2019,
+      "citation_raw": "A Chronically-Implantable Neural Coprocessor for Investigating the Treatment of Neurological Disorders, Stanslaski S et al; IEEE Transactions on Biomedical Circuits and Systems, 2019.",
+      "source_url": "https://ibme.ox.ac.uk/person/tim-denison/"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

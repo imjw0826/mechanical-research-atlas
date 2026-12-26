@@ -2,37 +2,505 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Steve Elston",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/steve-elston",
+  "lab_name": "Soft Matter Photonics (profile link label: Liquid Crystal & Ordered Molecular Systems Group)",
+  "lab_url": "https://eng.ox.ac.uk/smp",
   "publication_urls": [
+    "https://eng.ox.ac.uk/smp/publications",
     "https://eng.ox.ac.uk/people/steve-elston",
     "https://eng.ox.ac.uk/smp"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 77건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Elston 교수 프로필이 링크한 그룹 사이트(Soft Matter Photonics, Stephen Morris와 공동 그룹)의 Publications 페이지에서 2026~2018년 77건을(제목이 잘린 2건 제외) 복사함. 그룹 전체 목록이라 Elston이 저자가 아닌 논문도 섞여 있고, 2018년 이전은 읽기 도구 한도로 잘림. 각 항목은 페이지의 제목·저자·저널 필드를 '제목. 저자. 저널' 순으로 이어 붙였으며 일부 저널 약어는 읽기 도구가 풀어 썼을 수 있음.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://eng.ox.ac.uk/smp/publications",
+        "kind": "lab_site",
+        "total_on_page": null,
+        "truncated": true,
+        "copied": 77
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/steve-elston",
+        "result": "no list (그룹 사이트 eng.ox.ac.uk/smp 링크만 있음)"
+      },
+      {
+        "url": "https://eng.ox.ac.uk/smp/publications",
+        "result": "그룹 논문 목록 2026→2018 읽음, 페이지 텍스트 120,000자 한도에서 잘림"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": [
-        {
-          "text": "Liquid Crystal & Ordered Molecular Systems Group",
-          "url": "https://eng.ox.ac.uk/smp"
-        }
-      ]
+      "title": "Topologically Robust Programmable Processing Arrays using Light and Matter Skyrmions",
+      "year": 2026,
+      "citation_raw": "Topologically Robust Programmable Processing Arrays using Light and Matter Skyrmions. Ruofu Liu, Yunqi Zhang, Yuxi Cai, Zhenglin Li, Tianxin Wang, Yifei Ma, Zimo Zhao, Runchen Zhang, Zhi-Kai Pong, Stephen M. Morris & Chao He. Nat Commun 17, 11470 (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/steve-elston",
-        "visible_name_line": "Steve Elston",
-        "following_lines": [
-          "PROFESSOR",
-          "Professor of Engineering Science"
-        ]
-      }
+      "title": "Drop-on-Demand Printed Negative Dielectric Anisotropy Liquid Crystal Droplets for Adaptive Complex Beam Manipulation and Assessment",
+      "year": 2026,
+      "citation_raw": "Drop-on-Demand Printed Negative Dielectric Anisotropy Liquid Crystal Droplets for Adaptive Complex Beam Manipulation and Assessment. Jinge Guo, Xuke Qiu, Runchen Zhang, Qihao Han, Liangyu Deng, Yishun Lu, Zimo Zhao, Mengmeng Li, Waqas Kamal, Junseok Ma, Yongge Ma, Steve J. Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris, Chao He. Advanced Functional Materials (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Non-contact interferometric surface profiler using liquid crystal-enabled coherence and phase modulation",
+      "year": 2026,
+      "citation_raw": "Non-contact interferometric surface profiler using liquid crystal-enabled coherence and phase modulation. Tianxin Wang, Nathan P Spiller, Camron Nourshargh, Waqas Kamal, Steve J Elston, Martin J Booth and Stephen M Morris. J. Phys. Photonics 8 035044 (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Field-Programmable Topological Torons in Chiral Nematic Liquid Crystals",
+      "year": 2026,
+      "citation_raw": "Field-Programmable Topological Torons in Chiral Nematic Liquid Crystals. Adithya Pradeep, Urban Mur, Ji Qin, Jonghyeon Ka, Waqas Kamal, Tianxin Wang, Junseok Ma, Steve J. Elston, Stephen M. Morris. ACS Appl. Mater. Interfaces (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Reconfigurable Optically Transparent Antenna Using Drop-on-Demand Printed Nematic Liquid Crystals",
+      "year": 2026,
+      "citation_raw": "Reconfigurable Optically Transparent Antenna Using Drop-on-Demand Printed Nematic Liquid Crystals. Bradley C. Mee, Waqas Kamal, Junseok Ma, Steve J. Elston, Alfonso A. Castrejón-Pita, Will Whittow, Stephen M. Morris, Justin P. Coon. Advances in Materials Science and Engineering (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Full Vectorial Field Sensing Using Liquid Crystal Droplet Arrays",
+      "year": 2026,
+      "citation_raw": "Full Vectorial Field Sensing Using Liquid Crystal Droplet Arrays. Xuke Qiu, Jinge Guo, Jiahe Cui, Runchen Zhang, Zimo Zhao, Yifei Ma, Waqas Kamal, Steve J Elston, Alfonso A Castrejón‐pita, Stephen M Morris, Chao He. Advanced Materials (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Holographic Projection Display Enlargement via Polarization-Grating Beam Steering with Fast-Response Liquid Crystal Pi-Cells",
+      "year": 2026,
+      "citation_raw": "Holographic Projection Display Enlargement via Polarization-Grating Beam Steering with Fast-Response Liquid Crystal Pi-Cells. Qihao Han, Tianxin Wang, Guanxiong Zhang, Waqas Kamal, Jinge Guo, Zimo Zhao, Chao He, Steve J Elston, Stephen M Morris. ACS Photonics (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Electrically switchable continuous phase liquid crystal Fresnel zone plate",
+      "year": 2026,
+      "citation_raw": "Electrically switchable continuous phase liquid crystal Fresnel zone plate. Zhiyu Xu, Camron Nourshargh, Tianxin Wang, Alec Xu, Nathan Spiller, Urban Mur, Martin J Booth, Steve J Elston, Stephen M Morris. Light: Science & Applications 15, 203 (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "From Millimeters to Microns: A Hybrid Strategy for Reconfigurable Liquid-Crystal Patterning",
+      "year": 2026,
+      "citation_raw": "From Millimeters to Microns: A Hybrid Strategy for Reconfigurable Liquid-Crystal Patterning. Adithya Pradeep, Yunuen Montelongo, Jun-Seok Ma, Zhiyu Xu, Tianxin Wang, Ji Qin, Camron Nourshargh, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Small Methods (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Tunable Dynamic Speckle Generation for Random Illumination Microscopy",
+      "year": 2026,
+      "citation_raw": "Tunable Dynamic Speckle Generation for Random Illumination Microscopy. Lilian Magermans, Assia Benachir, Nathan P. Spiller, Tianxin Wang, Federico Vernuccio, Randy Bartels, Stephen M. Morris, Steve J. Elston, Martin J. Booth, and Hervé Rigneault. Advanced Materials Technologies (2026)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Elliptical vectorial metrics for physically plausible polarization information analysis",
+      "year": 2025,
+      "citation_raw": "Elliptical vectorial metrics for physically plausible polarization information analysis. Runchen Zhang, Xuke Qiu, Yifei Ma, Zimo Zhao, An Aloysius Wang, Jinge Guo, Ji Qin, Steve J Elston, Stephen M Morris, Chao He. Advanced Photonics Nexus 4, 066015 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Polarization Independent and Electrically-tunable Polymerized Liquid Crystal Optical Elements",
+      "year": 2025,
+      "citation_raw": "Polarization Independent and Electrically-tunable Polymerized Liquid Crystal Optical Elements. Zhiyu Xu, Camron Nourshargh, Waqas Kamal, Alec Xu, Steve J. Elston, Martin J. Booth, and Stephen M. Morris. ACS Photonics (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Speckle suppression in digital in-line holographic microscopy through liquid crystal dynamic scattering",
+      "year": 2025,
+      "citation_raw": "Speckle suppression in digital in-line holographic microscopy through liquid crystal dynamic scattering. Emilia Wdowiak, Nathan Spiller, Tianxin Wang, Camron Nourshargh, Jolanta Mierzejewska, Piotr Zdańkowski, Stephen M. Morris, Steve J. Elston, Maciej Trusiak, and Martin J. Booth. Optics Letters 50 (24), 7544-7547 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Using optical skyrmions to assess vectorial adaptive optics capabilities in the presence of complex aberrations",
+      "year": 2025,
+      "citation_raw": "Using optical skyrmions to assess vectorial adaptive optics capabilities in the presence of complex aberrations. Yifei Ma, Zimo Zhao, Yuanxing Shen, Binguo Chen, An Aloysius Wang, Yuxi Cai, Ji Qin, Runchen Zhang, Yunqi Zhang, Jiahe Cui, Bangshan Sun, Jiawen Li, Yuzhu Shi, Liangyu Deng, Honghui He, Lin Luo, Yonghong He, Yun Zhang, Ben Dai, Daniel J. Royston, Steve J. Elston, Stephen M. Morris, Martin J. Booth, and Chao He. Science Advances 11 (40) (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Complex Structured Light Generation Using Printed Liquid Crystal Droplets",
+      "year": 2025,
+      "citation_raw": "Complex Structured Light Generation Using Printed Liquid Crystal Droplets. Xuke Qiu, Runchen Zhang, Yifei Ma, Zimo Zhao, Zipei Song, Alva C. J. Orr, Mengmeng Li, Waqas Kamal, Jinge Guo, Alfonso A. Castrejón-pita, Steve J. Elston, Stephen M. Morris, Chao He. Advanced Optical Materials e02276 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "A liquid crystal active screen for laser speckle reduction",
+      "year": 2025,
+      "citation_raw": "A liquid crystal active screen for laser speckle reduction. Nathan P. Spiller, Yihan Jin, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Optics & Laser Technology 192, 113883 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Locking Metastable Topological Domains in Nematic Liquid Crystal Pi Cells",
+      "year": 2025,
+      "citation_raw": "Locking Metastable Topological Domains in Nematic Liquid Crystal Pi Cells. Adithya Pradeep, Urban Mur, Junseok Ma, Nathan Spiller, Yihan Jin, Waqas Kamal, Steve J. Elston, Stephen M. Morris. Adv. Funct. Mater. (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "A Switchable and Rotatable Chiral Nematic Liquid Crystal Diffraction Grating for Beam-Steering Technology",
+      "year": 2025,
+      "citation_raw": "A Switchable and Rotatable Chiral Nematic Liquid Crystal Diffraction Grating for Beam-Steering Technology. Qihao Han, Steve J. Elston, Waqas Kamal, Linpei Xue, Stephen M. Morris. Adv. Optical Mater. 13, 2500794 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "A reconfigurable arbitrary retarder array as complex structured matter",
+      "year": 2025,
+      "citation_raw": "A reconfigurable arbitrary retarder array as complex structured matter. Chao He, Binguo Chen, Zipei Song, Zimo Zhao, Yifei Ma, Honghui He, Lin Luo, Tade Marozsak, An Aloysius Wang, Rui Xu, Peixiang Huang, Jiawen Li, Xuke Qiu, Yunqi Zhang, Bangshan Sun, Jiahe Cui, Yuxi Cai, Yun Zhang, Andong Wang, Mohan Wang, Patrick Salter, Julian AJ Fells, Ben Dai, Shaoxiong Liu, Limei Guo, Yonghong He, Hui Ma, Daniel J. Royston, Steve J. Elston, Qiwen Zhan, Chengwei Qiu, Stephen M. Morris, Martin J. Booth & Andrew Forbes. Nature Communications 16, 4902 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Polarization-Independent Nematic Liquid Crystal Phase Modulators",
+      "year": 2025,
+      "citation_raw": "Polarization-Independent Nematic Liquid Crystal Phase Modulators. Linpei Xue, Steve J Elston, Stephen M Morris. ACS Photonics 12, 2612-2623 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Intensity adaptive optics",
+      "year": 2025,
+      "citation_raw": "Intensity adaptive optics. Zimo Zhao, Yifei Ma, Zipei Song, Jacopo Antonello, Jiahe Cui, Binguo Chen, Jingyu Wang, Bangshan Sun, Honghui He, Lin Luo, Julian A. J. Fells, Steve J. Elston, Martin J. Booth, Stephen M. Morris, Chao He. Light: Science & Applications 14, 128 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Fiber Bragg Gratings with Micro‐Engineered Temperature Coefficients",
+      "year": 2025,
+      "citation_raw": "Fiber Bragg Gratings with Micro‐Engineered Temperature Coefficients. Zipei Song, Mohan Wang, Frank P Payne, Patrick S Salter, Tongyu Liu, Steve J Elston, Martin J Booth, Stephen M Morris, Julian AJ Fells. 13, 2402726 Adv. Optical Mater. (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Topological protection of optical skyrmions through complex media",
+      "year": 2024,
+      "citation_raw": "Topological protection of optical skyrmions through complex media. An Aloysius Wang, Zimo Zhao, Yifei Ma, Yuxi Cai, Runchen Zhang, Xiaoyi Shang, Yunqi Zhang, Ji Qin, Zhi-Kai Pong, Tádé Marozsák, Binguo Chen, Honghui He, Lin Luo, Martin J Booth, Steve J Elston, Stephen M Morris, Chao He. Light: Science; Applications 13, 314 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Topologically frustrated structures in inkjet printed chiral nematic liquid crystal droplets – experiments and simulations",
+      "year": 2024,
+      "citation_raw": "Topologically frustrated structures in inkjet printed chiral nematic liquid crystal droplets – experiments and simulations. Alva C. J. Orr, Xuke Qiu, Waqas Kamal, Thomas C. Sykes, Steve J. Elston, Julia M. Yeomans, Stephen M. Morris, Alfonso A. Castrejón-Pita. Soft Matter 20, 7493-7501 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "A nonlinear model of flexoelectric liquid crystal diffraction gratings",
+      "year": 2025,
+      "citation_raw": "A nonlinear model of flexoelectric liquid crystal diffraction gratings. Qihao Han, Steve J. Elston, Waqas Kamal, Linpei Xue, Stephen M. Morris. Optics and Laser Technology 180, 111502 (2025)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Single-mode Sapphire Fiber Temperature Sensor",
+      "year": 2024,
+      "citation_raw": "Single-mode Sapphire Fiber Temperature Sensor. Mohan Wang, Patrick S. Salter, Frank P. Payne, Adrian Shipley, Igor N. Dyson, Tongyu Liu, Tao Wang, Kaihui Zhang, Jian Zhang, Zhitai Jia, Stephen M. Morris, Martin J. Booth, Julian A. J. Fells. IEEE Journal of Lightwave Technology 42, 6409 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Ultrafast Laser Writing of Liquid Crystal Waveguides",
+      "year": 2024,
+      "citation_raw": "Ultrafast Laser Writing of Liquid Crystal Waveguides. Bohan Chen, Peng Xie, Zimo Zhao, Patrick S. Salter, Mengmeng Li, Linpei Xue, Xuke Qiu, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Ultrafast Science 4, 1 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Printed Liquid Crystal Optical Vortex Beam Generators",
+      "year": 2024,
+      "citation_raw": "Printed Liquid Crystal Optical Vortex Beam Generators. Mengmeng Li, Steve J. Elston, Chao He, Xuke Qiu, Alfonso A. Castrejón-Pita, Stephen M. Morris. Adv. Optical Mater. 12, 2400450 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Drop-on-Demand Electrohydrodynamic Printing of Nematic Liquid Crystals",
+      "year": 2024,
+      "citation_raw": "Drop-on-Demand Electrohydrodynamic Printing of Nematic Liquid Crystals. Waqas Kamal, Mengmeng Li, Thomas C. Sykes, Alfonso A. Castrejón-Pita, Steve J. Elston, Stephen M. Morris. Adv. Eng. Mater. 26, 2400245 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Stable photoinduced metal-organic nanosheet blue phosphor for white light emission",
+      "year": 2024,
+      "citation_raw": "Stable photoinduced metal-organic nanosheet blue phosphor for white light emission. Dylan A. Sherman, Waqas Kamal, Steve J. Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris, Jin-Chong Tan. Materials Today Chemistry 38, 102089 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Optimization of Single-mode Sapphire Waveguide Bragg Gratings",
+      "year": 2024,
+      "citation_raw": "Optimization of Single-mode Sapphire Waveguide Bragg Gratings. Mohan Wang, Patrick S. Salter, Frank P. Payne, Tongyu Liu, Adrian Shipley, Zipei Song, Stephen M. Morris, Martin J. Booth, Julian A. J. Fells. Journal of Lightwave Technology 42, 5629 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Continuously tuneable single electrode pair liquid crystal optical vortex generators",
+      "year": 2024,
+      "citation_raw": "Continuously tuneable single electrode pair liquid crystal optical vortex generators. Camron Nourshargh, Alec Xu, Patrick S. Salter, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Nanophotonics 13, 3091 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Topologically controlled multiskyrmions in photonic gradient-index lenses",
+      "year": 2024,
+      "citation_raw": "Topologically controlled multiskyrmions in photonic gradient-index lenses. Yijie Shen, Chao He, Zipei Song, Binguo Chen, Honghui He, Yifei Ma, Julian A. J. Fells, Steve J. Elston, Stephen M. Morris, Martin J. Booth, Andrew Forbes. Phys. Rev. Applied 21, 024025 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Twisted microdomains in liquid crystals for polarization-insensitive phase modulation",
+      "year": 2024,
+      "citation_raw": "Twisted microdomains in liquid crystals for polarization-insensitive phase modulation. Yifei Ma, Zimo Zhao, Stephen M. Morris, Chao He. Light: Science & Applications 13, 8 (2024)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Characterization of solar cell passivating contacts using time-of-flight elastic recoil detection analysis",
+      "year": 2023,
+      "citation_raw": "Characterization of solar cell passivating contacts using time-of-flight elastic recoil detection analysis. Yifu Shi, Matthew Wright, Matthew K. Sharpe, Callum D. McAleese, Jana-Isabelle Polzin, Xinya Niu, Zimo Zhao, Stephen M. Morris, Ruy S. Bonilla. Applied Physics Letters 123(26) 261106 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Liquid Crystals for Luminescent Concentrators: A Review",
+      "year": 2023,
+      "citation_raw": "Liquid Crystals for Luminescent Concentrators: A Review. Atchutananda Surampudi, Guanxiong Zhang, Ravinder Singh, Grahame Faulkner, Dominic C. O'Brien, Martin J. Booth, and Stephen M. Morris. Crystals 13(12) 1615 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Resilient photoswitchable metal–organic frameworks for sunlight-induced on-demand photochromism in the solid state",
+      "year": 2023,
+      "citation_raw": "Resilient photoswitchable metal–organic frameworks for sunlight-induced on-demand photochromism in the solid state. Samraj Mollick, Yang Zhang, Waqas Kamal, Michele Tricarico, Annika F. Möslein, Vishal Kachwal, Nader Amin, Alfonso A. Castrejón-Pita, Stephen M. Morris, Jin-Chong Tan. Chemical Engineering Journal (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Detection of Biomarkers through Functionalized Polymers",
+      "year": 2023,
+      "citation_raw": "Detection of Biomarkers through Functionalized Polymers. Litzy L. García-Faustino, Stephen M. Morris, Steve J. Elston, Yunuen Montelongo. Small Methods (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Zwitterion-doped liquid crystal speckle reducers for immersive displays and vectorial imaging",
+      "year": 2023,
+      "citation_raw": "Zwitterion-doped liquid crystal speckle reducers for immersive displays and vectorial imaging. Yihan Jin, Nathan P. Spiller, Chao He, Grahame Faulkner, Martin J. Booth, Steve J. Elston & Stephen M. Morris. Light: Science & Applications 12, 242 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Free-Space Optical Communication Link With Liquid Crystal Beam-Steering",
+      "year": 2023,
+      "citation_raw": "Free-Space Optical Communication Link With Liquid Crystal Beam-Steering. Guanxiong Zhang, Andy Schreier, Xiuze Wang, William Matthews, James Farmer, Grahame Faulkner, Steve J. Elston, Stephen M. Morris, and Dominic O'Brien. IEEE Photonics Technology Letters 35 (22), 1199 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Laser-Written Tunable Liquid Crystal Aberration Correctors",
+      "year": 2023,
+      "citation_raw": "Laser-Written Tunable Liquid Crystal Aberration Correctors. Alec Xu, Camron Nourshargh, Patrick S. Salter, Chao He, Steve J. Elston, Martin J. Booth, and Stephen M. Morris. ACS Photonics 10, 9, 3401–3408 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "On-demand pitch tuning of printed chiral nematic liquid crystal droplets",
+      "year": 2023,
+      "citation_raw": "On-demand pitch tuning of printed chiral nematic liquid crystal droplets. Waqas Kamal, Alva C.J. Orr, Thomas C. Sykes, Alfonso A. Castrejón-Pita, Steve J. Elston, Stephen M. Morris. Materials Today Advances 19, 100416 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Fast analogue 2π phase modulation using a liquid crystal Pi-Cell",
+      "year": 2023,
+      "citation_raw": "Fast analogue 2π phase modulation using a liquid crystal Pi-Cell. Linpei Xue, Yihan Jin, Steve J. Elston and Stephen M. Morris. Optics and Laser Technology 167, 109773 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Evolution of Local Structural Motifs in Colloidal Quantum Dot Semiconductor Nanocrystals Leading to Nanofaceting",
+      "year": 2023,
+      "citation_raw": "Evolution of Local Structural Motifs in Colloidal Quantum Dot Semiconductor Nanocrystals Leading to Nanofaceting. Bo Hou, Felix Cosmin Mocanu, Yuljae Cho, Jongchul Lim, Jiangtao Feng, Jingchao Zhang, John Hong, Sangyeon Pak, Jong Bae Park, Young-Woo Lee, Juwon Lee, Byung-Sung Kim, Stephen M. Morris, Jung Inn Sohn, SeungNam Cha, and Jong Min Kim. Nano Lett. 2023",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Parallel computing for modelling multilayer photonic crystals",
+      "year": 2023,
+      "citation_raw": "Parallel computing for modelling multilayer photonic crystals. Andreas T. D. Richardson, Shavaiz I. Mir, Stephen M. Morris, Steve J. Elston, Ali K. Yetisen, Yunuen Montelongo. Journal of Nanophotonics 17(1), 016007 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Non-mechanical optical beam-steering of a liquid crystal laser",
+      "year": 2023,
+      "citation_raw": "Non-mechanical optical beam-steering of a liquid crystal laser. Guanxiong Zhang, Steve J. Elston, Andy Schreier, Grahame Faulkner, Atchutananda Surampudi, Dominic O'Brien, Stephen M. Morris. Optics & Laser Technology 157, 108623 (2023)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "On-Demand Polarization Controllable Liquid Crystal Laser",
+      "year": 2022,
+      "citation_raw": "On-Demand Polarization Controllable Liquid Crystal Laser. Taimoor Ali, Steve J. Elston, Jia-De Lin, Stephen M. Morris. Advanced Materials Technologies (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Multielement Polychromatic 2D Liquid Crystal Dammann Gratings",
+      "year": 2022,
+      "citation_raw": "Multielement Polychromatic 2D Liquid Crystal Dammann Gratings. Zimo Zhao, Bohan Chen, Patrick S. Salter, Martin J. Booth, Dominic O'Brien, Steve J. Elston, Stephen M. Morris. Advanced Materials Technologies (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Laser Written Stretchable Diffractive Optic Elements in Liquid Crystal Gels",
+      "year": 2022,
+      "citation_raw": "Laser Written Stretchable Diffractive Optic Elements in Liquid Crystal Gels. Bohan Chen, Zimo Zhao, Camron Nourshargh, Chao He, Patrick S. Salter, Martin J. Booth, Steve J. Elston and Stephen M. Morris. Crystals 12(10), 1340 (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Backflow-assisted time-resolved phase modulation in nematic liquid crystal Pi-Cells",
+      "year": 2022,
+      "citation_raw": "Backflow-assisted time-resolved phase modulation in nematic liquid crystal Pi-Cells. Yihan Jin, Steve J. Elston, Julian A. J. Fells, Bohan Chen, Mengmeng Li, Waqas Kamal, Zimo Zhao, Stephen M. Morris. Optics & Laser Technology, 156, 108596 (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Printed Polymer-Stabilized Chiral Nematic Liquid Crystal Privacy Windows",
+      "year": 2022,
+      "citation_raw": "Printed Polymer-Stabilized Chiral Nematic Liquid Crystal Privacy Windows. Mengmeng Li, Waqas Kamal, A.C.J. Orr, Alfonso A. Castrejón-Pita, Steve J. Elston, Stephen M. Morris. Macromolecular Chemistry and Physics (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Parts-per-billion (ppb) selective iodine sensors leveraging metal–organic framework nanoenvironment",
+      "year": 2022,
+      "citation_raw": "Parts-per-billion (ppb) selective iodine sensors leveraging metal–organic framework nanoenvironment. Arun S. Babal, Samraj Mollick, Waqas Kamal, Steve Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris, Jin-Chong Tan. Materials Today (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Dynamic phase measurement of fast liquid crystal phase modulators",
+      "year": 2022,
+      "citation_raw": "Dynamic phase measurement of fast liquid crystal phase modulators. Julian A. J. Fells, Patrick S. Salter, Chris Welch, Yihan Jin, Timothy D. Wilkinson, Martin J. Booth, Georg H. Mehl, Steve J. Elston, and Stephen M. Morris. Optics Express 30, 24788-24803 (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Single-mode sapphire fiber Bragg grating",
+      "year": 2022,
+      "citation_raw": "Single-mode sapphire fiber Bragg grating. Mohan Wang, Patrick S. Salter, Frank P. Payne, Adrian Shipley, Stephen M. Morris, Martin J. Booth, and Julian A. J. Fells. Optics Express 30, 15482-15494 (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "3D Switchable Diffractive Optical Elements Fabricated with Two-Photon Polymerization",
+      "year": 2022,
+      "citation_raw": "3D Switchable Diffractive Optical Elements Fabricated with Two-Photon Polymerization. John Sandford O'Neill, Patrick Salter, Zimo Zhao, Bohan Chen, Hassan Daginawalla, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Advanced Optical Materials 10, 2102446 (2022)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Spatially Patterned Polymer Dispersed Liquid Crystals for Image-Integrated Smart Windows",
+      "year": 2021,
+      "citation_raw": "Spatially Patterned Polymer Dispersed Liquid Crystals for Image-Integrated Smart Windows. Waqas Kamal, Mengmeng Li, Jia-De Lin, Ellis Parry, Yihan Jin, Steve J. Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris. Advanced Optical Materials 2101748 (2021)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Free-form laser profilometry for pipeline inspection and 3D cylindrical reconstructions",
+      "year": 2021,
+      "citation_raw": "Free-form laser profilometry for pipeline inspection and 3D cylindrical reconstructions. Mario Montoya; Yunuen Montelongo; Nan Jiang; Stephen M. Morris; Jorge Parra-Michel. IEEE Sensors Journal (2021)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Laser Speckle Reduction using a Liquid Crystal Diffuser Enhanced with Redox Dopants",
+      "year": 2021,
+      "citation_raw": "Laser Speckle Reduction using a Liquid Crystal Diffuser Enhanced with Redox Dopants. Yihan Jin, David J. Hansford, Steve J. Elston, Stephen M. Morris. Adv. Photon. Res. 2, 2000184 (2021)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Enhancing laser speckle reduction by decreasing the pitch of a chiral nematic liquid crystal diffuser",
+      "year": 2021,
+      "citation_raw": "Enhancing laser speckle reduction by decreasing the pitch of a chiral nematic liquid crystal diffuser. David J. Hansford, Yihan Jin, Steve J. Elston & Stephen M. Morris. Scientific Reports 11, 4818 (2021)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Room Temperature Wafer-Scale Synthesis of Highly Transparent, Conductive CuS Nanosheet Films via a Simple Sulfur Adsorption-Corrosion Method",
+      "year": 2021,
+      "citation_raw": "Room Temperature Wafer-Scale Synthesis of Highly Transparent, Conductive CuS Nanosheet Films via a Simple Sulfur Adsorption-Corrosion Method. John Hong, Byung-Sung Kim, Bo Hou, Sangyeon Pak, Taehun Kim, A-Rang Jang, Yuljae Cho, Sanghyo Lee, Geon-Hyoung An, Jae Eun Jang, Stephen M. Morris, Jung Inn Sohn, and SeungNam Cha. ACS Appl. Mater. Interfaces (2021)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Two‐Photon Laser‐Written Photoalignment Layers for Patterning Liquid Crystalline Conjugated Polymer Orientation",
+      "year": 2020,
+      "citation_raw": "Two‐Photon Laser‐Written Photoalignment Layers for Patterning Liquid Crystalline Conjugated Polymer Orientation. Yuping Shi, Patrick S. Salter, Mo Li, Robert A. Taylor, Steve J. Elston, Stephen M. Morris, Donal D. C. Bradley. Advanced Functional Materials 31, 2007493 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "A Compact Full 2π Flexoelectro-Optic Liquid Crystal Phase Modulator",
+      "year": 2020,
+      "citation_raw": "A Compact Full 2π Flexoelectro-Optic Liquid Crystal Phase Modulator. Xiuze Wang, Julian A. J. Fells, Yuping Shi, Taimoor Ali, Chris Welch, Georg H. Mehl, Timothy D. Wilkinson, Martin J. Booth, Stephen M. Morris, and Steve J. Elston. Advanced Material Technologies 5, 2000589 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Millisecond optical phase modulation using multipass configurations with liquid crystal devices",
+      "year": 2020,
+      "citation_raw": "Millisecond optical phase modulation using multipass configurations with liquid crystal devices. Yihan Jin, Steve J. Elston, Julian A. J. Fells, Martin J. Booth, Chris Welch, Georg H. Mehl, and Stephen M. Morris. Physical Review Applied 14, 024007 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Electrically Tunable Printed Bifocal Liquid Crystal Microlens Arrays",
+      "year": 2020,
+      "citation_raw": "Electrically Tunable Printed Bifocal Liquid Crystal Microlens Arrays. Waqas Kamal, Jia‐De Lin, Steve J. Elston, Taimoor Ali, Alfonso A. Castrejón‐Pita, and Stephen M. Morris. Advanced Materials Interfaces 7, 2000578 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Electrically-tunable positioning of topological defects in liquid crystals",
+      "year": 2020,
+      "citation_raw": "Electrically-tunable positioning of topological defects in liquid crystals. John J. Sandford O'Neill, Patrick S. Salter, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Nature Communications 11, 2203 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "A Thin‐Film Flexible Defect‐Mode Laser",
+      "year": 2020,
+      "citation_raw": "A Thin‐Film Flexible Defect‐Mode Laser. Taimoor Ali, Jia‐De Lin, Benjamin Snow, Xiuze Wang, Steve J. Elston, Stephen M. Morris. Advanced Optical Materials 8, 1901891 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Active Metamaterials with Negative Static Electric Susceptibility",
+      "year": 2020,
+      "citation_raw": "Active Metamaterials with Negative Static Electric Susceptibility. Flynn Castles, Julian A. J. Fells, Dmitry Isakov, Stephen M. Morris, Andrew A. R. Watt, Patrick S. Grant. Advanced Materials (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Plasmonic Effects of Dual-Metal Nanoparticle Layers for High-Performance Quantum Dot Solar Cells",
+      "year": 2020,
+      "citation_raw": "Plasmonic Effects of Dual-Metal Nanoparticle Layers for High-Performance Quantum Dot Solar Cells. John Hong, Byung Sung Kim, Bo Hou, Yuljae Cho, Sang Hyo Lee, Sangyeon Pak, Stephen M. Morris, Jung Inn Sohn, SeungNam Cha. Plasmonics 15, 1007–1013 (2020)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Direct Epitaxial Synthesis of Selective Two-Dimensional Lateral Heterostructures",
+      "year": 2019,
+      "citation_raw": "Direct Epitaxial Synthesis of Selective Two-Dimensional Lateral Heterostructures. Juwon Lee, Sangyeon Pak, Young-Woo Lee, Youngsin Park, A-Rang Jang, John Hong, Yuljae Cho, Bo Hou, Sanghyo Lee, Hu Young Jeong, Hyeon Suk Shin, Stephen M. Morris, SeungNam Cha, Jung Inn Sohn, Jong Min Kim. ACS Nano 13, 13047-13055 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Electrochemically active binary anion compounds with tailored oxygen vacancy for energy storage system",
+      "year": 2019,
+      "citation_raw": "Electrochemically active binary anion compounds with tailored oxygen vacancy for energy storage system. John Hong, Juwon Lee, Young-Woo Lee, Woon Bae Park, Docheon Ahn, Jong Bae Park, Sangyeon Pak, Jaeyoon Baik, Stephen M. Morris, SeungNam Cha, Kee-Sun Sohn, Jung Inn Sohn. Journal of Power Sources, 444, 227301 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Dynamic response of large tilt-angle flexoelectro-optic liquid crystal modulators",
+      "year": 2019,
+      "citation_raw": "Dynamic response of large tilt-angle flexoelectro-optic liquid crystal modulators. Julian A. J. Fells, Chris Welch, Wing C. Yip, Steve J. Elston, Martin J. Booth, Georg H. Mehl, Timothy D. Wilkinson, Stephen M. Morris. Optics Express 27(11), 15184-15193 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Fast and low loss flexoelectro-optic liquid crystal phase modulator with a chiral nematic reflector",
+      "year": 2019,
+      "citation_raw": "Fast and low loss flexoelectro-optic liquid crystal phase modulator with a chiral nematic reflector. Xiuze Wang, Julian A. J. Fells, Wing C. Yip, Taimoor Ali, Jia-de Lin, Chris Welch, Georg H. Mehl, Martin J. Booth, Timothy D. Wilkinson, Stephen M. Morris, Steve J. Elston. Scientific Reports 9, 7016 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Robust measurement of flexoelectro-optic switching with different surface alignments",
+      "year": 2019,
+      "citation_raw": "Robust measurement of flexoelectro-optic switching with different surface alignments. John J. Sandford O'Neill, Julian A. J. Fells, Chris Welch, Georg Mehl, Wing C. Yip, Timothy D. Wilkinson, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Journal of Applied Physics 125, 093104 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Surface Functionalization-induced Photoresponse Characteristics of Monolayer MoS2 for Fast Flexible Photodetectors",
+      "year": 2019,
+      "citation_raw": "Surface Functionalization-induced Photoresponse Characteristics of Monolayer MoS2 for Fast Flexible Photodetectors. S. Pak, A. Jang, J. Lee, J. Hong, P. Giraud, S. Lee, Y. Cho, G. Ah, Y. Lee, H. S. Shin, S. M. Morris, S. Cha, J. I. Sohn, J. M. Kim. Nanoscale 11, 4726-4734 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Chalcogenide Solution-Mediated Activation Protocol for Scalable and Ultrafast Synthesis of Single-Crystalline 1-D Copper Sulfide for Supercapacitor",
+      "year": 2019,
+      "citation_raw": "Chalcogenide Solution-Mediated Activation Protocol for Scalable and Ultrafast Synthesis of Single-Crystalline 1-D Copper Sulfide for Supercapacitor. John Hong, Byung-Sung Kim, Seung-Mo Yang, A-Rang Jang, Young-Woo Lee, Sangyeon Pak, Sanghyo Lee, Yuljae Cho, Dongwoo Kang, Hyeon Suk Shin, Jin Pyo Hong, Stephen M Morris, SeungNam Cha, Jung Inn Sohn, Jong Min Kim. Journal of Materials Chemistry A 7, 2529-2535 (2019)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Femtosecond fiber Bragg grating fabrication with adaptive optics aberration compensation",
+      "year": 2018,
+      "citation_raw": "Femtosecond fiber Bragg grating fabrication with adaptive optics aberration compensation. Julian Fells, Patrick Salter, Matthew Woolley, Stephen Morris, Martin Booth. Optics Letters 43, 5993-5996 (2018)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
+    },
+    {
+      "title": "Consecutive Junction-Induced Efficient Charge Separation Mechanisms for High-Performance MoS2/Quantum Dot Phototransistors",
+      "year": 2018,
+      "citation_raw": "Consecutive Junction-Induced Efficient Charge Separation Mechanisms for High-Performance MoS2/Quantum Dot Phototransistors. Sangyeon Pak, Yuljae Cho, John Hong, Juwon Lee, Sanghyo Lee, Bo Hou, Geon-Hyoung An, Young-Woo Lee, Jae Eun Jang, Hyunsik Im, Stephen M. Morris, Jung Inn Sohn, SeungNam Cha, Jong Min Kim. ACS Applied Materials & Interfaces 10 (44), 38264–38271 (2018)",
+      "source_url": "https://eng.ox.ac.uk/smp/publications"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

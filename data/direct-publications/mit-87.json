@@ -2,9 +2,10 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Alexandra H Techet",
-  "lab_name": null,
-  "lab_url": "https://meche.mit.edu/people/faculty/ahtechet@mit.edu",
+  "lab_name": "Experimental Hydrodynamics Laboratory (EHL)",
+  "lab_url": "https://web.mit.edu/ahtechet/www/Home.html",
   "publication_urls": [
+    "https://www.mit.edu/~ehl/Publications.html",
     "https://meche.mit.edu/people/faculty/ahtechet@mit.edu"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/ahtechet@mit.edu",
@@ -15,13 +16,143 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 18건을 옮김(화면 문구 기준, 사람 검수 전). Techet 교수 본인 홈페이지가 가리키는 Experimental Hydrodynamics Lab(EHL)의 Journal Papers 페이지에서 18건 수집(1998~2009년경, '심사 중' 항목 포함). 페이지가 오래되어 최근 논문은 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.mit.edu/~ehl/Publications.html",
+        "kind": "lab_site",
+        "total_on_page": 18,
+        "copied": 18,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/ahtechet@mit.edu",
+        "result": "no list"
+      },
+      {
+        "url": "https://web.mit.edu/ahtechet/www/Home.html",
+        "result": "personal home, no list; gives lab url web.mit.edu/ehl/www"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A robust method for curve fitting and evaluating derivatives of experimental data using smoothing splines",
+      "year": null,
+      "citation_raw": "Epps, B. P., Truscott, T. T., and Techet, A. H.; \"A robust method for curve fitting and evaluating derivatives of experimental data using smoothing splines\"; Measurement Science and Technology; Under review",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Experimental investigation of water entry of hydrophobic and hydrophilic spheres with and without spin",
+      "year": null,
+      "citation_raw": "Truscott, T. T. and Techet, A. H.; \"Experimental investigation of water entry of hydrophobic and hydrophilic spheres with and without spin\"; Physics of Fluids; Under review",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Three-dimensional particle imaging velocimetry using synthetic aperture imaging",
+      "year": null,
+      "citation_raw": "Belden, J., Truscott, T. T. and Techet, A. H.; \"Three-dimensional particle imaging velocimetry using synthetic aperture imaging\"; Measurement Science and Technology; Under review",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "The water entry of decelerating spheres",
+      "year": null,
+      "citation_raw": "Jeffrey Aristoff, Tadd Truscott, Alexandra Techet, and John W. M. Bush; \"The water entry of decelerating spheres\"; Physics of Fluids; Under review",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Simultaneous quantitative flow measurement using PIV on both sides of the air-water interface for breaking waves",
+      "year": null,
+      "citation_raw": "Belden, J. and A. H. Techet; \"Simultaneous quantitative flow measurement using PIV on both sides of the air-water interface for breaking waves\"; Experiments in Fluids; Under review",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Biorthogonal decomposition of particle image velocimetry data: considering moving bodies and experimental error",
+      "year": null,
+      "citation_raw": "Epps, B. P. and A. H. Techet; \"Biorthogonal decomposition of particle image velocimetry data: considering moving bodies and experimental error\"; Experiments in Fluids; In press",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Swimming performance of biomimetic compliant fish-like robots",
+      "year": 2009,
+      "citation_raw": "Epps, B. P., P. Valdivia y Alvarado, K. Youcef-Toumi, and A. H. Techet; \"Swimming performance of biomimetic compliant fish-like robots\"; Experiments in Fluids; 2009",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Water entry of a spinning sphere",
+      "year": 2009,
+      "citation_raw": "Truscott, T.T. and A.H. Techet; \"Water entry of a spinning sphere\"; Journal of Fluid Mechanics; 2009",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "The Life of a Water-Entry Cavity at Low Bond Number",
+      "year": 2008,
+      "citation_raw": "J. Aristoff, T. T. Truscott, A. H. Techet and J. M. Bush; \"The Life of a Water-Entry Cavity at Low Bond Number\"; Physics of Fluids; 2008",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Propulsive Performance of Biologically-Inspired Flapping Foils at High Reynolds Numbers",
+      "year": 2008,
+      "citation_raw": "Techet, A.H.; \"Propulsive Performance of Biologically-Inspired Flapping Foils at High Reynolds Numbers\"; Journal Experimental Biology; 2008",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Impulse Forces Generated During Unsteady Maneuvering of Swimming Fish",
+      "year": 2007,
+      "citation_raw": "Epps, B. P. and A. H. Techet; \"Impulse Forces Generated During Unsteady Maneuvering of Swimming Fish\"; Experiments in Fluids; 2007",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Air Cavity Formation in the Wake of a Spinning Sphere Impacting a Free Surface",
+      "year": 2006,
+      "citation_raw": "Truscott, T.T, and A.H. Techet; \"Air Cavity Formation in the Wake of a Spinning Sphere Impacting a Free Surface\"; Physics of Fluids; 2006",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Review of Scaling Laws in Aquatic Locomotion and Fish-like Swimming",
+      "year": 2005,
+      "citation_raw": "Triantafyllou, M. S., F. S. Hover, A. H. Techet, and D. K. P. Yue; \"Review of Scaling Laws in Aquatic Locomotion and Fish-like Swimming\"; Applied Mechanics Review; 2005",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Review of Experimental Work in Biomimetic Foils",
+      "year": 2004,
+      "citation_raw": "Triantafyllou, M. S., A. H. Techet, and F. S. Hover; \"Review of Experimental Work in Biomimetic Foils\"; IEEE Journal of Oceanic Engineering; 2004",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Separation and Turbulence Control in Biomimetic Flows",
+      "year": 2003,
+      "citation_raw": "Techet, Alexandra H., Franz S. Hover, and Michael S. Triantafyllou; \"Separation and Turbulence Control in Biomimetic Flows\"; Flow Turbulence and Combustion; 2003",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Vorticity Control in Fish-like Propulsion and Maneuvering",
+      "year": 2002,
+      "citation_raw": "Triantafyllou, M. S., A. H. Techet, Q. Zhu, D. N. Beal, and F. S. Hover; \"Vorticity Control in Fish-like Propulsion and Maneuvering\"; Integrative and Comparative Biology; 2002",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Vortical Patterns Behind a Tapered Cylinder Oscillating Transversely to a Uniform Flow",
+      "year": 1998,
+      "citation_raw": "Techet, A. H., F. S. Hover, and M. S. Triantafyllou; \"Vortical Patterns Behind a Tapered Cylinder Oscillating Transversely to a Uniform Flow\"; Journal of Fluid Mechanics; 1998",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    },
+    {
+      "title": "Forces on Oscillating Uniform and Tapered Cylinders in Cross Flow",
+      "year": 1998,
+      "citation_raw": "Hover, F. S., A. H. Techet, and M. S. Triantafyllou; \"Forces on Oscillating Uniform and Tapered Cylinders in Cross Flow\"; Journal of Fluid Mechanics; 1998",
+      "source_url": "https://www.mit.edu/~ehl/Publications.html"
+    }
+  ]
 }

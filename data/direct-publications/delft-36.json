@@ -2,14 +2,74 @@
   "university": "Delft University of Technology",
   "university_key": "delft",
   "pi": "G.V. Vdovine",
-  "lab_name": null,
-  "lab_url": null,
-  "publication_urls": [],
-  "accessed_at": "2026-11-11T13:56:24.262Z",
-  "coverage_notes": [
+  "lab_name": "Integral Design of High Resolution Optical Systems (chair)",
+  "lab_url": "https://www.tudelft.nl/en/staff/g.v.vdovine/",
+  "publication_urls": [
+    "https://www.tudelft.nl/en/staff/g.v.vdovine/"
+  ],
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). 영문 직원 페이지(/en/staff/g.v.vdovine/, 3ME Delft Center for Systems and Control 시간제 교수)의 논문 5편을 옮김. 게재지 정보는 페이지에 없음.",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "extraction": "followup_fetch_fields_v1",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.tudelft.nl/en/staff/g.v.vdovine/",
+        "kind": "department_profile",
+        "total_on_page": 5,
+        "copied": 5,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.tudelft.nl/staff/g.v.vdovine/",
+        "result": "404 (per batch); /en/staff/g.v.vdovine/ loads"
+      },
+      {
+        "url": "https://repository.tudelft.nl/person/Person_f0d317af-61ae-4e8c-a261-f0470ca4b66d",
+        "result": "G. Vdovin repository page lists only 1 supervised bachelor thesis"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "An automated slide scanning system for membrane filter imaging in diagnosis of urogenital schistosomiasis",
+      "year": 2024,
+      "citation_raw": "P.O. Oyibo / T.E. Agbana / Lisette van Lieshout / Wellington Oyibo / J.C. Diehl / Gleb Vdovin (2024). An automated slide scanning system for membrane filter imaging in diagnosis of urogenital schistosomiasis",
+      "source_url": "https://www.tudelft.nl/en/staff/g.v.vdovine/"
+    },
+    {
+      "title": "Performance evaluation of the AiDx multi-diagnostic automated microscope for the detection of schistosomiasis in Abuja, Nigeria",
+      "year": 2023,
+      "citation_raw": "Louise Makau-Barasa / Liya Assefa / Jacob Solomon / Juliana A-Enegela / James G. Damen / Samuel Popoola / Jan‑Carel Diehl / Gleb Vdovin / Temitope Agbana / More Authors (2023). Performance evaluation of the AiDx multi-diagnostic automated microscope for the detection of schistosomiasis in Abuja, Nigeria",
+      "source_url": "https://www.tudelft.nl/en/staff/g.v.vdovine/"
+    },
+    {
+      "title": "Two-stage automated diagnosis framework for urogenital schistosomiasis in microscopy images from low-resource settings",
+      "year": 2023,
+      "citation_raw": "Prosper Oyibo / Brice Meulah / Michel Bengtson / Lisette van Lieshout / Wellington Oyibo / Jan-Carel Diehl / Gleb Vdovine / Temitope E. Agbana (2023). Two-stage automated diagnosis framework for urogenital schistosomiasis in microscopy images from low-resource settings",
+      "source_url": "https://www.tudelft.nl/en/staff/g.v.vdovine/"
+    },
+    {
+      "title": "Extended scene deep learning wavefront sensing",
+      "year": 2022,
+      "citation_raw": "Bas de Bruijne / Gleb Vdovin / Oleg Soloviev (2022). Extended scene deep learning wavefront sensing",
+      "source_url": "https://www.tudelft.nl/en/staff/g.v.vdovine/"
+    },
+    {
+      "title": "Performance Evaluation of the AiDx Multi-Diagnostic Automated Microscope For the Detection of Lymphatic Filariasis in Ogun State, Nigeria: A Technical Report",
+      "year": 2022,
+      "citation_raw": "Louise Makau-Barasa / Moses O. Aderogba / David Bell / Samuel Popoola / T.E. Agbana / J.C. Diehl / Gleb Vdovin (2022). Performance Evaluation of the AiDx Multi-Diagnostic Automated Microscope For the Detection of Lymphatic Filariasis in Ogun State, Nigeria: A Technical Report",
+      "source_url": "https://www.tudelft.nl/en/staff/g.v.vdovine/"
+    }
+  ],
+  "previous_coverage_notes": [
     "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
     "Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL."
-  ],
-  "status": "blocked",
-  "papers": []
+  ]
 }

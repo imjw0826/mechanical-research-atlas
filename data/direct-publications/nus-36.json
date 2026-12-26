@@ -3,12 +3,54 @@
   "university_key": "nus",
   "pi": "TAY Eng Hock, Francis",
   "lab_name": null,
-  "lab_url": null,
-  "publication_urls": [],
-  "accessed_at": "2026-11-11T13:57:16.211Z",
-  "coverage_notes": [
-    "Official profile access failed or not found; attempted http://memslab.nus.edu.sg/"
+  "lab_url": "https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis",
+  "publication_urls": [
+    "https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis"
   ],
-  "status": "blocked",
-  "papers": []
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 2건을 옮김(화면 문구 기준, 사람 검수 전). 연구실 사이트(memslab.nus.edu.sg)와 전체 목록 PDF는 접속 실패. 학과 프로필(cde.nus.edu.sg/me/staff/tay-eng-hock-francis)의 선정 논문 2편만 옮김.",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "extraction": "followup_fetch_fields_v1",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis",
+        "kind": "department_profile",
+        "total_on_page": 2,
+        "copied": 2,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://memslab.nus.edu.sg/",
+        "result": "failed to load (client_error)"
+      },
+      {
+        "url": "http://memslab.nus.edu.sg/docs/taypublist.pdf",
+        "result": "failed to load (client_error); full publication list linked from profile"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Application of motion analysis system in pre-impact fall detection",
+      "year": 2008,
+      "citation_raw": "M N Nyan, Francis E H Tay, Matthew Z E Mah, “Application of motion analysis system in pre-impact fall detection,” Journal of Biomechanics, 41, no. 10, (2008): 2297-2304. (United Kingdom).",
+      "source_url": "https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis"
+    },
+    {
+      "title": "Sequential field flow cell separation method in a dielectrophoretic chip with 3D electrodes",
+      "year": 2007,
+      "citation_raw": "Yu, L, C Iliescu, G Xu and E H Tay, “Sequential field flow cell separation method in a dielectrophoretic chip with 3D electrodes,” Journal of Microelectromechanical Systems, 16, no. 5 (2007): 1120-1129. (United States).",
+      "source_url": "https://cde.nus.edu.sg/me/staff/tay-eng-hock-francis"
+    }
+  ],
+  "previous_coverage_notes": [
+    "Official profile access failed or not found; attempted http://memslab.nus.edu.sg/"
+  ]
 }

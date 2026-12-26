@@ -3,30 +3,530 @@
   "university_key": "ntu",
   "pi": "Tai Kang",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp01104",
+  "lab_url": "https://personal.ntu.edu.sg/mktai/",
   "publication_urls": [
+    "https://personal.ntu.edu.sg/mktai/",
     "https://dr.ntu.edu.sg/cris/rp/rp01104",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp01104",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Tai-Kang",
-      "identity_evidence": "Assoc Prof Tai Kang",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://personal.ntu.edu.sg/mktai/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 82건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU MAE 개인 홈페이지(personal.ntu.edu.sg/mktai, K. Tai 부교수 명시; 총 175건: 학술지 100·책 1·북챕터 4·학회 70)에서 최근 항목(2024–2016 혼합 40건)과 2016–2008년 학술지 논문 42건, 합계 82건을 복사함. 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://personal.ntu.edu.sg/mktai/",
+        "kind": "personal_site",
+        "total_on_page": 175,
+        "copied": 82,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp01104",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Modeling and Stability Analysis of Fuel Cell-Based Marine Hybrid Power Systems",
+      "year": 2024,
+      "citation_raw": "Modeling and Stability Analysis of Fuel Cell-Based Marine Hybrid Power Systems | IEEE Transactions on Transportation Electrification",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Metamodel-Based Multidisciplinary Design Optimization of Geostationary Debris Removal Satellites",
+      "year": 2024,
+      "citation_raw": "Metamodel-Based Multidisciplinary Design Optimization of Geostationary Debris Removal Satellites | IEEE Transactions on Aerospace and Electronic Systems",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Optimizing Nano/Micro Satellite Constellation Lifecycle Cost Based on Reliability After Acceptance Testing",
+      "year": 2024,
+      "citation_raw": "Optimizing Nano/Micro Satellite Constellation Lifecycle Cost Based on Reliability After Acceptance Testing | Advances in Space Research",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Research on Personalized Control Strategy of EHB System for Consistent Braking Feeling Considering Driving Behaviors",
+      "year": 2024,
+      "citation_raw": "Research on Personalized Control Strategy of EHB System for Consistent Braking Feeling Considering Driving Behaviors | Energy",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Design of a Two-Stage Compliant Asymmetric Piezoelectrically Actuated Microgripper With Parasitic Motion Compensation",
+      "year": 2024,
+      "citation_raw": "Design of a Two-Stage Compliant Asymmetric Piezoelectrically Actuated Microgripper With Parasitic Motion Compensation | Mechanical Systems and Signal Processing",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Design of Low Parasitic Motion Microgripper Based on Symmetrical Parallelogram Mechanism",
+      "year": 2024,
+      "citation_raw": "Design of Low Parasitic Motion Microgripper Based on Symmetrical Parallelogram Mechanism | Sensors and Actuators A : Physical",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Comprehensive Numerical Study Based on Topology Optimization for Cooling Plates Thermal Design of Battery Packs",
+      "year": 2024,
+      "citation_raw": "A Comprehensive Numerical Study Based on Topology Optimization for Cooling Plates Thermal Design of Battery Packs | Applied Thermal Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Assessing Resilience in Urban Systems Using Dynamic Multi Regional Input Output Model",
+      "year": 2024,
+      "citation_raw": "Assessing Resilience in Urban Systems Using Dynamic Multi Regional Input Output Model | Advances in Reliability, Safety and Security — Proceedings of the 34th European Safety and Reliability Conference",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Multi-Regional Urban Systems Vulnerability and Disaster Impact Analysis",
+      "year": 2024,
+      "citation_raw": "Multi-Regional Urban Systems Vulnerability and Disaster Impact Analysis | Proceedings of the 2024 IEEE International Systems Conference (SYSCON 2024)",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Optimal Power and Energy Management Control for Hybrid Fuel Cell-Fed Shipboard DC Microgrid",
+      "year": 2023,
+      "citation_raw": "Optimal Power and Energy Management Control for Hybrid Fuel Cell-Fed Shipboard DC Microgrid | IEEE Transactions on Intelligent Transportation Systems",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Design and Mechanical Modeling of High-Magnification and Low-Parasitic Displacement Microgripper with Three-Stage Displacement Amplification",
+      "year": 2023,
+      "citation_raw": "Design and Mechanical Modeling of High-Magnification and Low-Parasitic Displacement Microgripper with Three-Stage Displacement Amplification | Mechanism and Machine Theory",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "High-Magnification Microgripper With Low Output Displacement Loss",
+      "year": 2023,
+      "citation_raw": "High-Magnification Microgripper With Low Output Displacement Loss | Sensors and Actuators A : Physical",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Robust Real-Time Shipboard Energy Management System with Improved Adaptive Model Predictive Control",
+      "year": 2023,
+      "citation_raw": "Robust Real-Time Shipboard Energy Management System with Improved Adaptive Model Predictive Control | IEEE Access",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Design and Test a Pneumatically Actuated Microgripper Based on Structural Stiffness",
+      "year": 2023,
+      "citation_raw": "Design and Test a Pneumatically Actuated Microgripper Based on Structural Stiffness | Review of Scientific Instruments",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Lifecycle Cost Model Considering Both Component and System Burn-in for Operationally Unrepairable Systems",
+      "year": 2022,
+      "citation_raw": "A Lifecycle Cost Model Considering Both Component and System Burn-in for Operationally Unrepairable Systems | International Journal of Quality & Reliability Management",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "DC-Distributed Power System Modelling and Hardware-in-the-Loop (HIL) Evaluation of Fuel Cell-Powered Marine Vessel",
+      "year": 2022,
+      "citation_raw": "DC-Distributed Power System Modelling and Hardware-in-the-Loop (HIL) Evaluation of Fuel Cell-Powered Marine Vessel | IEEE Journal of Emerging and Selected Topics in Industrial Electronics",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Data-Driven Propulsion Load Profile Prediction for All-Electric Ships",
+      "year": 2022,
+      "citation_raw": "Data-Driven Propulsion Load Profile Prediction for All-Electric Ships | 2022 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "An Alternating Renewal Process to Model Constellation Availability",
+      "year": 2021,
+      "citation_raw": "An Alternating Renewal Process to Model Constellation Availability | Advances in Space Research",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Vulnerability Analysis of Critical Infrastructure Network",
+      "year": 2021,
+      "citation_raw": "Vulnerability Analysis of Critical Infrastructure Network | International Journal of Critical Infrastructure Protection",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Topological Network and GIS Approach to Modeling Earthquake Risk of Infrastructure Systems : A Case Study in Japan",
+      "year": 2021,
+      "citation_raw": "Topological Network and GIS Approach to Modeling Earthquake Risk of Infrastructure Systems : A Case Study in Japan | Applied Geography",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Optimal Design of Electro-Hydraulic Active Steering System for Intelligent Transportation Environment",
+      "year": 2021,
+      "citation_raw": "Optimal Design of Electro-Hydraulic Active Steering System for Intelligent Transportation Environment | Energy",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Network Topological Approach to Modeling Accident Causations and Characteristics: Analysis of Railway Incidents in Japan",
+      "year": 2020,
+      "citation_raw": "Network Topological Approach to Modeling Accident Causations and Characteristics: Analysis of Railway Incidents in Japan | Reliability Engineering and System Safety",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "On the Modelling of Fuel Cell-Fed Power System in Electrified Vessels",
+      "year": 2020,
+      "citation_raw": "On the Modelling of Fuel Cell-Fed Power System in Electrified Vessels | 2020 IEEE 21st Workshop on Control and Modeling for Power Electronics (COMPEL 2020)",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Novel Self-Adaptive Hybrid Multi-Objective Meta-Heuristic for Reliability Design of Trusses with Simultaneous Topology, Shape and Sizing Optimisation Design Variables",
+      "year": 2019,
+      "citation_raw": "A Novel Self-Adaptive Hybrid Multi-Objective Meta-Heuristic for Reliability Design of Trusses with Simultaneous Topology, Shape and Sizing Optimisation Design Variables | Structural and Multidisciplinary Optimization",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Modelling Critical Infrastructure Network Interdependencies and Failure",
+      "year": 2019,
+      "citation_raw": "Modelling Critical Infrastructure Network Interdependencies and Failure | International Journal of Critical Infrastructures",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Towards an Optimized Acceptance Test Plan for Micro and Nano Satellites",
+      "year": 2019,
+      "citation_raw": "Towards an Optimized Acceptance Test Plan for Micro and Nano Satellites | Proceedings of the 70th International Aeronautical Congress (IAC 2019)",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Material Yield Strain Identification Using Energy Absorption",
+      "year": 2018,
+      "citation_raw": "Material Yield Strain Identification Using Energy Absorption | Journal of Strain Analysis for Engineering Design",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Modeling Infrastructure Interdependencies by Integrating Network and Fuzzy Set Theory",
+      "year": 2018,
+      "citation_raw": "Modeling Infrastructure Interdependencies by Integrating Network and Fuzzy Set Theory | International Journal of Critical Infrastructure Protection",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Development of Frame Finite Element Model for Truss Structures with Semi-Rigid Connections",
+      "year": 2018,
+      "citation_raw": "Development of Frame Finite Element Model for Truss Structures with Semi-Rigid Connections | Engineering and Applied Science Research",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "An Application of Evolutionary System Identification Algorithm in Modelling of Energy Production System",
+      "year": 2018,
+      "citation_raw": "An Application of Evolutionary System Identification Algorithm in Modelling of Energy Production System | Measurement",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Modeling of a Magneto-Rheological (MR) Damper Using Genetic Programming",
+      "year": 2017,
+      "citation_raw": "Modeling of a Magneto-Rheological (MR) Damper Using Genetic Programming | Journal of Vibroengineering",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Analysing Impact on Critical Infrastructure Using Input-Output Interdependency Model : Case Studies",
+      "year": 2017,
+      "citation_raw": "Analysing Impact on Critical Infrastructure Using Input-Output Interdependency Model : Case Studies | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "True Stress Measurement of Nuclear Fuel Rod Cladding Material Subjected to DSA Regime",
+      "year": 2017,
+      "citation_raw": "True Stress Measurement of Nuclear Fuel Rod Cladding Material Subjected to DSA Regime | Neural Computing and Applications",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Thermo-Mechanical Modeling of Metallic Alloys for Nuclear Engineering Applications",
+      "year": 2017,
+      "citation_raw": "Thermo-Mechanical Modeling of Metallic Alloys for Nuclear Engineering Applications | Measurement",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "System Identification: Survey on Modeling Methods and Models",
+      "year": 2017,
+      "citation_raw": "System Identification: Survey on Modeling Methods and Models | Artificial Intelligence and Evolutionary Computations in Engineering Systems : Proceedings of ICAIECES 2016",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Gene Expression Programming in Nanotechnology Applications",
+      "year": 2017,
+      "citation_raw": "Gene Expression Programming in Nanotechnology Applications | Evolutionary Computation : Techniques and Applications",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Analytical Gradient-Based Optimization of Offshore Wind Turbine Substructures Under Fatigue and Extreme Loads",
+      "year": 2016,
+      "citation_raw": "Analytical Gradient-Based Optimization of Offshore Wind Turbine Substructures Under Fatigue and Extreme Loads | Marine Structures",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Novel Evolutionary Approach in Modeling Wear Depth of Laser Engineering Titanium Coatings",
+      "year": 2016,
+      "citation_raw": "A Novel Evolutionary Approach in Modeling Wear Depth of Laser Engineering Titanium Coatings | Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Constraint Handling in Probability Collectives using A Modified Feasibility-Based Rule",
+      "year": 2016,
+      "citation_raw": "Constraint Handling in Probability Collectives using A Modified Feasibility-Based Rule | International Journal of Computational Science and Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Framework Based on Number of Basis Functions Complexity Measure in Investigation of the Power Characteristics of Direct Methanol Fuel Cell",
+      "year": 2016,
+      "citation_raw": "Framework Based on Number of Basis Functions Complexity Measure in Investigation of the Power Characteristics of Direct Methanol Fuel Cell | Chemometrics and Intelligent Laboratory Systems",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Probability Collectives for Solving Discrete and Mixed Variable Problems",
+      "year": 2016,
+      "citation_raw": "Probability Collectives for Solving Discrete and Mixed Variable Problems | International Journal of Computer Aided Engineering and Technology",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Density Characteristics of Laser-Sintered Three-Dimensional Printing Parts Investigated by Using an Integrated Finite Element Analysis Based Evolutionary Algorithm Approach",
+      "year": 2016,
+      "citation_raw": "Density Characteristics of Laser-Sintered Three-Dimensional Printing Parts Investigated by Using an Integrated Finite Element Analysis Based Evolutionary Algorithm Approach | Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Model Development Based on Evolutionary Framework for Condition Monitoring of a Lathe Machine",
+      "year": 2015,
+      "citation_raw": "Model Development Based on Evolutionary Framework for Condition Monitoring of a Lathe Machine | Measurement",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "An Ensemble Evolutionary Approach in Evaluation of Surface Finish Reduction of Vibratory Finishing Process",
+      "year": 2015,
+      "citation_raw": "An Ensemble Evolutionary Approach in Evaluation of Surface Finish Reduction of Vibratory Finishing Process | Engineering Computations",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A New Simulation Approach of Genetic Programming in Modelling of Soil Water Retention Property of Unsaturated Soil",
+      "year": 2015,
+      "citation_raw": "A New Simulation Approach of Genetic Programming in Modelling of Soil Water Retention Property of Unsaturated Soil | Engineering Computations",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Optimization of Offshore Wind Turbine Support Structures Using an Analytical Gradient-Based Method",
+      "year": 2015,
+      "citation_raw": "Optimization of Offshore Wind Turbine Support Structures Using an Analytical Gradient-Based Method | Energy Procedia",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Evolving Genetic Programming Models of Higher Generalization Ability in Modelling of Turning Process",
+      "year": 2015,
+      "citation_raw": "Evolving Genetic Programming Models of Higher Generalization Ability in Modelling of Turning Process | Engineering Computations",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Application of Artificial Intelligence Technique for Modelling Elastic Properties of 2D Nanoscale Material",
+      "year": 2015,
+      "citation_raw": "Application of Artificial Intelligence Technique for Modelling Elastic Properties of 2D Nanoscale Material | Molecular Simulation",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Investigation of Mechanical Strength of 2D Nanoscale Structures Using a Molecular Dynamics Based Computational Intelligence Approach",
+      "year": 2015,
+      "citation_raw": "Investigation of Mechanical Strength of 2D Nanoscale Structures Using a Molecular Dynamics Based Computational Intelligence Approach | International Journal of Modern Physics B",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "An Integrated Computational Approach for Determining the Elastic Properties of Boron Nitride Nanotubes",
+      "year": 2015,
+      "citation_raw": "An Integrated Computational Approach for Determining the Elastic Properties of Boron Nitride Nanotubes | International Journal of Mechanics and Materials in Design",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Multi-Criteria Probability Collectives",
+      "year": 2014,
+      "citation_raw": "Multi-Criteria Probability Collectives | International Journal of Bio-Inspired Computation",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Stepwise Approach for the Evolution of Generalized Genetic Programming Model in Prediction of Surface Finish of the Turning Process",
+      "year": 2014,
+      "citation_raw": "Stepwise Approach for the Evolution of Generalized Genetic Programming Model in Prediction of Surface Finish of the Turning Process | Advances in Engineering Software",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Molecular Dynamics Based Artificial Intelligence Approach for Characterizing Thermal Transport in Nanoscale Material",
+      "year": 2014,
+      "citation_raw": "A Molecular Dynamics Based Artificial Intelligence Approach for Characterizing Thermal Transport in Nanoscale Material | Thermochimica Acta",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "On the Study of Machining Characteristics of 2-D Nanoscale Material",
+      "year": 2014,
+      "citation_raw": "On the Study of Machining Characteristics of 2-D Nanoscale Material | Nanoscience and Nanotechnology Letters",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Combined CI-MD Approach in Formulation of Engineering Moduli of Single Layer Graphene Sheet",
+      "year": 2014,
+      "citation_raw": "Combined CI-MD Approach in Formulation of Engineering Moduli of Single Layer Graphene Sheet | Simulation Modelling Practice and Theory",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Estimation of Pore Water Pressure of Soil Using Genetic Programming",
+      "year": 2014,
+      "citation_raw": "Estimation of Pore Water Pressure of Soil Using Genetic Programming | Geotechnical and Geological Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Computational Intelligence-Based Genetic Programming Approach for the Simulation of Soil Water Retention Curves",
+      "year": 2014,
+      "citation_raw": "A Computational Intelligence-Based Genetic Programming Approach for the Simulation of Soil Water Retention Curves | Transport in Porous Media",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Formulation of Bead Width Model of an SLM Prototype Using Modified Multi-Gene Genetic Programming Approach",
+      "year": 2014,
+      "citation_raw": "Formulation of Bead Width Model of an SLM Prototype Using Modified Multi-Gene Genetic Programming Approach | International Journal of Advanced Manufacturing Technology",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Mathematical Modelling of Burr Height of the Drilling Process Using a Statistical Based Multi-Gene Genetic Programming Approach",
+      "year": 2014,
+      "citation_raw": "Mathematical Modelling of Burr Height of the Drilling Process Using a Statistical Based Multi-Gene Genetic Programming Approach | International Journal of Advanced Manufacturing Technology",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "An Embedded Simulation Approach for Modeling the Thermal Conductivity of 2D Nanoscale Material",
+      "year": 2014,
+      "citation_raw": "An Embedded Simulation Approach for Modeling the Thermal Conductivity of 2D Nanoscale Material | Simulation Modelling Practice and Theory",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Estimation of Mechanical Properties of Nanomaterials Using Artificial Intelligence Methods",
+      "year": 2014,
+      "citation_raw": "Estimation of Mechanical Properties of Nanomaterials Using Artificial Intelligence Methods | Applied Physics A - Materials Science & Processing",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "An Integrated SRM-Multi-Gene Genetic Programming Approach for Prediction of Factor of Safety of 3-D Soil Nailed Slopes",
+      "year": 2014,
+      "citation_raw": "An Integrated SRM-Multi-Gene Genetic Programming Approach for Prediction of Factor of Safety of 3-D Soil Nailed Slopes | Engineering Applications of Artificial Intelligence",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Hybrid M5 -Genetic Programming Approach for Ensuring Greater Trustworthiness of Prediction Ability in Modelling of FDM Process",
+      "year": 2014,
+      "citation_raw": "A Hybrid M5 -Genetic Programming Approach for Ensuring Greater Trustworthiness of Prediction Ability in Modelling of FDM Process | Journal of Intelligent Manufacturing",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Offshore Wind Turbine Jacket Substructure: A Comparison Study Between Four-Legged and Three-Legged Designs",
+      "year": 2014,
+      "citation_raw": "Offshore Wind Turbine Jacket Substructure: A Comparison Study Between Four-Legged and Three-Legged Designs | Journal of Ocean and Wind Energy",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Modified Multi-Gene Genetic Programming Approach for Modelling True Stress of Dynamic Strain Aging Regime of Austenitic Stainless Steel 304",
+      "year": 2014,
+      "citation_raw": "A Modified Multi-Gene Genetic Programming Approach for Modelling True Stress of Dynamic Strain Aging Regime of Austenitic Stainless Steel 304 | Meccanica",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Multi-Gene Genetic Programming Model for Estimating Stress-Dependent Soil Water Retention Curves",
+      "year": 2014,
+      "citation_raw": "A Multi-Gene Genetic Programming Model for Estimating Stress-Dependent Soil Water Retention Curves | Computational Geosciences",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "State-of-the-Art in Empirical Modelling of Rapid Prototyping Processes",
+      "year": 2014,
+      "citation_raw": "State-of-the-Art in Empirical Modelling of Rapid Prototyping Processes | Rapid Prototyping Journal",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Measurement of Properties of Graphene Sheets Subjected to Drilling Operation Using Computer Simulation",
+      "year": 2014,
+      "citation_raw": "Measurement of Properties of Graphene Sheets Subjected to Drilling Operation Using Computer Simulation | Measurement",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Estimation of Factor of Safety of Rooted Slope Using an Evolutionary Approach",
+      "year": 2014,
+      "citation_raw": "Estimation of Factor of Safety of Rooted Slope Using an Evolutionary Approach | Ecological Engineering",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Performance Evaluation of Microbial Fuel Cell by Artificial Intelligence Methods",
+      "year": 2014,
+      "citation_raw": "Performance Evaluation of Microbial Fuel Cell by Artificial Intelligence Methods | Expert Systems with Applications",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Predicting the Mechanical Characteristics of Hydrogen Functionalized Graphene Sheets Using Artificial Neural Network Approach",
+      "year": 2013,
+      "citation_raw": "Predicting the Mechanical Characteristics of Hydrogen Functionalized Graphene Sheets Using Artificial Neural Network Approach | Journal of Nanostructure in Chemistry",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Aircraft Morphing Wing Design by Using Partial Topology Optimization",
+      "year": 2013,
+      "citation_raw": "Aircraft Morphing Wing Design by Using Partial Topology Optimization | Structural and Multidisciplinary Optimization",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Classification-Driven Model Selection Approach of Genetic Programming in Modelling of Turning Process",
+      "year": 2013,
+      "citation_raw": "Classification-Driven Model Selection Approach of Genetic Programming in Modelling of Turning Process | International Journal of Advanced Manufacturing Technology",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Review of Empirical Modelling Techniques for Modelling of Turning Process",
+      "year": 2013,
+      "citation_raw": "Review of Empirical Modelling Techniques for Modelling of Turning Process | International Journal of Modelling, Identification and Control",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Comparison of Statistical and Machine Learning Methods in Modelling of Data with Multicollinearity",
+      "year": 2013,
+      "citation_raw": "Comparison of Statistical and Machine Learning Methods in Modelling of Data with Multicollinearity | International Journal of Modelling, Identification and Control",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Identifying Vulnerabilities in Critical Infrastructures by Network Analysis",
+      "year": 2013,
+      "citation_raw": "Identifying Vulnerabilities in Critical Infrastructures by Network Analysis | International Journal of Critical Infrastructures",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Solving Constrained Optimization Problems Using Probability Collectives and a Penalty Function Approach",
+      "year": 2011,
+      "citation_raw": "Solving Constrained Optimization Problems Using Probability Collectives and a Penalty Function Approach | International Journal of Computational Intelligence and Applications",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "A Probability Collectives Approach with a Feasibility-Based Rule for Constrained Optimization",
+      "year": 2011,
+      "citation_raw": "A Probability Collectives Approach with a Feasibility-Based Rule for Constrained Optimization | Applied Computational Intelligence and Soft Computing",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Target Matching Problems and an Adaptive Constraint Strategy for Multiobjective Design Optimization Using Genetic Algorithms",
+      "year": 2010,
+      "citation_raw": "Target Matching Problems and an Adaptive Constraint Strategy for Multiobjective Design Optimization Using Genetic Algorithms | Computers & Structures",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Design of 2-DOF Compliant Mechanisms to Form Grip-and-Move Manipulators for 2D Workspace",
+      "year": 2010,
+      "citation_raw": "Design of 2-DOF Compliant Mechanisms to Form Grip-and-Move Manipulators for 2D Workspace | ASME Journal of Mechanical Design",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Probability Collectives : A Multi-Agent Approach for Solving Combinatorial Optimization Problems",
+      "year": 2010,
+      "citation_raw": "Probability Collectives : A Multi-Agent Approach for Solving Combinatorial Optimization Problems | Applied Soft Computing",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    },
+    {
+      "title": "Design of Grip-and-Move Manipulators Using Symmetric Path Generating Compliant Mechanisms",
+      "year": 2008,
+      "citation_raw": "Design of Grip-and-Move Manipulators Using Symmetric Path Generating Compliant Mechanisms | ASME Journal of Mechanical Design",
+      "source_url": "https://personal.ntu.edu.sg/mktai/"
+    }
+  ]
 }

@@ -9572,11 +9572,11 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Boris Kozinsky
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Materials Intelligence Research (MIR) group · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Kozinsky 교수의 MIR 그룹 사이트와 SEAS 프로필 모두 자체 논문 목록이 없고 Google Scholar로만 연결되어 있어(허용되지 않는 출처) 찾지 못함으로 처리.
 
 출처: <https://mir.g.harvard.edu/>
 
@@ -14114,17 +14114,89 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Zachary Schiffer
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Schiffer Lab · 논문·원고 18건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 18건을 옮김(화면 문구 기준, 사람 검수 전). Schiffer Lab 공식 사이트의 Publications 페이지(/resources/)에 있는 18건(2026~2011)을 모두 복사함.
+
+출처: <https://schifferlab.seas.harvard.edu/resources/>
 
 출처: <https://schifferlab.seas.harvard.edu/>
 
 출처: <https://seas.harvard.edu/person/zachary-schiffer>
 
-출처: <https://schifferlab.seas.harvard.edu/resources/>
+1. Wang, T.; Choi, S.; Xie, C. Y.; Schiffer, Z.J. "Hydrazine Production via Chemical Looping of Electrochemically Synthesized Concentrated Bleach." 2026. DOI: 10.26434/chemrxiv.15001547/v1
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Canestraight, V.M.; Schiffer, Z.J. "Kinetic and Thermal Advantages of Intermediate Temperature Electrosynthesis." ACS Electrochemistry, 2026.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Xie, C. Y.; Schiffer, Z.J. "Electrochemistry Is Heating Up: Ionic Liquids Can Help." ACS Energy Letters 11 (4), 3049–3059, 2026.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Lucas, É.; Watkins, N.B.; Ardo, S.; Xiang, C.; Atwater, H.A. "Acid and Base Generation via an Electrochemical Hydrogen-Looping Cell Tailored for Carbon Removal Applications." Device 2, 100506, 2024.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Watkins, N.B.; Lai, Y.; Schiffer, Z.S.; Canestraight, V.M.; Atwater, H.A.; Agapie, T.; Peters, J.; Gregoire, J. "Electrode Surface Heating with Organic Films Improves CO2 Reduction Kinetics on Copper." ACS Energy Letters 9 (4), 1440–1445, 2024.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Watkins, N.B.; Schiffer, Z.J.; Lai, Y.; Musgrave, C.B.; Atwater, H.A.; Goddard, W.A.; Peters, J.; Agapie, T.; Gregoire, J. "Hydrodynamics Change Tafel Slopes in Electrochemical CO2 Reduction on Copper." ACS Energy Letters 8 (5), 2185–2192, 2023.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Chung, M.; Steinberg, K.; Manthiram, K. "Selective electrochemical reductive amination of benzaldehyde at heterogeneous metal surfaces." Chem Catalysis 3 (2), 100500, 2023.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Ed. by Cushing, S. "Reports from the Frontier – Heterogeneous Electrocatalysts for Sustainable Electrochemical Synthesis." The Electrochemical Society Interface 32, 37, 2023.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Biswas, S.; Manthiram, K. "Ammonium Formate as a Safe, Energy-Dense Electrochemical Fuel Ionic Liquid." ACS Energy Letters 7 (10), 3260–3267, 2022.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Limaye, A.M.; Manthiram, K. "Thermodynamic Discrimination between Energy Sources for Chemical Reactions." Joule 5 (1), 135–148, 2021.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Park, J.; Jin, J.; Sahasrabudhe, A.; Chiang, P.; Maalouf, J.H.; Koehler, F.; Rosenfeld, D.; Rao, S.; Tanaka, T.; Khudiyev, T.; Schiffer, Z.J.; Fink, Y.; Yizhar, O.; Manthiram, K.; Anikeeva, P. "In situ electrochemical generation of nitric oxide for neuronal modulation." Nature Nanotechnology 15 (8), 690–697, 2020.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Yang, D.; Zhu, M.; Schiffer, Z.J.; Williams, K.; Song, X.; Liu, X.; Manthiram, K. "Direct Electrochemical Carboxylation of Benzylic C–N Bonds with Carbon Dioxide." ACS Catalysis 9 (5), 4699–4705, 2019.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Lazouski, N.; Schiffer, Z.J.; Williams, K.; Manthiram, K. "Understanding Continuous Lithium-Mediated Electrochemical Nitrogen Reduction." Joule 3 (4), 1127–1139, 2019.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Lazouski, N.; Corbin, N.; Manthiram, K. "Nature of the first electron transfer in electrochemical ammonia activation in a non-aqueous medium." Journal of Physical Chemistry C 123 (15), 9713–9720, 2019.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Arnold, C.B. "Characterization and Model of Piezoelectrochemical Energy Harvesting Using Lithium ion Batteries." Experimental Mechanics 58, 605–611, 2018.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Manthiram, K. "Electrification and Decarbonization of the Chemical Industry." Joule 1 (1), 10–14, 2017.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Cannarella, J.; Arnold, C.B. "Strain Derivatives for Practical Charge Rate Characterization of Lithium Ion Electrodes." Journal of the Electrochemical Society 163 (3), A427–A433, 2015.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
+
+1. Schiffer, Z.J.; Kennedy, P.E.; Postawa, Z.; Garrison, B.J. "Molecular Dynamics Simulations Elucidate the Synergy of C60 and Low-Energy Ar Cobombardment for Molecular Depth Profiling." Journal of Physical Chemistry Letters 2 (20), 2635–2638, 2011.
+
+    게시 페이지: <https://schifferlab.seas.harvard.edu/resources/>
 
 ## Harvard University — Frans A. Spaepen
 
@@ -22607,11 +22679,11 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Yilun Du
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 34건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 34건을 옮김(화면 문구 기준, 사람 검수 전). Yilun Du 교수(하버드 CS·Kempner) 개인 홈페이지에 실린 논문 34건(2027 학회 예정분~2019)을 모두 복사함. 홈페이지 목록은 선별 목록으로 보임.
 
 출처: <https://yilundu.github.io/>
 
@@ -22622,6 +22694,142 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 출처: <https://actionimages.github.io/>
 
 출처: <https://al3cl1.github.io/robotics-score-decorrelation/>
+
+1. William Xingxu Chen, Alexi Gladstone, Zeyu Michael Li, Heng Ji, Yilun Du | Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model | arXiv 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Runhan Huang, Xiangcheng Zhang, Haoyu Chen, Yitong Li, Yen-Jen Wang, Bohan Lyu, Haotian Ye, Chuye Hong, Yixuan Wang, Chloe Su, Haoyu Xiong, Yangzhen Wu, Enze Xie, Travis Manderson, Stefano Ermon, Pieter Abbeel, Antonio Torralba, Dawn Song, Weirui Ye, Yilun Du | RAX: Scaling Online Exploration for Robot Agents | CoRL 2026 Late-Breaking Results | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Jungsoo Lee, Alexi Gladstone, Yilun Du | Scaling Transformer Energy-Based Models for High Quality Image Synthesis | ICLR 2027 | 2027
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Sarah Liaw, Yuanqi Du, Yilun Du | Action Learning for Scientific Simulations | ICLR 2027 | 2027
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Chloe Su, Jiahan Li, Zhenting Qi, Chaoran Cheng, Haoyu Chen, Sejoon Jun, Weirui Ye, Yilun Du | Multimodal Filesystem Memory for Long-Horizon Embodied Agents | ICLR 2027 | 2027
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Zhenting Qi, Zhuokai Zhao, Rulin Shao, Kerem Oktar, Zhiyuan Yao, Himabindu Lakkaraju, Wen-tau Yih, Ansong Ni, Bhargavi Paranjape, Yilun Du | Scaling Multi-Agent Intelligence with Substrate-Centric Coordination | ICLR 2027 | 2027
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Alexandru Oarga, Yilun Du | Generalizable Physics Simulation through Compositional Energy Minimization | NeurIPS 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Amani Kiruga, Zhiyi Li, Ruojin Cai, Hansen Lillemark, Xiaoshan Wu, Ayush Tewari, Yilun Du | UGG: Unified Generative Geometry Model | NeurIPS 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Zhenting Qi, Huangyuan Su, Ao Qu, Chenyu Wang, Yu Yao, Han Zheng, Kushal Chattopadhyay, Guowei Xu, Zihan Wang, Weirui Ye, Vijay Janapa Reddi, Ju Li, Paul Pu Liang, Himabindu Lakkaraju, Sham Kakade, Yilun Du | Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions | NeurIPS 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Runqian Wang, Yilun Du | Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models | NeurIPS 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Haldun Balim, Yilun Du, Na Li | Model-Based Online Decision Making via Generative Trajectory Planning | NeurIPS 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Boyuan Chen, Tianyuan Zhang, Haoran Geng, Kiwhan Song, Caiyi Zhang, Peihao Li, William T. Freeman, Jitendra Malik, Pieter Abbeel, Russ Tedrake, Vincent Sitzmann, Yilun Du | Large Video Planner Enables Generalizable Robot Control | CoRL 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Haonan Chen, Yuxiang Ma, Stephen Tian, Xiaoshen Han, Wenlong Huang, Feiyang Wu, Yunzhu Li, Jiajun Wu, Edward H. Adelson, Yilun Du | CoStream: Composing Simple Behaviors for Generalizable Complex Manipulation | CoRL 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Runhan Huang, Haldun Balim, Heng Yang, Yilun Du | Flexible Locomotion Learning with Diffusion Model Predictive Control | ICRA 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Aayush Karan, Yilun Du | Reasoning with Sampling: Your Base Model is Smarter Than You Think | ICLR 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Xiangcheng Zhang, Haowei Lin, Haotian Ye, James Zou, Jianzhu Ma, Yitao Liang, Yilun Du | Inference-time Scaling of Diffusion Models through Classical Search | ICLR 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Alexi Gladstone, Ganesh Nanduru, Md Mofijul Islam, Peixuan Han, Hyeonjeong Ha, Aman Chadha, Yilun Du, Heng Ji, Jundong Li, Tariq Iqbal | Energy-Based Transformers are Scalable Learners and Thinkers | ICLR 2026 | 2026
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Alexandru Oarga, Yilun Du | Generalizable Reasoning through Compositional Energy Minimization | NeurIPS 2025 | 2025
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Shalev Lifshitz, Sheila A. McIlraith, Yilun Du | Multi-Agent Verification: Scaling Test-Time Compute with Multiple Verifiers | CoLM 2025 | 2025
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Boyuan Chen, Diego Marti Monso, Yilun Du, Max Simchowitz, Russ Tedrake, Vincent Sitzmann | Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion | NeurIPS 2024 | 2024
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Leslie Kaelbling | Compositional Generative Modeling: A Single Model is Not All You Need | ICML 2024 | 2024
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Shuang Li, Antonio Torralba, Joshua B. Tenenbaum, Igor Mordatch | Improving Factuality and Reasoning in Language Models through Multiagent Debate | ICML 2024 | 2024
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Sherry Yang, Pete Florence, Fei Xia, Ayzaan Wahid, Brian Ichter, Pierre Sermanet, Tianhe Yu, Pieter Abbeel, Joshua B. Tenenbaum, Leslie Kaelbling, Andy Zeng, Jonathan Tompson | Video Language Planning | ICLR 2024 | 2024
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Mengjiao Yang, Yilun Du, Kamyar Ghasemipour, Jonathan Tompson, Leslie Kaelbling, Dale Schuurmans, Pieter Abbeel | Learning Interactive Real-World Simulators | ICLR 2024 | 2024
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Mengjiao Yang, Bo Dai, Hanjun Dai, Ofir Nachum, Joshua B. Tenenbaum, Dale Schuurmans, Pieter Abbeel | Learning Universal Policies via Text-Guided Video Generation | NeurIPS 2023 | 2023
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Conor Durkan, Robin Strudel, Joshua B. Tenenbaum, Sander Dieleman, Rob Fergus, Jascha Sohl-Dickstein, Arnaud Doucet, Will Grathwohl | Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC | ICML 2023 | 2023
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Cheng Chi, Siyuan Feng, Yilun Du, Zhenjia Xu, Eric Cousineau, Benjamin Burchfiel, Shuran Song | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | RSS 2023 | 2023
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Anurag Ajay, Yilun Du, Abhi Gupta, Joshua B. Tenenbaum, Tommi S. Jaakkola, Pulkit Agrawal | Is Conditional Generative Modeling all You Need for Decision-Making? | ICLR 2023 | 2023
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Nan Liu, Shuang Li, Yilun Du, Antonio Torralba, Joshua B. Tenenbaum | Compositional Visual Generation with Composable Diffusion Models | ECCV 2022 | 2022
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Michael Janner, Yilun Du, Joshua B. Tenenbaum, Sergey Levine | Planning with Diffusion for Flexible Behavior Synthesis | ICML 2022 | 2022
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Shuang Li, Joshua B. Tenenbaum, Igor Mordatch | Learning Iterative Reasoning through Energy Minimization | ICML 2022 | 2022
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Anthony Simeonov, Yilun Du, Andrea Tagliasacchi, Joshua B. Tenenbaum, Alberto Rodriguez, Pulkit Agrawal, Vincent Sitzmann | Neural Descriptor Fields: SE(3)-Equivariant Object Representations for Manipulation | ICRA 2022 | 2022
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Shuang Li, Igor Mordatch | Compositional Visual Generation and Inference with Energy Based Models | NeurIPS 2020 | 2020
+
+    게시 페이지: <https://yilundu.github.io/>
+
+1. Yilun Du, Igor Mordatch | Implicit Generation and Generalization in Energy-Based Models | NeurIPS 2019 | 2019
+
+    게시 페이지: <https://yilundu.github.io/>
 
 ## Harvard University — Stephanie Gil
 
@@ -24526,11 +24734,13 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Na Li
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Na (Lina) Li 교수 공식 사이트의 Journal & Preprints 페이지(52건)에서 3~52번째 50건을 복사함. 맨 앞 2건은 저자 목록을 온전히 읽지 못해 제외했고, 학회 논문 페이지는 따로 있음.
+
+출처: <https://nali.seas.harvard.edu/journal>
 
 출처: <https://nali.seas.harvard.edu/>
 
@@ -24538,7 +24748,205 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 출처: <https://nali.seas.harvard.edu/publications-0>
 
-출처: <https://nali.seas.harvard.edu/journal>
+1. Yang Zheng, Luca Furieri, Maryam Kamgarpour, Na (Lina) Li | System-level, Input-output and New Parameterizations of Stabilizing Controllers, and Their Numerical Computation | Automatica, Accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yujie Tang, Vikram Ramanathan, Junshan Zhang, Na Li | Communication-Efficient Distributed SGD with Compressed Sensing | IEEE Control Systems Letters (L-CSS), Accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Guannan Qu, Adam Wierman, Na Li | Scalable Reinforcement Learning of Localized Policies for Multi-Agent Networked Systems | Operations Research, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xin Chen, Yingying Li, Jun Shimada, Na Li | Online learning and distributed control for residential demand response | IEEE Transactions of Smart Grid, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yingying Li*, Yujie Tang*, Runyu Zhang, Na Li | Distributed Reinforcement Learning for Decentralized Linear Quadratic Control: A Derivative-Free Policy Optimization Approach | IEEE Transactions of Automatic Control, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xin Chen, Na Li | Leveraging Two-Stage Adaptive Robust Optimization for Power Flexibility Aggregation | IEEE Transactions on Smart Grid, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Panagiotis Andrianesis, Michael Caramanis, Na Li | Optimal Distributed Energy Resource Coordination: A Decomposition Method Based on Distribution Locational Marginal Costs | IEEE Transactions on Smart Grids, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Niloy Patari, Venkatesh Venkataramanan, Anurag Srivastava, Daniel K. Molzahn, Na Li, Anuradha Annaswamy | Distributed Optimization in Distribution Systems: Use Cases, Limitations, and Research Needs | IEEE Transactions on Power Systems, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Niloy Patari, Anurag Srivastava, Guannan Qu, Na Li | Distributed Voltage Control for Three-Phase Unbalanced Distribution Systems with DERs and Practical Constraints | IEEE Transactions on Industry Applications, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yang Zheng, Na Li | Non-Asymptotic Identification of Linear Dynamical Systems Using Multiple Trajectories | IEEE Control System Letters, 5 (5), pages 1693-1698 | 2021
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yingying Li, Guannan Qu, Na Li | Online Optimization with Predictions and Switching Costs: Fast Algorithms and the Fundamental Limit | IEEE Transactions on Automatic Control, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Han Shu, Xuan Zhang, Na Li, Antonis Papachristodoulou | Control Reconfiguration of Dynamical Systems for Improved Performance via Reverse-engineering and Forward-engineering | IEEE Transactions on Automatic Control, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Sindri Magnusson, Hossein Shokri-Ghadikolaei, Na Li | On Maintaining Linear Convergence of Distributed Learning under Limited Communication | IEEE Transactions on Signal Processing, volume 68, pages 6101-6116 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xin Chen, Changhong Zhao, Na Li | Distributed Automatic Load-Frequency Control with Optimality in Power Systems | IEEE Transactions on Control of Networks, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Jorge I. Poveda, Na Li | Robust Hybrid Zero-Order Optimization Algorithms with Acceleration via Averaging in Continuous Time | Automatica, volume 123, 109361 | 2021
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yujie Tang, Junshan Zhang, Na Li | Distributed Zero-Order Algorithms for Nonconvex Multi-Agent Optimization | IEEE Transactions on Control of Networks, accepted
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xin Chen, Yutong Nie, Na Li | Online Residential Demand Response via Contextual Multi-Armed Bandits | IEEE Control Systems Letters, 5(2), pages 433-438 | 2021
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yingying Li, Qinran Hu, Na Li | A reliability-aware multi-armed bandit approach to learn and select users in demand response | Automatica, Volume 119, 109015 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yujie Tang, Guannan Qu, Na Li | Semi-Global Exponential Stability of Primal-Dual Gradient Dynamics for Constrained Convex Optimization | System & Control Letters, volume 144, 104754 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yang Zheng, Luca Furieri, Antonis Papachristodoulou, Na Li, Maryam Kamgarpour | On the equivalence of Youla, System-level and input-output parameterizations | IEEE Transactions on Automatic Control, 66(1), pages 413-420 | 2021
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Sindri Magnusson, Guannan Qu, Na Li | Distributed Optimal Voltage Control with Asynchronous and Delayed Communication | IEEE Transactions of Smart Grid, 11(4), pages 3469-3482 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Bala Kameshwar Poolla, Saverio Bolognani, Li Na, Florian Dörfler | A Market Mechanism for Virtual Inertia | IEEE Transactions on Smart Grid, 11(4), pages 3570-3579 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Guannan Qu, Na Li | Optimal Distributed Feedback Voltage Control under Limited Reactive Power | IEEE Transactions of Power Systems, 35(1), pages 315-331 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xin Chen, Emiliano Dall'Anese, Changhong Zhao, Na Li | Aggregate Power Flexibility in Unbalanced Distribution Systems | IEEE Transactions of Smart Grids, 11(1), Pages 258 - 269 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Guannan Qu, Na Li | Accelerated Distributed Nesterov Gradient Descent | EEE Transactions on Automatic Control, 65(6), Pages 2566 - 2581 | 2020
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Sindri Magnusson, Guannan Qu, Carlo Fischione, Na Li | Voltage Control Using Limited Communication | IEEE Transactions on Control of Network Systems, 6(3), pages: 993 - 1003 | 2019
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Guannan Qu, David Brown, Na Li | Distributed Greedy Algorithm for Multi-Agent Task Assignment Problem with Submodular Utility Functions | Automatica, 105, Page 206-215 | 2019
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Guannan Qu, Na Li | On the Exponential Stability of Primal-Dual Gradient Dynamics | IEEE Control System Letters, 3(1), Pages: 43 - 48 | 2019
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xiaoqi Tan, Guannan Qu, Bo Sun, Na Li, Danny H.K. Tsang | Optimal Scheduling of Battery Charging Station Serving Electric Vehicles Based on Battery Swapping | IEEE Transactions on Smart Grid, 10(2), 1372 - 1384 | 2019
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Sindri Magnusson, Chinwendu Enyioha, Na Li, Carlo Fischione, Vahid Tarokh | Communication Complexity of Dual Decomposition Methods for Distributed Resource Allocation Optimization | IEEE Journal of Selected Topics in Signal Processing, Special Issue on Signal and Information Processing for Critical Infrastructures, 12(4), Pages: 717 - 732 | 2018
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Takeshi Hatanaka, Nikhil Chopra, Takayuki Ishizaki, N Li | Passivity-Based Distributed Optimization with Communication Delays Using PI Consensus Algorithm | IEEE Transactions on Automatic Control, 63(12), Pages: 4421 - 4428 | 2018
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Xuan Zhang, Antonis Papachiristodoulou, Na Li | Distributed Control for Achieving Optimal Steady State in Network Systems: An Optimization Approach | IEEE Transactions on Automatic Control, 63(3), 864 – 871 | 2018
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Guannan Qu, Na Li | Harnessing Smoothness to Accelerate Distributed Optimization | IEEE Transactions on Control of Network Systems, 5(3), Pages: 1245 - 1260 | 2018
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Sindri Magnusson, Chinwendu Enyioha, Na Li, Carlo Fischione, Vahid Tarokh | Convergence of Limited Communications Gradient Methods | IEEE Transactions on Automatic Control, 63(5), 1356 – 1371 | 2018
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Chinwendu Enyioha, Sindri Magnusson, Na Li, Carlo Fischione, Vahid Tarokh | On the variability of Renewable energy and Online power allocation | IEEE Transactions on Power Systems, 33(1), 451 – 462 | 2018
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Wei Wei, Jianhui Wang, Na Li, Shengwei Mei | Optimal Power Flow of Radial Networks and its Variations: A Sequential Convex Optimization Approach | IEEE Transactions on Smart Grid, 8(6), 2974 – 2987 | 2017
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Wenbo Shi, Na Li, Chi-Cheng Chu, Rajit Gadh | Real-Time Energy Management in Microgrids | IEEE Transactions on Smart Grid, 8(1), Pages 228 - 238 | 2017
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Wei Wei, Na Li, Jianhui Wang, Shengwei Mei | Estimating the Probability of Infeasible Real-time Dispatch without Exact Distributions of Stochastic Wind Generations | IEEE Transactions on Power Systems, 31(6), Pages 5022 - 5032 | 2016
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Ariana Minot, Yue Lu, Na Li | A Distributed Gauss-Newton Method for Power System State Estimation | IEEE Transactions on Power Systems, 31(5), Pages 3804 - 3815 | 2016
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Qingqing Huang, Leilai Shao, Na Li | Dynamic Detection of Transmission Line Outages Using Hidden Markov Models | IEEE Transactions on Power Systems, 31(3), Pages 2026 - 2033 | 2016
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Na Li, Changhong Zhao, Lijun Chen | Connecting Automatic Generation Control and Economic Dispatch from an Optimization View | IEEE Transactions on Control of Network Systems, 3(3), Pages 254 - 264 | 2016
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Yunjian Xu, Na Li, Steven Low | Demand Response with Capacity Constrained Supply Function Bidding | IEEE Transactions on Power Systems, 31(2), Pages 1377 - 1394 | 2016
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Lijun Chen, Na Li | On the Interaction between Load Balancing and Speed Scaling | IEEE Journal on Selected Areas Communication (JSAC)- Series on Green Communications and Networking, 33(12), Pages 2567 - 2578 | 2015
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Na Li, Lijun Chen, Munther Dahleh | Demand Response Using Linear Supply Function Bidding | IEEE Transactions on Smart Grid, 6(4), Pages 1827-1838 | 2015
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Lingwen Gan, Na Li, Ufuk Topcu, Steven Low | Exact convex relaxation for optimal power flow in radial networks | IEEE Transactions on Automatic Control, 60(1), Pages 72-87 | 2015
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Na Li, Jerry Cruz, Chenghao Chien, Somayeh Sojoudi, Ben Recht, David Stone, Marie Csete, Daniel Bahmiller, John Doyle | Robust Efficiency and Actuator Saturation Explain Healthy Heart Rate Control and Variability | Proceedings of the National Academia Sciences, 111(33), Pages E3476–E3485 | 2014
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Wenbo Shi, Na Li, Xiaorong Xie, Chi-Cheng Chu, Rajit Gadh | Optimal Residential Demand Response in Distribution Network | IEEE Journal on Selected Areas in Communications, 32(7), Pages 1441-1450 | 2014
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Na Li, Jason Marden | Decoupling Coupled Constraints through Utility Design | IEEE Transactions on Automatic Control, 59(8), Pages 2289-2294 | 2014
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Changhong Zhao, Ufuk Topcu, Na Li, Steven Low | Design and Stability of Load-Side Primary Frequency Control in Power System | IEEE Transactions on Automatic Control, 59(5), Pages 1177-1189 | 2014
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
+
+1. Na Li, Jason Marden | Designing Games for Distributed Optimization | the Journal of IEEE Selected Topics in Signal Processing, 7(2), Pages: 230 - 242 | 2013
+
+    게시 페이지: <https://nali.seas.harvard.edu/journal>
 
 ## Harvard University — L Mahadevan
 
@@ -26591,17 +26999,77 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Patrick Slade
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+The Slade Lab · 논문·원고 15건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 15건을 옮김(화면 문구 기준, 사람 검수 전). Slade Lab 공식 사이트 Publications 페이지의 15건(2026~2019)을 모두 복사함. 첫 항목 제목은 페이지 원문 전체(…personalized audio guidance)로 기록.
+
+출처: <https://sladelab.seas.harvard.edu/publications/>
 
 출처: <https://sladelab.seas.harvard.edu/>
 
 출처: <https://seas.harvard.edu/person/patrick-slade>
 
-출처: <https://sladelab.seas.harvard.edu/publications/>
+1. 2026 | Raymond Liu and Patrick Slade | Improving outdoor navigation for people with blindness using an AI-driven smartphone application and personalized audio guidance | Nature Biomedical Engineering
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2026 | Maegan Tucker, Patrick Slade, Max Shepherd, Meghan Huber, Gregory Sawicki, Aaron Young, Elliott Rouse | Beyond single metrics: Toward multidimensional mobility in wearable robotics | Science Robotics
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2026 | Haedo Cho and Patrick Slade | OpenMetabolics: Estimating energy expenditure using a smartphone worn in a pocket | Communications Engineering
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2026 | Chelsey Campillo Rodriguez, Lara Weed, Dominic Young-Smith, Jamie Zeitzer, and Patrick Slade | Physical activity data correlate with fluctuations in estradiol | npj Women's Health
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2026 | Jordan Feldman, David Morales Loro, Andrew Chin, Sarah Erickson, Sarah Li, Eliana Bonbrest, and Patrick Slade | Estimating and interpreting how humans prioritize multiple movement goals during walking | Journal of Neuroengineering and Rehabilitation
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2026 | Haedo Cho*, Chelsey Campillo Rodriguez*, and Patrick Slade (*authors contributed equally) | Comparison of smartwatch-derived energy expenditure estimation during outdoor activities | Frontiers in Digital Health
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2026 | Steven Collins, Friedl De Groote, Robert Gregg, Helen Huang, Tommaso Lenzi, Massimo Sartori, Gregory Sawicki, Jennie Si, Patrick Slade, and Aaron Young | Experiment-free learning of exoskeleton assistance remains an unsolved problem | bioRxiv
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2024 | Patrick Slade, Chris Atkeson, Max Donelan, Han Houdijk, Kim Ingraham, Myunghee Kim, Kyoungchul Kong, Katherine Poggensee, Robert Riener, Martin Steinert, Juanjuan Zhang, and Steven H Collins | On human-in-the-loop optimization of human-robot interaction | Nature
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2024 | Myles Cooper, Santiago Canete, Asa Eckert-Erdheim, Christopher Siviy, Patrick Slade, and Conor J Walsh | Design and systematic evaluation of power transmission efficiency of an ankle exoskeleton for walking post-stroke | International Conference on Robotics and Automation (ICRA)
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2022 | Patrick Slade, Mykel J Kochenderfer, Scott L Delp, and Steven H Collins | Personalizing exoskeleton assistance while walking in the real world | Nature
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2021 | Patrick Slade, Arjun Tambe, and Mykel Kochenderfer | Multimodal sensing and intuitive steering assistance improve navigation and mobility for people with impaired vision | Science Robotics
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2021 | Patrick Slade, Mykel Kochenderfer, Scott L Delp, and Steven H Collins | Sensing leg movement enhances wearable monitoring of energy expenditure | Nature Communications
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2021 | Patrick Slade, Ayman Habib, Jennifer L Hicks, and Scott L Delp | An open-source and wearable system for measuring kinematics in real-time | IEEE Transactions on Biomedical Engineering
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2019 | Nathan Kau, Aaron Schultz, Natalie Ferrante, and Patrick Slade | Stanford Doggo: An open-source, quasi-direct-drive quadruped | International Conference on Robotics and Automation (ICRA)
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
+
+1. 2019 | Patrick Slade, Rachel Troutman, Mykel J Kochenderfer, Steven H Collins, and Scott L Delp | Rapid energy expenditure estimation for ankle assisted and inclined loaded walking | Journal of Neuroengineering and Rehabilitation
+
+    게시 페이지: <https://sladelab.seas.harvard.edu/publications/>
 
 ## Harvard University — Maurice Smith
 
@@ -28779,11 +29247,11 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — David Brooks
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Harvard Architecture, Circuits and Compilers · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Brooks 교수 개인 사이트의 Publications 페이지는 Google Scholar로만 안내하고, 그룹(vlsiarch) 논문 페이지는 항목이 표시되지 않음. 개인 사이트에 CV PDF(2024)가 있어 논문 목록이 필요하면 그 파일을 열어 확인할 수 있음.
 
 출처: <https://davidbrooks.seas.harvard.edu/>
 
@@ -28793,17 +29261,135 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Lene V. Hau
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Hau Lab · 논문·원고 29건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). Hau Lab 공식 그룹 페이지(groups.seas.harvard.edu/haulab)의 전체 논문 목록 29건(1992~2018)을 페이지 순서대로 모두 복사함.
+
+출처: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
 
 출처: <https://www.physics.harvard.edu/people/facpages/hau>
 
 출처: <https://seas.harvard.edu/person/lene-hau>
 
 출처: <https://projects.iq.harvard.edu/scmakerspace>
+
+1. Lene Vestergaard Hau, S. E. Harris, Zachary Dutton, Cyrus H. Behroozi | Light speed reduction to 17 metres per second in an ultracold atomic gas | Nature 397, 594-598 | 1999
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Bo Lu, Chris Stokes, Monifa Fahie, Min Chen, Jene A. Golovchenko, and Lene Vestergaard Hau | Protein motion and configurations in a form-fitting nanopore: Avidin in ClyA | Biophysical Journal 115, 801-808 | 2018
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Quantum Optics: Slowing single photons | Nature Photonics 5, 197 | 2011
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Manipulating Light | Unit 7 of the Annenberg Foundation's "Physics for the 21st Century"
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Anne Goodsell, Trygve Ristroph, J.A. Golovchenko, and Lene Vestergaard Hau | Field ionization of cold atoms near the wall of a single carbon nanotube | Physical Review Letters 104, 133002 | 2010
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Rui Zhang, Sean R. Garner, and Lene Vestergaard Hau | Creation of long-term coherent optical memory via controlled nonlinear interactions in Bose-Einstein condensates. | Physical Review Letters 103, 233602 | 2009
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Brian Murphy and Lene Vestergaard Hau | Electro-optical nanotraps for neutral atoms | Physical Review Letters 102, 033003 | 2009
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Optical information processing in Bose-Einstein condensates | Nature Photonics 2, 451-453 | 2008
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Quantum physics - Tangled memories | Nature 452, 37-38 | 2008
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Naomi S. Ginsberg, Sean R. Garner, and Lene Vestergaard Hau | Coherent control of optical information with matter wave dynamics | Nature 445, 623 | 2007
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Nonlinear optics: Shocking superfluids | Nature Physics 3, p.13-14 (January) | 2007
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Christopher Slowe, Laurent Vernac, Lene Vestergaard Hau | A High Flux Source of Cold Rubidium | Rev. Sci. Instrum. 76, 103101 | 2005
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Christopher Slowe, Naomi S. Ginsberg, Trygve Ristroph, Anne Goodsell, and Lene Vestergaard Hau | Ultraslow Light & Bose-Einstein Condensates: Two-way Control with Coherent Light & Atom Fields | Optics & Photonics News 16, p.30-34 (May) | 2005
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Marin Soljacic, Elefterios Lidorikis, J. D. Joannopoulos, Lene Vestergaard Hau | Ultra Low-Power All-Optical Switching | Applied Physics Letters 86, 171101 | 2005
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Naomi S. Ginsberg, Joachim Brand, Lene Vestergaard Hau | Observation of Hybrid Soliton Vortex-Ring Structures in Bose-Einstein Condensates | Phys. Rev. Lett. 94, 040403 | 2005
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Trygve Ristroph, Anne Goodsell, J. A. Golovchenko, and Lene Vestergaard Hau | Single Neutral Atom Detection and Quantized Conductance Near a Charged Nanotube | Phys. Rev. Lett. 94, 066102 | 2005
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Zachary Dutton, Lene Vestergaard Hau | Storing and processing optical information with ultra-slow light in Bose-Einstein condensates | Phys. Rev. A 70, 053831 | 2004
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Zachary Dutton, Naomi Ginsberg, Christopher Slowe, and Lene Vestergaard Hau | The Art of Taming Light: Ultra-slow and Stopped Light | Europhysics News 35, 33-39 | 2004
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Frozen Light | Scientific American 285, 52-59 (July) | 2001
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau | Taming Light with Cold Atoms | Physics World 14, 35-40 (September) | 2001
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Zachary Dutton, Michael Budde, Christopher Slowe, Lene Vestergaard Hau | Observation of quantum shock waves created with ultra-compressed slow light pulses in a Bose-Einstein Condensate | Science 293, 663-668 | 2001
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Chien Liu, Zachary Dutton, Cyrus H. Behroozi, Lene Vestergaard Hau | Observation of coherent optical information storage in an atomic medium using halted light pulses | Nature 409, 490-493 | 2001
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. B. D. Busch, Chien Liu, Z. Dutton, C. H. Behroozi, L. Vestergaard Hau | Observation of interaction dynamics in finite-temperature Bose condensed atom clouds | Europhys. Lett. 51(5), 485-491 | 2000
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Hau | Proceedings of the Workshop on Bose-Einstein Condensation and Degenerate Fermi Gases (CTAMOP, JILA, Colorado, February 10-12) | Workshop proceedings | 1999
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau, B. D. Busch, Chien Liu, Zachary Dutton, Michael M. Burns, J. A. Golovchenko | Near Resonant Spatial Images of Confined Bose-Einstein Condensates in the 4-Dee Magnetic Bottle | Phys. Rev. A 58, R54-R57 | 1998
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau, B. D. Busch, Chien Liu, Michael M. Burns, J. A. Golovchenko | Cold Atoms and Creation of New States of Matter: Bose-Einstein Condensates, Kapitza States, and '2D Magnetic Hydrogen Atoms | Photonic, Electronic and Atomic Collisions (World Scientific), pp. 41-50 | 1998
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau, J. A. Golovchenko, and Michael M. Burns | Supersymmetry and the Binding of a Magnetic Atom to a Filamentary Current | Phys. Rev. Lett. 75, 1426-1429 | 1995
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau, J. A. Golovchenko, and Michael M. Burns | A new atomic beam source: The "candlestick" | Rev. Sci. Instr. 65, 3746-3750 | 1994
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
+
+1. Lene Vestergaard Hau, Michael M. Burns, and J. A. Golovchenko | Bound states of guided matter waves: An atom and a charged wire | Phys. Rev. A 45, 6468-6478 | 1992
+
+    게시 페이지: <https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm>
 
 ## Harvard University — Frank N Keutsch
 
@@ -29938,9 +30524,9 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Le Xie 교수 연구실 사이트와 SEAS 프로필에 논문 목록이 없고 Google Scholar로만 안내되어 찾지 못함으로 처리.
 
 출처: <https://xielab.seas.harvard.edu/>
 
@@ -32932,13 +33518,215 @@ Kaxiras Research Group · 논문·원고 479건 · 기타 성과 0건 · 상태:
 
 ## Harvard University — Fiamma Straneo
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Straneo Research Group · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Straneo Research Group 공식 사이트 Publications 페이지(124건)에서 최신순 50건(2025~2019)을 복사함.
+
+출처: <https://straneolab.seas.harvard.edu/publications/>
 
 출처: <https://seas.harvard.edu/person/fiamma-straneo>
+
+1. Weidner, E., Deane, G., Le Boyer, A., Alford, M. H., Vishnu, H., Chitre, M., Stokes, M. D., Glowacki, O., Johnson, H., and Straneo, F. | High-frequency broadband active acoustic systems as a tool for high-latitude glacial fjord research | The Cryosphere, 19, 4715–4740 | 2025
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Roth, A., Straneo, F., Holte, J., Lindeman, M., and Mazloff, M. | A dataset for multidisciplinary applications: thirteen years of ocean observations in Sermilik Fjord, Southeast Greenland | Earth Syst. Sci. Data, 17, 6025–6048 | 2025
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Kinne, K., Sanchez, R., Siegelman, L., Straneo, F., & Hughes, K. | The Seasonality of Greenland Iceberg Melt and Its Influences on Fjord Properties and Dynamics | Journal of Geophysical Research: Oceans, 130(8), e2025JC022587 | 2025
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Nelson, M., Straneo, F., Purkey, S. G., Waterhouse, A. F., Fogaren, K. E., & Torres, D. J. | Observations of Water Mass Modification and Cross‐Shelf Exchange at Narsaq Trough, Greenland | Journal of Geophysical Research: Oceans, 130(5), e2024JC022246 | 2025
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Fu, Y., Lozier, M. S., Bower, A., Burmeister, K., Carrilho Biló, T., Cyr, F., et al. | Characterizing the interannual variability of North Atlantic subpolar overturning | Geophysical Research Letters, 52, e2025GL114672 | 2025
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Passos, L., Langehaug, H. R., Årthun, M., & Straneo, F. | On the Relation between Thermohaline Anomalies and Water Mass Transformation in the Eastern Subpolar North Atlantic | Journal of Climate, 37(18), 4821–4834 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Jakobsson, M., Mohammad, R., Karlsson, M., Salas-Romero, S., Vacek, F., Heinze, F., Bringensparr, C., Castro, C. F., Johnson, P., Kinney, J., Cardigos, S., Bogonko, M., Accettella, D., Amblas, D., An, L., Bohan, A., Brandt, A., Bünz, S., Canals, M., … Mayer, L. | The International Bathymetric Chart of the Arctic Ocean Version 5.0 | Scientific Data, 11(1), 1420 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Fried, N., Biló, T. C., Johns, W. E., Katsman, C. A., Fogaren, K. E., Yoder, M., Palevsky, H. I., Straneo, F., & De Jong, M. F. | Recent Freshening of the Subpolar North Atlantic Increased the Transport of Lighter Waters of the Irminger Current From 2014 to 2022 | Journal of Geophysical Research: Oceans, 129(11), e2024JC021184 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Nelson, M., Straneo, F., Purkey, S. G., & De Jong, M. F. | Delayed Recovery of the Irminger Interior From Cooling in 2015 Due To Widespread Buoyancy Loss and Suppressed Restratification | Geophysical Research Letters, 51(2), e2023GL106501 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Andresen, C. S., Karlsson, N. B., Straneo, F., Schmidt, S., Andersen, T. J., Eidam, E. F., Bjørk, A. A., Dartiguemalle, N., Dyke, L. M., Vermassen, F., & Gundel, I. E. | Sediment discharge from Greenland's marine-terminating glaciers is linked with surface melt | Nature Communications, 15(1), 1332 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Lindeman, M. R., Straneo, F., Adams, H. M., Nelson, M. J. S., & Schartup, A. T. | Low mercury concentrations in a Greenland glacial fjord attributed to oceanic sources | Communications Earth & Environment, 5(1), 320 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Sanchez, R., Straneo, F., Hughes, K., Barbour, P., & Shroyer, E. | Relative Roles of Plume and Coastal Forcing on Exchange Flow Variability of a Glacial Fjord | Journal of Geophysical Research: Oceans, 129(6), e2023JC020492 | 2024
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Cenedese, C., & Straneo, F. | Icebergs Melting | Annual Review of Fluid Mechanics, 55(1), 377–402 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Kajanto, K., Straneo, F., & Nisancioglu, K. | Impact of icebergs on the seasonal submarine melt of Sermeq Kujalleq | The Cryosphere, 17(1), 371–390 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Von Schuckmann, K., Minière, A., Gues, F., Cuesta-Valero, F. J., Kirchengast, G., Adusumilli, S., Straneo, F., Ablain, M., Allan, R. P., Barker, P. M., Beltrami, H., Blazquez, A., Boyer, T., Cheng, L., Church, J., Desbruyeres, D., Dolman, H., Domingues, C. M., García-García, A., … Zemp, M. | Heat stored in the Earth system 1960–2020: where does the energy go? | Earth System Science Data, 15(4), 1675–1709 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Fu, Y., Lozier, M. S., Biló, T. C., Bower, A. S., Cunningham, S. A., Cyr, F., De Jong, M. F., deYoung, B., Drysdale, L., Fraser, N., Fried, N., Furey, H. H., Han, G., Handmann, P., Holliday, N. P., Holte, J., Inall, M. E., Johns, W. E., Jones, S., … Yashayaev, I. | Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic | Communications Earth & Environment, 4(1), 181 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Seroussi, H., Verjans, V., Nowicki, S., Payne, A. J., Goelzer, H., Lipscomb, W. H., Abe-Ouchi, A., Agosta, C., Albrecht, T., Asay-Davis, X., Barthel, A., Calov, R., Cullather, R., Dumas, C., Galton-Fenzi, B. K., Gladstone, R., Golledge, N. R., Gregory, J. M., Greve, R., … Zwinger, T. | Insights into the vulnerability of Antarctic glaciers from the ISMIP6 ice sheet model ensemble and associated uncertainty | The Cryosphere, 17(12), 5197–5217 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Beaird, N. L., Straneo, F., Le Bras, I., Pickart, R., & Jenkins, W. J. | Glacial Meltwater in the Current System of Southern Greenland | Journal of Geophysical Research: Oceans, 128(12), e2023JC019658 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Sanchez, R., Slater, D., & Straneo, F. | Delayed Freshwater Export from a Greenland Tidewater Glacial Fjord | Journal of Physical Oceanography, 53(5), 1291–1309 | 2023
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Smedsrud, L. H., Muilwijk, M., Brakstad, A., Madonna, E., Lauvset, S. K., Spensberger, C., Born, A., Eldevik, T., Drange, H., Jeansson, E., Li, C., Olsen, A., Skagseth, O., Slater, D. A., Straneo, F., Vage, K., & Arthun, M. | Nordic seas heat loss, Atlantic inflow, and Arctic sea ice cover over the last century | Reviews of Geophysics, 60(1), 36 | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Slater, D. A., Carroll, D., Oliver, H., Hopwood, M. J., Straneo, F., Wood, M., Willis, J. K., & Morlighem, M. | Characteristic Depths, Fluxes, and Timescales for Greenland's Tidewater Glacier Fjords From Subglacial Discharge-Driven Upwelling During Summer | Geophysical Research Letters, 49(10) | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Biló, T. C., Straneo, F., Holte, J., & Le Bras, I. A. ‐A. | Arrival of New Great Salinity Anomaly Weakens Convection in the Irminger Sea | Geophysical Research Letters, 49(11) | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Le Bras, I. A. A., Callies, J., Straneo, F., Bilo, T. C., Holte, J., & Johnson, H. L. | Slantwise Convection in the Irminger Sea | Journal of Geophysical Research-Oceans, 127(10), 15 | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Muilwijk, M., Straneo, F., Slater, D. A., Smedsrud, L. H., Holte, J., Wood, M., Andresen, C. S., & Harden, B. | Export of Ice Sheet Meltwater from Upernavik Fjord, West Greenland | Journal of Physical Oceanography, 52(3), 363–382 | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Slater, D. A., & Straneo, F. | Submarine melting of glaciers in Greenland amplified by atmospheric warming | Nature Geoscience, 18 | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Straneo, F., Slater, D., Bouchard, C., Cape, M., Carey, M., Ciannelli, L., Holte, J., Matrai, P., Laidre, K., Little, C., Meire, L., Seroussi, H., & Vernet, M. | An Interdisciplinary Perspective on Greenland's Changing Coastal Margins | Oceanography | 2022
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Le Bras, I., Straneo, F., Muilwijk, M., Smedsrud, L. H., Li, F. L., Lozier, M. S., & Holliday, N. P. | How much Arctic fresh water participates in the subpolar overturning circulation? | Journal of Physical Oceanography, 51(3), 955–973 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Snow, T., Straneo, F., Holte, J., Grigsby, S., Abdalati, W., & Scambos, T. | More than skin deep: Sea surface temperature as a means of inferring Atlantic Water Variability on the Southeast Greenland continental shelf near Helheim Glacier | Journal of Geophysical Research-Oceans, 126(4) | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Edwards, T. L., Nowicki, S., Marzeion, B., Hock, R., Goelzer, H., Seroussi, H., Jourdain, N. C., Slater, D. A., Turner, F. E., Smith, C. J., McKenna, C. M., Simon, E., Abe-Ouchi, A., Gregory, J. M., Larour, E., Lipscomb, W. H., Payne, A. J., Shepherd, A., Agosta, C., … Zwinger, T. | Projected land ice contributions to twenty-first-century sea level rise | Nature, 593(7857), 74-+ | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Li, F., Lozier, M. S., Bacon, S., Bower, A. S., Cunningham, S. A., de Jong, M. F., DeYoung, B., Fraser, N., Fried, N., Han, G., Holliday, N. P., Holte, J., Houpert, L., Inall, M. E., Johns, W. E., Jones, S., Johnson, C., Karstensen, J., Le Bras, I. A., … Zhou, C. | Subpolar North Atlantic western boundary density anomalies and the Meridional Overturning Circulation | Nature Communications, 12(1), 9 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Pacini, A., Pickart, R. S., Le Bras, I. A., Straneo, F., Holliday, N. P., & Spall, M. A. | Cyclonic eddies in the West Greenland boundary current system | Journal of Physical Oceanography, 51(7), 2087–2102 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Payne, A. J., Nowicki, S., Abe-Ouchi, A., Agosta, C., Alexander, P., Albrecht, T., Asay-Davis, X., Aschwanden, A., Barthel, A., Bracegirdle, T. J., Calov, R., Chambers, C., Choi, Y., Cullather, R., Cuzzone, J., Dumas, C., Edwards, T. L., Felikson, D., Fettweis, X., … Zwinger, T. | Future Sea Level Change Under Coupled Model Intercomparison Project Phase 5 and Phase 6 Scenarios From the Greenland and Antarctic Ice Sheets | Geophysical Research Letters, 48(16), 8 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Ridenour, N. A., Straneo, F., Holte, J., Gratton, Y., Myers, P. G., & Barber, D. G. | Hudson Strait inflow: Structure and variability | Journal of Geophysical Research-Oceans, 126(9), 19 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Sanchez, R., Straneo, F., & Andres, M. | Using acoustic travel time to monitor the heat variability of glacial fjords | Journal of Atmospheric and Oceanic Technology, 38(9), 1535–1550 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Babb, D. G., Kirillov, S., Galley, R. J., Straneo, F., Ehn, J. K., Howell, S. E. L., Brady, M., Ridenour, N. A., & Barber, D. G. | Sea ice dynamics in Hudson Strait and its impact on winter shipping operations | Journal of Geophysical Research-Oceans, 126(12), 23 | 2021
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Le Bras, I. A. A., Straneo, F., Holte, J., de Jong, M. F., & Holliday, N. P. | Rapid export of waters formed by convection near the Irminger Sea's western boundary | Geophysical Research Letters, 47(3) | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Barthel, A., Agosta, C., Little, C. M., Hattermann, T., Jourdain, N. C., Goelzer, H., Nowicki, S., Seroussi, H., Straneo, F., & Bracegirdle, T. J. | CMIP5 model selection for ISMIP6 ice sheet model forcing: Greenland and Antarctica | Cryosphere, 14(3), 855–879 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Slater, D. A., Felikson, D., Straneo, F., Goelzer, H., Little, C. M., Morlighem, M., Fettweis, X., & Nowicki, S. | Twenty-first century ocean forcing of the Greenland ice sheet for modelling of sea level contribution | Cryosphere, 14(3), 985–1008 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Shah, V., Schild, K., Lindeman, M., Duncan, D., Sutherland, D., Cenedese, C., Straneo, F., & Singh, H. | Multi-sensor mapping for low contrast, quasi-dynamic, large objects | Ieee Robotics and Automation Letters, 5(2), 470–476 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. De Andres, E., Slater, D. A., Otero, J., Das, S., Navarro, F., & Straneo, F. | Surface emergence of glacial plumes determined by fjord stratification | Cryosphere, 14(6), 1951–1969 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Nowicki, S., Goelzer, H., Seroussi, H., Payne, A. J., Lipscomb, W. H., Abe-Ouchi, A., Agosta, C., Alexander, P., Asay-Davis, X. S., Barthel, A., Bracegirdle, T. J., Cullather, R., Felikson, D., Fettweis, X., Gregory, J. M., Hattermann, T., Jourdain, N. C., Munneke, P. K., Larour, E., … van de Wal, R. | Experimental protocol for sea level projections from ISMIP6 stand-alone ice sheet models | Cryosphere, 14(7), 2331–2368 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Goelzer, H., Nowicki, S., Payne, A., Larour, E., Seroussi, H., Lipscomb, W. H., Gregory, J., Abe-Ouchi, A., Shepherd, A., Simon, E., Agosta, C., Alexander, P., Aschwanden, A., Barthel, A., Calov, R., Chambers, C., Choi, Y., Cuzzone, J., Dumas, C., … van den Broeke, M. | The future sea-level contribution of the Greenland ice sheet: a multi-model ensemble study of ISMIP6 | Cryosphere, 14(9), 3071–3096 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Jourdain, N. C., Asay-Davis, X., Hattermann, T., Straneo, F., Seroussi, H., Little, C. M., & Nowicki, S. | A protocol for calculating basal melt rates in the ISMIP6 Antarctic ice sheet projections | Cryosphere, 14(9), 3111–3134 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Seroussi, H., Nowicki, S., Payne, A. J., Goelzer, H., Lipscomb, W. H., Abe-Ouchi, A., Agosta, C., Albrecht, T., Asay-Davis, X., Barthel, A., Calov, R., Cullather, R., Dumas, C., Galton-Fenzi, B. K., Gladstone, R., Golledge, N. R., Gregory, J. M., Greve, R., Hattermann, T., … Zwinger, T. | ISMIP6 Antarctica: a multi-model ensemble of the Antarctic ice sheet evolution over the 21st century | Cryosphere, 14(9), 3033–3070 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. von Schuckmann, K., Cheng, L. J., Palmer, M. D., Hansen, J., Tassone, C., Aich, V., Adusumilli, S., Beltrami, H., Boyer, T., Cuesta-Valero, F. J., Desbruyeres, D., Domingues, C., Garcia-Garcia, A., Gentine, P., Gilson, J., Gorfer, M., Haimberger, L., Ishii, M., Johnson, G. C., … Wijffels, S. E. | Heat stored in the Earth system: where does the energy go? | Earth System Science Data, 12(3), 2013–2041 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Pacini, A., Pickart, R. S., Bahr, F., Torres, D. J., Ramsey, A. L., Holte, J., Karstensen, J., Oltmanns, M., Straneo, F., Le Bras, I. A., Moore, G. W. K., & de Jong, M. F. | Mean conditions and seasonality of the West Greenland boundary current system near Cape Farewell | Journal of Physical Oceanography, 50(10), 2849–2871 | 2020
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Cape, M. R., Straneo, F., Beaird, N., Bundy, R. M., & Charette, M. A. | Nutrient release to oceans from buoyancy-driven upwelling at Greenland tidewater glaciers | Nature Geoscience, 12(1), 34-+ | 2019
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Lozier, M. S., Li, F., Bacon, S., Bahr, F., Bower, A. S., Cunningham, S. A., de Jong, M. F., de Steur, L., Deyoung, B., Fischer, J., Gary, S. F., Greenan, B. J. W., Holliday, N. P., Houk, A., Houpert, L., Inall, M. E., Johns, W. E., Johnson, H. L., Johnson, C., … Zhao, J. | A sea change in our view of overturning in the subpolar North Atlantic | Science, 363(6426), 516-+ | 2019
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Oltmanns, M., Straneo, F., & Tedesco, M. | Increased Greenland melt triggered by large-scale, year-round cyclonic moisture intrusions | Cryosphere, 13(3), 815–825 | 2019
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
+
+1. Straneo, F., Sutherland, D. A., Stearns, L., Catania, G., Heimbach, P., Moons, T., Capes, M. R., Laidre, K. L., Barber, D., Rysgaard, S., Mottram, R., Olsen, S., Hopwood, M. J., & Meire, L. | The case for a sustained Greenland Ice Sheet-Ocean Observing System (GrIOOS) | Frontiers in Marine Science, 6 | 2019
+
+    게시 페이지: <https://straneolab.seas.harvard.edu/publications/>
 
 ## Harvard University — Eli Tziperman
 

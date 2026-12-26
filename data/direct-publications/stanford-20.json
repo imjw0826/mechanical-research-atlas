@@ -3,8 +3,9 @@
   "university_key": "stanford",
   "pi": "David Kelley",
   "lab_name": "Life Design Lab",
-  "lab_url": "https://lifedesignlab.stanford.edu/",
+  "lab_url": "https://profiles.stanford.edu/david-kelley",
   "publication_urls": [
+    "https://profiles.stanford.edu/david-kelley",
     "https://lifedesignlab.stanford.edu/",
     "https://share.hsforms.com/12VNB77yKSY60BhiikNN7fw4uqeq"
   ],
@@ -16,14 +17,37 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Publication links discovered: ",
-    "PARTIAL: visited official profile and available lab/publication page; raw visible text preserved. Structured paper extraction and subordinate year/category/pagination pages remain pending.",
-    "Official site inspected but publication list not reached; not marked full_site_attempted."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 1건을 옮김(화면 문구 기준, 사람 검수 전). Stanford Profiles(David Kelley, ME 교수)에는 논문이 1건(HBR 2012)만 실려 있어 그것만 복사함. 로스터의 Life Design Lab 사이트에는 논문 목록이 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://profiles.stanford.edu/david-kelley",
+        "kind": "institutional_repository",
+        "total_on_page": 1,
+        "copied": 1,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://lifedesignlab.stanford.edu/",
+        "result": "no list (Life Design Lab is not Kelley's research lab)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Reclaim Your Creative Confidence",
+      "year": 2012,
+      "citation_raw": "Reclaim Your Creative Confidence HARVARD BUSINESS REVIEW Kelley, T., Kelley, D. 2012;90",
+      "source_url": "https://profiles.stanford.edu/david-kelley"
+    }
+  ]
 }

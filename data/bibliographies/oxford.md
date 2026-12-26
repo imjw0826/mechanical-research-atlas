@@ -506,11 +506,13 @@
 
 ## University of Oxford — Dan Rogers
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Power Electronics Group · 논문·원고 14건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 서머빌 칼리지 공식 프로필의 논문 14건(대략 2022–2023, 특허 1건 포함)을 복사함. 각 항목에 붙은 Google Scholar 링크는 뺐고, 대부분 연도 표기가 없음.
+
+출처: <https://www.some.ox.ac.uk/?p=10267>
 
 출처: <https://eng.ox.ac.uk/people/dan-rogers>
 
@@ -518,15 +520,85 @@
 
 출처: <https://eng.ox.ac.uk/control>
 
+1. A Comparison of the Hard-switching Performance of 650V Power Transistors with Calorimetric Verification. DJ Rogers, J Bruford, A Ristic-Smith, K Ali, P Palmer, E Shelton. IEEE Open Journal of Power Electronics.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Distributed Secondary Control Based on Dynamic Diffusion Algorithm for Current Sharing and Average Voltage Regulation in DC Microgrids. D Liao, F Gao, DJ Rogers, W Huang, D Liu, H Tang. Journal of Modern Power Systems and Clean Energy.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Fast Switching of High Power GaN Transistors. E Shelton, D Rogers, L Lu, L Kou, J Castellino, P Palmer. PCIM Europe 2023; International Exhibition and Conference for PowerElectronics, Intelligent Motion, Renewable Energy and Energy Management.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Generation of controllable magnetic stimuli. T Denison, DJ Rogers, MM SORKHABI. US Patent App. 17/801,012.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. xTMS: A Pulse Generator for Exploring Transcranial Magnetic Stimulation Therapies. K Ali, K Wendt, MM Sorkhabi, M Benjaber, T Denison, DJ Rogers. 2023 IEEE Applied Power Electronics Conference and Exposition (APEC), 1875-1880.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Cryogenic rds (on) of a GaN power transistor at high currents. J Bruford, DJ Rogers, T Rodriguez. IEEE.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. A discrete-time algorithm for real time energy management in DC microgrids. F Gao, J Yu, DJ Rogers. IEEE Transactions on Power Electronics 38 (3), 2896-2909.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. A linear regression data compression algorithm for an islanded DC microgrid. IA Bello, MD McCulloch, DJ Rogers. Sustainable Energy, Grids and Networks 32, 100901.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. A compact auxiliary power supply design for a medium frequency solid state transformer. X Liu, F Gao, J Xu, Y Liu, MM Khan, X Yang, DJ Rogers, D Liu. IEEE Transactions on Transportation Electrification 9 (1), 1443-1457.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. A Multi-Inverter High-Power Wireless Power Transfer System With Wide ZVS Operation Range. X Liu, F Gao, Y Zhang, MM Khan, Y Zhang, T Wang, DJ Rogers. IEEE Transactions on Power Electronics 37 (12), 14082-14095.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Zero-additional-hardware power line communication for DC–DC converters. R Han, DJ Rogers. IEEE Transactions on Power Electronics 37 (11), 13107-13118.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. A resonant inductor integrated-transformer-based receiver for wireless power transfer systems. X Liu, T Wang, F Gao, MM Khan, X Yang, DJ Rogers. IEEE Transactions on Industrial Electronics 70 (4), 3616-3626.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Fast Switching of High Current WBG Power Devices. E Shelton, A Ristic-Smith, J Bruford, D Rogers, J Carter, L Louco, …. PCIM Europe 2022; International Exhibition and Conference for Power …
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
+1. Modified Minimum Spanning Tree for Optimised DC Microgrid Cabling Design. N Kebir, A Ahsan, M McCulloch, DJ Rogers. IEEE Transactions on Smart Grid 13 (4), 2523-2532.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=10267>
+
 ## University of Oxford — Budimir Rosic
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 3건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 세인트앤스 칼리지 공식 프로필의 논문 3건(2018–2019)만 복사함. 학과 프로필과 열유체연구소 목록에는 본인 논문이 없음.
+
+출처: <https://www.st-annes.ox.ac.uk/?p=789>
 
 출처: <https://eng.ox.ac.uk/people/budimir-rosic>
+
+1. Pilkington, Andrew & Rosic, Budimir & Tanimoto, Koichi & Horie, Shigenari. (2019). Prediction of natural convection heat transfer in gas turbines. International Journal of Heat and Mass Transfer. DOI: 141. 233-244. 10.1016/j.ijheatmasstransfer.2019.06.074.
+
+    게시 페이지: <https://www.st-annes.ox.ac.uk/?p=789>
+
+1. Pilkington, Andrew & Rosic, Budimir & Horie, Shigenari. (2018). Methods for Controlling Gas Turbine Casing Flows During Engine Shutdown. International Journal of Turbomachinery, Propulsion and Power. DOI: 3. 17. 10.3390/ijtpp3020017.
+
+    게시 페이지: <https://www.st-annes.ox.ac.uk/?p=789>
+
+1. Aslanidou, Ioanna & Rosic, Budimir. (2018). Effect of the Combustor Wall on the Aerothermal Field of a Nozzle Guide Vane. Journal of Turbomachinery. DOI: 140. 10.1115/1.4038907.
+
+    게시 페이지: <https://www.st-annes.ox.ac.uk/?p=789>
 
 ## University of Oxford — Barbara Rossi
 
@@ -563,13 +635,45 @@
 
 ## University of Oxford — Patrick Salter
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Dynamic Optics and Photonics · 논문·원고 8건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 8건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 공학부 프로필의 'Selected Publications' 8건(2009–2018)을 복사함. 더 최신 목록은 Google Scholar로만 안내돼 있음.
 
 출처: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. B. Sun, P.S. Salter, C. Roider, A. Jesacher, J. Strauss, J. Heberle, M. Schmidt, M.J. Booth, “Four-dimensional light shaping: manipulating ultrafast spatio-temporal foci in space and time”, Light Science and Applications, 7, e17117; doi: 10.1038/lsa.2017.117. (2018)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. Y.-C. Chen, P.S. Salter, S. Knauer, L. Weng, A.C. Frangeskou, C.J. Stephen, S.N. Ishmael, P.R. Dolan, S. Johnson, B.L. Green, G.W. Morley, M.E. Newton, J.G. Rarity, M.J. Booth and J.M. Smith: “Laser writing of coherent colour centres in diamond” Nature Photonics 11, p77-80 (2017)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. A. Courvoisier, M.J. Booth and P.S. Salter, “Inscription of 3D waveguides in diamond using an ultrafast laser” Applied Physics Letters 109, 031109 (2016).
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. B. Sun, P.S. Salter and M.J. Booth: “High conductivity micro-wires in diamond following arbitrary paths” Applied Physics Letters 105, 231105 (2014)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. J. B. Spring, P. S. Salter, B. J. Metcalf, P. C. Humphreys, M. Moore, N. Thomas-Peter, M. Barbieri, X.-M. Jin, N. K. Langford,W. S. Kolthammer, M. J. Booth, and I. A.Walmsley: “On-chip low loss heralded source of pure single photons,” Opt. Express 21, p. 13522 – 13532 (2013)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. P.S. Salter, A. Jesacher, J.B. Spring, B.J. Metcalf, N. Thomas-Peter, R.D. Simmonds, N. K. Langford, I. A. Walmsley and M.J. Booth: “Adaptive slit beam shaping for direct laser written waveguides” Optics Letters, 37, p.470 (2012)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. R.D. Simmonds, P.S. Salter, A. Jesacher and M.J. Booth: “Three dimensional laser microfabrication in diamond using a dual adaptive optics system” Optics Express, 19 p.24122 (2011)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
+
+1. P.S. Salter, G. Carbone, E.J. Botcherby, T. Wilson, S.J. Elston and E.P. Raynes: “Liquid crystal director dynamics imaged using two-photon fluorescence microscopy with remote focusing” Physical Review Letters, 103, 257803 (2009).
+
+    게시 페이지: <https://eng.ox.ac.uk/people/patrick-salter>
 
 ## University of Oxford — Susanna-Assunta Sansone
 
@@ -674,11 +778,11 @@
 
 ## University of Oxford — Steve Sheard
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Communications Engineering · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필에는 논문이 없고, 검색으로도 연구실·칼리지 등 공식 논문 목록을 찾지 못함.
 
 출처: <https://eng.ox.ac.uk/people/steve-sheard>
 
@@ -1074,9 +1178,9 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필과 Oxford Photonics 프로필 모두 논문 목록이 없음.
 
 출처: <https://eng.ox.ac.uk/people/sarah-thomas>
 
@@ -1110,11 +1214,11 @@
 
 ## University of Oxford — Mark Thompson
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Oxford Mechanobiology · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필과 연구실 사이트(Oxford Mechanobiology)에 논문 목록이 없고 Google Scholar 링크만 있음.
 
 출처: <https://eng.ox.ac.uk/people/mark-thompson>
 
@@ -1585,9 +1689,9 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부·칼리지 프로필 모두 논문 목록이 없음. 현재 부총장(Pro-Vice-Chancellor) 보직이라 연구실 운영 정보도 없음.
 
 출처: <https://eng.ox.ac.uk/people/anne-trefethen>
 
@@ -3019,31 +3123,187 @@
 
 ## University of Oxford — Richard Willden
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Environmental Fluid Mechanics Group (Tidal Energy) · 논문·원고 31건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 31건을 옮김(화면 문구 기준, 사람 검수 전). Environmental Fluid Mechanics 그룹 논문 페이지(2018–2026 저널 약 230건, 개수는 대략치) 중 Willden이 저자인 31건만 골라 복사함.
+
+출처: <https://eng.ox.ac.uk/efm/publications>
 
 출처: <https://eng.ox.ac.uk/people/richard-willden>
 
+1. ROWE, D.T., VOGEL, C.R., TUCKER HARVEY, S.W. & WILLDEN, R.H.J. (2026) Methodology for the characterisation of a hydraulic flume using acoustic Doppler velocimetry, Ocean Engineering, 368, 128033.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZORMPA, M., VOGEL, C.R. & WILLDEN, R.H.J. (2026) Support structure modelling in actuator line method large eddy simulations of wind turbine wakes, Wind Energy, 29(1), e70077.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. DEHTYRIOV, D., VOGEL, C.R. & WILLDEN, R.H.J. (2025) A two-scale blockage correction for an array of tidal turbines, International Marine Energy Journal, 8(1), 101–108.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. MCNAUGHTON, J., ZILIC DE ARCOS, F., VOGEL, C.R. & WILLDEN, R.H.J. (2025) Dynamic loading of two side-by-side tidal stream turbines in regular waves, Journal of Fluids and Structures, 133, 104259.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZORMPA, M., ZILIC DE ARCOS, F., CHEN, X., VOGEL, C.R. & WILLDEN, R.H.J. (2025) The Effect of Flow Sampling on the Robustness of the Actuator Line Method, Wind Energy, 28(1), e2965.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZILIC DE ARCOS, F., WIMSHURST, A., WILLDEN, R.H.J., PINON, G & VOGEL, C.R. (2024) A CFD Study on High-Thrust Corrections for Blade Element Momentum Models, Wind Energy, 0:e2937.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. DEHTYRIOV, D., VOGEL, C.R. & WILLDEN, R.H.J (2023) A head-driven model of turbine fence performance, Journal of Fluid Mechanics, 986, A14.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. MCNAUGHTON, J., ETTEMA, S., ZILIC DE ARCOS, F., VOGEL, C.R. & WILLDEN, R.H.J. (2023) An experimental investigation of the influence of inter-turbine spacing on the loads and performance of a co-planar tidal turbine fence, Journal of Fluids and Structures, 118, 103844.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZILIC DE ARCOS, VOGEL, C.R. & WILLDEN, R.H.J. (2023) A numerical study on the hydrodynamics of a floating tidal rotor under the combined effects of currents and waves, Ocean Engineering, 286(2), 115612.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZILIC DE ARCOS, VOGEL, C.R. & WILLDEN, R.H.J. (2023) Hydrodynamic independence and passive control application of twist and flapwise deformations of tidal turbine blades, Journal of Fluids and Structures, 18, 103827.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. KELLY, J., VOGEL, C. & WILLDEN, R. (2022) Impact and mitigation of blade surface roughness effects on wind turbine performance, Wind Energy, 25(4), 660-677.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. KELLY, J., WILLDEN, R. & VOGEL, C. (2022) Parameterising the Impact of Roughness Evolution on Wind Turbine Performance, Wind, 2(2), 415-42.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. MCNAUGHTON, J., CAO, B. NAMBIAR, A., VOGEL, C.R. & WILLDEN, R.H.J. (2022) Constructive interference effects for tidal turbine arrays, Journal of Fluid Mechanics, 943, A38.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZILIC DE ARCOS, F., VOGEL, C.R. & WILLDEN, R.H.J. (2022) A parametric study on the hydrodynamics of tidal turbine blade deformation, Journal of Fluids and Structures, 113 103626.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ADCOCK, T.A.A., DRAPER, S., WILLDEN, R.H.J. & VOGEL, C.R. (2021) The Fluid Mechanics of Tidal Stream Energy Conversion, Annual Review of Fluid Mechanics, 53(1).
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. DEHTYRIOV, D., SCHNABL, A.M., VOGEL, C.R., DRAPER, S., ADCOCK, T.A.A. & WILLDEN, R.H.J (2021) Fractal-like actuator disc theory for optimal energy extraction, Journal of Fluid Mechanics, 927, A40.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. HU, J., ZHOU, B., VOGEL, C.R., LIU, P., WILLDEN, R.H.J., SUN, K., ZANG, J., GENG, J., JIN, P., JIANG, B., COLLU, M. (2020) Optimal design and performance analysis of a hybrid system combing a floating wind platform and wave energy converters, Applied Energy, 296, 114998.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. OSMAN, M.H.B., WILLDEN, R.H.J. & VOGEL, C.R. (2020) The effects of surge motion on floating horizontal axis tidal turbines, International Marine Energy Journal 3(2) pp. 45-54
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. VOGEL, C.R . & WILLDEN, R.H.J. (2020) Investigation of wind turbine wake superposition models using Reynolds-averaged Navier-Stokes simulations, Wind Energy. 23(3) pp. 593-607.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZHANG, H., ZHOU, B. VOGEL, C. WILLDEN, R. ZANG, J. & ZHANG, L. (2020) Hydrodyanmic performance of a floating breakwater as an oscillating-buoy type wave energy converter, Applied Energy, 257 113996.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZHANG, H., ZHOU, B. VOGEL, C. WILLDEN, R. ZANG, J. & GENG, J. (2020) Hydrodynamic performance of a dual-floater hybrid system combining a floating breakwater and an oscillating-buoy type wave energy converter, Applied Energy.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZILLIC DE ARCOS, F., VOGEL, C.R. and WILLDEN, R.H.J. (2020) Extracting angles of attack from blade-resolved rotor CFD simulations, Wind Energy, 23(9) pp. 1868-1885.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. VOGEL, C.R . & WILLDEN, R.H.J. (2019) Improving tidal turbine performance through multi-rotor fence configurations, Journal of Marine Science and Application 18(1), 17–25 .
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. VOGEL, C.R ., WILLDEN, R.H.J. & HOULSBY, G.T. (2019) Tidal stream turbine power capping in a head-driven tidal channel, Renewable Energy, 136, 491-499.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. VOGEL, C.R., TAIRA, D.T., CARMO, B.S., ASSI, G.R.S., WILLDEN, R.H.J. & MENEGHINI, J.R. (2019) Prospects for TIdal Stream Energy in the UK and South America: A Review of Challenges and Opportunities, Polytechnica, 2 97-109.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. ZHANG, H., ZHOU, B. VOGEL, C. WILLDEN, R. ZANG, J. & GENG, J.. (2019) Hydrodynamic performance of a dual-floater hybrid system combining a floating breakwater and an oscillating-buoy type wave energy converter, Applied Energy.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. MUCHALA, S. & WILLDEN, R.H.J. (2018) Influence of support structures on tidal turbine power output, Journal of Fluids and Structures, 83, 27-39.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. VOGEL, C.R. & WILLDEN, R.H.J. (2018) Designing multi-rotor tidal turbine fences, International Marine Energy Journal 1(1).
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. VOGEL, C.R., WILLDEN, R.H.J. & HOULSBY, G.T. (2018) Blade element theory for a tidal turbine, Ocean Engineering, 169(1), 215-226.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. WIMSHURST, A. & WILLDEN, R.H.J. (2018) Computational observations of the tip loss mechanism experienced by horizontal axis rotors, Wind Energy, 21(7), 544-557.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
+1. WIMSHURST, A. & WILLDEN, R.H.J. (2018) Cavitation limits on tidal turbine performance, Ocean Engineering, 152, 223-233.
+
+    게시 페이지: <https://eng.ox.ac.uk/efm/publications>
+
 ## University of Oxford — Martin Williams
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 7건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 뉴칼리지 공식 프로필의 저서 2권과 주요 논문 5건(2017–2018)을 복사함. 공학부 프로필은 Google Scholar만 안내함.
+
+출처: <https://www.new.ox.ac.uk/node/1015>
 
 출처: <https://eng.ox.ac.uk/people/martin-williams>
+
+1. Structural Dynamics. Taylor and Francis, 2016.
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
+
+1. Structures: Theory and Analysis. Palgrave Macmillan, 2000.
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
+
+1. Examining the energy loss in systems of stacked rocking bodies. Journal of Engineering Mechanics, 2018 (with M Chatzis, M Garcia Espinosa, C Needham).
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
+
+1. Seismic performance assessment of concentric braced frame buildings. Engineering Structures, 155, 192-208, 2018 (with G Del Gobbo, A Blakeborough). doi: 10.1016/j.engstruct.2017.11.016.
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
+
+1. The kinematics and kinetics of pedestrians on a swaying footbridge. Journal of Sound and Vibration, 407, 286-308, 2017 (with D Claff, A Blakeborough). doi: 10.1016/j.jsv.2017.06.036.
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
+
+1. Structural appraisal of a Roman concrete vaulted monument: the Basilica of Maxentius. International Journal of Architectural Heritage, 2017 (with A Albuerne). doi: 10.1080/15583058.2017.1309086.
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
+
+1. Passive control of bridge wind-induced instabilities by tuned mass dampers and movable flaps. Journal of Engineering Mechanics, 143(9), 2017 (with K Bakis, M Massaro, J Graham). doi: 10.1061/(ASCE)EM.1943-7889.0001287
+
+    게시 페이지: <https://www.new.ox.ac.uk/node/1015>
 
 ## University of Oxford — Ben Williams
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부·칼리지 프로필과 관련 그룹(열추진시스템) 최근 논문 목록 어디에도 본인 논문 목록이 없음.
 
 출처: <https://eng.ox.ac.uk/people/ben-williams>
 
@@ -7817,11 +8077,13 @@
 
 ## University of Oxford — Lucia Corsini
 
- · 논문·원고 0건 · 기타 성과 3건 · 상태: partial
+Circular Economy and Sustainability Lab · 논문·원고 0건 · 기타 성과 3건 · 상태: partial
 
-확인일: 2026-11-12T13:54:16.538Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume. /  /  / 
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 연구실 페이지의 'Publications and Resources'에 백서 3건만 있음(저널 논문 목록은 공식 사이트에 없음). 항목 끝의 'Link' 버튼 글자는 뺐음.
+
+출처: <https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/>
 
 출처: <https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab>
 
@@ -8886,15 +9148,71 @@
 
 ## University of Oxford — Zhanfeng Cui
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 14건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 공학부 프로필 페이지의 'Recent Publications' 14건(2020–2022)을 그대로 복사함. 별도 연구실 논문 목록은 없음.
 
 출처: <https://eng.ox.ac.uk/people/zhanfeng-cui>
 
 출처: <https://ibme.ox.ac.uk/research/tissue-engineering/publications/>
+
+1. Lim B, Yin Y, Ye H, Cui Z, Papachristodoulou A, Huang WE. Reprogramming Synthetic Cells for Targeted Cancer Therapy. ACS Synth Biol. 2022 Mar 18;11(3):1349-1360. https://doi: 10.1021/acssynbio.1c00631.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Martin, R.; Lei, R.; Zeng, Y.; Zhu, J.; Chang, H.; Ye, H.; Cui, Z. Membrane Applications in Autologous Cell Therapy. Membranes 2022, 12, 1182. https://doi.org/10.3390/membranes12121182
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Yu, Y., Zhou, J.X.Y., Li, B., Ji, M., Wang, Y., Carnaby, E. et al. (2022) A quantitative RT-qLAMP for the detection of SARS-CoV-2 and human gene in clinical application. Microbial Biotechnology, 2022, 15 (10): 2619-2630. https://doi.org/10.1111/1751-7915.14112.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Nguyen, L. T. B., Baudequin, T., Cui, Z., & Ye, H. (2022) Validation and scalability of homemade polycaprolactone macrobeads grafted with thermo-responsive poly(N-isopropylacrylamide) for mesenchymal stem cell expansion and harvesting. Biotechnology and Bioengineering, 119, 2345– 2358. https://doi.org/10.1002/bit.28133
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Lam C, Meinert E, Yang A, Cui Z. (2022) Impact of fast-track regulatory designations on strategic commercialization decisions for autologous cell therapies. Regen Med. 17(3):155-174. https://doi: 10.2217/rme-2021-0061.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Hsu, C.C., Julian H George, Sharlayne Waller, Cyril Besnard, David A Nagel, Eric J Hill, Michael D Coleman, Alexander M Korsunsky, Zhanfeng Cui, Hua Ye (2022), Increased connectivity of hiPSC-derived neural networks in multiphase granular hydrogel scaffolds, Bioreactive Materials, 9:358-372, published online on 15/7/2021. doi:10.1016/j.bioactmat.2021.07.008.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Lim, B., Jeremy Ratcliff, Dorota A Nawrot, Yejiong Yu, Harshmeena R Sanghani, Chia-Chen Hsu, Leon Peto, Simon Evans, Susanne H Hodgson, Aikaterini Skeva, Maria Adam, Maria Panopoulou, Christos E Zois, Katy Poncin, Sridhar R Vasudevan, Siqi Dai, Shuai Ren, Hong Chang, Zhanfeng Cui, Peter Simmonds, Wei E Huang, Monique I Andersson (2021), Clinical validation of optimised RT-LAMP for the diagnosis of SARS-CoV-2 infection, Sci Rep 11: 1-11. doi:10.1038/s41598-021-95607-1.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Hsu, C C, Xu, J, Bas, B, Wang, H, Cui, Z F，Huang, W, Ye, H (2020), A single-cell Raman-based platform to identify developmental stages of human pluripotent stem cells-derived neurons, PNAS, 117 (31) 18412-18423. doi:10.1073/pnas.2001906117
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Lam, C, E. Meinert, A. Yang, Z. Cui (2021), Comparison between centralized and decentralized supply chains of autologous chimeric antigen receptor T-cell therapies: a UK case study based on discrete event simulation, Cytotherapy, 23(5):433-451. Available online 2 Mar 2021. doi:10.1016/j.jcyt.2020.08.007
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. George, J., Hsu, C.C., Nguyen, L.T.B., Ye, H. and Cui, Z. (2020). Neural tissue engineering with structured hydrogels in CNS models and therapies. Biotechnology Advances. 42: 107370 doi: 10.1016/j.biotechadv.2019.03.009.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Tayebi, L., Cui, Z. & Ye, H (2020). A tri-component knee plug for the 3rd generation of autologous chondrocyte implantation. Sci Rep 10, 17048. doi:10.1038/s41598-020-73863-x
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Cui Z, Chang H, Wang H, Lim B, Hsu CC, Yu Y, Jia H, Wang Y, Zeng Y, Ji M, Liu W (2020), Inverarity C, Huang WE. Development of a rapid test kit for SARS-CoV-2: an example of product design. Biodes Manuf. 11:1-4. doi: 10.1007/s42242-020-00075-7.
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Huang WE, Lim B, Hsu CC, Xiong D, Wu W, Yu Y, Jia H, Wang Y, Zeng Y, Ji M, Chang H, Zhang X, Wang H, Cui Z (2020). RT-LAMP for rapid diagnosis of coronavirus SARS-CoV-2. Microb Biotechnol. 13(4):950-961. doi: 10.1111/1751-7915.13586. (Wiley Top Downloaded Article in 2021)
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
+
+1. Fan, C, Davison, P A, Habgood, R, Zeng, H, Decker, C M, Salazar, M G, Lueangwattanapong, K, Townley, H E, Yang, A, Thompson, I P, Ye, H, Cui Z F， Schmidt, F, Hunter, C N, Huang, W E (2020), Chromosome-free bacterial cells are safe and programmable platforms for synthetic biology PNAS, 117 (12) 6752-6761. doi:10.1073/pnas.1918859117
+
+    게시 페이지: <https://eng.ox.ac.uk/people/zhanfeng-cui>
 
 ## University of Oxford — Martin Davy
 
@@ -9481,15 +9799,105 @@
 
 ## University of Oxford — Tim Denison
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+EPIONE · 논문·원고 22건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 IBME(생체의공학연구소) 프로필의 'Key Papers' 22건을 복사함. 전체 목록 페이지(publications-by-person)는 불러오지 못함.
+
+출처: <https://ibme.ox.ac.uk/person/tim-denison/>
 
 출처: <https://eng.ox.ac.uk/people/tim-denison>
 
 출처: <https://eng.ox.ac.uk/epione>
+
+1. Walking naturally after spinal cord injury using a brain–spine interface, Lorach, H., Galvez, A., Spagnolo, V. et al., Nature 618, 126–133 (2023).
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode with Thought-Controlled Digital Switch (SWITCH) Study, Mitchell, P., Lee, S.C.M., Yoo, P.E., et al., JAMA Neurol. 2023;80(3):270–278. doi:10.1001/jamaneurol.2022.4847
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Towards network-guided neuromodulation for epilepsy, Piper, R.J., Richardson, M., Worrell, G., Carmichael, D.W., Baldeweg, T., Litt, B., Denison, T., Tisdall, M.M., Brain, 2022.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Diurnal modulation of subthalamic beta oscillatory power in Parkinson's disease patients during deep brain stimulation, van Rheede, J.J., Feldmann, L.K., et. al., In press, npj Parkinson's Disease
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis, Rowald, A., Komi, S., Demesmaeker, R. et al., Nat Med 28, 260–271 (2022).
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Neuroprosthetic baroreflex controls hemodynamics after spinal cord injury, Courtine, G. et. al., Nature, 2021.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience, OxleyTJ, Yoo PE, Rind GS, et al, Journal of NeuroInterventional Surgery
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Chronic embedded cortico-thalamic closed-loop deep brain stimulation for the treatment of essential tremor, Opri, E. et al., Science Translational Medicine, 2020.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Targeted neurotechnology restores walking in humans with spinal cord injury, FB Wagner, et. al., Nature 563 (7729), 65-71, 2018.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Stimulating at the right time: phase-specific deep brain stimulation. Cagnan, H., Pedrosa, et. al., Brain 140, 132-145 (2017).
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS, Mariska J. Vansteensel, Ph.D., Elmar G.M. Pels, M.Sc., et. al., New England J Medicine, 375:2060-2066, 2016.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Pulse width modulation based TMS: Primary motor cortex responses compared to conventional monophasic stimuli, Memarian Sorkhabi, M., Wendt, K., O'Shea, J., Denison, T, Brain Stimulation, Jul-Aug;15(4) 980-983
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Concurrent stimulation and sensing in bi-directional brain interfaces: a multi-site translational experience, Ansó J, Benjaber M, et. al., Journal of Neural Engineering, 2022.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Embedding digital chronotherapy into bioelectronic medicines, Fleming, J.E., Kremen, V., Gilron, R., Gregg, N.M., Zamora, M., Dijk, D.J., Starr, P.A., Worrell, G.A., Little, S., Denison, T.J., iScience 25(4):104028, 2022.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. DyNeuMo Mk-1: Design and pilot validation of an investigational motion-adaptive neurostimulator with integrated chronotherapy, Zamora M, Toth R, et al, Experimental Neurology, 2022.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Chronic wireless streaming of invasive neural recordings at home for circuit discovery and adaptive stimulation, Gilron, R. et. al., Nature Biotechnology, 2021.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. The sensitivity of ECG contamination to surgical implantation site in brain computer interfaces, Wolf-Julian Neumann, Majid Memarian Sorkhabi, et. al., Brain Stimulation, Volume 14, Issue 5, 2021.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. DyNeuMo Mk-2: An Investigational Circadian-Locked Neuromodulator with Responsive Stimulation for Applied Chronobiology, Toth, R. et. al., 2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2020.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Developing Collaborative Platforms to Advance Neurotechnology and Its Translation, Borton, D.A., Dawes, H.E., Worrell, G.A., Starr, P.A., Denison, T.J., Neuron, 108:2, 2020.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Physiological Artifacts and the Implications for Brain-Machine-Interface Design, Sorkhabi, M. et al, 2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC).
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. Programmable Transcranial Magnetic Stimulation- A Modulation Approach for the Generation of Controllable Magnetic Stimuli, Sorkhabi, M. et al, IEEE Transactions on Biomedical Engineering, 2020.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
+
+1. A Chronically-Implantable Neural Coprocessor for Investigating the Treatment of Neurological Disorders, Stanslaski S et al; IEEE Transactions on Biomedical Circuits and Systems, 2019.
+
+    게시 페이지: <https://ibme.ox.ac.uk/person/tim-denison/>
 
 ## University of Oxford — Luca Di Mare
 
@@ -10553,15 +10961,325 @@ Quantum Device Lab · 논문·원고 55건 · 기타 성과 0건 · 상태: part
 
 ## University of Oxford — Steve Elston
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Soft Matter Photonics (profile link label: Liquid Crystal & Ordered Molecular Systems Group) · 논문·원고 77건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 77건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Elston 교수 프로필이 링크한 그룹 사이트(Soft Matter Photonics, Stephen Morris와 공동 그룹)의 Publications 페이지에서 2026~2018년 77건을(제목이 잘린 2건 제외) 복사함. 그룹 전체 목록이라 Elston이 저자가 아닌 논문도 섞여 있고, 2018년 이전은 읽기 도구 한도로 잘림. 각 항목은 페이지의 제목·저자·저널 필드를 '제목. 저자. 저널' 순으로 이어 붙였으며 일부 저널 약어는 읽기 도구가 풀어 썼을 수 있음.
+
+출처: <https://eng.ox.ac.uk/smp/publications>
 
 출처: <https://eng.ox.ac.uk/people/steve-elston>
 
 출처: <https://eng.ox.ac.uk/smp>
+
+1. Topologically Robust Programmable Processing Arrays using Light and Matter Skyrmions. Ruofu Liu, Yunqi Zhang, Yuxi Cai, Zhenglin Li, Tianxin Wang, Yifei Ma, Zimo Zhao, Runchen Zhang, Zhi-Kai Pong, Stephen M. Morris & Chao He. Nat Commun 17, 11470 (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Drop-on-Demand Printed Negative Dielectric Anisotropy Liquid Crystal Droplets for Adaptive Complex Beam Manipulation and Assessment. Jinge Guo, Xuke Qiu, Runchen Zhang, Qihao Han, Liangyu Deng, Yishun Lu, Zimo Zhao, Mengmeng Li, Waqas Kamal, Junseok Ma, Yongge Ma, Steve J. Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris, Chao He. Advanced Functional Materials (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Non-contact interferometric surface profiler using liquid crystal-enabled coherence and phase modulation. Tianxin Wang, Nathan P Spiller, Camron Nourshargh, Waqas Kamal, Steve J Elston, Martin J Booth and Stephen M Morris. J. Phys. Photonics 8 035044 (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Field-Programmable Topological Torons in Chiral Nematic Liquid Crystals. Adithya Pradeep, Urban Mur, Ji Qin, Jonghyeon Ka, Waqas Kamal, Tianxin Wang, Junseok Ma, Steve J. Elston, Stephen M. Morris. ACS Appl. Mater. Interfaces (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Reconfigurable Optically Transparent Antenna Using Drop-on-Demand Printed Nematic Liquid Crystals. Bradley C. Mee, Waqas Kamal, Junseok Ma, Steve J. Elston, Alfonso A. Castrejón-Pita, Will Whittow, Stephen M. Morris, Justin P. Coon. Advances in Materials Science and Engineering (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Full Vectorial Field Sensing Using Liquid Crystal Droplet Arrays. Xuke Qiu, Jinge Guo, Jiahe Cui, Runchen Zhang, Zimo Zhao, Yifei Ma, Waqas Kamal, Steve J Elston, Alfonso A Castrejón‐pita, Stephen M Morris, Chao He. Advanced Materials (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Holographic Projection Display Enlargement via Polarization-Grating Beam Steering with Fast-Response Liquid Crystal Pi-Cells. Qihao Han, Tianxin Wang, Guanxiong Zhang, Waqas Kamal, Jinge Guo, Zimo Zhao, Chao He, Steve J Elston, Stephen M Morris. ACS Photonics (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Electrically switchable continuous phase liquid crystal Fresnel zone plate. Zhiyu Xu, Camron Nourshargh, Tianxin Wang, Alec Xu, Nathan Spiller, Urban Mur, Martin J Booth, Steve J Elston, Stephen M Morris. Light: Science & Applications 15, 203 (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. From Millimeters to Microns: A Hybrid Strategy for Reconfigurable Liquid-Crystal Patterning. Adithya Pradeep, Yunuen Montelongo, Jun-Seok Ma, Zhiyu Xu, Tianxin Wang, Ji Qin, Camron Nourshargh, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Small Methods (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Tunable Dynamic Speckle Generation for Random Illumination Microscopy. Lilian Magermans, Assia Benachir, Nathan P. Spiller, Tianxin Wang, Federico Vernuccio, Randy Bartels, Stephen M. Morris, Steve J. Elston, Martin J. Booth, and Hervé Rigneault. Advanced Materials Technologies (2026)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Elliptical vectorial metrics for physically plausible polarization information analysis. Runchen Zhang, Xuke Qiu, Yifei Ma, Zimo Zhao, An Aloysius Wang, Jinge Guo, Ji Qin, Steve J Elston, Stephen M Morris, Chao He. Advanced Photonics Nexus 4, 066015 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Polarization Independent and Electrically-tunable Polymerized Liquid Crystal Optical Elements. Zhiyu Xu, Camron Nourshargh, Waqas Kamal, Alec Xu, Steve J. Elston, Martin J. Booth, and Stephen M. Morris. ACS Photonics (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Speckle suppression in digital in-line holographic microscopy through liquid crystal dynamic scattering. Emilia Wdowiak, Nathan Spiller, Tianxin Wang, Camron Nourshargh, Jolanta Mierzejewska, Piotr Zdańkowski, Stephen M. Morris, Steve J. Elston, Maciej Trusiak, and Martin J. Booth. Optics Letters 50 (24), 7544-7547 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Using optical skyrmions to assess vectorial adaptive optics capabilities in the presence of complex aberrations. Yifei Ma, Zimo Zhao, Yuanxing Shen, Binguo Chen, An Aloysius Wang, Yuxi Cai, Ji Qin, Runchen Zhang, Yunqi Zhang, Jiahe Cui, Bangshan Sun, Jiawen Li, Yuzhu Shi, Liangyu Deng, Honghui He, Lin Luo, Yonghong He, Yun Zhang, Ben Dai, Daniel J. Royston, Steve J. Elston, Stephen M. Morris, Martin J. Booth, and Chao He. Science Advances 11 (40) (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Complex Structured Light Generation Using Printed Liquid Crystal Droplets. Xuke Qiu, Runchen Zhang, Yifei Ma, Zimo Zhao, Zipei Song, Alva C. J. Orr, Mengmeng Li, Waqas Kamal, Jinge Guo, Alfonso A. Castrejón-pita, Steve J. Elston, Stephen M. Morris, Chao He. Advanced Optical Materials e02276 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. A liquid crystal active screen for laser speckle reduction. Nathan P. Spiller, Yihan Jin, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Optics & Laser Technology 192, 113883 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Locking Metastable Topological Domains in Nematic Liquid Crystal Pi Cells. Adithya Pradeep, Urban Mur, Junseok Ma, Nathan Spiller, Yihan Jin, Waqas Kamal, Steve J. Elston, Stephen M. Morris. Adv. Funct. Mater. (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. A Switchable and Rotatable Chiral Nematic Liquid Crystal Diffraction Grating for Beam-Steering Technology. Qihao Han, Steve J. Elston, Waqas Kamal, Linpei Xue, Stephen M. Morris. Adv. Optical Mater. 13, 2500794 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. A reconfigurable arbitrary retarder array as complex structured matter. Chao He, Binguo Chen, Zipei Song, Zimo Zhao, Yifei Ma, Honghui He, Lin Luo, Tade Marozsak, An Aloysius Wang, Rui Xu, Peixiang Huang, Jiawen Li, Xuke Qiu, Yunqi Zhang, Bangshan Sun, Jiahe Cui, Yuxi Cai, Yun Zhang, Andong Wang, Mohan Wang, Patrick Salter, Julian AJ Fells, Ben Dai, Shaoxiong Liu, Limei Guo, Yonghong He, Hui Ma, Daniel J. Royston, Steve J. Elston, Qiwen Zhan, Chengwei Qiu, Stephen M. Morris, Martin J. Booth & Andrew Forbes. Nature Communications 16, 4902 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Polarization-Independent Nematic Liquid Crystal Phase Modulators. Linpei Xue, Steve J Elston, Stephen M Morris. ACS Photonics 12, 2612-2623 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Intensity adaptive optics. Zimo Zhao, Yifei Ma, Zipei Song, Jacopo Antonello, Jiahe Cui, Binguo Chen, Jingyu Wang, Bangshan Sun, Honghui He, Lin Luo, Julian A. J. Fells, Steve J. Elston, Martin J. Booth, Stephen M. Morris, Chao He. Light: Science & Applications 14, 128 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Fiber Bragg Gratings with Micro‐Engineered Temperature Coefficients. Zipei Song, Mohan Wang, Frank P Payne, Patrick S Salter, Tongyu Liu, Steve J Elston, Martin J Booth, Stephen M Morris, Julian AJ Fells. 13, 2402726 Adv. Optical Mater. (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Topological protection of optical skyrmions through complex media. An Aloysius Wang, Zimo Zhao, Yifei Ma, Yuxi Cai, Runchen Zhang, Xiaoyi Shang, Yunqi Zhang, Ji Qin, Zhi-Kai Pong, Tádé Marozsák, Binguo Chen, Honghui He, Lin Luo, Martin J Booth, Steve J Elston, Stephen M Morris, Chao He. Light: Science; Applications 13, 314 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Topologically frustrated structures in inkjet printed chiral nematic liquid crystal droplets – experiments and simulations. Alva C. J. Orr, Xuke Qiu, Waqas Kamal, Thomas C. Sykes, Steve J. Elston, Julia M. Yeomans, Stephen M. Morris, Alfonso A. Castrejón-Pita. Soft Matter 20, 7493-7501 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. A nonlinear model of flexoelectric liquid crystal diffraction gratings. Qihao Han, Steve J. Elston, Waqas Kamal, Linpei Xue, Stephen M. Morris. Optics and Laser Technology 180, 111502 (2025)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Single-mode Sapphire Fiber Temperature Sensor. Mohan Wang, Patrick S. Salter, Frank P. Payne, Adrian Shipley, Igor N. Dyson, Tongyu Liu, Tao Wang, Kaihui Zhang, Jian Zhang, Zhitai Jia, Stephen M. Morris, Martin J. Booth, Julian A. J. Fells. IEEE Journal of Lightwave Technology 42, 6409 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Ultrafast Laser Writing of Liquid Crystal Waveguides. Bohan Chen, Peng Xie, Zimo Zhao, Patrick S. Salter, Mengmeng Li, Linpei Xue, Xuke Qiu, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Ultrafast Science 4, 1 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Printed Liquid Crystal Optical Vortex Beam Generators. Mengmeng Li, Steve J. Elston, Chao He, Xuke Qiu, Alfonso A. Castrejón-Pita, Stephen M. Morris. Adv. Optical Mater. 12, 2400450 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Drop-on-Demand Electrohydrodynamic Printing of Nematic Liquid Crystals. Waqas Kamal, Mengmeng Li, Thomas C. Sykes, Alfonso A. Castrejón-Pita, Steve J. Elston, Stephen M. Morris. Adv. Eng. Mater. 26, 2400245 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Stable photoinduced metal-organic nanosheet blue phosphor for white light emission. Dylan A. Sherman, Waqas Kamal, Steve J. Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris, Jin-Chong Tan. Materials Today Chemistry 38, 102089 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Optimization of Single-mode Sapphire Waveguide Bragg Gratings. Mohan Wang, Patrick S. Salter, Frank P. Payne, Tongyu Liu, Adrian Shipley, Zipei Song, Stephen M. Morris, Martin J. Booth, Julian A. J. Fells. Journal of Lightwave Technology 42, 5629 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Continuously tuneable single electrode pair liquid crystal optical vortex generators. Camron Nourshargh, Alec Xu, Patrick S. Salter, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Nanophotonics 13, 3091 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Topologically controlled multiskyrmions in photonic gradient-index lenses. Yijie Shen, Chao He, Zipei Song, Binguo Chen, Honghui He, Yifei Ma, Julian A. J. Fells, Steve J. Elston, Stephen M. Morris, Martin J. Booth, Andrew Forbes. Phys. Rev. Applied 21, 024025 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Twisted microdomains in liquid crystals for polarization-insensitive phase modulation. Yifei Ma, Zimo Zhao, Stephen M. Morris, Chao He. Light: Science & Applications 13, 8 (2024)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Characterization of solar cell passivating contacts using time-of-flight elastic recoil detection analysis. Yifu Shi, Matthew Wright, Matthew K. Sharpe, Callum D. McAleese, Jana-Isabelle Polzin, Xinya Niu, Zimo Zhao, Stephen M. Morris, Ruy S. Bonilla. Applied Physics Letters 123(26) 261106 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Liquid Crystals for Luminescent Concentrators: A Review. Atchutananda Surampudi, Guanxiong Zhang, Ravinder Singh, Grahame Faulkner, Dominic C. O'Brien, Martin J. Booth, and Stephen M. Morris. Crystals 13(12) 1615 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Resilient photoswitchable metal–organic frameworks for sunlight-induced on-demand photochromism in the solid state. Samraj Mollick, Yang Zhang, Waqas Kamal, Michele Tricarico, Annika F. Möslein, Vishal Kachwal, Nader Amin, Alfonso A. Castrejón-Pita, Stephen M. Morris, Jin-Chong Tan. Chemical Engineering Journal (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Detection of Biomarkers through Functionalized Polymers. Litzy L. García-Faustino, Stephen M. Morris, Steve J. Elston, Yunuen Montelongo. Small Methods (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Zwitterion-doped liquid crystal speckle reducers for immersive displays and vectorial imaging. Yihan Jin, Nathan P. Spiller, Chao He, Grahame Faulkner, Martin J. Booth, Steve J. Elston & Stephen M. Morris. Light: Science & Applications 12, 242 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Free-Space Optical Communication Link With Liquid Crystal Beam-Steering. Guanxiong Zhang, Andy Schreier, Xiuze Wang, William Matthews, James Farmer, Grahame Faulkner, Steve J. Elston, Stephen M. Morris, and Dominic O'Brien. IEEE Photonics Technology Letters 35 (22), 1199 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Laser-Written Tunable Liquid Crystal Aberration Correctors. Alec Xu, Camron Nourshargh, Patrick S. Salter, Chao He, Steve J. Elston, Martin J. Booth, and Stephen M. Morris. ACS Photonics 10, 9, 3401–3408 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. On-demand pitch tuning of printed chiral nematic liquid crystal droplets. Waqas Kamal, Alva C.J. Orr, Thomas C. Sykes, Alfonso A. Castrejón-Pita, Steve J. Elston, Stephen M. Morris. Materials Today Advances 19, 100416 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Fast analogue 2π phase modulation using a liquid crystal Pi-Cell. Linpei Xue, Yihan Jin, Steve J. Elston and Stephen M. Morris. Optics and Laser Technology 167, 109773 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Evolution of Local Structural Motifs in Colloidal Quantum Dot Semiconductor Nanocrystals Leading to Nanofaceting. Bo Hou, Felix Cosmin Mocanu, Yuljae Cho, Jongchul Lim, Jiangtao Feng, Jingchao Zhang, John Hong, Sangyeon Pak, Jong Bae Park, Young-Woo Lee, Juwon Lee, Byung-Sung Kim, Stephen M. Morris, Jung Inn Sohn, SeungNam Cha, and Jong Min Kim. Nano Lett. 2023
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Parallel computing for modelling multilayer photonic crystals. Andreas T. D. Richardson, Shavaiz I. Mir, Stephen M. Morris, Steve J. Elston, Ali K. Yetisen, Yunuen Montelongo. Journal of Nanophotonics 17(1), 016007 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Non-mechanical optical beam-steering of a liquid crystal laser. Guanxiong Zhang, Steve J. Elston, Andy Schreier, Grahame Faulkner, Atchutananda Surampudi, Dominic O'Brien, Stephen M. Morris. Optics & Laser Technology 157, 108623 (2023)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. On-Demand Polarization Controllable Liquid Crystal Laser. Taimoor Ali, Steve J. Elston, Jia-De Lin, Stephen M. Morris. Advanced Materials Technologies (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Multielement Polychromatic 2D Liquid Crystal Dammann Gratings. Zimo Zhao, Bohan Chen, Patrick S. Salter, Martin J. Booth, Dominic O'Brien, Steve J. Elston, Stephen M. Morris. Advanced Materials Technologies (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Laser Written Stretchable Diffractive Optic Elements in Liquid Crystal Gels. Bohan Chen, Zimo Zhao, Camron Nourshargh, Chao He, Patrick S. Salter, Martin J. Booth, Steve J. Elston and Stephen M. Morris. Crystals 12(10), 1340 (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Backflow-assisted time-resolved phase modulation in nematic liquid crystal Pi-Cells. Yihan Jin, Steve J. Elston, Julian A. J. Fells, Bohan Chen, Mengmeng Li, Waqas Kamal, Zimo Zhao, Stephen M. Morris. Optics & Laser Technology, 156, 108596 (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Printed Polymer-Stabilized Chiral Nematic Liquid Crystal Privacy Windows. Mengmeng Li, Waqas Kamal, A.C.J. Orr, Alfonso A. Castrejón-Pita, Steve J. Elston, Stephen M. Morris. Macromolecular Chemistry and Physics (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Parts-per-billion (ppb) selective iodine sensors leveraging metal–organic framework nanoenvironment. Arun S. Babal, Samraj Mollick, Waqas Kamal, Steve Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris, Jin-Chong Tan. Materials Today (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Dynamic phase measurement of fast liquid crystal phase modulators. Julian A. J. Fells, Patrick S. Salter, Chris Welch, Yihan Jin, Timothy D. Wilkinson, Martin J. Booth, Georg H. Mehl, Steve J. Elston, and Stephen M. Morris. Optics Express 30, 24788-24803 (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Single-mode sapphire fiber Bragg grating. Mohan Wang, Patrick S. Salter, Frank P. Payne, Adrian Shipley, Stephen M. Morris, Martin J. Booth, and Julian A. J. Fells. Optics Express 30, 15482-15494 (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. 3D Switchable Diffractive Optical Elements Fabricated with Two-Photon Polymerization. John Sandford O'Neill, Patrick Salter, Zimo Zhao, Bohan Chen, Hassan Daginawalla, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Advanced Optical Materials 10, 2102446 (2022)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Spatially Patterned Polymer Dispersed Liquid Crystals for Image-Integrated Smart Windows. Waqas Kamal, Mengmeng Li, Jia-De Lin, Ellis Parry, Yihan Jin, Steve J. Elston, Alfonso A. Castrejón-Pita, Stephen M. Morris. Advanced Optical Materials 2101748 (2021)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Free-form laser profilometry for pipeline inspection and 3D cylindrical reconstructions. Mario Montoya; Yunuen Montelongo; Nan Jiang; Stephen M. Morris; Jorge Parra-Michel. IEEE Sensors Journal (2021)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Laser Speckle Reduction using a Liquid Crystal Diffuser Enhanced with Redox Dopants. Yihan Jin, David J. Hansford, Steve J. Elston, Stephen M. Morris. Adv. Photon. Res. 2, 2000184 (2021)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Enhancing laser speckle reduction by decreasing the pitch of a chiral nematic liquid crystal diffuser. David J. Hansford, Yihan Jin, Steve J. Elston & Stephen M. Morris. Scientific Reports 11, 4818 (2021)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Room Temperature Wafer-Scale Synthesis of Highly Transparent, Conductive CuS Nanosheet Films via a Simple Sulfur Adsorption-Corrosion Method. John Hong, Byung-Sung Kim, Bo Hou, Sangyeon Pak, Taehun Kim, A-Rang Jang, Yuljae Cho, Sanghyo Lee, Geon-Hyoung An, Jae Eun Jang, Stephen M. Morris, Jung Inn Sohn, and SeungNam Cha. ACS Appl. Mater. Interfaces (2021)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Two‐Photon Laser‐Written Photoalignment Layers for Patterning Liquid Crystalline Conjugated Polymer Orientation. Yuping Shi, Patrick S. Salter, Mo Li, Robert A. Taylor, Steve J. Elston, Stephen M. Morris, Donal D. C. Bradley. Advanced Functional Materials 31, 2007493 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. A Compact Full 2π Flexoelectro-Optic Liquid Crystal Phase Modulator. Xiuze Wang, Julian A. J. Fells, Yuping Shi, Taimoor Ali, Chris Welch, Georg H. Mehl, Timothy D. Wilkinson, Martin J. Booth, Stephen M. Morris, and Steve J. Elston. Advanced Material Technologies 5, 2000589 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Millisecond optical phase modulation using multipass configurations with liquid crystal devices. Yihan Jin, Steve J. Elston, Julian A. J. Fells, Martin J. Booth, Chris Welch, Georg H. Mehl, and Stephen M. Morris. Physical Review Applied 14, 024007 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Electrically Tunable Printed Bifocal Liquid Crystal Microlens Arrays. Waqas Kamal, Jia‐De Lin, Steve J. Elston, Taimoor Ali, Alfonso A. Castrejón‐Pita, and Stephen M. Morris. Advanced Materials Interfaces 7, 2000578 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Electrically-tunable positioning of topological defects in liquid crystals. John J. Sandford O'Neill, Patrick S. Salter, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Nature Communications 11, 2203 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. A Thin‐Film Flexible Defect‐Mode Laser. Taimoor Ali, Jia‐De Lin, Benjamin Snow, Xiuze Wang, Steve J. Elston, Stephen M. Morris. Advanced Optical Materials 8, 1901891 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Active Metamaterials with Negative Static Electric Susceptibility. Flynn Castles, Julian A. J. Fells, Dmitry Isakov, Stephen M. Morris, Andrew A. R. Watt, Patrick S. Grant. Advanced Materials (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Plasmonic Effects of Dual-Metal Nanoparticle Layers for High-Performance Quantum Dot Solar Cells. John Hong, Byung Sung Kim, Bo Hou, Yuljae Cho, Sang Hyo Lee, Sangyeon Pak, Stephen M. Morris, Jung Inn Sohn, SeungNam Cha. Plasmonics 15, 1007–1013 (2020)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Direct Epitaxial Synthesis of Selective Two-Dimensional Lateral Heterostructures. Juwon Lee, Sangyeon Pak, Young-Woo Lee, Youngsin Park, A-Rang Jang, John Hong, Yuljae Cho, Bo Hou, Sanghyo Lee, Hu Young Jeong, Hyeon Suk Shin, Stephen M. Morris, SeungNam Cha, Jung Inn Sohn, Jong Min Kim. ACS Nano 13, 13047-13055 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Electrochemically active binary anion compounds with tailored oxygen vacancy for energy storage system. John Hong, Juwon Lee, Young-Woo Lee, Woon Bae Park, Docheon Ahn, Jong Bae Park, Sangyeon Pak, Jaeyoon Baik, Stephen M. Morris, SeungNam Cha, Kee-Sun Sohn, Jung Inn Sohn. Journal of Power Sources, 444, 227301 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Dynamic response of large tilt-angle flexoelectro-optic liquid crystal modulators. Julian A. J. Fells, Chris Welch, Wing C. Yip, Steve J. Elston, Martin J. Booth, Georg H. Mehl, Timothy D. Wilkinson, Stephen M. Morris. Optics Express 27(11), 15184-15193 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Fast and low loss flexoelectro-optic liquid crystal phase modulator with a chiral nematic reflector. Xiuze Wang, Julian A. J. Fells, Wing C. Yip, Taimoor Ali, Jia-de Lin, Chris Welch, Georg H. Mehl, Martin J. Booth, Timothy D. Wilkinson, Stephen M. Morris, Steve J. Elston. Scientific Reports 9, 7016 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Robust measurement of flexoelectro-optic switching with different surface alignments. John J. Sandford O'Neill, Julian A. J. Fells, Chris Welch, Georg Mehl, Wing C. Yip, Timothy D. Wilkinson, Martin J. Booth, Steve J. Elston, Stephen M. Morris. Journal of Applied Physics 125, 093104 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Surface Functionalization-induced Photoresponse Characteristics of Monolayer MoS2 for Fast Flexible Photodetectors. S. Pak, A. Jang, J. Lee, J. Hong, P. Giraud, S. Lee, Y. Cho, G. Ah, Y. Lee, H. S. Shin, S. M. Morris, S. Cha, J. I. Sohn, J. M. Kim. Nanoscale 11, 4726-4734 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Chalcogenide Solution-Mediated Activation Protocol for Scalable and Ultrafast Synthesis of Single-Crystalline 1-D Copper Sulfide for Supercapacitor. John Hong, Byung-Sung Kim, Seung-Mo Yang, A-Rang Jang, Young-Woo Lee, Sangyeon Pak, Sanghyo Lee, Yuljae Cho, Dongwoo Kang, Hyeon Suk Shin, Jin Pyo Hong, Stephen M Morris, SeungNam Cha, Jung Inn Sohn, Jong Min Kim. Journal of Materials Chemistry A 7, 2529-2535 (2019)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Femtosecond fiber Bragg grating fabrication with adaptive optics aberration compensation. Julian Fells, Patrick Salter, Matthew Woolley, Stephen Morris, Martin Booth. Optics Letters 43, 5993-5996 (2018)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
+
+1. Consecutive Junction-Induced Efficient Charge Separation Mechanisms for High-Performance MoS2/Quantum Dot Phototransistors. Sangyeon Pak, Yuljae Cho, John Hong, Juwon Lee, Sanghyo Lee, Bo Hou, Geon-Hyoung An, Young-Woo Lee, Jae Eun Jang, Hyunsik Im, Stephen M. Morris, Jung Inn Sohn, SeungNam Cha, Jong Min Kim. ACS Applied Materials & Interfaces 10 (44), 38264–38271 (2018)
+
+    게시 페이지: <https://eng.ox.ac.uk/smp/publications>
 
 ## University of Oxford — Maurice Fallon
 
@@ -11591,17 +12309,53 @@ Quantum Device Lab · 논문·원고 55건 · 기타 성과 0건 · 상태: part
 
 ## University of Oxford — Stephanie Hirmer
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Energy and Power Group · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 공학부 프로필의 'Recent Publications' 9건(2016–2026)을 복사함. 페이지에 저자명은 없고 전체 목록은 Google Scholar로만 안내돼 있음.
 
 출처: <https://eng.ox.ac.uk/people/stephanie-hirmer>
 
 출처: <https://epg.eng.ox.ac.uk/>
 
 출처: <https://eng.ox.ac.uk/>
+
+1. Assessing grid affordability for universal electricity access in Sub-Saharan Africa. Nature Communications, 17, 8455 (2026). https://doi.org/10.1038/s41467-026-75104-7
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Disability inclusion for just transitions: A semi-systematic review of representations of persons with disabilities in energy transition research. Energy Research & Social Science, 141, 104998 (2026). https://doi.org/10.1016/j.erss.2026.104998
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Mapping the cost competitiveness of African green hydrogen imports to Europe. Nature Energy, 10, 750–761 (2025). https://doi.org/10.1038/s41560-025-01768-y
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Inconsistent measurement calls into question progress on electrification in sub-Saharan Africa. Nature Energy, 9, 1046–1050 (2024). https://doi.org/10.1038/s41560-024-01609-4
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Development transitions for fossil fuel-producing low and lower–middle income countries in a carbon-constrained world. Nature Energy, 9, 242–250 (2024). https://doi.org/10.1038/s41560-023-01440-3
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. The power of language: Exploring values, empowerment dynamics and communication strategies for gender-inclusive energy service design in rural Uganda. Energy Research & Social Science, 85, 102379 (2022). https://doi.org/10.1016/j.erss.2021.102379
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Data needed to decarbonize paratransit in Sub-Saharan Africa. Nature Sustainability, 4, 562–564 (2021). https://doi.org/10.1038/s41893-021-00721-7
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Natural Language Processing for Achieving Sustainable Development: The Case of Neural Labelling to Enhance Community Profiling. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP) (2020). https://doi.org/10.18653/v1/2020.emnlp-main.677
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
+
+1. Identifying the needs of communities in rural Uganda: A method for determining the ‘User-Perceived Value’ of rural electrification initiatives. Renewable and Sustainable Energy Reviews, 66, 476–486 (2016). https://doi.org/10.1016/j.rser.2016.08.037
+
+    게시 페이지: <https://eng.ox.ac.uk/people/stephanie-hirmer>
 
 ## University of Oxford — Felix Hofmann
 
@@ -12461,17 +13215,47 @@ Quantum Device Lab · 논문·원고 55건 · 기타 성과 0건 · 상태: part
 
 ## University of Oxford — Malcolm McCulloch
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Energy and Power Group · 논문·원고 7건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 재생에너지 프로그램(renewableenergy.ox.ac.uk)의 McCulloch 교수 프로필에 실린 논문 제목 7건만 복사함(저자·저널·연도 표기 없음). 공학부 프로필에는 2026년 6월 별세 소식이 있음.
+
+출처: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
 
 출처: <https://eng.ox.ac.uk/people/malcolm-mcculloch>
 
 출처: <https://epg.eng.ox.ac.uk/>
 
 출처: <https://eng.ox.ac.uk/>
+
+1. The opportunity for smart charging to mitigate the impact of electric vehicles on transmission and distribution systems.
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
+
+1. Potential for domestic thermal storage to absorb excess renewable energy in a low carbon future
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
+
+1. Integrating P2P Energy Trading With Probabilistic Distribution Locational Marginal Pricin
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
+
+1. Conic Optimization for Electric Vehicle Station Smart Charging With Battery Voltage Constraints
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
+
+1. The case for Bi-directional charging of electric vehicles in low voltage distribution networks
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
+
+1. Designing decentralized markets for distribution system flexibility
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
+
+1. Bilateral contract networks for peer-to-peer energy trading
+
+    게시 페이지: <https://renewableenergy.ox.ac.uk/malcolm-mcculloch/>
 
 ## University of Oxford — Matthew McGilvray
 
@@ -12509,15 +13293,53 @@ Quantum Device Lab · 논문·원고 55건 · 기타 성과 0건 · 상태: part
 
 ## University of Oxford — Charles Monroe
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Monroe Research Group · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). Monroe Research Group 사이트의 Publications 페이지에서 9건(2019–2020)을 복사함. 목록이 2020년 이후로 갱신되지 않은 것으로 보임.
+
+출처: <https://eng.ox.ac.uk/monroe-research-group/publications>
 
 출처: <https://eng.ox.ac.uk/people/charles-monroe>
 
 출처: <https://eng.ox.ac.uk/monroe-research-group>
+
+1. G. Li, C.W. Monroe, Multiscale Lithium-Battery Modeling from Materials to Cells, Annual Review of Chemical and Biomolecular Engineering 11 (2020).
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. H.N. Chu, S.U. Kim, S.K. Rahimian, J.B. Siegel, C.W. Monroe, Parameterization of prismatic lithium–iron–phosphate cells through a streamlined thermal/electrochemical model, Journal of Power Sources 453 (2020), 227787.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. C.W. Monroe, Mechanics of the Ideal Double-Layer Capacitor, Journal of the Electrochemical Society 167 (2020), 013550.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. T. Hou, C.W. Monroe, Composition-dependent thermodynamic and mass-transport characterization of lithium hexafluorophosphate in propylene carbonate, Electrochimica Acta 332 (2020), 135085.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. J.D. Saraidaridis, J.A. Suttil, C.W. Monroe, High-Voltage Metal-Free Disproportionation Flow Batteries Based on 9, 10-diphenylanthracene, Journal of The Electrochemical Society 167 (2020), 070517.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. J.D. Saraidaridis, C.W. Monroe, Nonaqueous vanadium disproportionation flow batteries with porous separators cycle stably and tolerate high current density, Journal of Power Sources 412 (2019), 384-390.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. G. Li, C.W. Monroe, Dendrite nucleation in lithium-conductive ceramics, Physical Chemistry Chemical Physics 21 (2019), 20354-20359.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. V. Sulzer, S.J. Chapman, C.P. Please, D.A. Howey, C.W. Monroe, Faster Lead-Acid Battery Simulations from Porous-electrode Theory: Part II. Asymptotic Analysis, Journal of The Electrochemical Society 166 (2019), A2372-A2382.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
+
+1. V. Sulzer, S.J. Chapman, C.P. Please, D.A. Howey, C.W. Monroe, Faster Lead-Acid Battery Simulations from Porous-electrode Theory: Part I. Physical Model, Journal of The Electrochemical Society 166 (2019), A2363-A2371.
+
+    게시 페이지: <https://eng.ox.ac.uk/monroe-research-group/publications>
 
 ## University of Oxford — Marko Bacic
 
@@ -12906,15 +13728,25 @@ Quantum Device Lab · 논문·원고 55건 · 기타 성과 0건 · 상태: part
 
 ## University of Oxford — Maike Osborne
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Machine Learning Research Group · 논문·원고 2건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 2건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 AI Governance Initiative(aigi.ox.ac.uk) 프로필에 있는 발간물 2건만 복사함. 본인 개인/연구그룹 사이트(robots.ox.ac.uk/~mosb, ~parg)는 robots.txt 때문에 읽기 도구로 열 수 없어 브라우저로 확인하면 더 많은 목록이 있을 수 있음.
+
+출처: <https://aigi.ox.ac.uk/?p=47>
 
 출처: <https://eng.ox.ac.uk/people/maike-osborne>
 
 출처: <http://www.robots.ox.ac.uk/~parg>
+
+1. Insuring Emerging Risks from AI November 19, 2024
+
+    게시 페이지: <https://aigi.ox.ac.uk/?p=47>
+
+1. Governing Through the Cloud: The Intermediary Role of Compute Providers in AI Regulation March 13, 2024
+
+    게시 페이지: <https://aigi.ox.ac.uk/?p=47>
 
 ## University of Oxford — Robert Baines
 
@@ -12981,15 +13813,77 @@ Protean Robotics Lab (PRL) · 논문·원고 5건 · 기타 성과 0건 · 상�
 
 ## University of Oxford — Nik Petrinic
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Impact and Shock Mechanics Laboratory (ISML) · 논문·원고 15건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 15건을 옮김(화면 문구 기준, 사람 검수 전). Petrinic 교수(프로필에 2월 24일 별세 부고)가 이끌던 Impact and Shock Mechanics 연구실 사이트의 최근 논문 15건(2025–2026)을 복사함. 연구실 전체 목록이라 Petrinic이 공저자인 것은 2건뿐이며, 현재 목록은 Eakins 등 다른 교수 논문 위주임.
+
+출처: <https://eng.ox.ac.uk/isml/publications>
 
 출처: <https://eng.ox.ac.uk/people/nik-petrinic>
 
 출처: <http://iel.eng.ox.ac.uk/>
+
+1. Welsch T, Tu M-H, Chapman DJ & Eakins DE (2026) OX-NeRF: 3D X-ray Tomography Reconstruction from Sparse Views Using Implicit Neural Representation
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Ai Z, Falco S & Eakins D (2026) On the efficacy of VMamba for speckle image optical flow Optics Express, 34(18), 33254-33254
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Sun X, Lukić B, Chen Y, Xu Z, Chapman D et al. (2026) 3D micro-mechanics of a CFRP laminate under high-rate and varying temperature loading using digital volume correlation Composites Part B: Engineering, 321
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Chan KF, Bombace N, Falco S, Chapman D, Petrinic N et al. (2026) Targeted attenuation of spurious reflections in coupled wave propagation simulations Computational Mechanics, 1-31
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Threadingham JG, Liang X, Leggett E, Smith LC, Millett JCF et al. (2026) Influence of strain rate and phase history on the spall failure of single and polycrystal tin Journal of Applied Physics, 139(21)
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Dias B, Doherty R, Shadbolt J, Beltrán V, Escauriza E et al. (2026) Pressure amplification in single-stage gas launchers via Mach-stem formation Journal of Applied Physics, 139(15)
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Shahsavari M, Eakins D, Vagovič P, Soyama H, Koliyadu J et al. (2026) Experimental investigation of cavitation dynamics at mesoscale and microscale in swirled and non-swirled venturi tubes Physics of Fluids, 38(3)
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Soyama H, Eakins D & Korsunsky AM (2026) Importance of surface defect removal and compressive residual stress introduction in improving fatigue strength of powder bed-fused Ti6Al4V and demonstration of fatigue strength beyond that of hot-rolled Ti6Al4V International Journal of Fatigue, 203, 109342-109342
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Threadingham JG, Liang X, Leggett E, Smith LC, Millett JCF et al. (2026) Effects of crystal orientation on the shock properties of single crystal tin Journal of Applied Physics, 139(6)
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Tartière J, Arrigoni M, Lukic B, Rack A, Chapman D et al. (2025) Experimental study and modelling of shock-induced compaction of autoclaved aerated concrete through MHz X-ray radioscopy International Journal of Impact Engineering, 204, 105376-105376
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Fitzgerald M, Eakins D, Petrinic N, Leggett E, Niasse N et al. (2025) Practical methods for the implementation of material strength into an Eulerian hydrocode European Journal of Mechanics - A/Solids, 113, 105689-105689
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Sun X, Lukić B, Liu KJ, Sory D, Lissner M et al. (2025) Role of temperature in the development of micro-scale damage in CFRP laminates through interrupted high-rate loading and synchrotron phase-contrast µ-CT Composites Part A: Applied Science and Manufacturing, 200
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Shahsavari M, Eakins D, Soyama H, Sato T, Koliyadu JCP et al. (2025) On the collapse features of cavitation bubbles near a flat wall: Effects of pressure and tandem distribution Physics of Fluids, 37(9), 093378-093378
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Falco S, Smith L, Chapman D, Limbu A, Whittaker M et al. (2025) Numerical framework for the optimization of HVRB parameters from experimental measurements 165-175
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
+
+1. Limbu A, Tam E, Whittaker M, Falco S, Eakins D et al. (2025) Expansion of high-fidelity physics capabilities for simulating the detonation and behaviour of explosive materials 120-141
+
+    게시 페이지: <https://eng.ox.ac.uk/isml/publications>
 
 ## University of Oxford — Janet B. Pierrehumbert
 
@@ -13105,11 +13999,11 @@ Protean Robotics Lab (PRL) · 논문·원고 5건 · 기타 성과 0건 · 상�
 
 ## University of Oxford — Victor Adrian Prisacariu
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Active Vision Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필과 연구실 코드 저장소(avlcode.org)에는 논문 목록이 없음. 검색으로 나온 다른 목록은 Scholar·PapersWithCode 등 비공식 출처뿐이었음.
 
 출처: <https://eng.ox.ac.uk/people/victor-prisacariu>
 
@@ -13150,9 +14044,9 @@ Protean Robotics Lab (PRL) · 논문·원고 5건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 옥스퍼드 공식 페이지에서는 논문 목록을 찾지 못함. 버밍엄대 연구 포털에 'Reed, R. C.' 초합금 논문 5건(2026)이 보이나 다른 대학 페이지이고 본인 확인이 안 돼 기록하지 않음.
 
 출처: <https://eng.ox.ac.uk/people/roger-reed>
 
@@ -13274,13 +14168,63 @@ Protean Robotics Lab (PRL) · 논문·원고 5건 · 기타 성과 0건 · 상�
 
 ## University of Oxford — Stephen Roberts
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Machine Learning Research Group · 논문·원고 12건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 서머빌 칼리지 공식 프로필의 논문 12건(모두 2021년)을 복사함. 연구그룹 사이트(robots.ox.ac.uk/~parg)는 robots.txt 때문에 읽지 못함. 원문이 항목을 붙여 써서 저자/제목 경계로 나눔.
+
+출처: <https://www.some.ox.ac.uk/?p=2008>
 
 출처: <https://eng.ox.ac.uk/people/stephen-roberts>
 
 출처: <https://www.robots.ox.ac.uk/~parg/>
+
+1. Kieran Wood, Stephen Roberts, Stefan Zohren (2021). Slow Momentum with Fast Reversion: A Trading Strategy Using Deep Learning and Changepoint Detection. https://arxiv.org/abs/2105.13727
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Daniel Poh, Bryan Lim, Stefan Zohren and Stephen Roberts. (2021). Enhancing Cross-Sectional Currency Strategies by Ranking Refinement with Transformer-based Architectures. https://arxiv.org/abs/2105.10019
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Samuel Kessler, Vu Nguyen, Stefan Zohren, Stephen Roberts (2021). Hierarchical Indian Buffet Neural Networks for Bayesian Continual Learning. Proceedings of UAI 2021. (to appear). https://arxiv.org/pdf/1912.02290.pdf
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Aldo Pacchiano, Philip Ball, Jack Parker-Holder, Krzysztof Choromanski, Stephen Roberts (2021). Towards Tractable Optimism in Model-Based Reinforcement Learning. Proceedings of UAI 2021. (to appear). https://arxiv.org/abs/2006.11911
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Philip J. Ball, Cong Lu, Jack Parker-Holder, Stephen Roberts (2021). Augmented World Models Facilitate Zero-Shot Dynamics Generalization From a Single Offline Environment. ICML (to appear). https://arxiv.org/abs/2104.05632
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Kuok, S.C., and Roberts S.J. and Girolami, M. and Yuen, K.-V. (2021). Broad Learning Robust Semi-active Structural Control: a Nonparametric Approach. Mechanical Systems and Signal Processing, (in press).
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Wolfgang Fruehwirt, Leonhard Hochfilzer, Leonard Weydemann, Stephen Roberts (2021). Cumulation, Crash, Coherency: A Cryptocurrency Bubble Wavelet Analysis. Finance Research Letters.
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Camilla Sterud, Signe Moe, Mads Valentin Bram, Stephen Roberts and Jan Calliess (2021). Recurrent neural network structures for learning control valve behaviour. Automation, Robotics & Communications for Industry 4.0 (ARCI' 2021)
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Alexander Camuto, Matthew Willetts, Brooks Paige, Chris Holmes and Stephen Roberts (2021). Learning Bijective Feature Maps for Linear ICA. Proceedings of AISTATS 2021 (to appear). https://arxiv.org/pdf/2002.07766.pdf
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Alexander Camuto, Matthew Willetts, Stephen Roberts, Chris Holmes, Tom Rainforth (2021). Towards a Theoretical Understanding of the Robustness of Variational Autoencoders. Proceedings of AISTATS 2021 (to appear). https://arxiv.org/pdf/2007.07365.pdf
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. Matthew Willetts, Alexander Camuto, Tom Rainforth, Stephen Roberts, Chris Holmes (2021). Improving VAEs' Robustness to Adversarial Attack. Proceedings of ICLR 2021 (to appear), https://arxiv.org/abs/1906.00230
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
+
+1. A. Aprem and S. Roberts (2021). Optimal pricing in black box producer-consumer Stackelberg games using revealed preference feedback. Neurocomputing. (to appear)
+
+    게시 페이지: <https://www.some.ox.ac.uk/?p=2008>
 

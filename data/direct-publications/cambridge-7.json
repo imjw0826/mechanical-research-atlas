@@ -17,15 +17,21 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Discovered Fluids: https://www.eng.cam.ac.uk/node/40",
-    "Discovered Publications List (Google Scholar): https://scholar.google.co.uk/citations?user=SoYCQQsAAAAJ",
-    "Research-group route inspected beyond department profile. Fluids group has no publication list or personal lab link. Further discovery pending; stage not marked full_site_attempted."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필의 'Publications List' 링크가 Google Scholar로만 연결되고, 별도 연구실 사이트나 공식 목록은 검색으로도 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/rg471",
+        "result": "no list; 'Publications List' links only to Google Scholar (not acceptable)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

@@ -6,21 +6,43 @@
 
 ## University of Cambridge — Holger Babinsky
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 5건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필은 ORCID 링크뿐이라, 소속 칼리지(Magdalene College) 공식 프로필의 'Key Publications' 5편을 복사함. 전체 목록을 보여주는 공식 페이지는 찾지 못함.
+
+출처: <https://www.magd.cam.ac.uk/user/babinsky>
 
 출처: <https://www.eng.cam.ac.uk/profiles/hb209>
+
+1. Babinsky & Harvey (eds.): Shock Wave – Boundary Layer Interactions. Cambridge Aerospace Series (Cambridge: Cambridge University Press), ISBN 978-0521848527
+
+    게시 페이지: <https://www.magd.cam.ac.uk/user/babinsky>
+
+1. Babinsky, H.: How Do Wings Work?. Physics Education, Vol. 38, pp. 497–503, November
+
+    게시 페이지: <https://www.magd.cam.ac.uk/user/babinsky>
+
+1. Babinsky, H., Li, Y., Pitt Ford, C.W.: Microramp Control of Supersonic Oblique Shock-Wave/Boundary-Layer Interactions. AIAA Journal, Vol. 47, No. 3, pp. 668–675, March
+
+    게시 페이지: <https://www.magd.cam.ac.uk/user/babinsky>
+
+1. Corkery, S.J., Babinsky, H., Harvey, J.K.: On the development and early observations from a towing tank-based transverse wing–gust encounter test rig. Experiments in Fluids, Vol. 59, Issue 9, pp. 1–?, September
+
+    게시 페이지: <https://www.magd.cam.ac.uk/user/babinsky>
+
+1. Xiang, X., Babinsky, H.: Corner effects for oblique shock wave/turbulent boundary layer interactions in rectangular channels. Journal of Fluid Mechanics, Vol. 862, pp. 1060–1083, March
+
+    게시 페이지: <https://www.magd.cam.ac.uk/user/babinsky>
 
 ## University of Cambridge — Gary Hunt
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필·Construction 센터 디렉터리 모두 논문 목록이 없고, 개인/연구실 사이트도 찾지 못함.
 
 출처: <https://www.eng.cam.ac.uk/profiles/grh20>
 
@@ -609,41 +631,203 @@
 
 ## University of Cambridge — Nondas Mastorakos
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 프로필이 연결한 ORCID 기록에서 논문 9건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Cambridge 공학과 프로필이 논문 목록으로 가리키는 ORCID 기록(자바스크립트, 279건)을 브라우저로 열어 맨 앞 9건(2026~2027년)만 옮김. 일부 수집.
+
+출처: <https://orcid.org/0000-0001-8245-5188>
 
 출처: <https://www.eng.cam.ac.uk/profiles/em257>
 
+1. Li Chin Law; Osman Gungen; Selim Gungen; John Cooper; Epaminondas Mastorakos. A stochastic techno-economic framework for hydrogen-based maritime decarbonisation under market and policy uncertainty. Applied Energy, 2027-01, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Hazem S.A.M. Awad; Epaminondas Mastorakos. Capturing NOx emissions from a hydrogen RQL burner using the incompletely stirred reactor network approach. Proceedings of the Combustion Institute, 2026, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. B. Harikrishnan; Epaminondas Mastorakos. Modelling emissions from ammonia combustors with the Incompletely Stirred Reactor Network method. Proceedings of the Combustion Institute, 2026, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Li Chin Law; Nikolaos Tsoulakos; Evita Meristoudi; Panos Theodossopoulos; Epaminondas Mastorakos. Data-driven decarbonisation strategies for ships, part 1: Technical feasibility and emissions modelling. Energy Reports, 2026-12, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Li Chin Law; Nikolaos Tsoulakos; Evita Meristoudi; Panos Theodossopoulos; Epaminondas Mastorakos. Data-driven decarbonisation strategies for ships, Part 2: Financial projections. Energy Reports, 2026-12, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Xinbei Dou; Savvas Gkantonas; MohammadReza Yosri; Mohsen Talei; Epaminondas Mastorakos. Modelling hydrogen combustion in a spark-ignition engine using the imperfectly stirred reactor model. Fuel, 2026-10, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Li Chin Law; Tan Wen Lin; Nikolaos Tsoulakos; Frank Paleokrassas; Panos Theodossopoulos; Epaminondas Mastorakos. Voyage-based optimisation of biofuel bunkering strategies using real ship data. Journal of Cleaner Production, 2026-10, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Baijun Luo; Hazem S. A. M. Awad; Savvas Gkantonas; Jean-Rémy Lascoutx; Ruud Eggels; Epaminondas Mastorakos. Predicting the Extinction Condition for Gas Turbine Combustors. Journal of Engineering for Gas Turbines and Power, 2026-09-04, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
+1. Yong Ren Tan; Tong Su; B. Harikrishnan; Markus Kraft; Epaminondas Mastorakos. The Effects of Nonpremixed Hydrogen on Soot Formation in an Ethylene-Fueled Laboratory-Scale Rich–Quench–Lean Combustor. Journal of Engineering for Gas Turbines and Power, 2026-09-04, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-8245-5188>
+
 ## University of Cambridge — Rob Miller
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Whittle Laboratory · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽, 약 88건)에서 Miller가 저자인 항목만 골라 복사함(중복 제거). 'Miller, R.'로만 표기된 조력터빈 논문 2편도 포함. 연구소 목록 자체가 일부만 올라와 있어 전체 업적은 아님.
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/rjm76>
 
+1. The effect of wake induced structures on compressor boundary-layers — Andrew P. Wheeler, Robert J. Miller and Howard P. Hodson — DOI: 10.1115/1.2720499 — 2006
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. The Effect of Leading-Edge Geometry on Wake Interactions in Compressors — A. P. S. Wheeler, A. Sofia and R. J. Miller — DOI: 10.1115/1.3104617
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. Loss Mechanisms in Tidal Stream Turbines — Sequeira, C., and Miller, R. — DOI: Unknown
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. Unsteady Gust Response of Tidal Stream Turbines — Sequeira, C., and Miller, R. — DOI: Unknown
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. Competing 3D Mechanisms in Compressor Flows — Taylor JV, Miller RJ — DOI: 10.1115/1.4034685
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+1. The Effect of Non-Equilibrium Boundary Layers on Compressor Performance — Andrew P. S. Wheeler, Anthony M. J. Dickens, Robert J. Miller — DOI: 10.1115/1.4040094 — 2018
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+1. Predicting the Operability of Damaged Compressors Using Machine Learning — Taylor, J., Conduit, B., Dickens, A., Hall, C., Hillel, M., & Miller, R. — DOI: 10.17863/CAM.38691
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+1. Transonic Relief in Fans and Compressors — Demetrios Lefas, Robert J. Miller — DOI: 10.1115/1.4052755 — 2023
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
+
+1. Design of Aerodynamically Balanced Transonic Compressor Rotors — Demetrios Lefas & Robert J. Miller — DOI: 10.1115/1.4063881
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
+
 ## University of Cambridge — Geoff Parks
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 14건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필, 연구실 사이트에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). Engineering Design Centre 공식 프로필의 'Selected publications' 11편(1990~2009)과, 원자력 그룹 사이트 목록 중 Parks 공저 3편(2020)을 복사함. EDC 페이지가 연결한 전체 목록(research_db)은 접속 실패.
+
+출처: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+출처: <https://nuclear.eng.cam.ac.uk/publications>
 
 출처: <https://www.eng.cam.ac.uk/profiles/gtp10>
 
+1. SKINNER, B.A., PARKS, G.T. and PALMER, P.R.: Comparison of submarine drive topologies using multiobjective genetic algorithms. IEEE T. Veh. Technol. 58, 57-68
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. JAEGGI, D.M., PARKS, G.T., KIPOUROS, T. and CLARKSON, P.J.: The development of a multi-objective tabu search algorithm for continuous optimisation problems. Eur. J. Oper. Res. 185, 1192-1212
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. HERRERA-MARTINEZ, A., KADI, Y. and PARKS, G.T.: Transmutation of nuclear waste in accelerator-driven systems: thermal spectrum. Ann. Nucl. Energy, 34, 550-563
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. HERRERA-MARTINEZ, A., KADI, Y., PARKS, G.T. and DAHLFORS, M.: Transmutation of nuclear waste in accelerator-driven systems: fast spectrum. Ann. Nucl. Energy, 34, 564-578
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. SIRISALEE, P., ASHBY, M.F., PARKS, G.T. and CLARKSON, P.J.: Multi-criteria material selection in engineering design. Adv. Eng. Mater., 6, 84-92
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. SUPPAPITNARM, A., PARKS, G.T., SHEA, K. and CLARKSON, P.J.: Conceptual design of bicycle frames by multiobjective shape annealing. Eng. Opt., 36, 165-188
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. LI, J., BALAZS, M.E., PARKS, G.T. and CLARKSON, P.J.: A species conserving genetic algorithm for multimodal function optimization. Evol. Comp., 10, 207-234
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. SUPPAPITNARM, A., SEFFEN, K.A., PARKS, G.T. and CLARKSON, P.J.: A simulated annealing algorithm for multiobjective optimization. Eng. Opt., 33, 59-85
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. PARKS, G.T.: Multiobjective PWR reload core design by nondominated genetic algorithm search. Nucl. Sci. Eng., 124, 178-187
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. PARKS, G.T., TURINSKY, P.J. and MALDONADO, G.I.: Solving the PWR reload core optimization problem. Scientific Excellence in Supercomputing, The IBM 1990 Contest Prize Papers, Baldwin Press, Athens GA, 1, 281-310
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. PARKS, G.T.: An exact transient solution for the forward Kolmogorov equation under the zero prompt lifetime assumption. Ann. Nucl. Energy, 17, 259-270
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/people/geoff-parks>
+
+1. P. Cosgrove, E. Shwageraus, G.T. Parks: Stability analysis of predictor-corrector schemes for coupling neutronics and depletion. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus, G.T. Parks: A simple implicit coupling scheme for Monte Carlo neutronics and isotopic depletion. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus, G.T. Parks: Neutron clustering as a driver of Monte Carlo burn-up instability. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
 ## University of Cambridge — Graham Pullan
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Whittle Laboratory · 논문·원고 22건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽, 약 88건)을 모두 읽고 Pullan이 저자인 항목만 골라 복사함(중복 제거). 연구소 목록 자체가 일부만 올라와 있어 전체 업적은 아님.
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/gp10006>
 
@@ -651,43 +835,231 @@
 
 출처: <https://bennettinnovationlab.com/>
 
+1. An Experimental and Computational Study of the Formation of a Streamwise Shed Vortex in a Turbine St — Graham Pullan; John Denton; Michael Dunkley — DOI: 10.1115/1.1545766 — 2003
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/>
+
+1. Secondary Flows and Loss Caused by Blade Row Interaction in a Turbine Stage — Graham Pullan; Neil W. Harvey — DOI: 10.1115/1.2182001 — 2004
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/>
+
+1. Improving the Performance of a Turbine With Low Aspect Ratio Stators by Aft-Loading — Graham Pullan; John Denton; Eric Curtis — DOI: 10.1115/1.2182000 — 2004
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. The Interaction of Turbine Inter-Platform Leakage Flow With the Mainstream Flow — Kevin Reid; John Denton; Graham Pullan; Eric Curtis; John Longley — DOI: 10.1115/1.2162592 — 2005
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. The Importance of Shroud Leakage Modeling in Multistage Turbine Flow Calculations — Budimir Rosic; John D. Denton; Graham Pullan — DOI: 10.1115/1.2181999 — 2005
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. Acceleration of a two-dimensional Euler flow solver using commodity graphics hardware — Tobias Brandvik; Graham Pullan — DOI: 10.1243/09544062JMES813FT — 2007
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. The Influence of Sweep on Axial Flow Turbine Aerodynamics in the Endwall Region — Graham Pullan; Neil W. Harvey — DOI: 10.1115/1.2812337 — 2008
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. Acceleration of a 3D Euler Solver Using Commodity Graphics Hardware — Tobias Brandvik; Graham Pullan — DOI: 10.2514/6.2008-607
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. SBLOCK: A Framework for Efficient Stencil-Based PDE Solvers on Multi-core Platforms — Tobias Brandvik; Graham Pullan — DOI: 10.1109/CIT.2010.214 — 2010
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. An Accelerated 3D Navier–Stokes Solver for Flows in Turbomachines — Tobias Brandvik; Graham Pullan — DOI: 10.1115/1.4001192 — 2010
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Estimating the Loss Associated With Film Cooling for a Turbine Stage — Chia Hui Lim; Graham Pullan; John Northall — DOI: 10.1115/1.4003255 — 2011
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Stall Warning by Blade Pressure Signature Analysis — Anna Young; Ivor Day; Graham Pullan — DOI: 10.1115/1.4006426 — 2012
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Improving Intermediate Pressure Turbine Performance by Using a Nonorthogonal Stator — Sungho Yoon; John Denton; Eric Curtis; John Longley; Graham Pullan — DOI: 10.1115/1.4023941 — 2013
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Influence of Film Cooling Hole Angles and Geometries on Aerodynamic Loss and Net Heat Flux Reduction — Chia Hui Lim; Graham Pullan; Peter Ireland — DOI: 10.1115/1.4023088 — 2013
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Aerodynamic Design of High End Wall Angle Turbine Stages—Part II: Experimental Verification — A. W. Cranstone; G. Pullan; E. M. Curtis; S. Bather — DOI: 10.1115/1.4023906 — 2013
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. Aerodynamic Design of High End Wall Angle Turbine Stages—Part I: Methodology Development — A. W. Cranstone; G. Pullan; E. M. Curtis; S. Bather — DOI: 10.1115/1.4023905 — 2013
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. Origins and Structure of Spike-Type Rotating Stall — Pullan, G., Young, A.M., Day, I.J., Greitzer, E.M. and Spakovszky, Z.S. — DOI: 10.1115/1.4028494 — 2015
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+1. Modeling Nonuniform Bleed in Axial Compressors — S.D. Grimshaw, G. Pullan, T.P. Hynes — DOI: 10.1115/1.4032845 — 2016
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+1. Bleed Induced Distortion in Axial Compressors — S. D. Grimshaw, G. Pullan, T. Walker — DOI: 10.1115/1.4030809 — 2015
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+1. Loss in Axial Compressor Bleed Systems — S.D. Grimshaw, J. Brind, G. Pullan, R. Seki — DOI: Unknown
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+1. Effect of Blade Row Interaction on Rotor Film Cooling — J. Brind, G. Pullan — DOI: 10.1115/1.4047617 — 2020
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
+
+1. Modelling Turbine Acoustic Impedance — J. Brind, G. Pullan — DOI: 10.3390/ijtpp6020018 — 2021
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
+
 ## University of Cambridge — Stuart Scott
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과·칼리지 프로필에 논문 목록이 없음. 화학공학과의 화학루핑 그룹 논문 페이지(ceb.cam.ac.uk/node/1137)가 있으나 Marek 중심 목록이라 Scott의 목록으로 보지 않음.
 
 출처: <https://www.eng.cam.ac.uk/profiles/sas37>
 
 ## University of Cambridge — Eugene Shwageraus
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cambridge Nuclear Energy group · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). Shwageraus가 교수진으로 있는 케임브리지 원자력 그룹 사이트(nuclear.eng.cam.ac.uk) 논문 목록 20편 전부 복사(2020~2023년, 대부분 Shwageraus 공저). 목록이 2023년 이후 갱신되지 않은 것으로 보임.
+
+출처: <https://nuclear.eng.cam.ac.uk/publications>
 
 출처: <https://www.eng.cam.ac.uk/profiles/es607>
+
+1. A. de Lara, A. Schubert, E. Shwageraus, P. Van Uffelen: Towards preliminary design calculations with TRANSURANUS for application of Hastelloy cladding material. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. N. Read, E. Shwageraus: Megawatt class space fission power system mass modelling. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus, J. Leppänen: An Inline Burn-up Algorithm. Nuclear Science and Engineering
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. B. Lindley, F. Á. Velarde, U. Baker, J. Bodi, P. Cosgrove, A. Charles, C. Fiorina, E. Fridman, J. Krepel, J. Lavarenne, K. Mikityuk, E. Nikitin, A. Ponomarev, S. Radman, E. Shwageraus, B. Tollit: Impact of Thermal-Hydraulic Feedback and Differential Thermal Expansion on European Sodium-Cooled Fast Reactor Core Power Distribution. Journal of Nuclear Engineering and Radiation Science
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. V. Raffuzzi, L. Morgan, E. Shwageraus, P. Cosgrove: Monte Carlo Source Convergence Acceleration by Hybrid Multigroup and Continuous Energy Neutron Transport. Nuclear Science and Engineering
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. U. Baker, M. Margulis, E. Shwageraus, E. Fridman, A. Jiménez Carrascosa, N. García Herranz, O. Cabellos, R. Gregg, J. Krepel: Evaluation of the ESFR End of Equilibrium Cycle State: Spatial Distributions of Reactivity Coefficients. Journal of Nuclear Engineering and Radiation Science
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. A. Jiménez Carrascosa, N. García Herranz, J. Krepel, M. Margulis, U. Baker, E. Shwageraus, E. Fridman, R. Gregg: Decay Heat Characterization for the European Sodium Fast Reactor. Journal of Nuclear Engineering and Radiation Science
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. S. Billiet, P. Cosgrove, N. Read: The British Steam Generating Heavy Water Reactor: A reassessment with thermal hydraulic-neutronic coupling. Nuclear Engineering and Design
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. Z. Xing, P. Cosgrove, M. Margulis, E. Shwageraus: Design space exploration for salt-cooled reactor system: Part I–Thermal hydraulic design. Nuclear Engineering and Design
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. N. Read, E. Shwageraus: Rapid neutronic and thermal hydraulic analysis of LEU space reactor core. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus: On the stability of algorithms for enforcing xenon equilibrium. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus: Stability analysis of higher-order neutronics-depletion coupling schemes and Bateman operators. Journal of Computational Physics
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. V. Raffuzzi, L. Morgan, E. Shwageraus: Accelerating Monte Carlo neutron transport by approximating thermal cross sections with functional forms. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. K.M. Ramey, M. Margulis, N. Read, E. Shwageraus, B. Petrovic: Impact of molybdenum cross sections on FHR analysis. Nuclear Engineering and Technology
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. M.A. Kowalski, P. Cosgrove, J. Broman, E. Shwageraus: SCONE: a student-oriented modifiable Monte Carlo particle transport framework. Journal of Nuclear Engineering
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. M.A. Kowalski, P. Cosgrove: Acceleration of surface tracking in Monte Carlo transport via distance caching. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. M.A. Kowalski, E. Shwageraus: A hybrid continuous energy and multi-group Monte Carlo method. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus, G.T. Parks: Stability analysis of predictor-corrector schemes for coupling neutronics and depletion. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus, G.T. Parks: A simple implicit coupling scheme for Monte Carlo neutronics and isotopic depletion. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
+
+1. P. Cosgrove, E. Shwageraus, G.T. Parks: Neutron clustering as a driver of Monte Carlo burn-up instability. Annals of Nuclear Energy
+
+    게시 페이지: <https://nuclear.eng.cam.ac.uk/publications>
 
 ## University of Cambridge — Swami Swaminathan
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필·CSaP·Energy MPhil 디렉터리 모두 논문 목록이 없고, Energy IRC 디렉터리는 접속 실패. 연구실 사이트도 찾지 못함.
 
 출처: <https://www.eng.cam.ac.uk/profiles/ns341>
 
 ## University of Cambridge — Andrew Wheeler
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Whittle Laboratory · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽, 약 88건)을 모두 읽고 Wheeler가 저자인 항목만 골라 복사함(중복 제거). 연구소 목록 자체가 일부만 올라와 있어 전체 업적은 아님.
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/aw329>
 
@@ -695,13 +1067,105 @@
 
 출처: <https://bennettinnovationlab.com/>
 
+1. A comparison of low-carbon gas-turbine power generation cycles — Lars La Heij and Prof. Andrew Wheeler — DOI: https://doi.org/10.1016/j.applthermaleng.2025.128141
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/>
+
+1. The effect of wake induced structures on compressor boundary-layers — Andrew P. Wheeler, Robert J. Miller and Howard P. Hodson — DOI: 10.1115/1.2720499 — 2006
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. The Effect of Leading-Edge Geometry on Wake Interactions in Compressors — A. P. S. Wheeler, A. Sofia and R. J. Miller — DOI: 10.1115/1.3104617
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/2/>
+
+1. Experimental Investigation Into Unsteady Effects on Film Cooling — Richard J. Fawcett, Andrew P. S. Wheeler, Li He and Rupert Taylor — DOI: 10.1115/1.4003053
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Turbine Blade Tip Heat Transfer in Low Speed and High Speed Flows — Andrew P. S. Wheeler, Nick R. Atkins, Li He — DOI: 10.1115/1.4002424
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Overtip shock wave structure and its impact on turbine blade tip heat transfer — Q. Zhang, D. O. O'Dowd, L. He, A. P. S. Wheeler, P. M. Ligrani and B. C. Y. Cheong — DOI: 10.1115/1.4002949
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Experimental investigation into the impact of crossflow on the coherent unsteadiness within film coo — Richard J. Fawcett, Andrew P. S. Wheeler, Li He, Rupert Taylor — DOI: 10.1016/j.ijheatfluidflow.2013.01.001
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Effect of Cooling Injection on Transonic Tip Flows — Andrew P. S. Wheeler, Zainab Saleh — DOI: 10.2514/1.B34657
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. The Role of Dense Gas Dynamics on Organic Rankine Cycle Turbine Performance — Andrew P. S. Wheeler, Jonathan Ong — DOI: 10.1115/1.4024963
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. Tip-Leakage Losses in Subsonic and Transonic Blade Rows — Andrew P. S. Wheeler, Theodosios Korakianitis and Shashimal Banneheke — DOI: 10.1115/1.4006424
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/4/>
+
+1. An experimental and computational study of tip clearance effects on a transonic turbine stage — Adam J. Jackson, Andrew P. S. Wheeler, Roger W. Ainsworth — DOI: 10.1016/j.ijheatfluidflow.2015.09.001
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+1. A study of trailing-edge losses in organic Rankine cycle turbines — Francisco J. Durá Galiana, Andrew P.S. Wheeler and Jonathan Ong — DOI: 10.1115/1.4033473 — 2016
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+1. Direct Numerical Simulations of a High-Pressure Turbine Vane — Andrew P. S. Wheeler et al — DOI: 10.1115/1.4032435 — 2016
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+1. The Effect of Rotor Casing on Low-Pressure Steam Turbine and Diffuser Interactions — Gursharanjit Singh, Andrew P. S. Wheeler and Gurnam Singh — DOI: 10.1115/1.4034417
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+1. The Effect of Non-Equilibrium Boundary Layers on Compressor Performance — Andrew P. S. Wheeler, Anthony M. J. Dickens, Robert J. Miller — DOI: 10.1115/1.4040094 — 2018
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
+1. The Effect of Isentropic Exponent on Transonic Turbine Performance — David Baumgartner, John J. Otter, Andrew P. S. Wheeler — DOI: 10.1115/1.4046528 — 2020
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
+
+1. The Effect of Gapping on Compressor Performance — Przytarski, Pawel J. ; Wheeler, Andrew P. S. — DOI: DOI10.1115/1.4047933 — 2020
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
+
+1. Accurate Prediction of Loss Using High Fidelity Methods — Przytarski, Pawel J. ; Wheeler, Andrew P. S. — DOI: DOI10.1115/1.4050115 — 2021
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
+
+1. Unsteady Structure of Compressor Tip Leakage Flows — Maynard, JM ; Wheeler, APS ; Taylor, JV ; Wells R — DOI: DOI10.1115/1.4055769 — 2023
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
+
+1. Desktop DNS : an open toolkit for turbomachinery aerodynamics — Andrew P. S. Wheeler — DOI: doi.org/10.1115/GT2023-102647 — 2023
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/10/>
+
 ## University of Cambridge — Anurag Agarwal
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Acoustics Lab, University of Cambridge · 논문·원고 103건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 103건을 옮김(화면 문구 기준, 사람 검수 전). Agarwal이 이끄는 Acoustics Lab(acoustics.eng.cam.ac.uk) 출판물 페이지 6쪽에서 103편 전부 복사함. 1·3쪽은 읽기 도구가 서식을 일부 재구성해 제목·저자·학회·연도 위주로 기록됨(제목은 원문 그대로).
+
+출처: <https://acoustics.eng.cam.ac.uk/publications/>
+
+출처: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+출처: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+출처: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+출처: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+출처: <https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr=>
 
 출처: <https://www.eng.cam.ac.uk/profiles/aa406>
 
@@ -709,13 +1173,425 @@
 
 출처: <http://acoustics.eng.cam.ac.uk/:>
 
+1. Mark Gales, Andrew McDonald, Bushra S Rana. Development and validation of AI-Enhanced auscultation for valvular heart disease screening through a multi-centre study. In: Nature npj Cadriovascular Health, 2026.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Kate Bassil, Anurag Agarwal. Underestimation of systolic pressure in cuff-based blood pressure measurement. In: PNAS Nexus, 2025.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. M. Nussbaumer, A. McDonald, N. Rathnayake, Agarwal, A. A Flexible Multi-Sensor Device Enabling Handheld Sensing of Heart Sounds by Untrained Users. In: IEEE Journal of Biomedical and Health Informatics, 2025.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. A, McDonald; MJF, Gales; A, Agarwal. A recurrent neural network and parallel hidden Markov model algorithm to segment and detect heart murmurs in phonocardiograms. In: PLOS DIGITAL HEALTH, 2024.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. McDonald, Andrew; Matos, Jose Novo; Silva, Joel; Partington, Catheryn; Lo, Eve J. Y.; Fuentes, Virginia Luis; Barron, Lara; Watson, Penny; Agarwal, Anurag. A machine-learning algorithm to grade heart murmurs and stage preclinical myxomatous mitral valve disease in dogs. In: Journal of Veterinary Internal Medicine, 2024.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Bassil, KJ.; Agarwal, A.; Celler, BG. Unravelling the mechanics of cuff-based blood pressure measurement and the resulting sources of error. In: Proceedings of the 26th International Congress of Theoretical and Applied Mechanics, 2024.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. McDonald, A.; Agarwal, A.; Williams, B.; Liu, N-C; Ladlow, J. Neural network analysis of pharyngeal sounds can detect obstructive upper respiratory disease in brachycephalic dogs. In: PLOS ONE, 2024.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Bugeat, Benjamin; Karban, Ugur; Agarwal, Anurag; Lesshafft, Lutz; Jordan, Peter. Acoustic resolvent analysis of turbulent jets. In: Theoretical and Computational Fluid Dynamics, 2024.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Bassil, KJ.; Agarwal, A.; Celler, BG. An explanation for underestimation of systolic pressure in cuff-based measurement. In: Journal of Hypertension, 2024.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Karban, U.; Bugeat, B.; Towne, A.; Lesshafft, L.; Agarwal, A.; Jordan, P. An empirical model of noise sources in subsonic jets. In: Journal of Fluid Mechanics, 2023.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Nussbaumer, M.; Agarwal, A. Stethoscope acoustics. In: Journal of Sound and Vibration, 2022.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. McDonald, A.; Agarwal, A.; Gales, M. J. F. Detection of heart murmurs in phonocardiograms with parallel hidden semi-Markov models. In: Proceedings of Computing in Cardiology 2022, 2022.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. W. Jiang, J. Håkansson, Q. Xue; Elemans, C. P. H. Aerodynamics and motor control of ultrasonic vocalizations for social communication in mice and rats. In: BMC Biology, 2022.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. McDonald, A.; Agarwal, A.; Marr, C. Machine intelligence for the detection of equine heart murmurs. In: Equine Veterinary Journal, 2022.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Gregory, A. L.; Agarwal, A.; Lasenby, J. An experimental investigation to model wheezing in lungs. In: Royal Society Open Science, 2021.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Anurag Agarwal, Martin Thoenes, David Grundmann. Narrative review of the role of artificial intelligence to improve aortic valve disease management. In: Journal of Thoracic Disease, 2021.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Karban, U.; Bugeat, B.; Martini, E.; Towne, A.; Cavalieri, A. V. G.; Lesshafft, L.; Agarwal, A.; Jordan, P.; Colonius, T. Ambiguity in mean-flow-based linear analysis. In: Journal of Fluid Mechanics, 2020.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Nussbaumer, M.; Martinez, L. T.; Agarwal, A. A theory for stethoscope acoustics. In: Proceedings of the 23rd International Congress on Acoustics, 2019.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Phillips, Sam; Agarwal, Anurag; Jordan, Peter. The annoying dripping tap. In: Physics Today, 2018.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. Vincent Jaunet, Peter Jordan, Aaron Towne. Jet–flap interaction tones. In: Journal of Fluid Mechanics, 2018.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/>
+
+1. A. Agarwal S. Phillips, P. Jordan: The sound produced by a dripping tap is driven by resonant oscillations of an entrapped air bubble (Journal Article) In: Scientific Reports, vol. 8, no. 1, pp. 1-12, 2018.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. A. Agarwal A. L. Gregory, J. Lasenby: Using geometric algebra to represent curvature in shell theory with applications to Starling resistors (Journal Article) In: Royal Society Open Science, vol. 4, no. 171212, pp. 1-13, 2017.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Gregory, A.; Agarwal, A.; Lasenby, J.: Using Geometric Algebra to understand bending in the deformation of flexible tubes (Conference) 11th International Conference on Clifford Algebras and Their Applications in Mathematical Physics, Ghent, Belgium, 2017.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kay, E.; Agarwal, A.: DropConnected neural networks trained on time-frequency and inter-beat features for classifying heart sounds (Journal Article) In: Physiological Measurement, vol. 38, no. 8, pp. 1645-1657, 2017.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Fu, Z.; Agarwal, A.; Cavalieri, A. V. G.; Jordan, P.; Bres, G. A.: Turbulent jet noise in the absence of coherent structures (Journal Article) In: Physical Review Fluids, vol. 2, no. 6, pp. 064601, 2017.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Gregory, A. L.; Lasenby, J.; Agarwal, A.: The elastic theory of shells using geometric algebra (Journal Article) In: Royal Society Open Science, vol. 4, no. 170065, pp. 1-15, 2017.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Grimble, T. A.; Agarwal, A.; Juniper, M. P.: Local linear stability analysis of cyclone separators (Journal Article) In: Journal of Fluid Mechanics, vol. 816, pp. 507-538, 2017.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kanjere, K.; Desvard, L.; Nicolas, F.; Henrywood, R. H.; Agarwal, A.: Empirical modelling of noise from high aspect ratio rectangular jets (Journal Article) In: International Journal of Heat and Fluid Flow, vol. 62, no. A, pp. 1-9, 2016.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Nussbaumer, M.; Agarwal, A.: Aeroacoustics of free reeds (Conference) 24th International Congress on Acoustics, Buenos Aires, 2016, (8pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Cesonis, J.; Agarwal, A.; Palma, C. B.; Cavalieri, A. V. G.: Acoustics of tearing velcro (Conference) 24th International Congress on Acoustics, Buenos Aires, 2016, (8pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kay, E.; Agarwal, A.: Mitral valve honks (Conference) 24th International Congress of Theoretical and Applied Mechanics, Montreal, 2016, (2pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Fu, Z.; Agarwal, A.; Cavalieri, A. V. G; Jordan, P.: On removing the near field coherent structures in a jet and its impact on the radiated sound (Conference) 22nd AIAA/CEAS Aeroacoustics Conference, Lyon, 2016, (15pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Fu, Z.; Agarwal, A.; Cavalieri, A. V. G; Jordan, P.: Jet noise reduction through filtering small-scale structures (Conference) 22nd AIAA/CEAS Aeroacoustics Conference, Lyon, 2016, (15pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Mahrt, E.; Agarwal, A.; Perkel, D.; Portfors, C.; Elemans, C. P. H.: Mice produce ultrasonic vocalizations by intra-laryngeal planar impinging jets (Journal Article) In: Current Biology, vol. 26, no. R1--R3, 2016.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Rosser, C.; Agarwal, A.: Acoustics of suction (Journal Article) In: Acta Acustica unified with Acustica, vol. 102, no. 5, pp. 861–868, 2016, (8pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Newman, T. J.; Agarwal, A.; Dowling, A. P.; Desvard, L.: A sound power measurement technique optimised for low-speed fan tones (Journal Article) In: International Journal of Aeroacoustics, vol. 15, pp. 59–80, 2016, (22pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kay, E.; Agarwal, A.: DropConnected neural network trained with diverse features for classifying heart sounds (Conference) 17th Annual Computing in Cardiology Challenge, Vancouver, 2016, (4pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Gregory, A. L.; Agarwal, A.: Modelling biological phenomena with rocket balloon buzz (Conference) 24th International Congress of Theoretical and Applied Mechanics, Montreal, 2016, (2pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Henrywood, R. H.; Agarwal, A.; Kanjere, K.: The aeroacoustics of a subsonic rectangular jet (Conference) 22nd AIAA/CEAS Aeroacoustics Conference, Lyon, 2016, (18pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Zhidong, F.; Agarwal, A.; Cavalieri, A. V. G.; Jordan, P.: Extracting Coherent Structures to Explore the Minimum Jet Noise (Conference) IUTAM Proceedings on Advances in Computation Modeling and Control of Transitional and Turbulent Flows, Goa, India, 2015, (6pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Gregory et al. Geometric algebra and an acoustic space time for propagation in non-uniform flow. Conference, 22nd International Congress on Sound and Vibration, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kanjere et al. Empirical Modelling of Noise from High Aspect Ratio Jets. Conference, 5th International Conference on Jets Wakes and Separated Flows, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Grimble and Agarwal. Characterisation of acoustically linked oscillations in cyclone separators. Journal of Fluid Mechanics, vol. 780, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Baqui et al. A coherence-matched linear source mechanism for subsonic jet noise. Journal of Fluid Mechanics, vol. 776, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Gregory et al. An acoustic space-time and the Lorentz transformation in aeroacoustics. International Journal of Aeroacoustics, vol. 14, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Zhidong et al. On filtering coherent structures in jets and its impact on jet noise. Conference, 22nd International Congress on Sound and Vibration, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Karlsson and Agarwal. Linear stability analysis of in-duct deep cavities. Conference, Inter-Noise, Dubrovnik, 2015.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Grimble et al. Aeroacoustics of cyclone separators. Conference, 10th European Fluid Mechanics Conference, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kay et al. The effect of base-flow changes on Kelvin-Helmholtz instability and noise radiation in jets. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Henrywood et al. An experimental investigation into noise radiation from thin rectangular jets. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Zhang et al. Just enough jitter for jet noise? Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Baqui et al. A coherence-matched linear model for subsonic jet noise. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Newman et al. Tonal noise generation mechanisms in low-speed mixed-flow fans. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Cavalieri and Agarwal. Coherence decay and its impact on sound radiation by wavepackets. Journal of Fluid Mechanics, vol. 748, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal et al. On the wavenumber spectra for sound within subsonic jets. Journal of the Acoustical Society of America, vol. 136, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Rosser and Agarwal. The acoustics of suction. Conference, 7th Forum Acusticum, Krakow, 2014.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Newman et al. A six sensor method for measuring acoustic properties in ducts. Conference, 21st International Congress on Acoustics, 2013.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko and Agarwal. Instantaneous power spectral density and effect of blade acceleration on trailing edge noise radiation from high speed rotor blades. Conference, 19th AIAA/CEAS Aeroacoustics Conference, 2013.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Cavalieri and Agarwal. The effect of base-flow changes in Kelvin-Helmholtz instability. Conference, 19th AIAA/CEAS Aeroacoustics Conference, 2013.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Baqui et al. Nonlinear and linear noise source mechanisms in subsonic jets. Conference, 19th AIAA/CEAS Aeroacoustics Conference, 2013.
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Kierkegaard, A.; Efraimsson, G.; Agarwal, A.: Linear simulations of liners sandwiched with a metal foam. 19th AIAA/CEAS Aeroacoustics Conference, Berlin, 2013, (10pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Henrywood, R. H.; Agarwal, A.: The Aeroacoustics of a Steam Kettle. In: Physics of Fluids, vol. 25, no. 10, pp. 1–23, 2013, (24pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Newman, T. J.; Agarwal, A.; Dowling, A. P.; Desvard, L.; Stimpson, R.: A six sensor method for measuring acoustic properties in ducts. In: Proceedings of Meetings on Acoustics, vol. 133, no. 3404, pp. 1–13, 2013, (13pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Kingan, M.; Agarwal, A.: Trailing edge noise theory for rotating blades in uniform flow. In: Proceedings of the Royal Society A: Mathematical, Physical and Engineering Science, vol. 469, no. 2157, pp. 1–21, 2013, (21pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Agarwal,: A comparison of the silent base flow and vortex sound analogy sources in high speed subsonic jets. 19th AIAA/CEAS Aeroacoustics Conference, Berlin, 2013, (17pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Newman, T. J.; Agarwal, A.; Dowling, A. P.; Desvard, L.: Aeroacoustic source measurement methods for characterizing the sound generated by ducted flow devices with higher-order modes. In: The Journal of the Acoustical Society of America, vol. 134, no. 5, pp. 4099-4099, 2013, (1pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Kingan, M.; Agarwal, A.: Trailing edge noise prediction for rotating blades: analysis and comparison of two classical approaches. 18th AIAA/CEAS Aeroacoustics Conference, Colorado Springs, 2012, (20pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Agarwal, A.: The silent base flow and the sound sources in a laminar jet. In: The Journal of the Acoustical Society of America, vol. 131, no. 3, pp. 1959–1968, 2012, (10pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Agarwal, A.; Sandberg, R. D.: Physical sources of sound in laminar and turbulent jets. 17th AIAA/CEAS Aeroacoustics Conference, Portland, 2011, (15pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.: Book review: Advances in aeroacoustics, multi-science publishing Co. Ltd.(2010), ISBN: 978-1-907132-18-6, ii+ 331pp., Softcover. In: Applied Acoustics, vol. 72, 2011, (1pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Cavalieri, A. V. G.; Jordan, P.; Agarwal, A.; Gervais, Y.: Jittering wave-packet models for subsonic jet noise. In: Journal of sound and vibration, vol. 330, no. 18-19, pp. 4474–4492, 2011, (19pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Suponitsky, V.; Sandham, N. D.; Agarwal, A.: On the Mach number and temperature dependence of jet noise: Results from a simplified numerical model. In: Journal of sound and vibration, vol. 330, pp. 4123–4138, 2011, (16pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Agarwal, A.; Hu, Z.: Flow decomposition and aerodynamic sound generation. In: Journal of Fluid Mechanics, vol. 668, pp. 335–350, 2011, (16pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. $bmrightarrow$footnoteBest Student Paper Prize for PhD student SinayokoS. Sinayoko,; Agarwal, A.: On computing the physical sources of jet noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (11pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Cavalieri, A. V. G.; Jordan, P.; Agarwal, A.; Gervais, Y.: Jittering Wave-Packet Models for Subsonic Jet Noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (12pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Cavalieri, A. V. G.; Jordan, P.; Agarwal, A.; Gervais, Y.: A temporally-localized wave-packet model for subsonic jet noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (20pp", % series = AIAA 2010-3957).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. N. D. Sandham V. Suponitsky, C. L. Morfey: Application of a truncated Navier-Stokes approach to study sound radiation from subsonic jets. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (19pp", % series = AIAA 2010-3733).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Salgado, A.; Agarwal, A.; Sandham, N. D.; Suponitsky, V.: A Non-linear PSE-Based Model for Jet Noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (14pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Agarwal, A.: Flow filtering and the physical sources of aerodynamic sound. In: Procedia Engineering, vol. 6, pp. 94–103, 2010, (10pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Salgado, A.; Agarwal, A.: Non-linear noise prediction model for low Mach number jets. 16th International Congress on Sound and Vibration, Krakow, 2009, (8pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sinayoko, S.; Agarwal, A.; Hu, Z.: On separating propagating and non-propagating dynamics in fluid-flow equations. In: 15th AIAA/CEAS, Aeroacoustics conference, Miami, pp. 1–12, 2009, (12pp", % series = AIAA 2009--3381).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Sandham, N. D.; Salgado, A. M.; Agarwal, A.: Jet noise from instability mode interactions. In: 14th AIAA/CEAS Aeroacoustics Conference, Vancouver, pp. 1–12, 2008, (12pp", % series = AIAA 2008-2987).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Gabard, G.: On the separation of hydrodynamic and acoustic waves in lienar free shear flows. In: The Journal of the Acoustical Society of America, vol. 123, no. 5, pp. 3021-3021, 2008, (1pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Astley, R. J.; Agarwal, A.; Joseph, P. F.; Self, R. H: Predicting and reducing aircraft noise. In: 14th International Congress on Sound and Vibration, Cairns, Australia, pp. 1–37, 2007, (37pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Dowling, A. P.: Low-Frequency Acoustic Shielding by the Silent Aircraft Airframe. In: AIAA Journal, vol. 45, no. 2, pp. 358–365, 2007, (8pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Dowling, A. P.; Shin, H-C; Graham, W.; Sefi, S.: Ray-Tracing Approach to Calculate Acoustic Shielding by a Flying Wing Airframe. In: AIAA Journal, vol. 45, no. 5, pp. 1080–1090, 2007, (11pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Dowling, A. P.; Shin, H. C.; Graham, W.: A ray tracing approach to calculate acoustic shielding by the silent aircraft airframe. In: Proc. 12th AIAA/CEAS Aeroacoustics Conference, Boston, pp. 1–20, % series = AIAA 2006-2618, 2006, (20pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Broadband Noise From the Unsteady Flow in the Slat Cove. In: AIAA Journal, vol. 44, no. 2, pp. 301–310, 2006, (10pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Numerical Computation of the Linear Convective and Absolute Stability of Free-Shear Flows. In: Computers & Fluids, vol. 35, pp. 1282–1289, 2006, (8pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Dowling, A. P.: The Calculation of Acoustic Shielding of Engine Noise by the Silent Aircraft Airframe. In: Proc. 11th AIAA/CEAS Aeroacoustics Conference, Monterey, pp. 1–17, % series = AIAA 2005-2996, 2005, (17pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.; Mani, R.: The Calculation of Sound Propagation in Nonuniform Flows: Suppression of Instability Waves. In: AIAA Journal, vol. 42, no. 1, pp. 80–88, 2004, (9pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Long, L. N.; Morris, P. J.; Agarwal, A.: A Review of Parallel Computing in Computational Aeroacoustics. In: International Journal of Computational Fluid Dynamics, vol. 18, no. 6, pp. 493–502, 2004, (10pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Hall, C. A.; Crichton, D.; Freuler, P.; Agarwal, A.: Integration of the Silent Aircraft propulsion system. In: 8th Aeroacoustics Workshop of the CEAS, Budapest, pp. 11–12, 2004, (2pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.: Acoustic Shielding of Engine Noise by the Silent Aircraft Airframe. In: Journal of the Acoustical Society of America, vol. 116, no. 4, pp. 2539–2539, 2004, (1pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Radiation and Refraction of Sound Waves Through a 2-Đ Shear Layer: Numerical Solution. In: Fourth Computational Aeroacoustics (CAA) Workshop on Benchmark Problems, pp. 155–158, Ohio Aerospace Institute 2003, (4pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Morris, P. J.; Agarwal, A.: Radiation and Refraction of Sound Waves Through a 2-Đ Shear Layer: Analytical Solution. In: Fourth Computational Aeroacoustics (CAA) Workshop on Benchmark Problems, pp. 23–24, Ohio Aerospace Institute 2003, (2pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Generation and Radiation of Acoustic Waves From a 2-Đ Shear Layer. In: Third Computational Aeroacoustics (CAA) Workshop on Benchmark Problems, pp. 309–314, NASA Glenn Research Center 2000, (6pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Direct Simulation of Acoustic Scattering by a Rotorcraft Fuselage. In: 6th AIAA/CEAS, Aeroacoustics Conference and Exhibit, Hawaii, pp. 1–9, 2000, (9pp", % series = AIAA 2000--2030).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Ananthkrishnan, N.: Bifurcation Analysis for Onset and Cessation of Surge in Axial Flow Compressors. In: International Journal of Turbo and Jet Engines, vol. 17, pp. 207–217, 2000, (11pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Ananthkrishnan, N.; Sudershan, S.; Sudhakar, K.; Agarwal, A.: Application of Secondary Bifurcations to Large-Amplitude Limit Cycles in Mechanical Systems. In: Journal of Sound and Vibration, vol. 215, no. 1, pp. 183–188, 1998, (6pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.; Mani, R.: The calculation of sound propagation in nonuniform flows (Inproceedings). In: 41st Aerospace Sciences Meeting, Reno, pp. 1–12, 0000, (12pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Investigation of the Physical Mechanisms of Tonal Sound Generation by Slats (Inproceedings). In: 8th AIAA/CEAS Aeroacoustics Conference, Breckenridge, pp. 1–12, 0000, (12pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr=>
+
+1. Agarwal, A.; Morris, P. J.: Prediction method for broadband noise from unsteady flow in a slat cove (Inproceedings). In: 42nd Aerospace Sciences Meeting, Reno, pp. 1–12, 0000, (12pp).
+
+    게시 페이지: <https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr=>
+
 ## University of Cambridge — Michael Sutcliffe
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필은 Google Scholar 링크만 있고, 그가 이끄는 Biomechanics 그룹 페이지·Cardiovascular·CATHS 프로필에도 논문 목록이 없음.
 
 출처: <https://www.eng.cam.ac.uk/profiles/mpfs1>
 
@@ -2025,27 +2901,549 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — David Cebon
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cambridge Vehicle Dynamics Consortium (CVDC) · 논문·원고 67건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 67건을 옮김(화면 문구 기준, 사람 검수 전). Cebon이 이끄는 Cambridge Vehicle Dynamics Consortium 사이트의 분야별 논문 페이지 8곳(총 76건, 1986~2015)을 읽고, 페이지 간 중복 항목을 빼고 복사함. 일부 페이지는 읽기 도구가 저자명을 성만 남기는 식으로 축약함. 2015년 이후 논문은 이 사이트에 없음.
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+출처: <https://www-cvdc.eng.cam.ac.uk/node/110>
 
 출처: <https://www.eng.cam.ac.uk/profiles/dc29>
 
 출처: <https://www.repository.cam.ac.uk/search?query=david%20Cebon%23&spc.page=1>
 
+1. Henderson, L. and Cebon, D.: Full-scale testing of a novel slip control braking system for heavy vehicles. IMechE, Part D: Journal of Automobile Engineering, 22 Jan, 2015. Accepted 7/8/2015.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Miller, JI and Cebon, D.: Tyre Curve estimation in slip-controlled braking. IMechE J Auto Eng, Published online before print June 10, 2015.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Roebuck, RL, Odhams, AMC and Cebon, D.: An Automatically-Reconfigurable Software-Based Safety System for Rear-Steering Multi-Unit Vehicles. IMechE J Auto Eng. Vol 229 No 2, pp143-162, 2015
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Goodrum, WJ and Cebon, D.: Synthesising Spatially Repeatable Tyre Forces from Axle Load Probability Distributions. IMechE Proceedings Part C, Journal of Mechanical Engineering Science, published online March 13, 2015
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Wilson, G. Morrison, G. Midgley, W. Cebon, D.: Relationship between Heavy Vehicle Speed Limit and Fleet Fuel Consumption on Minor Roads. IMechE Proceedings Part C, Journal of Mechanical Engineering Science, published online March 12, 2015
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Roebuck, RL, Odhams, AMC, Tagesson, K, Cheng, C. Cebon, D.: Implementation of trailer steering control on a multi-unit articulated vehicle at high speeds. ASME Journal of Dynamic Systems, Measurement and Control, 136(2), 021016, 2014.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Miller, JI, Flack, TJ and Cebon, D.: Modelling the Magnetic Performance of a Fast Pneumatic Brake Actuator. ASME J. Dyn. Sys., Meas., Control 136(2), 021022 (Jan 15, 2014)
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Morrison, G, Roebuck, RL and Cebon, D.: Effect of heavy vehicle size on traffic congestion. Proc IMechE J Mech Eng Sci, 2014, Vol. 228(6) 970–988
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Midgley, W, Cathcart, H, Cebon, D.: Modelling of Hydraulic Regenerative Braking Systems for Heavy Vehicles. IMech E J Auto Eng, 2013, 227(7), pp1072-1084, 2013
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Jujnovich, BA and Cebon, D.: Path-following steering control for articulated vehicles. ASME J. Dyn. Sys., Meas., Control Vol 135 Number 3, 031006 May 2013, 15pp
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Miller, JI, Henderson L and Cebon, D.: Designing and testing an advanced pneumatic braking system for heavy vehicles. IMechE J Mech Eng Sci, vol. 227 no. 8, pp1715-1729, 2013
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs>
+
+1. Jujnovich, Cebon: Comparative performance of semi-trailer steering systems. Proc. 7th Int. Symposium on Heavy Vehicle Weights and Dimensions, Delft
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Jujnovich, Cebon: Validation of a semi-trailer steering model. 8th Int. Symposium on Heavy Vehicle Weights and Dimensions, South Africa
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Jujnovich, Cebon: Path-following steering control for articulated vehicles. Submitted to ASME J. Dynamic Systems, Measurement and Control
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Jujnovich, Roebuck, Odhams, Cebon: Implementation of active rear steering of a tractor-semi-trailer. Proc. 10th Int. Symposium on Heavy Vehicle Transport Technology, Paris
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Jujnovich, Odhams, Roebuck, Cebon: Active Rear Steering Control of a Tractor - Semi-Trailer. Proc. 9th Int. Symposium on Advanced Vehicle Control (AVEC'08), Kobe, Japan
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Cheng, Cebon: Improving roll stability of articulated heavy vehicles using active semi-trailer steering. Vehicle System Dynamics, Vol. 46, Issue S1&2, pp. 373–388
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Odhams, Roebuck, Cebon, Winkler: Dynamic safety of active trailer steering systems. Proc. IMechE Part K: J. Multi-body Dynamics, 222(K4), pp. 367–380
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Cheng, Cebon: Parameter and State Estimation for Articulated Heavy Vehicles. Vehicle System Dynamics, Vol. 49, No. 1, pp. 399–418
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Cheng, Roebuck, Odhams, Cebon: High-speed optimal steering of a tractor-semitrailer. Vehicle System Dynamics, Vol. 49, Issue 4, pp. 561–593
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Odhams, Roebuck, Jujnovich, Cebon: Active Steering of a Tractor Semitrailer. Proc. IMechE Part D: J. Automobile Engineering, Vol. 225, No. 7, pp. 847–869
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/active-steering>
+
+1. Hardy & Cebon: Influence of heavy vehicle suspensions on ABS performance. SAE Transactions, paper 932990
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Hardy & Cebon: An investigation of anti–lock braking strategies for heavy goods vehicles. J. Auto. Eng., IMechE, vol. 209, no. D4, pp. 263–271
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Kienhöfer, Miller & Cebon: Design Concept for an Alternative Heavy Vehicle ABS System. Vehicle System Dynamics, vol. 46, suppl. 1–2, pp. 571–583
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Miller, Kienhöfer & Cebon: Design concept for an alternative heavy vehicle slip control brake actuator. Proc. 10th Int. Symposium on Heavy Vehicle Transport Technology, Paris (Best Paper Award)
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Miller, Kienhöfer & Cebon: The Design and Evaluation of an Alternative Heavy Vehicle Braking System. Proc. 9th Int. Symposium on Advanced Vehicle Control (AVEC'08), Kobe, Japan
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Miller & Cebon: A high performance pneumatic braking system for heavy vehicles. Vehicle System Dynamics, vol. 48, no. 1, pp. 373–392
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Miller & Cebon: An investigation of the effects of pneumatic actuator design on slip control for heavy vehicles. Vehicle System Dynamics, preview manuscript
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Henderson & Cebon: The effects of tyre dynamics on slip control braking for heavy goods vehicles. Proc. 22nd IAVSD Symposium, Manchester, UK
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Henderson, Miller & Cebon: A High Performance Slip Control Braking System for Heavy Goods Vehicles. Proc. AVEC 12, Korea
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Henderson, Miller, Cebon & Prescott: Design and implementation of a high-bandwidth pneumatic actuator for heavy goods vehicles. EuroBrake 2012, Dresden
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Miller & Cebon: Modelling and performance of a pneumatic brake actuator. Proc. IMechE, J. Mech. Eng. Sci., vol. 226, no. 8, pp. 2076–2092
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Miller & Cebon: An investigation of the effects of pneumatic actuator design on slip control for heavy vehicles. Vehicle System Dynamics, vol. 51, no. 1, pp. 139–164
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking>
+
+1. Odhams, AMC, Roebuck, RL, Lee, YJ, Hunt, SW, and Cebon, D.: Factors influencing the energy consumption of road freight transport. Proc IMechE Part C, J Mech Eng Sci, Vol 24, No 9, pp 1995-2010
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption>
+
+1. Hunt, SW, Odhams, AMC, Roebuck, RL, and Cebon, D.: Parameter measurement for heavy vehicle fuel consumption modelling. IMechE J Auto Eng, (in press)
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption>
+
+1. Midgley, WJB and Cebon, D.: Comparison of Regenerative Braking Technologies for Heavy Vehicles. Technical Report CUED/C-MECH/TR.96, ISSN 0309-7420, May 2010
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption>
+
+1. Midgley, W and Cebon, D.: Architecture of Regenerative Braking Systems for Heavy Goods Vehicles. Proc AVEC 10, Loughborough, August 2010
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption>
+
+1. Midgley, WJ. and Cebon, D.: Comparison of Regenerative Braking Technologies for Heavy Vehicles. Sub to IMechE J. Mech. Eng. Sci, August, 2010
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption>
+
+1. Cebon, D.: Simulation of the response of leaf springs to broad band random excitation. Vehicle System Dynamics, Volume 15, Number 6
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+1. Besinger FH, Cebon, D and Cole DJ: Damper models for heavy vehicle ride dynamics. Vehicle System Dynamics, Vol 24, No 1, pp35–64, January 1995
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+1. Besinger FH, Cebon, D and Cole DJ: Force control of a semi–active damper. Vehicle System Dynamics, 24, pp 695–723
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+1. Kitching, KJ, Cole, DJ, and Cebon, D.: Performance of a Semi-Active Damper for Heavy Vehicles. ASME Journal of Dynamic Systems Measurement and Control, Vol 122, No 3, pp498-506, Sept 2000
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+1. Popov, AA Cole, DJ Cebon, D and Winkler, CB.: Laboratory measurement of rolling resistance in truck tyres under dynamic vertical load. IMechE J Auto Eng
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+1. Fox, MN, Roebuck, RL, Cebon, D.: Modelling rolling-lobe air springs. Int. J. HVS, Vol. 14, No. 3, pp254-270
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements>
+
+1. Cebon, D, Besinger FH, and Cole DJ.: Control strategies for semi–active lorry suspensions. J. Auto. Eng, IMech E, Vol 210, No D2, pp161-178, 1996.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping>
+
+1. Kitching, KJ, Cole, DJ, and Cebon, D.: Use of Controllable Suspensions to Minimise Road Damage. IMechE J. Auto. Eng, Vol 214, pp13-31, 2000.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping>
+
+1. Kitching, KJ, Cebon, D, and Cole, DJ: An Experimental Investigation of Preview Control. Vehicle System Dynamics, Vol 32, pp 459-478, 1999.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping>
+
+1. Roebuck RL and Cebon, D.: Implementation of Semi-Active Damping on a Tri-Axle Heavy Vehicle Suspension. IMechE J Auto Eng, Vol 222, No D12, pp2353-2372, 2008.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping>
+
+1. Cole, DJ, and Cebon, D.: Modification of heavy vehicle suspension to reduce road damage. J. Auto. Eng, IMech E, Vol 209, No D3, pp 183–194, 1995.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. Cole, DJ and Cebon, D.: Truck suspension design to minimise road damage. J. Auto. Eng, IMech E, Vol 210, No D2, pp95-107, 1996. (IMechE Crompton Lanchester Award and IMechE Thomas Hawksley Gold medal)
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. Cole, DJ and Cebon, D.: Influence of tractor-trailer interaction on assessment of road-damaging performance. J. Auto. Eng, Part D1, Vol 212, pp1-10, IMech E, 1998.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. Cole, DJ and Cebon, D.: Front-rear interaction of a pitch-plane truck model. Vehicle System Dynamics, 30, pp117-141, 1998.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. TT Fu and D Cebon: Predicting Fatigue Lives for Bi-Modal Stress Spectra. International Journal of Fatigue, 22 (2000), pp11-21, 1999.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. TT Fu and D Cebon: Analysis of a truck suspension database. Int. J. Heavy Vehicle Systems, Vol 9, No 4, pp281-297, 2002.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. TT Fu and D Cebon: Economic Evaluation and the Design of Vehicle Suspensions. Int. J. Vehicle. Design, Vol. 31, No. 2, pp125-161, 2003.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. Odhams, AMC and Cebon, D.: An analysis of ride coupling in automobile suspensions. IMechE J Auto Eng. Vol 220, No 8, pp1041 - 1061, 2006.
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/publications/suspension-design>
+
+1. Lin, RC, Cebon, D, Cole, DJ.: Optimal roll–control of a single-unit lorry. J. Auto. Eng, IMech E, Vol 210, No D1, pp45-55
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Lin, RC, Cebon, D, Cole, DJ.: Active roll–control of articulated vehicles. Vehicle System Dynamics, Volume 26, No 1, pp17–43
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Sampson, DJM and Cebon, D.: Achievable Roll Stability of Heavy Vehicles. Proc. IMechE, Journal of Automobile Engineering, Part D4, Vol 217, pp269-287
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Sampson, DJM and Cebon, D.: Active Roll Control of Single Unit Heavy Road Vehicles. Vehicle System Dynamics Vol 40 No 4, pp 229-270
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Miege, AJP, and Cebon, D.: Active roll control of an experimental articulated vehicle. IMechE J Auto Eng. Vol 219, No 6, pp791-806 (IMechE Crompton-Lanchester Medal, and and IMechE Safety Award in Mechanical Engineering, 2005.)
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Jeppesen, BP and Cebon, D.: Analytical Redundancy Techniques for Fault Detection in an Active Heavy Vehicle Suspension. Vehicle System Dynamics Vol 42, Nos 1-2, pp75-88
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Roebuck, RL, Cebon, D, Jeppesen, BP, Haque, J.: A systems approach to controlled heavy vehicle suspensions. Int. J. Heavy Vehicle Systems, Vol 12, No 3, pp169-192
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Miege, A. and Cebon, D.: Optimal roll control of an articulated vehicle: theory and model validation.. Vehicle System Dynamics, Vol 43, Number 12, pp 867 – 884
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Stone, EJ and Cebon, D.: An experimental semi-active anti-roll system. IMechE J Auto Eng, Vol 222, No D12, pp2415-2433
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Jeppesen, BP and Cebon, D.: Application of observer-based fault detection in vehicle roll control. VSD, Vol. 47, No. 4, April 2009, 465–495
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
+1. Stone, EJ and Cebon, D.: Control of semi-active anti-roll systems on heavy vehicles. VSD, Vol 48 No 10, pp1215-1243
+
+    게시 페이지: <https://www-cvdc.eng.cam.ac.uk/node/110>
+
 ## University of Cambridge — John Clarkson
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cambridge Engineering Design Centre · 논문·원고 59건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 59건을 옮김(화면 문구 기준, 사람 검수 전). Engineering Design Centre 공식 사이트의 Clarkson 프로필 'Selected Publications' 59편(저서·의료시스템·포용디자인·설계프로세스 분야별)을 모두 복사함. 전체 목록은 ORCID/Scopus 링크로만 제공됨.
+
+출처: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
 
 출처: <https://www.tandfonline.com/journals/cjen20>
 
 출처: <https://www.tandfonline.com/journals/cjen20/special-issues>
+
+1. WYNN, D.C., CLARKSON, P.J.: Der Design- und Entwicklungsprozess: Perspektiven, Ansätze und Modelle. Springer
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WYNN, D.C., CLARKSON, P.J.: The Design and Development Process: Perspectives, Approaches and Models. Springer
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J., BOGLE, D., DEAN, J., TOOLEY, M., TREWBY, J., VAUGHAN, L., ADAMS, E., DUDGEON, P., PLATT, N., SHELTON, P.: Engineering Better Care: A Systems Approach to Health and Care Design and Continuous Improvement. RAEng
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J.: Cambridge Engineering Design Centre. CEDC
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. COLEMAN, R., CLARKSON, P.J., DONG, H., CASSIM, J. eds.: Design for Inclusivity: A Practical Guide to Accessible, Innovative and User-Centred Design. Taylor & Francis
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. ECKERT, C.M., CLARKSON, P.J. eds.: Design Process Improvement: A Review of Current Practice. Springer
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. KEATES, S., CLARKSON, P.J.: Countering Design Exclusion: An Introduction to Inclusive Design. Springer
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J., KEATES, S., COLEMAN, R., LEBBON, C. eds.: Inclusive Design: Design for the Whole Population. Springer
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. FENNESSY, R., PATERSON, A., WARD, J.R., CLARKSON, P.J., BOWERS, B.: Mapping patient journeys: exploring patient and informal carer experiences of injectable anticipatory medication care in the community to identify opportunities for practice improvements. Palliative Medicine
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. BOWERS, B., GWYN, S., YARDLEY, S., HELLARD, S., CLARKSON, P.J., POLLOCK, K., BARCLAY, S., CARSON-STEVENS, A.: Learning from end-of-life injectable medication patient safety incidents in the community: a mixed-methods analysis. British Journal of General Practice, 76(763), e151-e162
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. IKONOMOVA, M., CLARKSON, P.J., MacASKILL, K.: Development of systemic infrastructure governance mechanisms to reduce climate-health risks in cities. Environmental Research Communications
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. ZITKUS, E., CLARKSON, P.J., DUARTE, Y.A.: State of science: New frontiers in inclusive design and digital health intervention. Ergonomics
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. AKINLUYI, E.E., GREENOUGH, A., ISON, K., CLARKSON, P.J.: Applying a participatory systems and value approach in a transdisciplinary exercise: on assessing the impact of training and education initiatives. Health Systems, 12(4), 446-460
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. KOMASHIE, A., RAE, S., CLARKSON, P.J.: Towards a better understanding of mental health care delivery systems: From stories to system components. Health Systems, 12(4), 362-374
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. BODDY, N., BARCLAY, S., BASHFORD, T., CLARKSON, P.J.: How can communication to GPs at hospital discharge be improved? A Systems Approach. British Journal of General Practice Open, 6(1)
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. STUBBS, D.J., BASHFORD, T.H., GUILDER, F.J., NOURALLAH, B., ERCOLE, A., LEVY, N., CLARKSON, P.J.: Can process mapping and a multi-site Delphi of perioperative professionals inform our understanding of system-wide factors that may impact operative risk?. BMJ Open, 12(11)
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. KOMASHIE, A., WARD, J.R., BASHFORD, T., DICKERSON, T., KAYA, G.K., LIU, Y., KUHN, I., GÜNAY, A., KOHLER, K., BODDY, N., O'KELLY, E., MASTERS, J., DEAN, J., MEADS, C., CLARKSON, P.J.: Systems approach to health service design, delivery and improvement: a systematic review and meta-analysis. BMJ Open, 11(1), 1-13
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. O'KELLY, E., PIROG, S., WARD, J., CLARKSON, P.J.: Ability of Fabric Facemasks Materials to Filter Ultrafine Particles at Coughing Velocity. BMJ Open 10(9), 1-7
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. AKINLUYI, E.E., ISON, K., CLARKSON, P.J.: Mapping outcomes in quality improvement and system design activities: the outcome identification loop and system impact model. BMJ Open Quality, 8, 1-9
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. BASHFORD, T., CLARKSON, P.J., MENON, D., HUTCHINSON, P.: Unpicking the Gordian knot: a systems approach to traumatic brain injury care in low and middle income countries. BMJ Global Health
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J.: What has engineering design to say about healthcare improvement. Design Science, 4(17), 1-35
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CARD, A.J., WARD, J. and CLARKSON, P.J.: Generating Options for Active Risk Control (GO-ARC): Introducing a Novel Technique. Journal for Healthcare Quality, 36(5), 32-41
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. HORBERRY, T., TENG, Y-C., WARD, J., PATIL, V. and CLARKSON, P.J.: Guidewire retention following central venous catheterisation: A human factors and safe design investigation. International Journal of Risk & Safety in Medicine, 26(1), 23-37
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. BENIUK, K., BOYLE, A.A. and CLARKSON, P.J.: Emergency department crowding: prioritising quantified crowding measures using a Delphi study. Emergency Medicine Journal, 29(11), 868-871
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WARD, J.R., BUCKLE, P. and CLARKSON, P.J.: Designing packaging to support the safe use of medicines at home. Applied Ergonomics, 41(5), 682-694
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J., BUCKLE, P., COLEMAN, R., STUBBS, D., WARD, J., JARRETT, J., LANE, R. and BOUND, J.: Design for patient safety: a review of the effectiveness of design in the UK health service. Journal of Engineering Design, 15(2), 123-140
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. GOODMAN-DEANE, J., WALLER, S., BRADLEY, M., CLARKSON, P.J., LAZZARINI, B., BOSCH, E.R., GAGGI, S.: User factors affecting the use of digital services in five European regions and countries. Scientific Data
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. ZALLIO, M., CLARKSON, P.J.: A study to depict challenges and opportunities building industry professionals face when designing inclusive and accessible buildings. Archit Sci Rev, 67(3)
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. ZALLIO, M., CLARKSON, P.J.: Designing the metaverse: A study on inclusion, diversity, equity, accessibility and safety for digital immersive environments. Telematics and Informatics, 75
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. GOODMAN-DEANE, J., BRADLEY, M., CLARKSON, P.J.: Relating age, digital interface competence, and exclusion. Gerontechnology, 20(2)
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. GOODMAN-DEANE, J., KLUGE, J., ROCA BOSCH, E., NESTEROVA, N., BRADLEY, M., WALLER, S., HOEKE, L., CLARKSON, P.J.: Towards inclusive digital mobility services: A population perspective. Interacting with Computers, 33(4), 426-441
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. KRYPCHUK, L., LANGDON, P.M., SAWYER, B.D., CLARKSON, P.J.: Unconstrained design: improving multitasking with in-vehicle information systems through enhanced situation awareness. Theoretical Issues in Ergonomics Science, 21(2), 183-219
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J. and COLEMAN, R.: History of inclusive design in the UK. Applied Ergonomics, 46(B), 235-247
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J., WALLER, S.D. and CARDOSO, C.: Approaches to estimating user exclusion. Applied Ergonomics, 46(B), 304-310
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. HURTIENNE, J., HORN, A-M., LANGDON, P.M. and CLARKSON, P.J.: Facets of prior experience and the effectiveness of inclusive design. Universal Access in the Information Society, 12(3), 297-308
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WALLER, S.D., LANGDON, P.M. and CLARKSON, P.J.: Using disability data to estimate design exclusion. Universal Access in the Information Society, 9(3), 195-207
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. LANGDON, P., LEWIS, T. and CLARKSON, P.J.: The effects of prior experience on the use of consumer products. Universal Access in the Information Society, 6(2), 179-191
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. PERSAD, U., LANGDON, P.M. and CLARKSON, P.J.: Characterising user capabilities to support inclusive design evaluation. Universal Access in the Information Society, 6(2), 119-135
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WYNN, D.C., CLARKSON, P.J.: Improving the engineering design process by simulating iteration impact with ASM2.0. Research in Engineering Design, 31(4), 1-30
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. HASSANNEZHAD, M., CANTAMESSA, M., MONTAGNA, F., CLARKSON, P.J.: Managing socio-technical complexity in engineering design projects. ASME Journal of Mechanical Design, 141(8), 1-17
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WYNN, D.C. and CLARKSON, P.J.: Process models in design and development. Research in Engineering Design, 29(2), 161-202
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WYNN, D.C., CALDWELL, N.M.H. and CLARKSON, P.J.: Predicting change propagation in complex design workflows. ASME Journal of Mechanical Design, 136(8), 1-13
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. MAIER, J.F., WYNN, D.C., BIEDERMANN, W., LINDEMANN, U. and CLARKSON, P.J.: Simulating progressive iteration, rework and change propagation to prioritise design tasks. Research in Engineering Design, 25(4), 283-307
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CHALUPNIK, M.J., WYNN, D.C. and CLARKSON, P.J.: Comparison of ilities for protection against uncertainty in system design. Journal of Engineering Design, 24(12), 814-829
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WYNN, D.C., GREBICI, K. and CLARKSON, P.J.: Modelling the evolution of uncertainty levels during design. International Journal on Interactive Design and Manufacturing, 5(3), 187-202
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J. and HAMILTON, J.R.: Signposting: a parameter-driven task-based model of the design process. Research in Engineering Design, 12(1), 18-38
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. SHAPIRO, D., CURREN, M.D., CLARKSON, P.J.: DPCM: A method for modelling and analysing design process changes based on the Applied Signposting Model. Journal of Engineering Design, 27(11), 785-816
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. HAMRAZ, B., CALDWELL, N.M.H., RIDGMAN, T.W. and CLARKSON, P.J.: FBS Linkage ontology and technique to support engineering change management. Research in Engineering Design, 26(1), 3-35
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. KOH, E.C.Y., CALDWELL, N.M.H. and CLARKSON, P.J.: A technique to assess the changeability of complex engineering systems. Journal of Engineering Design, 24(7), 477-498
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. HAMRAZ, B., CALDWELL, N.M.H. and CLARKSON, P.J.: A Multidomain Engineering Change Propagation Model to Support Uncertainty Reduction and Risk Management in Design. ASME Journal of Mechanical Design, 134(10)
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CLARKSON, P.J., SIMONS, C.S. and ECKERT, C.M.: Predicting change propagation in complex design. ASME Journal of Mechanical Design, 126(5), 788-797
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. ECKERT, C.M., CLARKSON, P.J. and ZANKER, W.: Change and customisation in complex engineering domains. Research in Engineering Design, 15(1), 1-21
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. MAIER, J.F., ECKERT, C.M. and CLARKSON, P.J.: Model granularity in engineering design - concepts and frameworks. Design Science, 3(1), 1-29
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. WYATT, D.F., WYNN, D.C. and CLARKSON, P.J.: A scheme for numerical representation of graph structures in engineering design. ASME Journal of Mechanical Design, 136(1)
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CRILLY, N., MOULTRIE, J. and CLARKSON, P.J.: Shaping things: intended consumer response and the other determinants of product form. Design Studies, 30(3), 224-254
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. JARRETT, J.P., DAWES, W.N. and CLARKSON, P.J.: An approach to integrated multi-disciplinary turbomachinery design. ASME Journal of Turbomachinery, 129(3), 488-494
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. MAIER, A.M., ECKERT, C.M. and CLARKSON, P.J.: Identifying requirements for communication support: A maturity grid-inspired approach. Expert Systems with Applications, 31(4), 663-672
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. MOULTRIE, J., CLARKSON, P.J. and PROBERT, D.: Development of a design audit tool. Journal of Product Innovation Management, 220(B7), 1157-1174
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
+
+1. CRILLY, N., MOULTRIE, J. and CLARKSON, P.J.: Seeing things: consumer response to the visual domain in product design. Design Studies, 25(6), 547-577
+
+    게시 페이지: <http://www-edc.eng.cam.ac.uk/people/john-clarkson>
 
 ## University of Cambridge — Nathan Crilly
 
@@ -2171,9 +3569,9 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필·Lennard-Jones Centre·Cambridge AI 프로필 모두 논문 목록이 없고, 그룹 자체 사이트도 검색으로 찾지 못함.
 
 출처: <https://www.eng.cam.ac.uk/profiles/gc121>
 
@@ -2243,15 +3641,65 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Vikram Deshpande
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cambridge Solid Mechanics Group · 논문·원고 12건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Deshpande의 그룹 사이트(cam-solidmech.github.io)는 논문 목록 없이 CV PDF만 있어 읽지 않았고, 소속 Micromechanics 연구그룹 공식 페이지의 최근 논문 20편 중 Deshpande 공저 12편(2017~2019)만 복사함. 전체 목록은 그룹 CV PDF 또는 학과 EPrints 검색에 있음.
+
+출처: <https://www.ccm.eng.cam.ac.uk/publications>
 
 출처: <http://cambridgesolidmechanics.co.uk/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/vsd20>
+
+1. Cohen, N and Deshpande, VS and Holmes, JW and McMeeking, RM: A microscopically motivated model for the remodeling of cardiomyocytes.. Biomechanics and Modeling in Mechanobiology, 18. pp. 1233-1245. ISSN 1617-7959
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. McEvoy, E and Deshpande, VS and McGarry, P: Transient active force generation and stress fibre remodelling in cells under cyclic loading.. Biomechanics and Modeling in Mechanobiology, 18. pp. 921-937. ISSN 1617-7959
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Kyner, A and Deshpande, VS and Wadley, HNG: Impulse transfer during granular matter impact with inclined sliding surfaces.. International Journal of Impact Engineering, 130. pp. 79-96. ISSN 0734-743X
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Buskermolen, ABC and Suresh, H and Shishvan, SS and Vigliotti, A and DeSimone, A and Kurniawan, NA and Bouten, CVC and Deshpande, VS: Entropic Forces Drive Cellular Contact Guidance.. Biophysical Journal, 116. pp. 1994-2008. ISSN 0006-3495
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Martínez-Pañeda, E and Deshpande, VS and Niordson, CF and Fleck, NA: The role of plastic strain gradients in the crack growth resistance of metals.. Journal of the Mechanics and Physics of Solids (2019), 126. pp. 136-150. ISSN 0022-5096 (Unpublished)
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Meza, LR and Schormans, JMJ and Remmers, JJC and Deshpande, VS: Shear response of 3D non-woven carbon fibre reinforced composites.. Journal of the Mechanics and Physics of Solids, 125. pp. 276-297. ISSN 0022-5096
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. O'Masta, MR and Russell, BP and Deshpande, VS: An exploration of the ballistic resistance of multilayer graphene polymer composites.. Extreme Mechanics Letters, 11. pp. 49-58.
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Mirzajanzadeh, M and Deshpande, VS and Fleck, NA: Water rise in a cellulose foam: By capillary or diffusional flow?. Journal of the Mechanics and Physics of Solids, 124. pp. 206-219. ISSN 0022-5096
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Liu, BG and Kandan, K and Wadley, HNG and Deshpande, VS: Deep penetration of ultra-high molecular weight polyethylene composites by a sharp-tipped punch.. Journal of the Mechanics and Physics of Solids, 123. pp. 80-102. ISSN 0022-5096
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Willis, JR and Deshpande, VS: Preface-Norman Andrew Fleck.. Journal of the Mechanics and Physics of Solids, 123. pp. 1-2. ISSN 0022-5096
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Liu, BG and Wadley, HNG and Deshpande, VS: Failure mechanism maps for ultra-high molecular weight polyethylene fibre composite beams impacted by blunt projectiles.. International Journal of Solids and Structures, 178-17. pp. 180-198. ISSN 0020-7683
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
+
+1. Pikul, JH and Özerinç, S and Liu, B and Zhang, R and Braun, PV and Deshpande, VS and King, WP: High strength metallic wood from nanostructured nickel inverse opal materials.. Scientific Reports, 9. 719-.
+
+    게시 페이지: <https://www.ccm.eng.cam.ac.uk/publications>
 
 ## University of Cambridge — John Durrell
 
@@ -3557,23 +5005,161 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Shaun Fitzgerald
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Centre for Climate Repair (Director) · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). Fitzgerald 교수가 센터장인 케임브리지 기후복원센터(Centre for Climate Repair) 논문 페이지(24건)에서 Fitzgerald가 저자인 10편(2023~2026)을 옮김. 페이지의 인용 줄에는 제목이 빠진 것이 많아 제목은 같은 페이지의 항목 제목에서 따로 가져왔고, 'Global Sustainability' 논문은 제목이 잘려 null.
+
+출처: <https://www.climaterepair.cam.ac.uk/publications>
 
 출처: <https://www.eng.cam.ac.uk/profiles/sdf10>
 
+1. Samuel D. Tomlinson, Aliki M. Tsopelakou, Tzia M. Onn, Steven R. H. Barrett, Adam M. Boies, Shaun D. Fitzgerald. Environ. Sci. Technol. 2026; https://doi.org/10.1021/acs.est.5c16697
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Samuel D. Tomlinson, Aliki M. Tsopelakou, Tzia Ming Onn, Steven R.H. Barrett, Adam M. Boies, Shaun Fitzgerald, International Journal of Heat and Mass Transfer, Volume 257, 2026, 128206, ISSN 0017-9310, https://doi.org/10.1016/j.ijheatmasstransfer.2025.128206.
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Fitzgerald, S.D., Van Wijngaarden, A., Debnath, R. et al. Could lessons from medical research ethics inform better conversations and governance for climate engineering research. npj Clim. Action 5, 10 (2026). https://doi.org/10.1038/s44168-025-00333-3
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Edmund Reardon, Adam Boies, Jake Chapman, Daniel Harrison, Dante McGrath, Hugh Hunt, Shaun Fitzgerald, New insights into superheated atomisation offer potential improvement in submicron particle size distribution for marine cloud brightening, Atmospheric Research, 2026, 109110, ISSN 0169-8095
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Edward Blanchard-Wrigglesworth, Andrea Ceccolini, Andrew Smith, Andrew Woods, Cían Sherwin, Konrad Borowski, Pascal Martin-Daguet, Simon Woods, Tom Clipston, Tommaso Di Gioacchino, Molly Wieringa, Jacob Pantling, Kate Oglethorpe, Shaun Fitzgerald, Steven Desch, Hilairy Hartnett, Brendan Kelly, Alison Tan, Bernard Steffin, Isaac Eskind, Brandon Langan, Brent Nakashook, Brian Kavanna, Brodie Larocque, David Kavanna, Roland Emingak, Cecilia M. Bitz, First published: 22 May 2026, https://doi.org/10.1029/2025EF007894
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Aliki Marina Tsopelakou, Samuel D Tomlinson, Shaun Fitzgerald, Tzia Ming Onn and Adam M Boies, Published 21 April 2026, © 2026 The Author(s). Published by IOP Publishing Ltd, Sustainability Science and Technology, Volume 3, Number 2, Citation Aliki Marina Tsopelakou et al 2026 Sustain. Sci. Technol. 3 024002, DOI 10.1088/2977-3504/ae5aa1
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Global Sustainability. 2025; 8:e20. McGrath D, Hunt H, Taylor JR, Fitzgerald S. doi:10.1017/sus.2025.22
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Jacob Pantling, M. Grae Worster, Shaun D. Fitzgerald, Experiments in Fluids, Volume 66(2), January 2025, doi:10.1007/s00348-025-03961-x.
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Jacob Pantling, Katherine Cartlidge, M. Grae Worster, Shaun D. Fitzgerald, International Journal of Thermal Sciences, Volume 204, October 2024
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
+1. Debnath, R., Reiner, D. M., Sovacool, B. K., Müller-Hansen, F., Repke, T., Alvarez, R. M., & Fitzgerald, S. D. (2023). iScience, Cell Press, 106166. https://doi.org/10.1016/j.isci.2023.106166
+
+    게시 페이지: <https://www.climaterepair.cam.ac.uk/publications>
+
 ## University of Cambridge — Nick Atkins
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 22건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트, 연구실 사이트에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). Atkins 본인의 학과 서버 개인 페이지(~nra27/papers.html, 2010년 2월 이후 미갱신)에서 19편, Whittle Laboratory 공식 논문 목록에서 Atkins가 저자인 3편을 추가로 복사함(총 22편). 최근 논문은 거의 없음.
+
+출처: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/nra27>
+
+1. A. P. S. Wheeler, N. R. Atkins, L. He: Turbine blade tip heat transfer in low and high speed flows. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2009-59404)
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, S. J. Thorpe, R. W. Ainsworth: Unsteady effects on transonic turbine blade-tip heat transfer. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2008-51177)
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. W. Ainsworth: Turbine aerodynamic performance measurement under non-adiabatic conditions. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2008-27143)
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. W. Ainsworth, N. W. Harvey: Turbine performance measurement in a fully scaled transient test facility. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME Paper No. GT2007-27142)
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. G. A. Thomas, N. R. Atkins, S. J. Thorpe, R. W. Ainsworth, N. W. Harvey: The effects of a casing step on the over-tip casing heat-transfer and static pressure in a transonic turbine stag.. Accepted for publication, Transactions of the ASME Journal of Turbomachinery (ASME paper number GT2007-27780)
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. J. Regan, N. R. Atkins, K. Hart, P. Hutcheson, C. A. Long, P. R. N. Childs: An experimental study of sprays in cross flow representative of gas-turbine engine secondary air systems. Proceedings of the Turbo Expo 2009, Orlando, 8-12 June, Orlando, Florida USA
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. A. P. S. Wheeler, N. R. Atkins, L. He: Turbine blade tip heat transfer in low and high speed flows. ASME paper number GT2009-59404, Proceedings of the Turbo Expo 2009, Orlando, 8-12 June, Orlando, Florida USA
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, S. J. Thorpe, R. W. Ainsworth: Unsteady effects on transonic turbine blade-tip heat transfer. ASME paper number GT2008-51177, Proceedings of Turbo Expo 2008, Berlin, Germany, 8-13 June 2008
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. G. A. Thomas, N. R. Atkins, S. J. Thorpe, R. W. Ainsworth, N. W. Harvey: The effects of a casing step on the over-tip casing heat-transfer and static pressure in a Transonic turbine stage. ASME paper number GT2007-27780, Proceedings of Turbo Expo 2007, Montreal, Canada, 14-17 May 2007
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. W. Ainsworth, N. W. Harvey: Aerodynamic performance measurement in a fully scaled transient turbine test facility. ASME paper number GT2007-27142, Proceedings of Turbo Expo 2007, Montreal, Canada, 14-17 May 2007. Received a nomination for the Turbomachinery Committee best paper.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. W. Ainsworth: Turbine aerodynamic performance measurement under non-adiabatic conditions. ASME paper number GT2007-27143, Proceedings of Turbo Expo 2007, Montreal, Canada, 14-17 May 2007. Received a nomination for the Turbomachinery Committee best paper.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. W. Ainsworth: The measurement of shaft power in a fully scaled transient turbine test facility. ASME paper number GT2005-68998, Proceedings of GT2005, ASME Turbo Expo 2005: Power for Land, Sea and Air, June 6-9 2005, Reno-Tahoe, Nevada, USA
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. J. Miller, R. W. Ainsworth: The development of aerodynamic performance measurement in a transient test facility. ASME paper number GT2004-53813, Proceedings of ASME Turbo Expo 2004, Power for Land, Sea, and Air, Vienna, Austria, 14-17 June 2004
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. Compiled by N. R. Atkins, C. A. Long: Annual Report - University of Sussex Rolls-Royce supported UTC in Aerothermal Systems. Rolls-Royce internal report, June 2009
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. J. R. Turner, D. Eastwood, D. Coren, N. Atkins: D1.5: Turbine Rig Set-up and Commissioning. Deliverable Report, MAGPI (Main Annulus Gas Path Interactions), European Union FP6, Project AST5-CT-2006-030874
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, Q. Zhang, G. Thomas, A. Wheeler, P. Ligrani, R. W. Ainsworth: A Parametric Study of a Stepped Casing End-Wall on the Aerothermodynamics of a Transonic HP Turbine Stage - ATAP10 Programme Final Report. Rolls-Royce internal report, March 2007
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, G. A. Thomas, S. J. Thorpe, S Yoshino, R. W. Ainsworth: An investigation of the Aerodynamics and Heat Transfer of an Unshrouded HP Rotor Tip Gap - Brochure B1D1-1493DC - Final Report. Rolls-Royce internal report, June 2005
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. J. Miller, R. W. Ainsworth: Performance measurements in a transient turbine test facility: Preliminary instrumentation development. The 16th Symposium on Measuring Techniques in Transonic and Supersonic Flow in Cascades and Turbomachines, Cambridge, UK - September 2002
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. N. R. Atkins, R. W. Ainsworth: Shaft power measurement in a transient turbine test facility. 17th Symposium of Measuring Techniques in Transonic and Supersonic Flow in Cascades and Turbomachines, Stockholm, Sweden, September 2004
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~nra27/papers.html>
+
+1. Turbine Blade Tip Heat Transfer in Low Speed and High Speed Flows — Andrew P. S. Wheeler, Nick R. Atkins, Li He — DOI: 10.1115/1.4002424
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/3/>
+
+1. Novel usage of five-hole probes: Tidal channel turbulence measurements — Young, A., Guion, R., Atkins, N. and Costan, J., — DOI: ~
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/6/>
+
+1. An unsteady pressure probe for the measurement of flow unsteadiness in tidal channels — Young, A., Clark, C., Atkins, N., and Germain, G. — DOI: 10.1109/JOE.2019.2933131 — 2023
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/9/>
 
 ## University of Cambridge — Norman Fleck
 
@@ -5485,23 +7071,549 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Hugh Hunt
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 131건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 131건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 케임브리지 공학과 서버(www3.eng.cam.ac.uk/~hemh1)에 있는 Hugh Hunt 본인 논문 목록 페이지(2014년 10월 기준)에서 심사 학술지·저서 53편과 학회 논문 78편을 옮김. 서신·대중매체·특허 등 28건은 제외했고 목록이 2014년 이후로 갱신되지 않음.
+
+출처: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
 
 출처: <https://www.eng.cam.ac.uk/profiles/hemh1>
 
 출처: <http://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
 
+1. 2014 Coulier, P. and Hunt, H.E.M. "Experimental study of a stiff wave barrier in gelatine", Soil Dynamics and Earthquake Engineering, 66 pp. 459-463
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2014 Hussein, M.F.M., Francois, S., Schevenels, M., Hunt, H.E.M., Talbot, J.P., Degrande, G. "The fictitious force method for efficient calculation of vibration from a tunnel embedded in a multi-layered half-space", Journal of Sound and Vibration, 333(25) pp 6996-7018.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2013 Kuo, K.A. and Hunt, H.E.M., "An efficient model for the dynamic behaviour of a single pile in viscoelastic soil", Journal of Sound and Vibration 332(10):2549-2561.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2013 Kuo, K.A. and Hunt, H.E.M., "Dynamic models of piled foundations", Applied Mechanics Reviews 65(3), ISSN 0003-6900
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Davidson, P., Burgoyne, C.J., Hunt, H.E.M., and Causier, M. "Lifting options for stratospheric aerosol geoengineering: advantages of tethered balloon systems", Philosophical Transactions of The Royal Society A Mathematical Physical and Engineering Sciences 370(1974):4263-4300
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Jones, S., Kuo, K.A., Hussein, M.F.M., and Hunt, H.E.M. "Prediction uncertainties and inaccuracies resulting from common assumptions in modelling vibration from underground railways" Proceedings of the Institution of Mechanical Engineers Part F Journal of Rail and Rapid Transit 226(5):501-512
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Jones, S. and Hunt, H.E.M. "Predicting surface vibration from underground railways through inhomogeneous soil" Journal of Sound and Vibration 331(9) 2055-2069.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Jones, S. and Hunt, H.E.M. "The effect of inclined soil layers on surface vibration from underground railways using the thin-layer method", Journal of Engineering Mechanics 137(12) 887-900.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Kuo, K.A., Hussein, M.F.M., and Hunt, H.E.M. "The Effects of a Second Tunnel on the Propagation of Ground-Borne Vibration from an Underground Railway", Noise and Vibration Mitigation for Rail Transportation Systems, Notes on Numerical Fluid Mechanics and Multidisciplinary Design Volume 118, pp 307-314
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Kuo, K.A., Hussein, M.F.M. and Hunt, H.E.M., "The effect of a twin tunnel on the propagation of ground-borne vibration from an underground railway", Journal of Sound and Vibration, 330(25) pp. 6203-6222
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Jain, S. and Hunt, H.E.M. "A dynamic model to predict the occurrence of skidding in wind-turbine bearings", Journal of Physics: Conf Ser 305(1) 2027
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Jones, S. and Hunt, H.E.M., "The effect of inclined soil layers on surface vibration from underground railways using the thin-layer method", ASCE J. Engineering Mechanics, 137(12):887-900
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Jones, S. and Hunt, H.E.M., "Voids at the tunnel-soil interface for calculation of ground vibration from underground railways", Journal of Sound and Vibration, 330(2) pp. 245-270
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Jones, S., Hussein, M.F.M. and Hunt, H.E.M., "Use of PiP to investigate the effect of a free surface on ground vibration due to underground railways", Acoustics Australia, 38(1) pp. 20-24
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Box, S., Bishop, C.M. and Hunt, H.E.M., "A Stochastic Six-Degree-of-Freedom Flight Simulator for Passively Controlled High Power Rockets", J. Aerospace Engineering 24(1) 31-45
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Talbot, J.P. and Hunt, H.E.M., "On the Performance of Base-Isolated Buildings", Collected Papers in Building Acoustics: Sound Transmission, Edited by: Barry Gibbs et al., Multi-science Publishing, ISBN 978-1-907132-10-0
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Talbot, J.P. and Hunt, H.E.M., "Isolation of Buildings from Rail-tunnel Vibration", Collected Papers in Building Acoustics: Sound Transmission, Edited by: Barry Gibbs et al., Multi-science Publishing, ISBN 978-1-907132-10-0
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Hussein, M.F.M. and Hunt, H.E.M., "A numerical model for calculating vibration due to a harmonic moving load on a floating-slab tracks with discontinuous slabs in an underground railway tunnel". Journal of Sound and Vibration, 321(1-2), pp.363-374.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Hussein, M.F.M., Hunt, H.E.M. "A computationally efficient software application for calculating vibration from underground railways". J. Phys.: Conf. Ser. 181
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2008 Hunt, H.E.M., "Types of Rail Roughness and the Selection of Vibration Isolation Measures", Noise and Vibration Mitigation for Rail Transportation Systems, Springer Berlin, Volume 99/2008, ISBN 978-3-540-74892-2, pp 341-347.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2008 Hussein, M.F.M., Hunt, H.E.M., Rikse, L., Gupta, S., Degrande, G., Talbot, J.P., Francois, S. and Schevenels, M., "Using the PiP Model for Fast Calculation of Vibration from a Railway Tunnel in a Multi-layered Half-Space", Noise and Vibration Mitigation for Rail Transportation Systems, Springer Berlin, Volume 99/2008, ISBN 978-3-540-74892-2, pp 136-142.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Gupta, S., Hussein, M.F.M., Degrande, G., Hunt, H.E.M. and Clouteau, D. "A comparison of two numerical models for the prediction of vibrations from underground railway traffic". Soil Dynamics and Earthquake Engineering 27(7), 608-624
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Hussein, M.F.M. and Hunt, H.E.M., "A numerical model for calculating vibration from a railway tunnel embedded in a full-space". Journal of Sound and Vibration 305(3), 401-431
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Hussein, M.F.M, Gupta, S., Hunt, H.E.M., Degrande, G. and Talbot, J.P. "A computationally efficient model for calculating vibration from a railway tunnel buried in a half-space". International Journal for Numerical Methods in Engineering.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Hunt, H.E.M. and Hussein, M.F.M., "Ground-borne vibration transmission from road and rail systems - Prediction and control". Crocker, M.J., ed. Handbook of Noise and Vibration Control. New York: John Wiley & Sons, pp. 1458-1469
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M and Hunt, H.E.M., "A numerical model for calculating vibration from underground railways", Journal of Sound and Vibration.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Gupta, G., Hussein, M.F.M., Degrande, G., Hunt, H.E.M. and Clouteau, D. "A comparison of prediction models for calculating vibrations from underground railway traffic" Soil Dynamics and Earthquake Engineering, 27(7):608-624
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M and Hunt, H.E.M., "Modelling of floating-slab track with discontinuous slab, part 1: response to oscillating moving loads", J Low Frequency Noise, Vibration and Active Control, 25(1), pp. 23-39.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M and Hunt, H.E.M., "Modelling of floating-slab track with discontinuous slab, part 2: response to moving trains", J Low Frequency Noise, Vibration and Active Control, 25(2), pp. 111-118.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M and Hunt, H.E.M., "Modelling of floating-slab tracks with continuous slabs under oscillating moving loads", J. Sound and Vib., 297(1-2), pp. 37-54.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M and Hunt, H.E.M., "Ground-borne vibration transmission from road and rail systems - Prediction and control", Handbook of noise and vibration control, ed Crocker, John Wiley and Sons. pp.1458 - 1469
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M and Hunt, H.E.M., "A power-flow method for evaluating vibration from underground railways", J Sound and Vib, 293(3-5), pp. 667-679.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Forrest, J.A. and Hunt, H.E.M., "A three-dimensional tunnel model for calculation of train-induced ground vibration", J Sound and Vib, 294(4-5), pp. 678-705.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Forrest, J.A. and Hunt, H.E.M., "Ground vibration generated by trains in underground tunnels", J Sound and Vib, 294(4-5), pp. 706-736.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003 Talbot, J.P. and Hunt, H.E.M., "The effect of side-restraint bearings on the performance of base-isolated buildings", Proc I Mech E. Part C 217, 849-859
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003 Talbot, J.P. and Hunt, H.E.M., "Isolation of buildings from rail tunnel vibration: a review", J. Building Acoustics, Vol 10(3) 177-192
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003 Talbot, J.P. and Hunt, H.E.M., "A computationally efficient piled-foundation model for studying the effects of ground-borne vibration on buildings", Proc I Mech E. Part C 217, 975-989
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003 Talbot, J.P. and Hunt, H.E.M., "A generic model for evaluating the performance of base-isolated buildings", J Low Frequency Noise, Vibration and Active Control, Vol 22(3) 149-160
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2001 Hunt, H.E.M., "Damping of acoustic waves: High damping alloys and inorganic noise absorbing materials", Encyclopedia of Materials: Science and Technology, Elsevier
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2001 Talbot, J.P. and Hunt, H.E.M., "On the performance of base-isolated buildings", Building Acoustics, Vol.7(3) 163-178
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2000 Marwala, T. and Hunt, H.E.M., "Fault detection using pseudo modal energies and modal properties", International Journal of Engineering Simulation 1, 4-10. ISSN: 1468-1137
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1999 Marwala, T and Hunt, H E M, "Fault identification using finite element models and neural networks", Journal of Mechanical Systems and Signal Processing, 13(3), pp475-490.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1997 Hunt, H.E.M., "Settlement of railway track near bridge abutments", Proc Inst. Civil Engrs 123(1), 68-73
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1996 Hunt, H.E.M., "A vibrating pig for measurement of depth of cover and span detection", Pipeline and Gas Journal, Vol. 223, No. 8, pp. 70-71
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1996 Hunt, H.E.M., "Modelling of rail vehicles and track for calculation of ground vibration transmission into buildings"; J Sound and Vib. 193(1) pp185-194.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1995 Hunt, H.E.M., "Prediction of vibration transmission from railways into buildings using models of infinite length; Vehicle System Dynamics Supplement, Vol 24, 234-237.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1993 Brackenbury, J & Hunt, H, "Jumping in springtails: mechanism and dynamics", J Zool, Lond 229, 217-236;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1993 Kopke, U.G. and Hunt, H E M, "Identification of support condition of buried pipes using a vibrating pig" Proc. I. Mech. E. Part E 207, 29-40;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1993 Hunt, H E M, "The mechanical strength of ceramic honeycomb monoliths as determined by simple experiments"; Trans I. Chem E. Part A, Vol 71 (A3), 257-266. Special topic issue on advanced materials;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1991 Newland, D E and Hunt, H E M, "Isolation of buildings from ground vibration: a review of recent progress", Proc I Mech E. Part C 205, 39-52.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1991 Hunt, H E M, "Modelling of road vehicles for calculation of traffic-induced ground vibration as a random process", J Sound and Vib 144(1), 41-51;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1991 Hunt, H E M, "Stochastic modelling of traffic-induced ground vibration", J Sound and Vib 144(1), 53-70;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1991 Hunt, H E M, "Transmission of vibration into vibration-isolated buildings", J Low Frequency Noise and Vibration, Vol 10(3), 72-77;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2014 Verachtert, R., Hunt, H.E.M. and Hussein, M.F.M. "Changes in railway unevenness after the installation of in-track vibration countermeasures", Proceedings of the 9th International Conference On Structural Dynamics, EURODYN 2014
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2014 Hamad, W,I., Hunt, H.E.M., Hussein, M.F.M. and Talbot, J.P. "Tunnel-soil-pile interaction in the prediction of vibration from underground", Proceedings of the 9th International Conference On Structural Dynamics, EURODYN 2014
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2013 Kuo, K.A., Jones, S., Hussein, M.F.M. and Hunt. H.E.M., "Recent developments in the Pipe-in-Pipe model for underground-railway vibration predictions", Proceedings of the 11th International Workshop on Railway Noise, Uddevalla, Sweden;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2013 Hussein M.F.M., Hunt H.E.M., Kuo K.A., Costa P.A. and Barbosa J, "The dynamic effect of a piled-foundation building on an incident vibration field from an underground railway tunnel" 20th International Congress on Sound and Vibration, Bangkok, ICSV2013, 2:1594-1601
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2013 Cosello, H. and Hunt, H.E.M. "Wave dispersion and power flow analysis of an infinite aerofoil-shaped beam" 20th International Congress on Sound and Vibration, Bangkok, ICSV2013, 2:1594-1601
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2013 Kuo K.A., Hunt, H.E.M. and Lister, J.R. "Vibration of pressurised, elastic, spherical shells", 20th International Congress on Sound and Vibration, Bangkok, ICSV2013, 4:3513-3519
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Jain, S., Whiteley, P.E. and Hunt, H.E.M. "Detection of planet bearing faults in wind turbine gearboxes", Proceeding of the International Conference in Noise and Vibration Engineering (ISMA2012). 4361-4372
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Costello, H., Kuo, K.A. and Hunt, H.E.M. "Stability analysis of an aerodynamically shaped high-altitude-balloon tether", Proceeding of the International Conference in Noise and Vibration Engineering (ISMA2012). 3003-3012
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Jain, S., Whiteley, P.E. and Hunt, H.E.M. "Determining vibration signature of a defective planet bearing in a wind turbine epicyclic gearbox", 19th International Congress on Sound and Vibration, Vilnius ICSV2012 4:2722-2729
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Costello, H., Kuo, K.A. and Hunt, H.E.M. "Quantification of the benefits of a streamlined tether for a high-altitude-tethered balloon", 19th International Congress on Sound and Vibration, Vilnius ICSV2012 4:2950-2957
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Kuo, K.A., Woodhouse, J. and Hunt, H.E.M. "The modes of a tethered, spherical balloon", 19th International Congress on Sound and Vibration, Vilnius ICSV2012 1:161-168
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Hunt, H.E.M, Kuo, K.A., Costello, H. and Shaw, R.A. "Vibration of a high-altitude tethered balloon with application to climate engineering", 19th International Congress on Sound and Vibration, Vilnius ICSV2012 1:670-688
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2012 Burgoyne, C.J., Hunt, H.E.M., Davidson, P. and Causier, M.L.T. "Structures for Stratospheric Particle Injection" IASS-IABSE Symposium, London
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Jain, S. and Hunt, H.E.M. "Skidding behaviour of angular contact ball bearings under combined radial and axial loads, and time-varying operating conditions". 38th Leeds-Lyon Symposium on Tribology. Awarded the Maurice Godet Award "Young Scientist Best Contribution".
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 (Invited Keynote Paper) Hunt, H.E.M., Kuo, K.A., Costello, H. and Davidson, P.J., "Tethered aerostats: the dynamic behaviour of an aerodynamic tether with application to geoengineering", Proceedings of EuroDyn, Leuven July 2011
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Jones, S., Kuo, K.A., Hussein, M.F.M. and Hunt, H.E.M., "Prediction inaccuracies and uncertainties associated with common assumptions in modelling vibration from underground railways", Proceedings of EuroDyn, Leuven July 2011
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2011 Jain, S. and Hunt, H.E.M., "Vibration response of a wind-turbine planetary gear set in the presence of a localized planet bearing defect", ASME International Mechanical Engineering Congress and Exposition, IMECE 2011 7(PARTS A AND B):943-952
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Jones, S. and Hunt, H.E.M. "Simulating ground vibration from underground railways through subsiding soil layers", Proceedings of The International Conference on Computing in Civil and Building Engineering, Nottingham, January 2010
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Jones, S. and Hunt, H.E.M. "Inhomogeneous soils and their effect on ground vibration due to underground railways", Proceedings of the 17th International Conference on Sound and Vibration, Cairo, 18-22 July 2010
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Hunt, H.E.M., Hussein, M.F.M, Jones, S. and Kuo, K.A. "Ground-borne vibration from underground railways: Some commonly-made modelling assumptions and their associated inaccuracies and uncertainties" Proceedings of the Institute of Acoustics. 32: 593-600
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Coulier, P., G Degrande, G., K Kuo, K.A. and Hunt, H.E.M. "A comparison of two models for the vibration response of piled foundations to inertial and underground-railway-induced loadings" Proceedings of the 17th International Conference on Sound and Vibration, Cairo, 18-22 July 2010
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Hunt, H.E.M., "Simple, yet puzzling, problems in vibration", ICCCBE Nottingham, April 2010
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2010 Coulier, P., Beckers, M., Kuo, K.A., Hussein, M.F.M., Hunt, H.E.M. and Degrande, G. "Vibrational discomfort in buildings", Transport Research Arena Conference, Brussels 7-11 June 2010
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Kuo, K.A., Hunt, H.E.M., "Axial vibration of piled foundations: a fast-running model". Proceedings of EuroNoise 2009, Edinburgh, Scotland
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Jones, S., Hunt, H.E.M., "Uncertainty in predicting ground vibration from underground railways: the effect of voids around tunnels on the response due to a moving load". Proceedings of EuroNoise 2009, Edinburgh, Scotland
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Jones, S., Hunt, H.E.M. "The effect of inclined soil layers on surface vibration from underground railways using a semi-analytical approach". J. Phys.: Conf. Ser. 181
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009, Kuo, K.A., Hunt, H.E.M. "The role of structural foundations in transmission of vibration from underground railways". Proceedings of ICSV16, Krakow, Poland
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Jones, S., Hunt, H.E.M. "The effect of voids around underground railway tunnels on ground vibration". Proceedings of ICSV16, Krakow, Poland
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Hussein, M.F.M., Hunt. H.E.M., "A software application for calculating vibration due to moving trains in underground railway tunnels". Proceedings of NOVEM 2009, Oxford, UK
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Jones, S., Hunt, H.E.M., "The effect of soil uncertainty on surface vibration due to underground railways: a semi-analytical approach". Proceedings of NOVEM 2009, Oxford, UK
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2009 Kuo, K.A., Hunt, H.E.M., "Back to the future: how dynamic pile models published 30 years ago can be used to answer questions on underground railways". Proceedings of NOVEM 2009, Oxford, UK
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2008 Smith, R and Hunt, H.E.M., "Vibration of bell towers excited by bell ringing - a new approach to analysis", Proceedings of the International Conference on Noise and Vibration Engineering, Leuven, Belgium, 2008.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2008 Jones, S., Hunt, H.E.M., "Effect of inclined soil layers on vibration from underground railways". Proceedings of ISMA 2008, Leuven, Belgium
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2008 Kuo, K.A., Hunt, H.E.M., "'Vibration in piled foundations due to trains in underground railway tunnels". Proceedings of ISMA 2008, Leuven, Belgium
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2008 Kuo, K.A, Jones, S. Hunt, H.E.M., Hussein, M.F.M., "Application of PiP: Vibration of embedded foundations near a railway tunnel". Proceedings of EuroDyn 2008, Southampton, England
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Rikse, L., Hussein, M.F.M., Hunt, H.E.M. and Degrande, G. "A model for calculating vibration from a railway tunnel buried in a full-space including rigid bedrock". 14th International Congress on Sound and Vibration, Cairns, Australia, July 2007.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Hussein, M.F.M and Hunt, H.E.M, "The PiP model, a software for calculating vibration from underground railways", 14th International Congress on Sound and Vibration, Cairns, Australia, July 2007.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 Hussein, M.F.M and Hunt, H.E.M, "Modelling of floating-slab tracks with discontinuous slabs in underground railway tunnels", 14th International Congress on Sound and Vibration, Cairns, Australia, July 2007.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2007 (Invited Keynote Paper) Hunt, H.E.M., "Counter-intuitive Problems in Dynamics and Vibration" ACAM Brisbane Australia
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Gupta, S., Fiala, P., Hussein, M.F.M., Chebli, H., Degrande, G., Auguszinovicz, F., Hunt, H.E.M., and Clouteau, D., "A numerical model for ground-borne vibrations and reradiated noise in buildings from underground railways", ISMA2006 International Conference on Noise and Vibration Engineering, Leuven, Belgium, September 2006.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Gupta, S., Degrande, G., Chebli, H., Clouteau, D., Hussein, M.F.M. and Hunt, H.E.M., "A numerical model for prediction of vibration from underground railways". 7th World Congress on Computational Mechanics (WCCM), Los Angeles, USA, July 2006
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Hussein, M.F.M., Gupta, S., Degrande, G., Talbot, J.P. and Hunt, H.E.M, "An efficient model for calculating vibration from a railway tunnel buried in a half-space", 13th International Congress on Sound and Vibration, Vienna, Austria, July 2006.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2006 Gupta, S., Degrande, G., Othman, R., Clouteau, D., Hussein M.F.M. and Hunt, H.E.M., "A coupled periodic FE-BE model for ground-borne vibrations from underground railways", 3rd European Conference on Computational Mechanics, Lisbon, Portugal, June 2006.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2005 Gupta, S., Hussein, M.F.M., Klein, R. Degrande, G., and Hunt, H.E.M, "A comparison of prediction models for vibrations from underground railway traffic", 12th International Congress on Sound and Vibration, Lisbon, Portugal, 2005
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2005 Hunt, H.E.M, "Variable-mass technology for the reduction of hand-arm vibration in pneumatic tools", 12th International Congress on Sound and Vibration, Lisbon, Portugal, 2005
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2005 Hunt, H.E.M, "Modelling of rail roughness for the evaluation of vibration-isolation measures", 12th International Congress on Sound and Vibration, Lisbon, Portugal, 2005
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2004 Hussein, M.F.M and Hunt, H.E.M, "A power-flow method for evaluating vibration from underground railways", 8th Int. Workshop on Railway Noise, Buxton, UK, 2004, 1, pp. 189-200.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2004 Talbot, J.P., Hunt, H.E.M. and Hussein, M.F.M., "A prediction tool for optimisation of maintenance activity to reduce disturbance due to ground-borne vibration from underground railways", 8th Int. Workshop on Railway Noise, Buxton, UK, 2004, 2, pp. 409-420.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2004 Hussein, M.F.M and Hunt, H.E.M, "Dynamic effect of slab discontinutiy on underground moving trains", 11th International Congress on Sound and Vibration, St Petersburg, 5-8 July 2004
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003 Hussein, M.F.M, Talbot, J.P. and Hunt, H.E.M, "Insertion Loss Models for evaluating the performance of vibration counter-measures for underground railways", 10th International Congress on Sound and Vibration, Stockholm, 7-10 July 2003
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003 Hussein, and Hunt, H.E.M, "An Insertion Loss Model for evaluating the performance of floating-slab track for underground railway tunnels", 10th International Congress on Sound and Vibration, Stockholm, 7-10 July
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2003, Hussein, M.F.M, Talbot, J.P. and Hunt, H.E.M, "Control of Vibration from Underground Rail Traffic", 6th World Congress on Railway Research (WCRR), Edinburgh,UK, September 2003, poster.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2002 Talbot, J.P. and Hunt, H.E.M., "A generic model for evaluating the performance of base-isolated buildings", Tenth International Meeting on Low Frequency Noise and Vibration and its Control, York, UK.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2002 (Invited Keynote Paper) , Hunt, H.E.M., "Ground vibration from man-made sources", Keynote address, 9th International Congress on Sound and Vibration, University of Central Florida, 8-11 July 2002.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2000 Talbot, J.P. and Hunt, H.E.M., "An energy method for assessing the performance of base-isolated structures", NOVEM2000, Lyon Congress Centre, 31 August - 2 September 2000, CDROM
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2000 Hunt, H.E.M., "Floating slab track for vibration reduction: why simple models don't work", Proc. 7th Int Congress on Sound and Vibration, Garmisch-Partenkirchen, July 2000. CDROM
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2000 Hunt, H.E.M., "Base-isolation of buildings: a review", Acoustics 2000: Research into Practice, Ins Acoustics Spring Conference, University of Liverpool, 17-18 April 2000.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2000 Marwala, T. and Hunt, H.E.M., 'Probabilistic fault identification using vibration data and neural networks', Proceedings of the IMAC-XVIII 674-680 (2000), San Antonio, Texas, USA.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 2000 Marwala, T. and Hunt, H.E.M., 'Feasibility of damage detection using vibration data in a population of cylinders', Proceedings of the IMAC-XVIII 1577-1583 (2000), San Antonio, Texas, USA.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1999 Hunt, H E M, 'The effectiveness of floating-slab track for railways in tunnels', London Autorities Rail Impact Forum: Vibrational from railways, 28 September 1999, Ripley Arts Centre.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1999 Forrest, J.A. and Hunt, H.E.M., "Ground vibration due to trains in underground railway tunnels", Proc. 6th Int Congress on Sound and Vibration, Denmark, July 1999. CDROM
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1999 Marwala, T. and Hunt, H.E.M., "Fault identification using a committee of neural networks", Identification in Engineering Systems, Proc 2nd Int. Conf, Swansea March 1999, pp102-111.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1997 Varughese,S., Hunt, H.E.M. and Muhr, A , "Dynamic behaviour of elastomeric railpads", International Conference on Rubbers, Calcutta, Dec 12-14;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1997 Hunt, H.E.M., 'Observations on the performance of vibration-isolated railway track', Proc. 16th ASME Bienniel Conf. on Vibration and Noise, Sacramento September 1997. CDROM
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1997 Hunt, H.E.M. and May, J.E., 'Vibration generated by underground railway trains', Proc. 5th Int Congress on Sound and Vibration, Adelaide.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1996 Hunt, H.E.M., 'Measurement of pipeline support using a vibrating pig'; Proc. 4th Int Congress on Sound and Vibration, St Petersburg.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1996 Hunt, H.E.M. and Newland D.E., 'The effect of variable foundation properties on railway-track vibration'; Proc. 4th Int Congress on Sound and Vibration, St Petersburg.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1996 Hunt, H.E.M., 'Track settlement adjacent to bridge abutments', Vehicle-Infrastructure Interaction, San Diego
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1995 Hunt, H.E.M., 'Monitoring of offshore pipelines using forced transverse vibration: Data analysis'; Proc. 15th ASME Bienniel Conf. on Vibration and Noise, Boston. Vol.3 Part A pp.1373-79
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1995 Hunt, H.E.M., 'Modelling of structures of infinite extent for calculation of vibration transmission'; Proc. Int. Congress MV2, Lyon 5-6 Oct. Vol. 1 pp. 187-99
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1994 Hunt, H.E.M., 'Vibration transmission into base-isolated buildings using the dynamic-stiffness-matrix method'; Proc 3rd Int Congress Air & Structure Borne Sound and Vibration (Int. Sci. Publ.), Montreal, June;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1992 Hunt, H.E.M. and Kopke, U.G., 'A vibrating pig for monitoring the support condition of buried and subsea pipelines', Pipeline Pigging and Integrity Monitoring Conference, Amsterdam, Pipes and Pipelines Int;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1991 Hunt, H E M and Kopke, U G, 'Dynamic condition monitoring of buried gas pipes', Proc. Int. Mech. Eng. Congress Mech'91, IEAust, Sydney July, Conference 6 (Maintenance Engineering) 48-52;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1991 Hunt, H E M, 'Transmission of vibration into vibration-isolated buildings', Proc. Sixth Int. Meeting on Low Frequency Noise and Vibration, Leiden. September 1991;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1990 Hunt, H E M and Cryer, D P, 'Site and laboratory experiments on vibration transmission', Proc. Inst. Acoustics, Vol. 12: Part 7, pp.39-50;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1989 Hunt, H E M, 'Stochastic modelling of vehicles for calculation of ground vibration', Proc. 11th IAVSD-Symposium - The Dynamics of Vehicles on Roads and Tracks, 298-309;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1988 Hunt, H E M, 'Traffic-induced ground vibration', Proc. Inst. Acoustics, vol.10:Part 2, pp.493-500;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
+1. 1987 Hunt, H E M, 'Modelling of traffic-induced ground vibration by random process theory', Proc.Int. Conf. Traffic Effects on Structures and Environment, High Tatras, Czechoslovakia, December, pp.361-366;
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~hemh1/publicat.htm>
+
 ## University of Cambridge — Aylmer Johnson
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학과 프로필에 논문이 없고, 예전 공학설계센터(EDC) 개인 페이지는 사라져 '사람 없음'으로 나옴. 검색에서도 본인 논문 DB 페이지나 연구실 사이트를 찾지 못함.
 
 출처: <https://www.eng.cam.ac.uk/profiles/alj3>
 
@@ -5809,21 +7921,223 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Timos Kipouros
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Engineering Design Centre (member) · 논문·원고 50건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 케임브리지 공학설계센터(EDC)의 Timoleon(Timos) Kipouros 교수 프로필 'Selected Publications' 50편(2008~2024, 분야별 정리)을 옮김. 읽은 도구가 DOI는 빼고 전달함. 페이지에 링크된 학과 논문 DB(research_db)는 열리지 않음.
+
+출처: <https://www-edc.eng.cam.ac.uk/node/79>
 
 출처: <https://www.eng.cam.ac.uk/profiles/tk291>
 
+1. Brahma, A., Panarotto, M., Kipouros, T., Isaksson, O., Andersson, P. and Clarkson, P. J. (2023) Function Driven Assessment of Manufacturing Risks in Concept Generation Stages, ICED23
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Pannunzio, V., Friday, L., Kipouros, T., Clarkson, P. J. and Brayne, C. (2023) Dependency and Structure Modelling for Stakeholder Management: An Example in Landscape Regeneration, DSM 2023
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Panarotto, M., Kipouros, T., Brahma, A., Isaksson, O., Tholin, O. S. and Clarkson, P. J. (2022) Using DSMs in Functionally Driven Explorative Design Experiments – an Automation Approach, DSM 2022
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Georgiades, A., Sharma, S., Kipouros, T. and Savill, A. M. (2017) Predicting and Visualizing Cost Propagation Due to Engineering Design Changes, ICED17
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Raudberget, D., Levandowski, C., Isaksson, O., Kipouros, T., Johanesson, H. and Clarkson, P. J. (2015) Modelling and Assessing Platform Architectures in Pre-embodiment Phases through Set-based Evaluation and Change Propagation, Journal of Aerospace Operations, 3(3-4), 203-221
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Endress, F., Kipouros, T., Buker, T., Wartzack, S. and Clarkson, P. J. (2022) The Value of Information in Clustering Dense Matrices: When and How to Make Use of Information, Proceedings of the Design Society, 2:703-712
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Isaksson, O., Kipouros, T., Martinsson, J., Panarotto, M., Kressin, J., Andersson, P. and Clarkson, P. J. (2021) Multi-domain Design Assessment for Aerospace Components Including Weld Accessibility, ICED21
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Gericke, K., Eckert, C., Campean, F., Clarkson, P. J., Fleming, E., Isaksson, O., Kipouros, T., Kokkolaras, M., Köhler, C., Panarotto, M. and Wilmsen, M. (2020) Supporting Designers: Moving from Method Menagerie to Method Ecosystem, Design Science, 6:e21
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Georgiades, A., Sharma, S., Kipouros, T. and Savill, A. M. (2019) ADOPT: An Augmented Set-based Design Framework with Optimisation, Design Science, 5:e4
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T. and Isaksson, O. (2016) Visual Analytics for Evaluation of Value Impact in Engineering Design, ECCOMAS Congress 2016, 9111
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T. and Isaksson, O. (2014) Integrating Value Assessment Into the Computational Engineering Design Cycle, OPT-i 2014, Paper 3620
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Zarb, D. V., Parks, G. T. and Kipouros, T. (2024) Synergistic Utilization of LLMs for Program Synthesis, GECCO '24 Companion, 539–542
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Spinelli, A. and Kipouros, T. (2024) PDOPT: A Python library for Probabilistic Design space exploration and OPTimisation, Journal of Open Source Software, 9(95), 6110
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Vishwanathan, A., Vio, G., Kipouros, T. and Parks, G. T. (2021) On the effect of boundary condition uncertainty on robust topology optimisation of aerospace structures, Finite Elements in Analysis and Design, 192, 103533
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kontogiannis, S. G., Demange, J., Savill, A. M. and Kipouros, T. (2020) A Comparison Study of Two Multifidelity Methods for Aerodynamic Optimization, Aerospace Science and Technology, 97, 105592
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Munk, D. J., Kipouros, T. and Vio, G. A. (2019) Multi-physics Bi-directional Evolutionary Topology Optimization on GPU-architecture, Engineering with Computers, 35, 1059-1079
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Munk, D. J., Kipouros, T., Vio, G. A., Parks, G. T. and Steven, G. P. (2017) Multiobjective and Multi-physics Topology Optimization Using an Updated Smart Normal Constraint Bi-directional Evolutionary Structural Optimization Method, Structural and Multidisciplinary Optimization, 57, 665-688
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Nguyen, H. A., van Iperen, Z., Raghunath, S., Abramson, D., Kipouros, T. and Somasekharan, S. (2017) Multi-Objective Optimisation in Scientific Workflow, Procedia Computer Science, 108, 1443-1452
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Tsotskas, C., Kipouros, T. and Savill, A. M. (2014) The design and implementation of a GPU-enabled multi-objective tabu-search intended for real world and high-dimensional applications, Procedia Computer Science, 29, 2152-2161
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T., Inselberg, A., Parks, G. T. and Savill, A. M. (2013) Parallel Coordinates in Computational Engineering Design, AIAA-2013-1750
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T. (2012) Stochastic Optimisation in Computational Engineering Design, Advances in Intelligent and Soft Computing, 175, 475-490
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Jaeggi, D. M., Parks, G. T., Kipouros, T. and Clarkson, P. J. (2008) The Development of a Multi-Objective Tabu Search Algorithm for Continuous Optimisation Problems, European Journal of Operational Research, 185(3), 1192-1212
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Moebs, N., Reis, R., Windels, E., Ertman, K., van Woensel, C., Kipouros, T., Westin, M. and Strohmayer, A. (2023) Development of the Initial Certification and Technology Roadmap for the FUTPRINT50 Framework, Journal of Physics: Conference Series, 2526, 012015
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Lopez, D. I., Ghisu, T., Kipouros, T., Shahpar, S. and Wilson, M. (2022) Extending Highly Loaded Axial Fan Operability Range Through Novel Blade Design, ASME Journal of Turbomachinery, 144(12), 121009
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Affonso, W. Jr., Tavares, R. T., Barbosa, F. R., Gandolfi, R., dos Reis, R. J. N., da Silva, C. R. I., Kipouros, T., et al. (2022) System Architectures for Thermal Management of Hybrid-Electric Aircraft - FutPrInt50, Materials Science and Engineering, 1226, 012062
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Pongetti, J., Kipouros, T., Emmanuelli, M., Ahlfeld, R. and Shahpar, S. (2021) Using Autoencoders and Output Consolidation to Improve Machine Learning Models for Turbomachinery Applications, ASME Turbo Expo 2021
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Crescenti, F., Kipouros, T., Munk, D. J. and Savill, A. M. (2021) Generating Minimal Pareto Sets in Multi-Objective Topology Optimisation: An Application to the Wing Box Structural Layout, Structural and Multidisciplinary Optimization, 63, 1119-1134
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Dababneh, O. and Kipouros, T. (2018) Influence of High Fidelity Structural Models on the Predicted Mass of Aircraft Wing Using Design Optimization, Aerospace Science and Technology, 79, 164-173
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Dababneh, O., Kipouros, T. and Whidborne, J. F. (2018) Application of an Efficient Gradient-based Optimisation Strategy for Aircraft Wing Structures, Aerospace, 5(1)
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Munk, D. J., Kipouros, T., Vio, G. A., Steven, G. P. and Parks, G. T. (2017) Topology Optimisation of Micro-fluidic Mixers Considering Fluid-structure Interactions with a Coupled Lattice Boltzmann Algorithm, Journal of Computational Physics, 349, 11-32
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Mazlan, N., Kipouros, T. and Savill, A. M. (2017) Evaluating NOx and CO Emissions of Bio-SPK Fuel Using a Simplified Engine Combustion Model - A Preliminary Study Towards Sustainable Environment, Proc IMechE Part G, 231(5), 859-865
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Ju, Y., Qin, R., Kipouros, T., Parks, G. T. and Zhang, C. (2016) A High-dimensional Design Optimisation Method for Centrifugal Impellers, Proc IMechE Part A, 230(3), 272-288
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Fischer, G. R., Kipouros, T. and Savill, A. M. (2014) Multi-objective Optimisation of Horizontal Axis Wind Turbine Structure and Energy Production Using Aerofoil and Blade Properties as Design Variables, Renewable Energy, 62, 506-515
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Ferraro, G., Kipouros, T., Savill, A. M., Rampurawala, A. and Agostinelli, C. (2014) Propeller-wing Interaction Prediction for Early Design, AIAA-2014-0564
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Trapani, G., Kipouros, T. and Savill, A. M. (2012) The design of multi-element airfoils through multi-objective optimization techniques, CMES, 88(2), 107-140
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T., Pachidis, V., Ghisu, T. and Templalexis, I. (2010) Characterisation of the Uncertainties of the Operating Conditions in Turbomachinery Design, ASME Turbo Expo 2010
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T., Jaeggi, D. M., Dawes, W. N., Parks, G. T., Savill, A. M. and Clarkson, P. J. (2008) Bi-objective Design Optimization for Axial Compressors Using Tabu Search, AIAA Journal, 46(3), 701-711
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Smith, J. N., Yapp, L. and Kipouros, T. (2024) Very Rapid Decarbonization of Primary Care: Could Learning from COVID Pandemic Help Us Prepare?, Family Practice, 41(4), 623–625
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Early, F., Ward, J., Komashie, A., Kipouros, T., Clarkson, P. J. and Fuld, J. (2024) A Systems Approach to Developing User Requirements for Increased Pulmonary Rehabilitation Uptake by COPD Patients, NPJ Primary Care Respiratory Medicine, 34(1), 20
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Golgolnia, T., Kipouros, T., Clarkson, P. J., Marquardt, G. and Kevdzija, M. (2024) Implementing the Model-Based Systems Engineering (MBSE) Approach to Develop an Assessment Framework for Healthcare Facility Design, ICED24
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Pannunzio, V., Komashie, A., Walsh, S., Milne, R., Kipouros, T., Lamé, G., Maier, A., Brayne, C. and Clarkson, P. J. (2024) Exploring Indicators of System-of-Systems Resilience: Outcomes of a Health Systems Design Workshop at an International Conference, Proceedings of the Design Society, 4:2675-2684
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Hackmann, C., Komashie, A., Handley, M., Murdoch, J., Wagner, A. P., et al. (2023) Codesigning a Systemic Discharge Intervention for Inpatient Mental Health Settings (MINDS): A Protocol for Integrating Realist Evaluation and an Engineering-based Systems Approach, BMJ Open, 13:e071272
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Kipouros, T., Chamseddine, I. and Kokkolaras, M. (2022) Using Parallel Coordinates in Optimization of Nano-Particle Drug Delivery, Journal of Biomechanical Engineering, 144(4), 044501
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Bobek, S., Tadeja, S. K., Struski, Ł., Stachura, P., Kipouros, T., Tabor, J., Nalepa, G. J. and Kristensson, P. O. (2022) Virtual Reality-Based Parallel Coordinates Plots Enhanced with Explainable AI and Data-Science Analytics for Decision-Making Processes, Applied Sciences, 12(1), 331
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Tadeja, S. K., Kipouros, T., Lu, Y. and Kristensson, P. O. (2021) Supporting Decision Making in Engineering Design Using Parallel Coordinates in Virtual Reality, AIAA Journal, 59(12), 5332-5346
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Piotrowski, W., Kipouros, T. and Clarkson, P. J. (2019) Enhanced Interactive Parallel Coordinates Using Machine Learning and Uncertainty Propagation for Engineering Design, IEEE e-Science, 339-348
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Tadeja, S. K., Kipouros, T. and Kristensson, P. O. (2019) Exploring Parallel Coordinates Plots in Virtual Reality, CHI EA '19, Paper LBW2617, 1–6
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Nguyen, H. A., Abramson, D., Kipouros, T., Janke, A. and Galloway, G. (2015) WorkWays: Interacting with Scientific Workflows, Concurrency and Computation: Practice and Experience, 27(16), 4377-4397
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Hettenhausen, J., Kipouros, T. and Lewis, A. (2014) A Web-based System for Visualisation-driven Interactive Multi-Objective Optimisation, Procedia Computer Science, 29, 1915-1925
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
+1. Hettenhausen, J., Lewis, A., Randall, M. and Kipouros, T. (2013) Interactive Multi-Objective Particle Swarm Optimisation Using Decision Space Interaction, CEC 2013, 3411-3418
+
+    게시 페이지: <https://www-edc.eng.cam.ac.uk/node/79>
+
 ## University of Cambridge — Robin Langley
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Dynamics and Vibration Research Group (emeritus) · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. 명예교수 프로필과 동역학·진동 연구그룹 사이트에는 논문 목록이 없음. 공학과 논문 DB의 'Publications by Prof. Robin Langley' 페이지(research_db/rsl21)가 공식 목록이지만 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).
 
 출처: <https://www.eng.cam.ac.uk/profiles/rsl21>
 
@@ -6097,21 +8411,21 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — John Miles
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. 공학과·EPRG 프로필에는 논문 목록이 없음. 공학과 논문 DB의 'Publications by Prof. John Miles' 페이지(research_db/jcm91)가 공식 목록이지만 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).
 
 출처: <https://www.eng.cam.ac.uk/profiles/jcm91>
 
 ## University of Cambridge — Ashwin Seshia
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. 공학과 논문 DB에 'Publications by Professor Ashwin Seshia' 공식 페이지(research_db/publications/aas41)가 있지만 클라우드에서 열리지 않음(client_error). 공학과 프로필(node/658)은 503 오류였고, 별도 연구실 사이트는 찾지 못함. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).
 
 출처: <https://www.eng.cam.ac.uk/profiles/aas41>
 
@@ -6119,9 +8433,9 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 케임브리지(2024년 Regius Professor 취임) 쪽 공식 논문 목록은 찾지 못함. 전 소속 MIT LAE 사이트에 논문 목록(19쪽)이 있으나 현재 책임자가 Hansman이고 Barrett은 'Affiliate'로만 표기돼 있어 그의 연구실 목록으로 보지 않음.
 
 출처: <https://www.eng.cam.ac.uk/profiles/srhb2>
 
@@ -6207,13 +8521,131 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Arnold Wilkins
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 29건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 케임브리지 프로필(시각 스트레스 담당 연구교수)에는 논문이 없어, 같은 인물인 에식스대 심리학과 명예교수 공식 프로필(학술지 논문 245편)에서 2022~2026년 29편만 옮김. 케임브리지가 아닌 이전 소속 대학 페이지라는 점에 유의.
+
+출처: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
 
 출처: <https://www.eng.cam.ac.uk/profiles/aw942>
+
+1. Mitcheltree, H., Valentine, C., Hosking, I., Wilkins, A., Sunikka-Blank, M. and Steemers, K., (2026). Investigating visual stress within family and domestic violence refuges in Australia. Frontiers of Architectural Research. 15 (1), 54-69
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. O'Hare, L., Hibbard, PB. and Wilkins, AJ., (2026). Evidence for increased background neural noise in migraine with aura: Hyperactive but not hyperresponsive. Headache: The Journal of Head and Face Pain. 66 (3), 615-632
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Matsumoto, J., Morita, A., Wilkins, AJ. and Yoshimoto, S., (2026). Effect of cone-opponent modulation on visual discomfort from chromatic flicker. Vision Research. 238, 108715-108715
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Fisher, RS., Wilkins, A., Takahashi, Y., Thio, LL., Acharya, J., Alkhaldi, M., Baumer, FM., Beran, RG., Craiu, D., French, J., Mirza, N., Parisi, P., Solodar, J., Szaflarski, JP., Tolchin, B. and Trenite, DK., (2026). Visually‐provoked seizures: Consensus of the Epilepsy Foundation Working Group. Epilepsia. 67 (2), 565-581
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Ramsahye, ZN., Allen, PM., Thomas, NJ., Wilkins, AJ., Evans, BJW. and Gilchrist, JM., (2026). The ARUTIS Study (Anglia Ruskin University Trial of the Intuitive System): a single-centre, double-masked randomised controlled crossover trial of precision tinted lenses for visual stress: study protocol for a randomised controlled trial. Trials. 27 (1), 61-
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Valentine, C., Hosking, I., Wilkins, AJ., Mitcheltree, H., Smith, C., Butters, E. and Penacchio, O., (2026). Impact of Architecture Façade Design on Neurophysiological Stress Using Functional Near-Infrared Spectroscopy and Heart Rate Variability. Buildings. 16 (4), 885-885
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Fisher, R., Takahashi, Y., Szaflarski, J., Baumer, FM., Thio, LL., Parisi, P., French, J., Tolchin, B., Trenite, DK. and Wilkins, A., (2026). Response: Lenses protecting against photosensitivity violate international driving regulations. Epilepsia. 67 (4), 2038-2040
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Kasteleijn-Nolst Trenite, D., Sourbron, J. and Wilkins, A., (2026). Contact lenses in sunflower syndrome: efficacy, tolerability and future directions?. Epilepsy & Behavior. 180, 111014-111014
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Hibbard, PB., Allen, P., Asher, JM., Batey, K., Burke, B., Braithwaite, JJ., Cole, GG., Dow, C., Evans, BJW., Franklin, A., Haigh, SM., Hemphälä, H., Hosking, I., Keyes, A., Lee, C-S., Leonards, U., Manning, C., Maule, J., Miller, N., Monet, K., O'Hare, L., Penacchio, O., Plant, GT., Powell, G., Price, A., Schofield, AJ., Slouka, M., Sumner, P., Valentine, C., Wilcockson, T., Yoshimoto, S. and Wilkins, AJ., (2026). A Cerebral Basis for Visual Discomfort and Visual Stress. Vision. 10 (2), 34-34
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Tartarini, F., Chong, A., Cheung, T., Jay, O., Kent, MG., Li, J., Lipczynska, A., Mahdavi, A., Pasut, W., Popiolek, Z., Raftery, P., Ravanelli, N., Taber, C., Tham, KW., Wilkins, AJ. and Schiavon, S., (2026). Ten questions concerning air movement as a primary cooling strategy: "Fan-first" cooling. Building and Environment. 305, 115218-115218
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Wilkins, AJ., (2025). Re: efficacy of coloured lenses for patients diagnosed with visual stress. Clinical and Experimental Optometry. 108 (2), 223-224
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Kent, MG., Ko, WH., Konstantzos, I., Schiavon, S., MacNaughton, P. and Wilkins, AJ., (2025). The design of window shades and fenestration for view clarity. Lighting Research & Technology. 57 (6-7), 553-578
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Kasteleijn-Nolst Trenité, D., Acharya, J., Baumer, FM., Beran, R., Craiu, D., French, J., Parisi, P., Solodar, J., Szaflarski, JP., Takahashi, Y., Thio, LL., Tolchin, B., Wilkins, A. and Fisher, RS., (2025). Frequently asked questions and answers on Visually-Provoked (Photosensitive) epilepsy. Epilepsy & Behavior Reports. 30, 100753-100753
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Wilkins, AJ., (2025). A neurological basis for visual stress and its treatment with coloured filters. Vision Research. 231, 108615-108615
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Valentine, C., Wilkins, AJ., Mitcheltree, H., Penacchio, O., Beckles, B. and Hosking, I., (2025). Visual Discomfort in the Built Environment: Leveraging Generative AI and Computational Analysis to Evaluate Predicted Visual Stress in Architectural Façades. Buildings. 15 (13), 2208-2208
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Wilkins, A., (2025). Visual discomfort, neural inefficiency and the cortical haemodynamic response. Academia Biology. 3 (1)
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. McDuff, K., Bhéreur, A., Kadakia, Z., Corrales-Medina, VF., Gross, DP., Janaudis-Ferreira, T., Lam, G., Naik, H., Paterson, TSE., Sanchez-Ramirez, DC., Sasseville, M., Sekar, A., Vohra, S., Bayley, M., Birch, S., Busse, JW., Cameron, JI., Kaup, C., Cheung, A., Churchill, K., Edgell, H., Goulding, S., Hamilton, C., Jaglal, S., Kumar, P., Levin, A., Munblit, D., Naye, F., O'Hara, M., Plaismond, J., Rutledge, M., Supper, J-MW., Quinn, K., Wasilewski, MB., Wilkins, A. and O'Brien, KK., (2025). Establishing a framework of measurement for use in Long COVID research and practice: protocol for a scoping review involving evidence review and consultation. BMJ Open. 15 (9), e094497-e094497
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Veitch, JA., Van Roon, P., D'Angiulli, A., Wilkins, A., Lehman, B., Burns, GJ. and Dikel, EE., (2024). Effects of Temporal Light Modulation on Cognitive Performance,Eye Movements, and Brain Function. LEUKOS. 20 (1), 67-106
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Gal, E., Gispets, J., Wilkins, A., Zyroff, M., Netanya, E. and Gantz, L., (2024). Assessment of a Clinical Test for Detection of Alteration in Visual Perception Due to Astigmatism. Clinical Ophthalmology. Volume 18, 723-733
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Gantz, L., Gispets, J., Wilkins, A. and Gal, E., (2024). Response to Optimizing the Wilkins Egg and Ball Test: Overcoming Limitations for Accurate Astigmatism Detection [Response To Letter]. Clinical Ophthalmology. Volume 18, 1049-1051
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Laycox, CA., Thompson, R., Haggerty, JA., Wilkins, AJ. and Haigh, SM., (2024). Flicker and reading speed: Effects on individuals with visual sensitivity. Perception. 53 (8), 512-528
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Hui, CL-M., Wong, SM-Y., Yu, TY-T., Lau, TT-Y., Choi, O., Tsang, S., Suen, Y-N., Lam, BY-H., Wong, CS-M., Lui, SS-Y., Chan, K-T., Wong, MT-H., Wong, GH-Y., Chan, SK-W., Lee, EH-M., Chang, W-C., Wilkins, A. and Chen, EY-H., (2023). Visual-stress-related cortical excitability as a prospective marker for symptoms of depression and anxiety in young people. European Archives of Psychiatry and Clinical Neuroscience. 273 (5), 1051-1060
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Wilkins, A., (2023). Book Review: Understanding Glare in Exterior Lighting, Display and Related Applications by Bullough J. Perception. 52 (2), 146-147
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Penacchio, O., Otazu, X., Wilkins, AJ. and Haigh, SM., (2023). A mechanistic account of visual discomfort. Frontiers in Neuroscience. 17, 1200661-
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Wong, SMY., Tang, EYH., Hui, CLM., Suen, YN., Chan, SKW., Lee, EHM., Chan, KT., Wong, MTH., Wilkins, AJ. and Chen, EYH., (2023). Excessive fear of clusters of holes, its interaction with stressful life events and the association with anxiety and depressive symptoms: large epidemiological study of young people in Hong Kong. BJPsych Open. 9 (5), e151-
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Zhao, Y., Wei, Y., Wang, Y., So, RHY., Chan, CCH., Cheung, RTF. and Wilkins, A., (2023). Identification of the human cerebral cortical hemodynamic response to passive whole-body movements using near-infrared spectroscopy. Frontiers in Neurology. 14, 1280015-
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Fisher, RS., Acharya, JN., Baumer, FM., French, JA., Parisi, P., Solodar, JH., Szaflarski, JP., Thio, LL., Tolchin, B., Wilkins, AJ. and Kasteleijn‐Nolst Trenité, D., (2022). Visually sensitive seizures: An updated review by the Epilepsy Foundation. Epilepsia. 63 (4), 739-768
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Wilkins, AJ., Evans, BJW. and Plant, GT., (2022). Potential Uses for Precision Tinted Lenses in a Neurology Clinic. US Neurology. 18 (2), 93-93
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
+
+1. Evans, BJW. and Wilkins, AJ., (2022). Pick of the posts. Optician. 266 (6872), 4-4
+
+    게시 페이지: <https://www.essex.ac.uk/people/WILKI51608/Arnold-Wilkins>
 
 ## University of Cambridge — Jim Woodhouse
 
@@ -6299,43 +8731,379 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Tim Minshall
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Centre for Technology Management (CTM), Institute for Manufacturing · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). Minshall 교수(IfM 소장) 프로필은 ORCID로만 연결되어, 소속 기술경영센터(CTM)의 2015~2016년 연구논문 목록에서 Minshall이 저자인 9건(중복 표기 1건 포함)을 옮김. 최근 논문은 공식 페이지에서 찾지 못함.
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/thwm100>
 
+1. Ford, S., L. Mortara and T. Minshall, (2016), 'The Emergence of Additive Manufacturing: Introduction to the Special Issue,' Technological Forecasting & Social Change 102 (January 2016): 156-159.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Ahn, J. M., Y. Ju, T. H. Moon, T. Minshall, D. Probert, S. Y. Sohn and L. Mortara (2016). "Beyond absorptive capacity in open innovation process: the relationships between openness, capacities and firm performance." Technology Analysis and Strategic Management 28(9): 1009-1028.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Zhou, Y., G. Xu, T. H. W. Minshall and P. Liu, (2015), 'How do public demonstration projects promote green-manufacturing technologies to massive SMEs: A case study in China', Sustainable Development 23: 217-231.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Minshall, T., L. Mortara and T. Ulrichsen, (2015), 'University-industry partnerships and open innovation implementation: Experiences from Cambridge', 2nd World Open Innovation Conference 19-20th November 2015. Santa Clara, CA.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Lee, K., M. J. Platts and T. Minshall, (2015). 'Explorations of Evidence-based Policymaking (EBPM) for Reconciling Science and Policy: Developing a Conceptual Framework for Improved Understanding of EBPM in Wind Industry Emergence', Science, Technology and Innovation Policy Review 6(2): 146-173.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Joon Mo Ahn, Tim Minshall, Letizia Mortara., 'Open innovation: a new classification and its impact on firm performance in innovative SMEs', Journal of Innovation Management 3, 2 (2015) 33-54.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Ford, S.J. and Minshall, T. (2015), 'Defining the Research Agenda for 3D Printing-Enabled Re-Distributed Manufacturing', In: Umeda, S., Nakano, M., Mizuyama, H., Hibino, H., Kiritsis, D., von Cieminski, G. (Eds.), Advances in Production Management Systems: Innovative Production Management Towards Sustainable Growth, Volume 460 of the series IFIP Advances in Information and Communication Technology, pp. 156-164.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Thiesse, Frederic., Wirth, Wirth., Kemper, Hans-Georg., Moisa, Michelle., Morar, Dominik., Lasi, Heiner., Piller, Frank., Buxmann, Peter., Mortara, Letizia., Ford, Simon. & Minshall, Tim., (2015), 'Economic Implications of Additive Manufacturing and the Contribution of MIS', Business & Information Systems Engineering, DOI: 10.1007/s12599-015-0374-4.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Ahn, J. M., T. Minshall, and L. Mortara. 2015. "Open innovation: a new classification and its impact on firm performance in innovative SMEs." Journal of Innovation Management 3 (2):33-54.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
 ## University of Cambridge — Thomas Bohne
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cyber-Human Lab (Head), Institute for Manufacturing · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. IfM 프로필(Cyber-Human Lab 연구실장)에는 논문 목록과 연구실 사이트 링크가 없고, 연구실 자체 사이트도 찾지 못함. 공학과 논문 DB에 'Publications by Dr Thomas Bohne' 페이지(research_db/tmb35)가 있으나 이 환경에서 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).
 
 출처: <https://www.eng.cam.ac.uk/profiles/tmb35>
 
 ## University of Cambridge — Alexandra Brintrup
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Supply Chain AI Lab · 논문·원고 74건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 74건을 옮김(화면 문구 기준, 사람 검수 전). IfM(케임브리지 제조연구소)의 Supply Chain AI Lab 논문 페이지에서 2018~2023년 74편 전부를 옮김. 연구실 홈은 Brintrup 교수를 문의 담당자로 적고 있고, 구성원 중 직급이 가장 높음. 2024년 이후 논문은 페이지에 없음.
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/ab702>
 
 출처: <https://www.ifm.eng.cam.ac.uk/people/ab702/>
 
+1. Pichler A., Diem C., Brintrup A., Lafond F., Magerman G., Buiten G., Choi T.Y., Carvalho V., Farmer J.D, Building an alliance to map global supply networks: New firm-level data can inform policy-making, Science 382:6668
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Zheng G., Kong L., Brintrup A. (2023), Federated Machine Learning for Privacy Preserving Collective Supply Chain Risk Prediction, International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kosasih E., Papadakis E., Baryannis G., Brintrup A. (2023) Explainable Artificial Intelligence in Supply Chain Management: A Systematic Review of Neurosymbolic Approaches, International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kong L., Zheng G., Brintrup A. (2023) A Federated Machine Learning Approach for Order-level Risk Prediction in Supply Chain Financing, International Journal of Production Economics
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Proselkov Y., Zhang J., Liming X., Hofmann E., Choi T.Y., Rogers D., Brintrup A. (2023), Financial ripple effect in complex adaptive supply networks: an agent based model, International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Foster J., Brintrup A. (2023) Aiding food security and sustainability efforts through graph neural network-based consumer food ingredient detection and substitution, Scientific Reports
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Mak S., Xu L., Pearce T., Ostroumov M., Brintrup A. (2023) Fair collaborative vehicle routing: a deep multi-agent reinforcement learning approach, Transportation Research Part C: Emerging Technologies, 157, p.104376
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Kosasih E., Schaeffer P., Zheng G., Demirel G., MacCarthy (2023) Digital Supply Chain Surveillance using Artificial Intelligence: Definitions, Opportunities and Risks, International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Schoepf, Stefan, Jack Foster, and Alexandra Brintrup. Identifying contributors to supply chain outcomes in a multi-echelon setting: a decentralised approach. ECML PKDD AI4M: AI for Manufacturing Workshop (2023).
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Xu L, Proselkov Y, Schoepf S, Minarsch D, Minaricova M, Brintrup A. Implementation of Autonomous Supply Chains for Digital Twinning: a Multi-Agent Approach. IFAC World Congress 2023, Japan.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Chauhan V.K., Mak S., Alomari M., Casassa L., Parlikad A., Brintrup A. (2023) Real-time large-scale multi-tier supplier selection and order assignments with penalty and dual-sourcing, Computers and Industrial Engineering
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Chauhan, V.K., Alomari, M., Arney, J., Parlikad, A.K. and Brintrup, A. (2023) Exploitation of material consolidation trade-offs in a multi-tier complex supply networks, Supply Chain Analytics
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Foster, Jack, Stefan Schoepf, and Alexandra Brintrup (2023). Fast Machine Unlearning Without Retraining Through Selective Synaptic Dampening.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Mak, S., Pearce, T., Macfarlane, M., Xu, L., Ostroumov, M., & Brintrup, A. (2023 - forthcoming). Cooperative Logistics: Can Artificial Intelligence Enable Trustworthy Cooperation at Scale? NeurIPS 2023 Workshop on Computational Sustainability: Pitfalls and Promises from Theory to Deployment. NeurIPS 2023, New Orleans, Louisiana, United States.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Foster, Jack, and Alexandra Brintrup (2023). Towards Robust Continual Learning with Bayesian Adaptive Moment Regularization.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Zhou H., Parlikad A., Brintrup A. (2023), Data-driven maintenance priority recommendations for civil aircraft engine fleets using reliability-based bivariate cluster analysis, Quality Engineering
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Chauhan, V.K., Ledwoch, A., Brintrup, A., Herrera, M., Giannikas, V., Stojkovic, G. and Mcfarlane, D., (2023). Network science approach for identifying disruptive elements of an airline. Data Science and Management.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Steinberg, F., Burggräf, P., Wagner, J., Heinbach, B., Saßmannshausen, T. and Brintrup, A., (2023). A novel machine learning model for predicting late supplier deliveries of low-volume-high-variety products with application in a German machinery industry. Supply Chain Analytics.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Schoepf, S., Mak, S., Senoner, J., Xu, L., Torbjörn, N. and Brintrup, A., 2023. Unlocking Carbon Reduction Potential with Reinforcement Learning for the Three-Dimensional Loading Capacitated Vehicle Routing Problem, IJCAI, Search and Planning with Complex Objectives Workshop
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Mak, Stephen, Kyle Mana, Parisa Zehtabi, Michael Cashmore, Daniele Magazzeni, and Manuela Veloso. 2023. Towards Accelerating Benders Decomposition via Reinforcement Learning Surrogate Models, In International Conference on Machine Learning (ICML): Workshop on Sampling and Optimization in Discrete Space
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Cipolina-Kun, Lucia, Ignacio Carlucho, Stephen Mak, Kalesha Bullard, Vahid Yazdanpanah, Enrico Gerding, and Sebastian Stein. 2023. Theoretical Principles of Multi-Agent Reinforcement Learning for Coalitional Bargaining Games. In International Conference on Learning Representations (ICLR)
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Xu, L., Mak, S., Schoepf, S., Ostroumov, M., & Brintrup, A. (2023). AgentChat: Multi-Agent Collaborative Logistics for Carbon Reduction
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Sharma, A., Kosasih, E., Zhang, J., Brintrup, A. and Calinescu, A., 2022. Digital twins: State of the art theory and practice, challenges, and open research questions. Journal of Industrial Information Integration, p.100383.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Giannikas, V., Ledwoch, A., Stojkovic, G., Costas, P., Brintrup, A., Al-Ali, A.A.S., Chauhan, V.K. and McFarlane, D., (2022). A data-driven method to assess the causes and impact of delay propagation in air transportation systems. Transportation Research Part C: Emerging Technologies, 143, p.103862.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kosasih, E.E., Margaroli, F., Gelli, S., Aziz, A., Wildgoose, N. and Brintrup, A., (2022). Towards knowledge graph reasoning for supply chain risk management using graph neural networks. International Journal of Production Research, pp.1-17.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Bang Xiang Yong, Alexandra Brintrup, (2022), Do Autoencoders need a bottleneck for anomaly detection? IEEE Access
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Bang Xiang Yong, Alexandra Brintrup, (2022) Bayesian autoencoders with uncertainty quantification: Towards trustworthy anomaly detection, Expert Systems with Applications, Volume 209:118196
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Bang Xiang Yong, Alexandra Brintrup, (2022) Coalitional Bayesian autoencoders: Towards explainable unsupervised deep learning with applications to condition monitoring under covariate shift, Applied Soft Computing 123, 108912
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Zhou H., Genez-Lopez T., Parlikad A., Brintrup A. (2022), A decomposition algorithm for competing risk analysis, Reliability Analysis
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Petchrompo S., Coit D.W., Brintrup A., Wannakrairot A., Parlikad A (2022) A review of Pareto pruning methods for multi-objective optimization, Computers & Industrial Engineering
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Wang, Tao, Peng, Brintrup, Kosasih, Lu, Tang, Hu (2022) Dynamic Inventory Replenishment Strategy for Aerospace Manufacturing Supply Chain: Combining Reinforcement Learning and Multi-agent Simulation, International Journal of Production Research.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brockmann, N., Kosasih, E., Margaroli, F., Gelli, S., Aziz, A., Wildgoose, N. and Brintrup, A., 2022. Supply Chain Link Prediction on an Uncertain Knowledge Graph, ACM SIGKDD Explorations Newsletter
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kosasih E., Brintrup A. (2022), Reinforcement learning for safety stock optimisation, IFAC/MIM, Nantes, June
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Proselkov Y., Herrera M., Hernandez M.P., Parlikad A.K., Brintrup A. (2022), The Value of Information for Dynamic Decentralised Criticality Computation, IMS/IFAC
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Kosasih E., (2022), Digital Supply Chain Surveillance, IFAC/MIM, Nantes, June
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Tang W., Brintrup A. (2022) Distributed Manufacturing for Digital Supply Chain: a brief review and future challenges, IFIP APMS
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Peng T., Brintrup A. (2022) Dynamic job shop scheduling based on order remaining completion time prediction, IFIP APMS
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Xu L., Mak S., Brintrup A. (2021) Will Bots Take over the Supply Chain? A review of agent based approaches, International Journal of Production Economics
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kosasih E., Brintrup A. (2021), Supply Chain Link Prediction with Machine Learning: A Graph Neural Network approach, International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Andrade J., Brintrup A., Salonitis K., (2021) Key enablers for the evolution of aerospace ecosystems, Journal of Aerospace Technology and Management
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kim, T., Kipouros, T., Brintrup, A., Farnfield, J. and Di Pasquale, D., (2021). Optimisation of Aero-Manufacturing Characteristics of Aircraft Ribs, The Aeronautical Journal, doi: 10.1017/aer.2016.1
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Mak, S., Xu L.,Pearce T., Ostromouv M, Brintrup A. (2021), Coalitional Bargaining via Reinforcement Learning: An Application to Collaborative Vehicle Routing, NeurIPS
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Aziz A., Kosasih E., Brintrup A. (2021) Graph Representation Learning for Predicting Hidden Links in Supply Chain Networks, International Conference on Machine Learning (ICML)
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce T., Brintrup A., Zhu J. (2021), Understanding Softmax Confidence and Uncertainty, Uncertainty in AI (UAI)
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Zhou H., Brintrup A., Parlikad A. (2021) Module Failure Feature Detection by Cluster Analysis for Fleets of Civil Aircraft Engines, INCOM/IFAC
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Fathy, Y., Jaber, M. and Brintrup, A., (2020). Learning with imbalanced data in smart manufacturing: A comparative analysis. IEEE Access, 9, pp.2734-2757.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Arora S., Brintrup A. (2021), An empirical study of large-scale supply network effects on firm performance, Applied Network Science
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Kumar V., Perera S., Brintrup A. (2020) The relationship between nested patterns and the ripple effect in complex supply networks, International Journal of Production Economics
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Andrade J. L., Salonitis K., Brintrup A. (2020), Analysing the evolution of aerospace ecosystem development, PLOS ONE
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Wichmann P., Brintrup A., Baker S., Woodall P., McFarlane D. (2020), Towards automatically generating supply chain maps from text using Deep Learning, International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce T., Foong A. Y. K., Brintrup, A. (2020), Structured Weight Priors for Convolutional Neural Networks, International Conference on Machine Learning (ICML)
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Yong B.X., Fathy Y., Brintrup A.(2020), Uncertainty of Likelihood Estimation with Bayesian Autoencoder for Anomaly Detection, International Conference on Machine Learning (ICML)
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Proselkov Y., Herera M., Parlikad A., Brintrup A. (2020), Distributed Dynamic Measures of Criticality for Telecommunication Networks , SOHOMA/IFAC.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Yong B.X., Fathy Y., Brintrup A.(2020), Development of a Bayesian Autoencoder for detecting drift in product quality prediction, IEEE Metrology for Industry 4.0 and IoT .
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce T., Zaki, M., Brintrup, A. (2020),Uncertainty in Neural Networks: Approximately Bayesian Ensembling, 23rd International Conference on Artificial Intelligence and Statistics (AI-STATS), June 3 - 5, 2020 Palermo, Sicily, Italy.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Pak J., Woodall P., Wichmann P., McFarlane D., Supply chain data analytics for predicting supplier disruptions: a case study in complex asset manufacturing (2019), International Journal of Production Research
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Wang, G., Ledwoch, A., Hasani, R.M., Grosu, R. and Brintrup, A., 2019. A generative neural network model for the quality prediction of work in progress products. Applied Soft Computing, 85, p.105683.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Ledwoch A. (2018), Supply network science: Emergence of a new perspective on a classical field, Chaos 28(3):033120
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Wichmann P., Woodall P., McFarlane D., Krechel W., Nicks E., (2018) Predicting hidden links in supply networks, Complexity.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Perera S. (2019), Identifying Interdependencies in Outsourcing Networks, IEEE Graph Computing, September 2019, California, US
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., A framework for conceptualising Artificial Intelligence in the Supply Chain, Production and Operations Management (POMS), September 2019, Brighton, UK.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce, T., Tsuchida, R., Zaki, M., Brintrup, A., & Neely, A. (2019). Expressive Priors in Bayesian Neural Networks: Kernel Combinations and Periodic Functions. In Proceedings of the 35th conference on Uncertainty in Artificial Intelligence, UAI. https://arxiv.org/abs/1905.06076
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Yong X. B., Brintrup A. (2019), An agent-based consensus approach to uncertainty measurement in manufacturing, SOHOMA/IFAC.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce T., Zaki M., Neely A., Brintrup A. (2019), Uncertainty in neural networks: Bayesian Ensembling, The 22nd International Conference on Artificial Intelligence and Statistics, April 2019, Okinawa, Japan.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce, T., Zaki, M., Brintrup, A., Neely, A. (2019). Representing Uncertainty in Biological and Artificial Neural Networks. Artificial & Biological Cognition, 7th Cambridge Neuroscience Symposium.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Ledwoch A., Brintrup A. (2018), The moderating impact of topology on supply chain risk mitigation, International Journal of Production Economics.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Puchkova A. (2018), An Optimisation Framework for Incorporating Reliability Data in Complex Supply Networks, Applied Network Science.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Ledwoch A., Brintrup A. (2017), Systemic Risk Assessment in Complex Supply Networks, IEEE Systems Journal.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Brintrup A., Barros J., Ledwoch A. (2017), Topological analysis of robustness in the global automotive industry, Logistics Research.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Aristodemou L., Tietze F., Brintrup A., Deeble S. (2018), Early Stage Technology Strategic Decision Making: a machine learning approach using Intellectual Property Analytics, Conference: R&D Management Conference 2018, Milan, Italy.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Pearce T., Zaki M., Neely A., Brintrup A.(2018), High quality prediction intervals for deep learning: A distribution free objective function, 35th Int. Conf. on Machine Learning (ICML), July 2018.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Luna Andrade J.J., Salonitis K., Brintrup A.(2018), Evolution of aerospace ecosystems applying network science, 8th International Conference on Operations and Supply Chain Management (OSCM). 9th – 12th September 2018, Cranfield, UK
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. Wichmann P., Srinivasan R., Baker S., Woodall P., Brintrup A., McFarlane D.(2018), Who is behind the curtain? A data mining approach to detect hidden members of supply networks , INCOM/IFAC
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
+1. McFarlane D., Srinivasan R., Puchkova A., Thorne A., Brintrup A., A maturity framework for operational resilience and its application for production control (2018), in Service Orientation in Holonic and Multi-Agent Manufacturing (SOHOMA), February 2018, pp. 51-62
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/publications/>
+
 ## University of Cambridge — Ronan Daly
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Fluids in Advanced Manufacturing (FIAM), Institute for Manufacturing · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. IfM 프로필과 FIAM 그룹 사이트 모두 논문 목록이 없음. 공학과 논문 DB에 'Publications by Dr Ronan Daly' 페이지(research_db/rd439)가 있으나 이 DB 서버는 이 환경에서 모두 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).
 
 출처: <https://www.eng.cam.ac.uk/profiles/rd439>
 
@@ -6343,33 +9111,125 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Michael De Volder
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+NanoManufacturing group · 논문·원고 3건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). De Volder 교수의 NanoManufacturing 그룹 사이트는 논문 목록을 Google Scholar로만 연결함. 같은 사이트 'Cover Articles' 페이지에서 본인 논문 3편(2010~2013)만 옮겼고, 나머지 3건은 그룹을 다룬 언론·잡지 기사라 제외. 공학과 논문 DB 페이지(research_db/mfld2)는 존재하지만 이 환경에서 열리지 않음.
+
+출처: <https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers>
 
 출처: <https://www.eng.cam.ac.uk/profiles/mfld2>
 
 출처: <http://www.ifm.eng.cam.ac.uk/people/mfld2/>
 
+1. Michael De Volder, Sameh H. Tawfick, Sei Jin Park, Davor Copic, Zhouzhou Zhao, Wei Lu, A. John Hart, Diverse 3D Microarchitectures Made by Capillary Forming of Carbon Nanotubes, Advanced Materials, 22 (39), pages 4384–4389, 2010.
+
+    게시 페이지: <https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers>
+
+1. Michaël F. L. De Volder, Sameh Tawfick, Sei Jin Park, A. John Hart, Corrugated Carbon Nanotube Microstructures with Geometrically Tunable Compliance, ACS Nano, 5 (9), pp 7310–7317, 2011.
+
+    게시 페이지: <https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers>
+
+1. Michael De Volder, A. John Hart, Angewandte Chemie, Engineering Hierarchical Nanostructures by Elastocapillary Self-Assembly, 52 (9), p. 2412–2425, 2013.
+
+    게시 페이지: <https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers>
+
 ## University of Cambridge — Cyrille Dunant
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Use Less group (member; group led by Prof. Julian Allwood) · 논문·원고 19건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 프로필이 연결한 ORCID 기록에서 논문 19건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Cambridge 공학과 프로필의 'Publications' 링크가 가리키는 ORCID 기록(자바스크립트, 48건)을 브라우저로 열어 앞쪽 19건을 옮김. ORCID는 본인이 관리하는 기록이며 학과 프로필이 공식 논문 목록으로 연결함. 일부 수집.
+
+출처: <https://orcid.org/0000-0001-5176-4439>
 
 출처: <https://www.eng.cam.ac.uk/profiles/cfd30>
+
+1. James Walsh; Cyrille Dunant. Hierarchical enumeration of factory configurations from reaction pathways. Computers & Chemical Engineering, 2026-10, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Rohit Prajapati; Shiju Joseph; Patricio A. Burdiles; Julian M. Allwood; Cyrille F. Dunant. Recovered cement paste for recycling and production of cement in different countries. Resources, Conservation and Recycling, 2026-01, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Cyrille Dunant; Hisham Hafez; Alastair T. M. Marsh; Sabbie A. Miller; Martin Röck; Wolfram Schmidt; Karen L. Scrivener; Franco Zunino. Timely deployment of best-in-class technologies to enable development and decarbonise construction. Nature Communications, 2025-12-24, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Cyrille F. Dunant. What is the embodied CO 2 cost of getting building design wrong?. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 2024-12-02, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Cyrille F. Dunant; Julian M. Allwood. What investments in material production are needed to achieve net-zero construction in the UK by 2050?. Journal of Cleaner Production, 2024-07, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Cyrille F. Dunant; Shiju Joseph; Rohit Prajapati; Julian M. Allwood. Electric recycling of Portland cement at scale. Nature, 2024-05-30, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Wenbin Zhou; Christopher J. Cleaver; Cyrille F. Dunant; Julian M. Allwood; Jianguo Lin. Cost, range anxiety and future electricity supply: A review of how today's technology trends may influence the future uptake of BEVs. Renewable and Sustainable Energy Reviews, 2023-03, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Michał P. Drewniok; Cyrille F. Dunant; Julian M. Allwood; Tim Ibell; Will Hawkins. Modelling the embodied carbon cost of UK domestic building construction: Today to 2050. Ecological Economics, 2023-03, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Y. Kawabata; C. Dunant; S. Nakamura; K. Yamada; T. Kawakami. Effects of temperature on expansion of concrete due to the alkali-silica reaction: A simplified numerical approach. Materiales de Construcción, 2022-04-26, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Cyrille F. Dunant; Trishla Shah; Michał P. Drewniok; Matteo Craglia; Jonathan M. Cullen. A new method to estimate the lifetime of long‐life product categories. Journal of Industrial Ecology, 2021-04, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Dunant, C.F.; Granja, J.; Muller, A.; Azenha, M.; Scrivener, K.L.. Microstructural simulation and measurement of elastic modulus evolution of hydrating cement pastes. Cement and Concrete Research, 2020, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Dunant, C.F.; Skelton, A.C.H.; Drewniok, M.P.; Cullen, J.M.; Allwood, J.M.. A marginal abatement cost curve for material efficiency accounting for uncertainty. Resources, Conservation and Recycling, 2019, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Kawabata, Y.; Dunant, C.; Yamada, K.; Scrivener, K.. Impact of temperature on expansive behavior of concrete with a highly reactive andesite due to the alkali–silica reaction. Cement and Concrete Research, 2019, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. André Cabrera Serrenho; Michał Drewniok; Cyrille Dunant; Julian M. Allwood. Testing the greenhouse gas emissions reduction potential of alternative strategies for the english housing stock. Resources, Conservation and Recycling, 2019-05, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. W. Shanks; C.F. Dunant; Michał P. Drewniok; R.C. Lupton; A. Serrenho; Julian M. Allwood. How much cement can we do without? Lessons from cement material flows in the UK. Resources, Conservation and Recycling, 2019-02, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Durdziński, P.T.; Dunant, C.F.; Ben Haha, M.; Scrivener, K.L.. Characterization of fly ashes by a novel method in the scanning electron microscope. ASTM Special Technical Publication, 2018, Conference paper
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Eleftheriadis, S.; Dunant, C.F.; Drewniok, M.P.; Rogers-Tizard, W.; Kyprianou, C.. Comparative numerical analysis for cost and embodied carbon optimisation of steel building structures. Advances in Computational Design, 2018, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Giorla, A.B.; Dunant, C.F.. Microstructural effects in the simulation of creep of concrete. Cement and Concrete Research, 2018, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
+
+1. Dunant, C.F.; Drewniok, M.P.; Sansom, M.; Corbey, S.; Cullen, J.M.; Allwood, J.M.. Options to make steel reuse profitable: An analysis of cost and risk distribution across the UK construction value chain. Journal of Cleaner Production, 2018, Journal article
+
+    게시 페이지: <https://orcid.org/0000-0001-5176-4439>
 
 ## University of Cambridge — Peter Davidson
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필과 Energy MPhil 디렉터리 모두 논문 목록이나 출판물 링크가 없음. 검색으로도 공식 목록(연구실 사이트·저장소 페이지)을 찾지 못함(외부 집계 사이트만 있음).
 
 출처: <https://www.eng.cam.ac.uk/profiles/pad3>
 
@@ -7091,33 +9951,157 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Letizia Mortara
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Decision-Making for Emerging Technologies group, Centre for Technology Management (IfM) · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). Mortara 교수 IfM 프로필의 논문 항목은 Google Scholar로만 연결되어, 소속 기술경영센터(CTM)의 2015~2016년 연구논문 목록에서 Mortara가 저자인 9건(중복 표기 1건 포함)을 옮김. 최근 논문은 공식 페이지에서 찾지 못함.
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/lm367>
 
+1. Ford, S., L. Mortara and T. Minshall, (2016), 'The Emergence of Additive Manufacturing: Introduction to the Special Issue,' Technological Forecasting & Social Change 102 (January 2016): 156-159.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Ahn, J. M., Y. Ju, T. H. Moon, T. Minshall, D. Probert, S. Y. Sohn and L. Mortara (2016). "Beyond absorptive capacity in open innovation process: the relationships between openness, capacities and firm performance." Technology Analysis and Strategic Management 28(9): 1009-1028.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Minshall, T., L. Mortara and T. Ulrichsen, (2015), 'University-industry partnerships and open innovation implementation: Experiences from Cambridge', 2nd World Open Innovation Conference 19-20th November 2015. Santa Clara, CA.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Joon Mo Ahn, Tim Minshall, Letizia Mortara., 'Open innovation: a new classification and its impact on firm performance in innovative SMEs', Journal of Innovation Management 3, 2 (2015) 33-54.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Thiesse, Frederic., Wirth, Wirth., Kemper, Hans-Georg., Moisa, Michelle., Morar, Dominik., Lasi, Heiner., Piller, Frank., Buxmann, Peter., Mortara, Letizia., Ford, Simon. & Minshall, Tim., (2015), 'Economic Implications of Additive Manufacturing and the Contribution of MIS', Business & Information Systems Engineering, DOI: 10.1007/s12599-015-0374-4.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Ahn, J. M., T. Minshall, and L. Mortara. 2015. "Open innovation: a new classification and its impact on firm performance in innovative SMEs." Journal of Innovation Management 3 (2):33-54.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Mortara, L. 2015 Communicating intelligence The XXVI ISPIM Conference – Shaping the Frontiers of Innovation Management, Budapest, Hungary on 14-17 June 2015.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Mortara, L. (2015) Communicating Intelligence. Institute for Manufacturing. University of Cambridge. 978-1-902546-49-0
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Mortara L. (2015) Communicating Intelligence Centre for Technology Management working paper series. ISSN 2058-8887, No. 7 July 2015
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
 ## University of Cambridge — James Moultrie
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Design Management Group, Institute for Manufacturing · 논문·원고 21건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 21건을 옮김(화면 문구 기준, 사람 검수 전). Moultrie 교수가 연구를 맡고 있는('responsible for research activities in Design Management') IfM 디자인경영 그룹(DMG) 논문 페이지의 21편(2004~2013, 모두 Moultrie 공저, 중복 표기 2쌍 포함)을 그대로 옮김. 2014년 이후로는 갱신되지 않은 목록.
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/jm329>
 
 출처: <http://www.ifm.eng.cam.ac.uk/people/jm329/>
 
+1. Nathan, A; Ahnood, A; Cole, MT; Lee, S; Suzuki, Y; Hiralal, P; Bonaccorso, F; Hasan, T; Garcia-Gancedo, L; Dyadyusha, A; Haque, S; Andrew, P; Hofmann, S; Moultrie, J; Chu, D; Flewitt, AJ; Ferrari, AC; Kelly, MJ; Robertson, J; Amaratunga, GAJ; Milne, WI (2012) Flexible electronics: The next ubiquitous platform. Proceedings of the IEEE, 100. pp. 1486-1517. ISSN 0018-9219
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Felekoglu B, Maier A M, Moultrie J, (2013) Interactions in new product development: How the nature of the NPD process influences interaction between teams and management, Journal of Engineering and Technology Management, Volume 30, Issue 4, Pages 384–401
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Felekoglu B, and Moultrie J, (2013) Top Management Involvement in New Product Development: A Review and Synthesis, Journal of Product Innovation Management, 31(1): DOI: 10.1111/jpim.12086
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie J, and Livesey T F, (2013), Measuring design investment in firms: conceptual foundations and exploratory UK survey, Research Policy
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Miller K, Moultrie J, (2013), Delineating Design Leaders: A Framework of Design Management Roles in Fashion Retail, Creativity and Innovation Management, available online
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Johnson J, Moultrie J, (2012), Technology Confidence in Early Stage Development of Medical Devices, International Journal of Innovation Science, Volume 4, Issue 2, pp 57-70
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Maier A, Moultrie J, Clarkson P J, (2012), Assessing organisational capabilities: reviewing and guiding the development of maturity grids, Journal of IEEE Transactions in Engineering Management, Vol. 59 No. 1, pp 138-159
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Driver, A., Peralta, C., & Moultrie, J. 2011 Apr 30. Exploring How Industrial Designers Can Contribute to Scientific Research. International Journal of Design, 5:1
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Stevens J, Moultrie J, (2011), Aligning strategy and design perspectives: a framework of design's strategic contributions, The Design Journal, Vol. 14 No. 4 pp475-500
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie J, Young A, (2009), Exploratory study of organisational creativity in creative organisations, Creativity and Innovation Management, Vol. 18 Issue 4
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie, J and Livesey, TF and Malvido, C and Beltagui, A and Pawar, K and Riedel, J (2009) Design funding in firms: a conceptual model of the role of design in industry. Design Management Journal, 5. pp. 68-82. ISSN 1948-7177
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie, J and Young, A (2009) Exploratory study of organisational creativity in creative organisations. Creativity and Innovation Management, 18. pp. 299-314. ISSN 0963-1690
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Crilly, N and Moultrie, J and Clarkson, PJ (2009) Shaping things: intended consumer response and other determinants of product form. Design Studies, 30. pp. 224-254. ISSN 0142-694X
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie J, Clarkson P J, Probert D R, (2007), Development of a design audit tool, Journal of Product Innovation Management, Vol. 24 No. 4, pp. 335-368
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie, J and Nilsson, M and Dissel, M and Haner, U and Janssen, S and Van der Lugt, R (2007) Innovation spaces: towards a framework for understanding the role of the physical environment in innovation. Creativity and Innovation Management, 16. pp. 53-65. ISSN 0963-1690
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie J, Clarkson P J, Probert D R, (2006), Development of a product audit, Journal of Engineering Manufacture, Proceedings of the I.Mech.E Part B, Vol. 220 No. 7, pp 1157-1174
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Stevens, J and Moultrie, J (2008) How is design strategic? Design Principles and Practices: An International Journal. ISSN 1833-1874
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie, J and Clarkson, PJ and Probert, D (2006) Development of a product audit tool. Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture, 220. pp. 1157-1174. ISSN 0954-4054
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie, J and Clarkson, PJ and Probert, D (2006) A tool to evaluate design performance in SMEs. International Journal of Productivity and Performance Management, 55. pp. 184-216. ISSN 1741-0401
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Moultrie, J and Lewis, M and Dissel, M and Gregory, M (2005) The organizational innovation laboratory. Creativity and Innovation Management, 14. pp. 73-83. ISSN 0963-1690
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
+1. Crilly, N and Moultrie, J and Clarkson, PJ (2004) Seeing things: consumer response to the visual domain in product design. Design Studies, 25. pp. 547-577. ISSN 0142-694X
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dmg/publications/>
+
 ## University of Cambridge — Andy Neely
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cambridge Service Alliance (Founding Director) · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. IfM·Cambridge Service Alliance 프로필에는 논문 목록이 없고 센터 논문 페이지에도 Neely 논문이 없음. 공학과 논문 DB에 'Publications by Prof. Andy Neely' 페이지(research_db/adn1000)가 있으나 이 환경에서는 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).
 
 출처: <https://www.eng.cam.ac.uk/profiles/adn1000>
 
@@ -7125,15 +10109,61 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Bill O'Neill
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Centre for Industrial Photonics (Head of Centre), Institute for Manufacturing · 논문·원고 11건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 11건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. O'Neill 교수가 센터장인 IfM 산업 포토닉스 센터 논문 페이지에서 O'Neill이 저자인 2015~2020년 학술지 논문 11건(중복 표기 1건 포함)을 옮김. 이 페이지 학술지 부문에 O'Neill 논문은 약 101편이지만 2014년 이전 분량은 원문 그대로 받지 못해 제외했고, 2021년 이후 논문은 없음. (연도는 페이지의 연도 제목 기준)
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
 
 출처: <https://www.eng.cam.ac.uk/profiles/wo207>
 
 출처: <http://www.ifm.eng.cam.ac.uk/people/wo207/>
+
+1. J Macdonald, H Fossard, N Gabbani, W O'Neill, R Daly. Material ejection dynamics in direct-writing of low resistivity tracks by laser-induced reverse transfer. Applied Surface Science, Volume 536.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. K. Lange, M. Sparkes, J. Bulmer, J.P.F. Feighan, W. O'Neill and T.J. Haugan. Analysing Laser Machined YBCO Microbridges Using Raman Spectroscopy and Transport Measurements Aiming to Investigate Process Induced Degradation. Lasers in Eng., Vol. 46, pp. 285–294.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. John S.Bulmer, Jenifer E.Mizen, Thurid S.Gspann, Adarsh Kaniyoor, James B.Ryley, Patrick J.Kiley, Martin R.Sparkes, BillO'Neill, James A.Elliott. Extreme stretching of high G:D ratio carbon nanotube fibers using super-acid. Carbon Volume 153, November 2019, Pages 725-736
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. Krste Pangovski, Peh Siong Teh, Dejiao Lin, Shaiful Alam, David Richardson, William O'Neill. "Pulse Energy Packing Effects on Material Transport During Laser Processing of < 1|1|1 > Silicon", Appl. Phys. A (2018) 124: 5. https://doi.org/10.1007/s00339-017-1415-2
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. Krste Pangovski, Peh Siong Teh, Dejiao Lin, Shaiful Alam, David Richardson, William O'Neill. "Pulse Energy Packing Effects on Material Transport During Laser Processing of < 1|1|1 > Silicon", Springer, Applied Physics A, DOI: 10.1007/s00339-017-1415-2
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. D. Gortat, P.T. Murray, S.B. Fairchild, M. Sparkes, T.C. Back, G.J. Gruen, M.M. Cahay, N.P. Lockwood, W. O'Neill. "Laser surface melting of stainless steel anodes for reduced hydrogen outgassing." Materials Letters Volume 190, 1 March 2017, Pages 5–8.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. Krste Pangovski, Martin Sparkes, William O'Neill. A holographic method for optimisation of laser-based production processes. Advanced Opt. Technol., Volume 5, Issue 2, Pages 177–186, DOI: 10.1515/aot-2015-0057, April 2016
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. John Bulmer, Thomas Bullard, Brian Dolasinski, John Murphy, Martin Sparkes, Krste Pangovski, William O'Neill, Peter Powers, and Timothy Haugan. Tunable Broadband Radiation Generated Via Ultrafast Laser Illumination of an Inductively Charged Superconducting Ring. Sci Rep. 2015; 5: 18151. Published online 2015 Dec 11. doi: 10.1038/srep18151
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. C. Earl, J.R. Castrejón-Pita, P.A. Hilton, W. O'Neill. The dynamics of laser surface modification. Journal of Manufacturing Processes.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. K.X.Z. Yu, M. Sparkes, W. O'Neill, "Control System for Ultra Precision Processing", Mikroniek, Volume: 55, Issue: 5, 2015.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
+
+1. Ali Gökhan Demir, Krste Pangovski, William O'Neill and Barbara Prevital, Investigation of pulse shape characteristics on the laser ablation dynamics of TiN coatings in the ns regime, Journal of Physics D: Applied Physics Volume 48 Number 23, 2015 J. Phys. D: Appl. Phys. 48 235202 doi:10.1088/0022-3727/48/23/235202
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/cip/cippubs>
 
 ## University of Cambridge — Eoin O'Sullivan
 
@@ -7291,11 +10321,13 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Ajith Parlikad
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Distributed Information and Automation Laboratory (DIAL), Institute for Manufacturing · 논문·원고 56건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 56건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. IfM의 DIAL 연구실 통합 논문 페이지(2003~2020)에서 Parlikad가 저자로 들어간 항목만 골라 2016~2020년 56편을 원문 그대로 옮김. 페이지 전체에서 Parlikad 항목은 약 126편 이상(추정)이며 2015년 이전 분량은 원문 그대로 받지 못해 제외했고, 2021년 이후 논문은 페이지에 없음.
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
 
 출처: <https://www.eng.cam.ac.uk/profiles/aknp2>
 
@@ -7303,35 +10335,391 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 출처: <https://www.ifm.eng.cam.ac.uk/research/asset-management/>
 
+1. Hadjidemetriou, G.M., Xie, X., Parlikad, A. K. (2020) Predictive Group Maintenance Model for Networks of Bridges, Transportation Research Record: Journal of the Transportation Research Board
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. G.M, Sasidharan. M, Kouyialis. G, Parlikad, A.K (2020)The impact of government measures and human mobility trend on COVID-19 related deaths in the UK, Transportation Research Interdisciplinary Perspectives
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Herrera, M., Perez-Hernandez, M., Parlikad, A.K., Izquierdo, J. (2020) Multi-Agent Systems and Complex Networks: Review and Applications in Systems Engineering
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Ranasinghe, G., Lindgren, T., Girolami, M., Parlikad, A.K. (2020) A methodology for prognostics under the conditions of limited failure data availability, IEEE Access
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Petchrompo, S., Li, H., Erguido, A., Riches, C., & Parlikad, A. K. (2020) A value-based approach to optimising long-term maintenance plans for a multi-asset k-out-of-N system, Reliability Engineering & System Safety
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Proselkov Y., Herera M., Parlikad A., Brintrup A. (2020) Distributed Dynamic Measures of Criticality for Telecommunication Networks, SOHOMA, IFAC
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Proselkov, Y., Herera, M., Parlikad, A., Brintrup, A. (2020) Predicting criticality of agents using distributed weighted measures, International Workshop on Service Orientation in Holonic and Multi-Agent Manufacturing (SOHOMA), 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Herrera, M., Perez-Hernandez, M., Jain, A. K., Parlikad, A. K. (2020) Critical link analysis of a national internet backbone via dynamic perturbation, AMEST 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Jain, A.K., Chouksey, P., Parlikad, A.K., Lad, B.K. (2020) Distributed Diagnostics, Prognostics and Maintenance Planning: Realizing Industry 4.0, AMEST 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Lu, Q., Xie, X., Parlikad, A.K., Schooling, J., Konstantinou, E. (2020) From BIM Towards Digital Twin: The Motivation from Building Asset Management in O&M Phase, Institution of Civil Engineers: Smart Infrastructure and Construction
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Perez Hernandez, M., McFarlane, D., Herrera, M., Jain, A. K., Parlikad, A. K. (2020) Comparing Agent-based Control Architectures for Next Generation Telecommunication Network Infrastructures, 21st IFAC World Congress, Berlin, July 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Lu, Q., Xie, X., Rodenas-Herraiz, D., Parlikad, A.K., Schooling, J., An AR-based Inspection System for Monitoring Temperature Abnormalities in Daily O&M Management, ASCE Construction Research Congress 2020, Tempe, March 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Xie, X., Lu, Q., Parlikad, A.K., Puri, R., Reinforcement Learning Based Monitoring and Control of Indoor Carbon Dioxide Concentration Considering Occupation, ASCE Construction Research Congress 2020, Tempe, March 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Hadjidemetriou, G., Xie, X., Parlikad, A.K., Predictive group maintenance for bridge portfolios, Transportation Research Board (TRB) 2020 Annual Meeting, Washington, D.C., January 12-16 2020
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Lu, Q., Parlikad, A.K., Woodall, P., Ranasinghe, G., Xie, X., Liang, Z., Konstantinou, E., Heaton, J., Schooling, J., Developing a dynamic digital twin at building and city levels: A case study of the West Cambridge campus, Journal of Management in Engineering, 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Liang, Z., Parlikad, A.K., Predictive group maintenance for multi-component multi-system networks, Reliability Engineering & System Safety, 2019, doi:10.1016/j.ress.2019.106704
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Heaton, J., Parlikad, A. K., & Schooling, J., Design and development of BIM models to support operations and maintenance, Computers in Industry, 111 (2019) 172-186, doi:10.1016/j.compind.2019.08.001
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Liang, Z., Liu, B., Xie, M., Parlikad, A.K., Condition-based Maintenance for Long-Life Assets with Exposure to Operational and Environmental Risks, International Journal of Production Economics, 2019, doi:10.1016/j.ijpe.2019.09.003
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Nochta, T., Wan, L., Lemanski, C., Schooling, J., Parlikad, A.K., Jin, Y., Digitalisation for Smarter Cities – Moving from a static to a dynamic view, Smart Infrastructure and Construction, 2019, doi:10.1680/jsmic.19.00001
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Salvador-Palau, A., Dhada, M.H., Bakliwal, K., Parlikad, A.K., An Industrial Multi-Agent System for real-time distributed collaborative prognostics, Engineering Applications of Artificial Intelligence, 85 (2019) 590-606, doi:10.1016/j.engappai.2019.07.013
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Salvador Palau, A., Dhada, M., Parlikad, A. K., Multi-Agent System architectures for collaborative prognostics, Journal of Intelligent Manufacturing, 30 (2019) 2999–3013, doi:10.1007/s10845-019-01478-9
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Heaton J., Parlikad A. K., Schooling J., A Building Information Modelling approach to the alignment of organisational objectives to Asset Information Requirements, Automation in Construction, 104 (2019) 14-26, doi:10.1016/j.autcon.2019.03.022
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Petchrompo, S., Parlikad, A.K., A review of asset management literature on multi-asset systems, Reliability Engineering & System Safety, 181 (2019) 181–201, doi:10.1016/j.ress.2018.09.009
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Heaton J., Parlikad A.K., A conceptual framework for the alignment of infrastructure assets to citizen requirements within a Smart Cities framework, Cities, 90 (2019) 32–41, doi:10.1016/j.cities.2019.01.041
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Crespo-Marquez, A., Macchi, M., Parlikad, A.K., Value-based and Intelligent Asset Management: Mastering the Asset Management Transformation in Industrial Plants and Equipment, Springer, 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Dhada, M.H., Salvador-Palau, A., Parlikad, A.K., Federated learning for collaborative prognosis, International Conference on Precision, Meso, Micro and Nano Engineering, Indore, December 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Jain, A.K., Dhada, M.H., Hernandez, M.P., Herrera, M., Parlikad, A.K., Influence of Imperfect Prognostics on Maintenance Decisions, International Conference on Precision, Meso, Micro and Nano Engineering, Indore, December 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Xie, X., Parlikad, A.K., Puri, R., A Neural Ordinary Differential Equations Based Approach to Demand Forecasting in Smart Grids, 10th IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids, Beijing, October 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Petchrompo, S., Parlikad, A. K., A Maintenance Scheduling Optimisation Model for Fleet Management, WCEAM, Singapore, 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Wang, X., Parlikad, A.K., Li, L., Imperfect Preventive Maintenance Models with Unpunctual Execution, 11th International Conference on Mathematical Methods in Reliability, Hong Kong, 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Lu, Q., Xie., X., Heaton, J., Parlikad, A.K., Schooling, J., From BIM towards Digital Twin: Strategy and Future Development for Smart Asset Management, 9th SOHOMA Workshop, Valencia, 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Lu, Q., Parlikad, A. K., Woodall, P., Don Ranasinghe, G., Heaton, J., Developing a Dynamic Digital Twin at a Building Level: Using Cambridge Campus as a Case Study, International Conference on Smart Infrastructure and Construction (ICSIC), 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Don Ranasinghe G., Parlikad A. K., Generating Real-valued Failure Data for Prognostics Under the Conditions of Limited Data Availability, IEEE International Conference on Prognostics and Health Management, 2019
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Liang, Z., Parlikad, A.K., "A Markovian Model for Power Transformer Maintenance," International Journal of Electrical Power and Energy Systems (Accepted).
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Li, H., Salvador-Palau, A., Parlikad, A.K., "A Social Network of Collaborating Industrial Assets," Proceedings of the IMechE Part O: Journal of Risk and Reliability (Accepted).
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Salvador-Palau, A., Liang, Z., Lutgehetmann, D., Parlikad, A.K., Collaborative Prognostics in Social Asset Networks, Future Generation Computer Systems, 2018. https://doi.org/10.1016/j.future.2018.02.011
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. J. Adams, A. Parlikad, J. Amadi-Echendu, A Bibliographic Review of Trends in the Application of 'Criticality' Towards the Management of Engineered Assets, in: J. Mathew, C.W. Lim, L. Ma, D. Sands, M.E. Cholette, P. Borghesani (Eds.), Lecture Notes in Mechanical Engineering, Springer, Cham, 2018: pp. 11–21. doi:10.1007/978-3-319-95711-1_2.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Aremu, O., Salvador-Palau, A., Hyland-Wood, D., McAree, P.R., Parlikad, A.K., "Structuring data for intelligent predictive maintenance in asset management," In Proc. 16th IFAC Symposium on Information Control Problems in Manufacturing (INCOM), Bergamo, June 2018.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Dhada, M.H., Bakliwal, K.K., Salvador-Palau, A., Parlikad, A.K., Lad, B.K., "A multi-agent system architecture to implement collaborative learning for social industrial assets," In Proc. 16th IFAC Symposium on Information Control Problems in Manufacturing (INCOM), Bergamo, June 2018.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Salvador-Palau, A., Bakliwal, K.K., Dhada, M.H., Pearce, T., Parlikad, A.K., Recurrent Neural Networks for real-time distributed collaborative prognostics, In Proc. IEEE International Conference on Prognostics and Health Management, Seattle, June 2018.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Heaton, J., Parlikad, A.K., Top-down Practical Methodology for the Development of Asset Information Requirements, In Proc. 13th World Congress in Engineering Asset Management, Stavanger, 201.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Liu, B., Xie, M., Liang, Z., Parlikad, A.K., "Condition-based maintenance for systems with aging and cumulative damage based on proportional hazards model," Reliability Engineering and System Safety, Volume 168, pp. 200-209, 2017.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Liang, Z., Rasmekomen, N., Srinivasan, R., Parlikad, A.K., "On fault propagation in deterioration of multi-component systems," Reliability Engineering and System Safety, Volume 162, pp. 72-80, 2017.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Sharma, P., Kulkarni, M., Parlikad, A.K., "Capability Assessment of Army Spare Parts Replenishment System: Suitability for a Dynamic Time Separated Lean-Agile Supply," Benchmarking: an International Journal, Volume 24, Issue 5, 2017.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Srinivasan, R., Parlikad, A.K., "An approach to value based infrastructure asset management," Infrastructure Asset Management, Volume 4, Issue 3, 2017.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Adams, J., Parlikad, A.K., Amadi-Echendu, J., "A bibliographic review of trends in the application of 'criticality' towards the management of engineered assets," In Proc. 12th World Congress in Engineering Asset Management, Brisbane, August 2017.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Li, H., Parlikad, A.K., "Study of dynamic workload assignment strategies on production performance," In Proc. 20th IFAC World Congress, Toulouse, July 2017.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Masood, T., McFarlane, D.C., Parlikad, A.K., Ellis, A., Dora, J., Schooling, J., "Towards the futureproofing of UK infrastructure," Infrastructure Asset Management, 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Rasmekomen, N., Parlikad, A.K., "Condition-Based Maintenance of Multi-Component Systems with Degradation State-Rate Interactions," Reliability Engineering and System Safety, Volume 148, pp. 1-10, 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Woodall, P., Borek, A., Parlikad, A.K., "Evaluation Criteria for Information Quality Research," International Journal of Information Quality, Volume 4, Issue 2, pp. 124-148, 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Adams, J., González-Prida, V., Parlikad, A., Shambhu, J., Guillen, A., Crespo, A.; "Notion and Discussion of a Dynamic Criticality Concept," In Proc. 50th ESReDA Seminar on Safety and reliability enhancement throughout Europe, Sevilla, May 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Adams, J., Srinivasan, R., Parlikad, A.K., Gonzalez-Prida, V., Crespo, A.M., "Towards dynamic criticality-based maintenance strategy for industrial assets," 3rd IFAC Workshop on Advanced Maintenance Engineering, Service and Technology, Biarritz, Oct 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Li, H., Parlikad, A.K., "Social Internet of Industrial Things for Industrial and Manufacturing Assets," 3rd IFAC Workshop on Advanced Maintenance Engineering, Service and Technology, Biarritz, Oct 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Masood, T., Yilmaz, G., McFarlane, D.C., Parlikad, A.K., Harwood, K., Dunn, R., "Information futureproofing assessment for infrastructure assets," 1st International conference on Smart Infrastructure and Construction, Cambridge, June 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Parlikad, A.K., Jafari, M., "Challenges in Infrastructure Asset Management," 3rd IFAC Workshop on Advanced Maintenance Engineering, Service and Technology, Biarritz, Oct 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
+1. Srinivasan, R., Parlikad, A.K., "Value-based maintenance prioritization for a portfolio of bridges," 1st International conference on Smart Infrastructure and Construction, Cambridge, June 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/dial/publications>
+
 ## University of Cambridge — Rob Phaal
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Centre for Technology Management (CTM), Institute for Manufacturing · 논문·원고 14건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). IfM 프로필은 ORCID로만 연결되어(JS 전용) 대신 Phaal이 속한 기술경영센터(CTM)의 2015~2016년 연구논문 목록에서 Phaal이 저자인 14편을 옮김. 2013~2014년 페이지에도 약 30편이 있으나 원문 그대로 받지 못해 제외했고, 2017년 이후 목록은 공식 페이지에 없음.
+
+출처: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/rp108>
 
 출처: <http://www.ifm.eng.cam.ac.uk/people/rp108/>
 
+1. Yip, M.H., Ilevbare, I.M., Phaal, R. and Probert, D., (2016), 'Translating technology management research into practice: system design characterization as an example', Proceedings of the Portland International Conference on Management of Engineering and Technology (PICMET), Portland, Honolulu, Hawaii, 4-8 September.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Zhao, B. and Phaal, R., (2016), 'An evidence-based approach for entrepreneurs to assess technology ventures', R&D Management Conference, Cambridge, 3-6 June.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Kerr, C., Phaal, R. and Thams, K., (2016), 'Customising and deploying roadmapping in an organisation setting: the LEGO Group experience', R&D Management Conference, Cambridge, 3-6 June.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Hirose, Y. and Phaal, R., (2016), 'A retrospective visual mapping approach for understanding the emergence of technology ventures', R&D Management Conference, Cambridge, 3-6 June.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Cetindamar, D., Phaal, R. and Probert, D., (2015), 'Technology management as a profession and the challenges ahead', Journal of Engineering and Technology Management, 41, pp. 1-13.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Jeong, Y., Lee, K., Yoon, B. and Phaal, R., (2015), 'Development of a patent roadmap through the generative topographic mapping and bass diffusion model', Journal of Engineering and Technology Management, 38, Oct-Dec, pp. 53-70.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Zhao, B., Hirose, Y. and Phaal, R. (2015), 'A framework for characterising technology ventures for valuation purposes', R&D Management Conference, Pisa, 23-26 June.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Kerr, C. and Phaal, R. (2015), 'A scalable toolkit platform: configurations for deployment in technology and innovation strategy workshops', R&D Management Conference, Pisa, 23-26 June.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Phaal, R., Kerr, C., Ilevbare, I., Farrukh, C., Routley, M. and Athanasopoulou, N., (2015), 'Self-facilitating templates for technology and innovation strategy workshops', R&D Management Conference, Pisa, 23-26 June.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Yip M.H, Phaal R., Probert D.R., 'Characterising product-service systems in the healthcare industry', Technology in Society (2015), doi:10.1016/j.techsoc.2015.05.014.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Oliveira, M.G., Rozenfeld, H., Phaal, R. and Probert, D., (2015), 'Decision making at the front end of innovation: the hidden influence of decision criteria', R&D Management, 45 (2), pp. 161-180.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Bocken, N.M.P., Rana, P., Athanassopoulou, N., Llevbare, I. and Phaal, R., (2015), 'A strategy process for early stage ventures to develop sustainable value opportunities', 2nd International Conference on Sustainable Design and Manufacturing, Seville, 12-14 April.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Sugihara, T., Fujinami, T., Phaal, R. and Ikawa, Y., (2015), 'A technology roadmap of assistive technologies for dementia care in Japan', Dementia, 14 (1), pp. 80-103.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
+1. Hirose, Y., Phaal, R. and Probert, D., (2015), 'A Conceptual Framework for the Scalable Integration of Roadmapping and Innovation System Functions for Industrial Emergence', In: DRUID Academy Conference 2015, 21/1/2015 to 23/1/2015, Aalborg, Denmark.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/>
+
 ## University of Cambridge — Martin Sparkes
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Centre for Industrial Photonics, Institute for Manufacturing (Research Professor; centre headed by Prof. Bill O'Neill) · 논문·원고 18건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 18건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. IfM 프로필(산업 포토닉스 연구교수)의 학술지 논문 18편(1997~2017)을 옮김. 같은 페이지의 학회 논문 26편, 특허 2건, 잡지 기사 1건은 원문 그대로 받지 못해 제외.
+
+출처: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
 
 출처: <https://www.eng.cam.ac.uk/profiles/mrs46>
+
+1. D. Gortat, P.T. Murray, S.B. Fairchild, M. Sparkes, T.C. Back, G.J. Gruen, M.M. Cahay, N.P. Lockwood, W. O'Neill. 2017. "Laser surface melting of stainless steel anodes for reduced hydrogen outgassing." Materials Letters, Volume 190, 1 March 2017, Pages 5–8.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Krste Pangovski, Omonigho B. Otanocha, Shan Zhong, Martin Sparkes, Zhu Liu, William O'Neill, Lin Li. 2017. "Investigation of plume dynamics during picosecond laser ablation of H13 steel using high-speed digital holography." Applied Physics A, February 2017. DOI: 10.1007/s00339-016-0589-3.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Krste Pangovski, Martin Sparkes, William O'Neill. 2016. "A holographic method for optimisation of laser-based production processes". Advanced Opt. Technol., Volume 5, Issue 2, Pages 177–186, April 2016.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. John Bulmer, Thomas Bullard, Brian Dolasinski, John Murphy, Martin Sparkes, Krste Pangovski, William O'Neill, Peter Powers, Timothy Haugan. 2015. "Tunable Broadband Radiation Generated Via Ultrafast Laser Illumination of an Inductively Charged Superconducting Ring." Sci Rep. 2015; 5: 18151.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. K.X.Z. Yu, M. Sparkes, W. O'Neill. 2015. "Control System for Ultra Precision Processing", Mikroniek, Volume: 55, Issue: 5.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. K. Li, M. Sparkes, W. O'Neill. 2014. "Comparison between Single Shot Micromachining of Silicon with Nanosecond Pulse Shaped IR Fiber Laser and DPSS UV Laser." IEEE Journal of Selected Topics in Quantum Electronics, Volume: 20, Issue: 5, September/October 2014.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. K. Pangovski, M. Sparkes, A. Cockburn, W. O'Neill, P.S. Teh, D. Lin, D. Richardson. 2014. "Control of Material Transport Through Pulse Shape Manipulation-A Development Toward Designer Pulses." IEEE Journal of Selected Topics in Quantum Electronics, 20, ISSN 1077-260X.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Steven B. Fairchild, John S. Bulmer, Martin Sparkes, John Boeckl, Marc Cahay, Tyson Back, P. Terrence Murray, Gregg Gruen, Matthew Lange, Nathaniel P. Lockwood, Francisco Orozco, William O'Neill, Catharina Paukner, Krzysztof K.K. Koziol. 2014. "Field emission from laser cut CNT fibers and films." Journal of Materials Research, Volume 29, Issue 03, 2014, pp 392-402.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. K. Li, M. Sparkes, W. O'Neill. 2013. "Improved micromachining of silicon with a pulse shapeable IR fiber laser – a direct performance comparison with the DPSS UV laser," submitted to the Journal of Selected Topics in Quantum Electronics, paper number JSTQE-CON-FL2014-04957-2013.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. L. Fang, L. Rocco, C. Andrew, S. Martin, O. William, Y. Jian-hua. 2013. "Characteristics of Stellite 6 Deposited by Supersonic Laser Deposition Under Optimized Parameters." Journal of Iron and Steel Research International, 20, pp. 52-57, ISSN 1006-706X.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. F. Luo, R. Lupoi, A. Cockburn, M. Sparkes, W. O'Neill. "Effect of laser power on the performance of stellite-6 deposited onto medium carbon steel by Supersonic Laser Deposition," in preparation.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Luo, F, Cockburn, A, Lupoi, R, Sparkes, M, O'Neill, W. 2012. "Performance comparison of Stellite 6® deposited on steel using supersonic laser deposition and laser cladding." Surface and Coatings Technology, ISSN 0257-8972.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Rocco Lupoi, Andrew Cockburn, Chris Bryan, Martin Sparkes, Fang Luo, William O'Neill. 2012. "Hardfacing Steel with Nanostructured Coatings of Stellite-6 by Supersonic Laser Deposition." Light: Science & Applications, (2012) 1, e10; doi:10.1038/lsa.2012.10.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Lupoi, R., Sparkes, M., Cockburn, A., O'Neill, W. 2011. "High speed titanium coatings by supersonic laser deposition." Materials Letters, 65(21-22), 3205-3207.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Sparkes, M., Gross, M., O'Neill, W. 2008. "A novel non-intrusive sampling technique for CO2 laser on-line beam monitoring utilising a silicon mirror." Optics and Lasers in Engineering, 46(8), 620-627.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Sparkes, M., Gross, M., Celotto, S., Zhang, T., O'Neill, W. 2008. "Practical and theoretical investigations into inert gas cutting of 304 stainless steel using a high brightness fiber laser." Journal of Laser Applications, 20(1), 59-67.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Sparkes, M., O'Neill, W. 2003. "On-line measurement of critical laser beam properties." The Industrial Laser User, 32, p. 38.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
+
+1. Sparkes, M. R., Millward, A. 1997. "An investigation of the performance of a trihedral planing hull." Transactions of The Institute of Marine Engineers, 109(3), 301-311.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mrs46>
 
 ## University of Cambridge — Ann Dowling
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필·칼리지(Sidney Sussex) 프로필 모두 논문 목록이 없음. Academia Europaea 사이트에 논문 목록 PDF가 있으나 대학 공식 출처가 아니어서 쓰지 않음.
 
 출처: <https://www.eng.cam.ac.uk/profiles/apd1>
 
@@ -7547,13 +10935,39 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Florian Urmetzer
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Ecosystems, Platforms & Strategy (IfM research group) · 논문·원고 6건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 6건을 옮김(화면 문구 기준, 사람 검수 전). IfM 프로필(산업경영 교수)에 실린 논문 6편(2015~2021)을 그대로 옮김. 전체 목록이 아니라 대표 논문만 있음.
+
+출처: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/ftu20>
+
+1. Introducing platform ecosystem resilience: leveraging mobility platforms and their ecosystems for the new normal during COVID-19 (2021) RJ Floetgen, J Strauss, J Weking, A Hein, F Urmetzer, M Böhm, H Krcmar - European Journal of Information Systems 30 (3), 304-321
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
+
+1. Managing ecosystems for service innovation: A dynamic capability view (2019) H Lütjen, C Schultz, F Tietze, F Urmetzer - Journal of Business Research 104, 506-519
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
+
+1. Gaining customer experience insights that matter (2019) JR McColl-Kennedy, M Zaki, KN Lemon, F Urmetzer, A Neely - Journal of service research 22 (1), 8-26
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
+
+1. Data and analytics-data-driven business models: A Blueprint for Innovation (2015) J Brownlow, M Zaki, A Neely, F Urmetzer - Cambridge Service Alliance 7 (February), 1-17
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
+
+1. The future of servitization: Technologies that will make a difference (2015) V Dinges, F Urmetzer, V Martinez, M Zaki, A Neely - Cambridge Service Alliance, University of Cambridge, Cambridge
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
+
+1. From goods to services consumption: A social network analysis on sharing economy and servitization research (2018) MP Fritze, F Urmetzer, GF Khan, M Sarstedt, A Neely, T Schäfers - Journal of Service Management Research 2 (3), 3-16
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/ftu20/>
 
 ## University of Cambridge — Chander Velu
 
@@ -7767,45 +11181,251 @@ Bulk Superconductivity Group · 논문·원고 256건 · 기타 성과 0건 · �
 
 ## University of Cambridge — Mohamed Zaki
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Cambridge Service Alliance (Deputy Director) · 논문·원고 23건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트, 학과·기관 프로필에서 논문 23건을 옮김(화면 문구 기준, 사람 검수 전). IfM 프로필의 논문 20편(2010~2020)과, Zaki 교수가 부소장인 Cambridge Service Alliance 논문 페이지에서 Zaki가 저자인 2026년 3편을 옮김. 2021~2025년 논문은 두 곳 모두에 없음.
+
+출처: <https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications>
+
+출처: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/mehyz2>
+
+1. Wilga, M., Zaki, M., Lugmair, N., & Roth, A. (2026), "Orchestrating human-AI hybrids: Agency formation and re-configuration through conversational AI agents in physical service environments". Electronic Markets, 36(1), Article 49. https://doi.org/10.1007/s12525-026-00900-4
+
+    게시 페이지: <https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications>
+
+1. Shaikh, M., Joseph, A., Zhao, H., Al Assadi, A., Bluemel, J. H., Diaz, D., & Zaki, M. (2026). "AI agents in service experience: Towards autonomous and conscious agency." Journal of Service Management, 37(3), 394–417. https://doi.org/10.1108/JOSM-04-2025-0187
+
+    게시 페이지: <https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications>
+
+1. Mohamed Zaki, Anders Gustafsson, Janet McColl-Kennedy, Lars Witell, (2026), "What can service research contribute to better understand B2B": Editorial for the special issue 'Service Research in Business-to-Business Marketing', Journal of Business Research, Volume 207, 2026, 116015.
+
+    게시 페이지: <https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications>
+
+1. Parasuraman, A; Ball, Joan; Aksoy, Lerzan; Keiningham, Timothy; Zaki, Mohamed (2020), "More than a Feeling?: Toward A Theory of Customer Delight", Journal of Service Management, Forthcoming.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Holmlund, Maria, Vaerenbergh, Yves Van; Ciuchita, Robert; Ravald, Annika; Sarantopoulos, Panagiotis; Villarroel Ordenes, Francisco; Zaki, Mohamed (2020), "Customer Experience Management in the Age of Big Data Analytics: A Strategic Framework", Journal of Business Research, Forthcoming.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed, McColl-Kennedy, Janet (2020), "Text Mining Analysis Roadmap (TMAR) for Service Research", Journal of Services Marketing, Forthcoming.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed (2019), "Digital Transformation: Harnessing Digital Technologies for the Next Generation of Services", Journal of Services Marketing, 33(4), 429-435.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed, Theodoulidis, Babis, Shapira, Philip, Neely, Andy, Tepel, Matthias (2019), "Redistributed Manufacturing and the Impact of Big Data: A Consumer Goods Perspective", Journal of Production Planning & Control, 30(7), 568-581.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. McColl-Kennedy, J. R., Zaki, M., Lemon, K. N., Urmetzer, F. & Neely, A. (2019), "Gaining customer experience insights that matter", Journal of Service Research, 21(1), 8-26.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Ruth N. Bolton, Janet R. McColl-Kennedy, Lilliemay Cheung, Andrew Gallan, Chiara Orsingher, Lars Witell, Mohamed Zaki (2018), "Customer experience challenges: bringing together digital, physical and social realms", Journal of Service Management, 29(5), 776-808.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Keiningham, Timothy, Ball, Joan, Benoit (née Moeller), Sabine, Bruce, Helen L., Buoye, Alexander, Dzenkovska, Julija, Nasr, Linda, Oh, Yi-Chun, Zaki, Mohamed (2017), "The interplay of customer experience and commitment", Journal of Services Marketing, 31(2).
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed, Babis Theodoulidis, Philip Shapira, Andy Neely, and Efe Surekli (2017), "The Role of Big Data to Facilitate Redistributed Manufacturing Using a Co-creation Lens: Patterns from Consumer Goods", Procedia CIRP, 0, 680-85.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Wyllie, Jessica, Benjamin Lucas, Jamie Carlson, Brent Kitchens, Ben Kozary, and Mohamed Zaki (2016), "An Examination of Not-For-Profit Stakeholder Networks for Relationship Management: A Small-Scale Analysis on Social Media", PLoS ONE, 11(10), e0163914.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Hartmann, Philipp Max, Mohamed Zaki, Niels Feldmann, and Andy Neely (2016), "Capturing Value from Big Data - A Taxonomy of Data-Driven Business Models Used by Start-Up Firms", International Journal of Operations & Production Management, 36(10), 1382-1406.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Villarroel Ordenes, Francisco, Babis Theodoulidis, Jamie Burton, Thorsten Gruber, and Mohamed Zaki (2014), "Analyzing Customer Experience Feedback Using Text Mining: A Linguistics-Based Approach", Journal of Service Research, 17(3), 278-295.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed, Theodoulidis, Babis, and David Díaz (2011), "'Stock-touting' through spam e-mails: a data mining case study", Journal of Manufacturing Technology Management, 22(6), 770-787. DOI: 10.1108/17410381111149639.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Duggimpudi, R., Abdou, H., and Mohamed Zaki (2010), "An evaluation of equity diversified mutual funds: the case of the Indian market", Investment Management and Financial Innovations, 7(4), 77-84.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Satzger, G., Patricio, L., Zaki, M., Kühl, N., Hottum, P. (2018), Exploring Service Science, 9th International Conference, IESS 2018, Karlsruhe, Germany, September 19-21, 2018, Proceedings.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed and Andy Neely (2018, forthcoming), "Customer Experience Analytics: Dynamic Customer-Centric Model", in Handbook of Service Science, Vol. 2, Springer.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed, Theodoulidis, Babis, Diaz, David (2018, forthcoming), "Ontology-Driven Framework for Stock Market Monitoring and Surveillance", in Handbook of Global Financial Market: Transformations, Dependence, and Risk Spillovers, World Scientific.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Turner, Christopher, Ashutosh Tiwari, Jose Luis Rivas Pizarroso, Mariale Morenol, Doroteya Vladimirova, Mohamed Zaki, and Martin Geißdörfer (2017), "Digital Redistributed Manufacturing (RdM) Studio: A Data-Driven Approach to Business Model Development", in Sustainable Design and Manufacturing 2017, Springer.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. David Diaz and Mohamed Zaki (2017), "Lo 'Big' y lo no tanto", in Dinámicas de la innovación made in LATAM
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
+
+1. Zaki, Mohamed, Bøe-lillegraven, T., and Andy Neely (2016), "A Transition Towards a Data-Driven Business Model (DDBM): A Case Study of Nettavisen Online Newspaper Publishing", SAGE Publishing. DOI: http://dx.doi.org/10.4135/9781473970113.
+
+    게시 페이지: <https://www.ifm.eng.cam.ac.uk/people/mehyz2/>
 
 ## University of Cambridge — Ricardo Garcia Mayoral
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필의 'Publications List' 링크가 Google Scholar로만 연결되고, 별도 연구실 사이트나 공식 목록은 검색으로도 찾지 못함.
 
 출처: <https://www.eng.cam.ac.uk/profiles/rg471>
 
 ## University of Cambridge — Chez Hall
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Whittle Laboratory · 논문·원고 3건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽)에서 'Hall, C. A.'(Cesare A. Hall)가 저자인 3편만 확인됨(Chez Hall과 동일인으로 보았으나 페이지에 명시되진 않음). 1편은 제목 대신 URL이 적혀 있어 title을 비움. 전체 업적과는 거리가 멂.
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/7/>
+
+출처: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/cah1003>
 
+1. Loss and Deviation in Windmilling Fans — Gunn, Ewan J.; Hall, Cesare A. — DOI: 10.1115/1.4033163
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/5/>
+
+1. http://turbomachinery.asmedigitalcollection.asme.org/pdfaccess.ashx?resourceid=14342458&pdfsource=13 — Gunn, E. J.; Hall, C. A. — DOI: 10.1115/GT2017-63082 — 2017
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/7/>
+
+1. Predicting the Operability of Damaged Compressors Using Machine Learning — Taylor, J., Conduit, B., Dickens, A., Hall, C., Hillel, M., & Miller, R. — DOI: 10.17863/CAM.38691
+
+    게시 페이지: <https://whittle.eng.cam.ac.uk/lab/publications/page/8/>
+
 ## University of Cambridge — Simone Hochgreb
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Simone Hochgreb Group · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 그룹 사이트에 통합 논문 목록은 없고(ORCID·Scholar 링크뿐), 프로젝트별 페이지 6곳에 실린 참고 논문 20편을 복사함. 전체 약 200편 중 일부이며 droplet-flames·thermography 등 다른 프로젝트 페이지는 확인하지 않음.
+
+출처: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/ligs/>
+
+출처: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+출처: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/lii-piv/>
+
+출처: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/soots/>
+
+출처: <https://www3.eng.cam.ac.uk/~sh372/projects/flames/turbulent_flames/>
+
+출처: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/synthesis/>
 
 출처: <https://www3.eng.cam.ac.uk/~sh372/>
 
 출처: <https://www.eng.cam.ac.uk/profiles/sh372>
 
 출처: <http://www3.eng.cam.ac.uk/~sh372:>
+
+1. L Weller, P Shah, A Giles, FD Domenico, S Morris, BAO Williams: Spatial Temperature and Water Molar Concentration Measurements Using Thermal and Electrostrictive…. J. Eng. Gas Turb. Power 146 (5), 051021.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/ligs/>
+
+1. F. De Domenico, T. F. Guiberti, S. Hochgreb, W. L. Roberts,G. Magnotti: Temperature and water measurements in flames using 1064 nm Laser-Induced Grating Spectroscopy (LIGS). Combustion and Flame
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/ligs/>
+
+1. F. De Domenico, T. F. Guiberti, S. Hochgreb, W. L. Roberts,G. Magnotti: Tracer-free laser-induced grating spectroscopy using a pulse burst laser at 100 kHz. Optics Express
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/ligs/>
+
+1. F De Domenico, P Shah, SM Lowe, L Fan, P Ewart, BAO Williams: ~. Journal of Engineering for Gas Turbines and Power (2019) 141 (3), 031003.
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/ligs/>
+
+1. F De Domenico, EO Rolland, J Rodrigues, L Magri, S Hochgreb: Compositional and entropy indirect noise generated in subsonic non-isentropic nozzles. Journal of Fluid Mechanics (2021) 910, A5
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+1. J Rodrigues, A Busseti, S Hochgreb: Numerical investigation on the generation, mixing and convection of entropic and compositional waves in a flow duct. Journal of Sound and Vibration (2020) 472, 115155
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+1. F De Domenico, EO Rolland, S Hochgreb: A generalised model for acoustic and entropic transfer function of nozzles with losses. Journal of Sound and Vibration (2019) 440, 212-230
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+1. EO Rolland, F De Domenico, S Hochgreb: Direct and indirect noise generated by entropic and compositional inhomogeneities. Journal of Engineering for Gas Turbines and Power 140 (8), 082604
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+1. F De Domenico, E O Rolland, S Hochgreb: Detection of direct and indirect noise generated by synthetic hot spots in a duct. J. Sound Vib. (2017) 394:220-236
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+1. E O Rolland, F De Domenico, S Hochgreb: Theory and application of reverberated direct and indirect noise. Journal of Fluid Mechanics (2017) 819: 435-46
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/thermoacoustics/thermoacoustic-heating/>
+
+1. Fan, L., McGrath, D., Chong, C.T. et al.: ~. Exp Fluids 59: 156
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/diagnostics/lii-piv/>
+
+1. JS Hassim, S Hochgreb, K Reavell: Theoretical and experimental validation of the aerosol electrical mobility separator electrometer. Aerosol Science and Technology, 03 Jan 2025
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/soots/>
+
+1. RT Nishida, TJ Johnson, JS Hassim, BM Graves, AM Boies, S Hochgreb: A simple method for measuring fine-to-ultrafine aerosols using bipolar charge equilibrium. ACS sensors 5 (2), 447-453
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/soots/>
+
+1. RT Nishida, NM Yamasaki, MA Schriefl, AM Boies, S Hochgreb: Modelling the effect of aerosol polydispersity on unipolar charging and measurement in low-cost sensors. Journal of Aerosol Science 130, 10-21
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/soots/>
+
+1. P Breitegger, MA Schriefl, RT Nishida, S Hochgreb, A Bergmann: Soot mass concentration sensor using quartz-enhanced photoacoustic spectroscopy. Aerosol Science and Technology 53 (9), 971-975
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/soots/>
+
+1. O. Chaib, Y. Zheng, S. Hochgreb, and I. Boxx: Hybrid algorithm for the detection of turbulent flame fronts. Exp Fluids (2023) 64: 104
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/flames/turbulent_flames/>
+
+1. Y Zheng, P Ahmed, S Hochgreb: 3D flame surface curvature analysis from reconstructed scanning across spherical expanding flames. Proceedings of the Combustion Institute 40 (1-4), 105688
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/flames/turbulent_flames/>
+
+1. Y Zheng, L Weller, S Hochgreb: 3D flame surface measurements in low-turbulence Bunsen flames via scanning and orthogonal cross-planar techniques. Combustion and Flame 258, 113103
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/flames/turbulent_flames/>
+
+1. C Zhang, B Tian, CT Chong, B Ding, L Fan, X Chang, S Hochgreb: Experimental study of thiophene and ferrocene in synthesis of single-walled carbon nanotubes in rich premixed hydrogen/air flames. Combustion and Flame 238, 111939
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/synthesis/>
+
+1. L Weller, FR Smail, JA Elliott, AH Windle, AM Boies, S Hochgreb: Mapping the parameter space for direct-spun carbon nanotube aerogels. Carbon 146, 789-812
+
+    게시 페이지: <https://www3.eng.cam.ac.uk/~sh372/projects/aerosols/synthesis/>
 

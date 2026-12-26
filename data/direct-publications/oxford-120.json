@@ -2,31 +2,36 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Mark Thompson",
-  "lab_name": null,
-  "lab_url": "https://eng.ox.ac.uk/people/mark-thompson",
+  "lab_name": "Oxford Mechanobiology",
+  "lab_url": "https://oxfordmechanobiology.life",
   "publication_urls": [
     "https://eng.ox.ac.uk/people/mark-thompson"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
-    {
-      "discovered_links": []
-    },
-    {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/mark-thompson",
-        "visible_name_line": "Mark Thompson MEng PhD CEng",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Professor in Engineering Science"
-        ]
-      }
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필과 연구실 사이트(Oxford Mechanobiology)에 논문 목록이 없고 Google Scholar 링크만 있음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/mark-thompson",
+        "result": "no list"
+      },
+      {
+        "url": "https://oxfordmechanobiology.life",
+        "result": "no list (포트폴리오 비어 있음, Scholar 링크만)"
+      },
+      {
+        "url": "https://www.eng.ox.ac.uk/about/oxford-mechanobiology/",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

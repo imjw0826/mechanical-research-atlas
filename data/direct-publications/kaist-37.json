@@ -2,15 +2,32 @@
   "university": "KAIST",
   "university_key": "kaist",
   "pi": "김성용 KIM, Sung Yong",
-  "lab_name": null,
-  "lab_url": "http://efml.kaist.ac.kr/",
+  "lab_name": "Environmental Fluid Mechanics Laboratory (EFML)",
+  "lab_url": "https://efml.kaist.ac.kr/",
   "publication_urls": [
     "https://efml.kaist.ac.kr/"
   ],
-  "accessed_at": "2026-11-12T14:25:28.765068+00:00",
-  "coverage_notes": "연구실 사이트 접속 불가(서버 무응답)",
-  "status": "blocked",
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "papers": []
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 이전에 응답이 없던 EFML 사이트가 이번엔 읽혔지만, 교수 페이지(Sung Yong Kim)에는 논문 목록 없이 CV PDF 링크만 있고 별도 논문 페이지를 찾지 못함.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "http://efml.kaist.ac.kr/",
+        "result": "loaded (title only, no navigation text)"
+      },
+      {
+        "url": "https://efml.kaist.ac.kr/professor.html",
+        "result": "no list (only a CV PDF link, URL not shown)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [],
+  "previous_coverage_notes": "연구실 사이트 접속 불가(서버 무응답)"
 }

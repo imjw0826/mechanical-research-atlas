@@ -3,8 +3,9 @@
   "university_key": "mit",
   "pi": "Fotini Christia",
   "lab_name": null,
-  "lab_url": "https://meche.mit.edu/people/faculty/cfotini@mit.edu",
+  "lab_url": "https://fotini.mit.edu/",
   "publication_urls": [
+    "https://fotini.mit.edu/research/",
     "https://meche.mit.edu/people/faculty/cfotini@mit.edu"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/cfotini@mit.edu",
@@ -15,13 +16,455 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 70건을 옮김(화면 문구 기준, 사람 검수 전). MIT 정치학과/IDSS 소속 Christia 교수 본인 사이트 Research 페이지에서 저서·논문·칼럼 등 70건 수집(기계과 명부에 올라 있으나 주 소속은 정치학·IDSS). 읽기 도구 특성상 일부 긴 저자 목록은 축약되었고, 연도 미표기 항목은 year 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://fotini.mit.edu/research/",
+        "kind": "personal_site",
+        "total_on_page": 70,
+        "copied": 70,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/cfotini@mit.edu",
+        "result": "no list"
+      },
+      {
+        "url": "https://fotini.mit.edu/",
+        "result": "home; links to Research page"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Crime, Insecurity, and Community Policing: Experiments on Building Trust",
+      "year": 2024,
+      "citation_raw": "Fotini Christia, Graeme Blair, Jeremy Weinstein (eds.); \"Crime, Insecurity, and Community Policing: Experiments on Building Trust\"; Cambridge University Press; 2024",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Alliance Formation in Civil Wars",
+      "year": 2012,
+      "citation_raw": "Fotini Christia; \"Alliance Formation in Civil Wars\"; Cambridge University Press; 2012",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Can development programs counter insurgencies? Evidence from a field experiment in Afghanistan",
+      "year": 2025,
+      "citation_raw": "Andrew Beath, Fotini Christia, Ruben Enikolopov; \"Can development programs counter insurgencies? Evidence from a field experiment in Afghanistan\"; American Economic Journal: Applied Economics, 17(3): 80–116; 2025",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Imams and Patrons: Service Provision by Islamist Non-State Actors",
+      "year": 2025,
+      "citation_raw": "Tugba Bozcaga, Fotini Christia; \"Imams and Patrons: Service Provision by Islamist Non-State Actors\"; Journal of Conflict Resolution; 2025",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Social Media Narratives Across Platforms in Conflict: Evidence from Syria",
+      "year": 2025,
+      "citation_raw": "Erin Walk, Elizabeth Parker-Magyar, Kiran Garimella, Ahmet Akbiyik, Fotini Christia; \"Social Media Narratives Across Platforms in Conflict: Evidence from Syria\"; The Journal of Politics, 87:2, 449–463; 2025",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Estimating the Impact of Drone Strikes on Civilians Using Call Detail Records",
+      "year": 2025,
+      "citation_raw": "Paolo Bertolotti, Aidan Milliff, Fotini Christia, Ali Jadbabaie; \"Estimating the Impact of Drone Strikes on Civilians Using Call Detail Records\"; British Journal of Political Science; 2025",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": null,
+      "year": 2024,
+      "citation_raw": "Jessy Xinyi Han, Andrew Cesare Miller, S. Craig Watkins, Christopher Winship, Fotini Christia, Devavrat Shah; Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES); 2024",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Empowering women facing gender-based violence amid COVID-19 through media campaigns",
+      "year": 2023,
+      "citation_raw": "Horacio Larreguy, Manuel Quintero, Elizabeth Parker-Magyar, Fotini Christia; \"Empowering women facing gender-based violence amid COVID-19 through media campaigns\"; Nature Human Behaviour; 2023",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Displacement and Return in the Internet Era: How Social Media Captures Migration Decisions in Northern Syria",
+      "year": 2023,
+      "citation_raw": "Erin Walk, Kiran Garimella, Fotini Christia; \"Displacement and Return in the Internet Era: How Social Media Captures Migration Decisions in Northern Syria\"; World Development, Vol. 168; 2023",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Mitigating the Impact of Biased Artificial Intelligence in Emergency Decision-Making",
+      "year": 2022,
+      "citation_raw": "Hammaad Adam, Emily Alsentzer, Aparna Balagopalan, Marzyeh Ghassemi, Fotini Christia; \"Mitigating the Impact of Biased Artificial Intelligence in Emergency Decision-Making\"; Communications Medicine; 2022",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Evidence on the nature of sectarian animosity from a geographically representative survey of Iraqi and Iranian Shia pilgrims",
+      "year": 2022,
+      "citation_raw": "Elizabeth Dekeyser, Dean Knox, Fotini Christia; \"Evidence on the nature of sectarian animosity from a geographically representative survey of Iraqi and Iranian Shia pilgrims.\"; Nature Human Behavior, 6(9): 1226–1233; 2022",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Community Policing Does not Build Trust in Police or Reduce Crime in the Global South",
+      "year": 2021,
+      "citation_raw": "Graeme Blair, Jeremy Weinstein, Eric Arias, et al.; \"Community Policing Does not Build Trust in Police or Reduce Crime in the Global South\"; Science, 374, 1098; 2021",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Scalable Equilibrium Computation in Multi-agent Influence Games on Networks",
+      "year": 2021,
+      "citation_raw": "Michael Curry, Constantinos Daskalakis, Erik Demaine, John P. Dickerson, Mohammad Taghi Hajiaghayi, Adam Hesterberg, Marina Knittel, Aidan Milliff, Fotini Christia; \"Scalable Equilibrium Computation in Multi-agent Influence Games on Networks\"; Proceedings of the 35th AAAI Conference on Artificial Intelligence (AAAI-21); 2021",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "COVID-19 and Fieldwork: Challenges and Solutions",
+      "year": null,
+      "citation_raw": "Peter Krause and Ora Szekely (eds.); \"COVID-19 and Fieldwork: Challenges and Solutions\"; PS: Political Science and Politics, 54(2): 264–269",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "The Effect of Drone Strikes on Civilian Communication: Evidence from Yemen",
+      "year": null,
+      "citation_raw": "Michael Freedman, Spyros Zoumpoulis, Leon Yao, Ali Jadbabaei, Fotini Christia; \"The Effect of Drone Strikes on Civilian Communication: Evidence from Yemen\"; Political Science Research and Methods, 1–9",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Tests for Network Cascades via Branching Processes",
+      "year": 2020,
+      "citation_raw": "Paolo Bertolotti, Ali Jadbabaei, Fotini Christia; \"Tests for Network Cascades via Branching Processes\"; IEEE Transactions on Network Science and Engineering, 7(4): 2693–2701; 2020",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "State Capacity Redux: Integrating Classical and Experimental Contributions to an Enduring Debate",
+      "year": 2018,
+      "citation_raw": "Fotini Christia, Elissa Berwick; \"State Capacity Redux: Integrating Classical and Experimental Contributions to an Enduring Debate\"; Annual Review of Political Science, Vol. 21; 2018",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Direct Democracy and Resource Allocation: Experimental Evidence from Afghanistan",
+      "year": null,
+      "citation_raw": "Fotini Christia, Andrew Beath, Ruben Enikolopov; \"Direct Democracy and Resource Allocation: Experimental Evidence from Afghanistan\"; Journal of Development Economics, 124, 199–213",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Electoral Rules and Political Selection: Theory and Evidence from a Field Experiment in Afghanistan",
+      "year": null,
+      "citation_raw": "Fotini Christia, Andrew Beath, Georgy Egorov, Ruben Enikolopov; \"Electoral Rules and Political Selection: Theory and Evidence from a Field Experiment in Afghanistan\"; Review of Economic Studies, 83(3), 932–968",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Empowering Women through Development Aid: Evidence from a Field Experiment in Afghanistan",
+      "year": null,
+      "citation_raw": "Fotini Christia, Andrew Beath, Ruben Enikolopov; \"Empowering Women through Development Aid: Evidence from a Field Experiment in Afghanistan\"; American Political Science Review, 107(3): 540–557",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Context Modularity of Human Altruism",
+      "year": null,
+      "citation_raw": "Marc Alexander, Fotini Christia; \"Context Modularity of Human Altruism\"; Science, 334(6061): 1392–1394",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Following the Money: Muslim versus Muslim in Bosnia's Civil War",
+      "year": null,
+      "citation_raw": "Fotini Christia; \"Following the Money: Muslim versus Muslim in Bosnia's Civil War\"; Comparative Politics, 40(4): 461–480",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Who Flees? A Big-Data Approach to the Determinants of Forced Migration",
+      "year": null,
+      "citation_raw": "Fotini Christia, Aidan Milliff; \"Who Flees? A Big-Data Approach to the Determinants of Forced Migration\"; Revise and Resubmit at Nature Communications",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Do Elected Councils Improve Governance? Experimental Evidence on Local Institutions in Afghanistan",
+      "year": null,
+      "citation_raw": "Fotini Christia, Andrew Beath, Ruben Enikolopov; \"Do Elected Councils Improve Governance? Experimental Evidence on Local Institutions in Afghanistan\"; Under Review",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "The Effects of Body-Worn Cameras on Racial Disparities in Police-Caused Fatalities",
+      "year": null,
+      "citation_raw": "Fotini Christia, Timur Abbiasov, Jessy (Xinyi) Han, Fabio Duarte, Paolo Santi, Carlo Ratti; \"The Effects of Body-Worn Cameras on Racial Disparities in Police-Caused Fatalities\"; Under Review",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Nationwide Effects of Body-Worn Cameras on Police Behavior, Safety, and Racial Disparities",
+      "year": null,
+      "citation_raw": "Timur Abbiasov, Jessy Xinyi Han, Fabio Duarte, Paolo Santi, Carlo Ratti, Fotini Christia; \"Nationwide Effects of Body-Worn Cameras on Police Behavior, Safety, and Racial Disparities\"; Under Review",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Virtual Reality Embodiment Experiences Reduce Transgender Prejudice",
+      "year": null,
+      "citation_raw": "Umutcan Ay, Fotini Christia; \"Virtual Reality Embodiment Experiences Reduce Transgender Prejudice\"; Under Review",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Art Extraction from Africa: Evidence from Museum Records",
+      "year": null,
+      "citation_raw": "Umutcan Ay, Stelios Michalopouls, Elias Papaioannou, Fotini Christia; \"Art Extraction from Africa: Evidence from Museum Records\"",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Networks of Sectarianism: Experimental Evidence on Access to Services in Baghdad",
+      "year": null,
+      "citation_raw": "Fotini Christia, Dean Knox, Jaffar Al-Rikabi; \"Networks of Sectarianism: Experimental Evidence on Access to Services in Baghdad.\"",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Training Py Torch-Big Graph Embeddings on a Large Real World CDR Graph",
+      "year": null,
+      "citation_raw": "Michael Curry, Aidan Millif, Adam Hesterberg, Constantinos Daskalakis, Erik Demaine, John Dickerson, Mohammadtaghi Hajiaghayi, Fotini Christia; \"Training Py Torch-Big Graph Embeddings on a Large Real World CDR Graph.\"",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Piety and Religious Communalism among Shiites in Iraq and Iran",
+      "year": 2020,
+      "citation_raw": "Elizabeth Dekeyser, Dean Knox, Fotini Christia; \"Piety and Religious Communalism among Shiites in Iraq and Iran,\"; The Oxford Handbook of Politics in Muslim Societies, eds. Melani Cammett and Pauline Jones; Oxford University Press; 2020",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Navigating Data Collection in War Zones",
+      "year": 2020,
+      "citation_raw": "Fotini Christia; \"Navigating Data Collection in War Zones,\"; Stories from the Field: A Guide to Navigating Fieldwork in Political Science, eds. Peter Krause and Ora Szekely; Columbia University Press; 2020",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Assessing Syrian Refugee Integration Using Call Detail Records from Turkey",
+      "year": 2019,
+      "citation_raw": "Tugba Bozcaga, Constantinos Daskalakis, Elizabeth Harwood, Christos Papadimitriou, Fotini Christia; \"Assessing Syrian Refugee Integration Using Call Detail Records from Turkey,\"; Guide to Mobile Data Analytics in Refugee Scenarios, eds. Salah, Pentland, Lepri, Letouze, Vinck, de Montjoye and Dong; Springer; 2019",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Decentralization in Post-Conflict Settings: Assessing Community-Driven Development in the Wake of Violence",
+      "year": 2019,
+      "citation_raw": "Fotini Christia; \"Decentralization in Post-Conflict Settings: Assessing Community-Driven Development in the Wake of Violence,\"; Decentralized Governance and Accountability, eds. Jonathan Rodden and Erik Wibbels; Cambridge University Press; 2019",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Advancing Equality: Harnessing Generative AI to Combat Systemic Racism",
+      "year": null,
+      "citation_raw": "Saadia Gabriel, Jessy Han, Eric Liu, Isha Puri, Wonyoung So, Munzer Dahleh, Catherine D'Ignazio, Marzyeh Ghassemi, Peko Hosoi, Devavrat Shah, Fotini Christia; \"Advancing Equality: Harnessing Generative AI to Combat Systemic Racism\"",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Violence Against Women amid COVID-19: The Effects of Social and Traditional Media Campaigns to Empower Women Pre-Analysis Plan",
+      "year": null,
+      "citation_raw": "Fotini Christia, Horacio Larreguy, Norhan Muhab, Elizabeth Parker-Magyar; \"Violence Against Women amid COVID-19: The Effects of Social and Traditional Media Campaigns to Empower Women Pre-Analysis Plan\"; AEA RCT Registry",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Review of The Historical Roots of Political Violence: Revolutionary Terrorism in Affluent Countries",
+      "year": 2019,
+      "citation_raw": "Fotini Christia; \"Review of The Historical Roots of Political Violence: Revolutionary Terrorism in Affluent Countries\"; Perspectives on Politics, 18(2): 655–656; 2019",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Meta-Analysis Pre-Analysis Plan on Community Policing",
+      "year": 2018,
+      "citation_raw": "Graeme Blair, Jeremy Weinstein, Fotini Christia; \"Meta-Analysis Pre-Analysis Plan on Community Policing\"; 2018",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "To Karbala: Surveying Religious Shi'a from Iran and Iraq",
+      "year": null,
+      "citation_raw": "Elizabeth Dekeyser, Dean Knox, Fotini Christia; \"To Karbala: Surveying Religious Shi'a from Iran and Iraq\"",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Pre-Analysis Plan for an Impact Evaluation of USAID's 'Communities Thrive' Local Governance Program in the West Bank",
+      "year": 2018,
+      "citation_raw": "Fotini Christia, Erin York, Ruben Enikolopov; \"Pre-Analysis Plan for an Impact Evaluation of USAID's 'Communities Thrive' Local Governance Program in the West Bank,\"; 2018",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Impact Evaluation Design for USAID's 'Communities Thrive' Local Governance Program in the West Bank",
+      "year": 2017,
+      "citation_raw": "Fotini Christia, Erin York, Ruben Enikolopov; \"Impact Evaluation Design for USAID's 'Communities Thrive' Local Governance Program in the West Bank,\"; 2017",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Baseline Report for USAID's 'Communities Thrive' Local Governance Program in the West Bank",
+      "year": 2017,
+      "citation_raw": "Fotini Christia, Erin York, Ruben Enikolopov; \"Baseline Report for USAID's 'Communities Thrive' Local Governance Program in the West Bank,\"; 2017",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "The National Solidarity Programme: Assessing the Effects of Community-Driven Development in Afghanistan",
+      "year": null,
+      "citation_raw": "Fotini Christia, Andrew Beath, Ruben Enikolopov; \"The National Solidarity Programme: Assessing the Effects of Community-Driven Development in Afghanistan\"; International Peacekeeping, 22(4): 302–320",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Roundtable of Reviews for Paul Staniland's Networks of Rebellion: Explaining Insurgent Cohesion and Collapse",
+      "year": 2015,
+      "citation_raw": "Fotini Christia; \"Roundtable of Reviews for Paul Staniland's Networks of Rebellion: Explaining Insurgent Cohesion and Collapse\"; H-Diplo; 2015",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Roundtable of Reviews for Alliance Formation in Civil Wars",
+      "year": 2013,
+      "citation_raw": "Fotini Christia; \"Roundtable of Reviews for Alliance Formation in Civil Wars\"; H-Diplo, 6(2); 2013",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Book Review of T. Barfield's Princeton University Press book: Afghanistan: A Cultural and Political History",
+      "year": 2010,
+      "citation_raw": "Fotini Christia; \"Book Review of T. Barfield's Princeton University Press book: Afghanistan: A Cultural and Political History.\"; The Middle East Journal, 64(4): 650–651; 2010",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Symposium: Concepts that Hinder Understanding and What to Do About Them: Structuring Political Conflict: Ethnicity",
+      "year": 2009,
+      "citation_raw": "Fotini Christia; \"Symposium: Concepts that Hinder Understanding and What to Do About Them: Structuring Political Conflict: Ethnicity\"; APSA-CP Newsletter, Vol. 20, No. 2, p. 13; 2009",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "The Art of State Persuasion: Iran's Post-Revolutionary Murals",
+      "year": 2008,
+      "citation_raw": "Fotini Christia, Houchang Chehabi; \"The Art of State Persuasion: Iran's Post-Revolutionary Murals\"; Persica, 22 (1–13); 2008",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Community Policing Is Not One Size Fits All",
+      "year": 2021,
+      "citation_raw": "Graeme Blair, Jeremy Weinstein, Fotini Christia; \"Community Policing Is Not One Size Fits All,\"; Foreign Policy; 2021",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Training the COVID-19 Cohort: Adapting and Preserving Social Science Research",
+      "year": 2020,
+      "citation_raw": "Fotini Christia, Chappell Lawson; \"Training the COVID-19 Cohort: Adapting and Preserving Social Science Research,\"; SSRC Items: Insights from the Social Sciences; 2020",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Tehran Paints Over its AntiAmerican Murals",
+      "year": 2019,
+      "citation_raw": "Fotini Christia; \"Tehran Paints Over its AntiAmerican Murals,\"; Foreign Policy; 2019",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Even Conservative Iranians Want Closer Ties to the United States",
+      "year": 2019,
+      "citation_raw": "Elizabeth Dekeyser, Dean Knox, Fotini Christia; \"Even Conservative Iranians Want Closer Ties to the United States,\"; Foreign Policy; 2019",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "The Geography of Gulenism in Turkey",
+      "year": 2019,
+      "citation_raw": "Tugba Bozcaga, Fotini Christia; \"The Geography of Gulenism in Turkey,\"; Foreign Policy; 2019",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Turkish Referendum Rallies in Europe Made Headlines. Did they Affect Election Results?",
+      "year": 2017,
+      "citation_raw": "Tugba Bozcaga, Fotini Christia; \"Turkish Referendum Rallies in Europe Made Headlines. Did they Affect Election Results?\"; Monkey Cage/The Washington Post; 2017",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Shiites are Participating in the World's Largest Pilgrimage Today. Here is how they View the World",
+      "year": 2016,
+      "citation_raw": "Elizabeth Dekeyser, Dean Knox, Fotini Christia; \"Shiites are Participating in the World's Largest Pilgrimage Today. Here is how they View the World,\"; Monkey Cage/The Washington Post; 2016",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Mapping Shiite Opinion: Insights from the Arba'een Pilgrimage",
+      "year": 2016,
+      "citation_raw": "Elizabeth Dekeyser, Dean Knox, Fotini Christia; \"Mapping Shiite Opinion: Insights from the Arba'een Pilgrimage,\"; Foreign Affairs; 2016",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Yemen Calling: Seven Things Cell Data Reveal About Life in the Republic",
+      "year": 2015,
+      "citation_raw": "Leon Yao, Stephen Wittels, Jure Leskovec, Fotini Christia; \"Yemen Calling: Seven Things Cell Data Reveal About Life in the Republic,\"; Foreign Affairs; 2015",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Roundtable of Reviews for Paul Staniland's Networks of Rebellion: Explaining Insurgent Cohesion and Collapse",
+      "year": 2015,
+      "citation_raw": "Fotini Christia; \"Roundtable of Reviews for Paul Staniland's Networks of Rebellion: Explaining Insurgent Cohesion and Collapse\"; H-Diplo, 7(16); 2015",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Too Much of a Good Thing",
+      "year": 2013,
+      "citation_raw": "Fotini Christia, Ruben Enikolopov; \"Too Much of a Good Thing,\"; Foreign Policy; 2013",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "What Can Civil War Scholars Tell US about the Syrian Conflict",
+      "year": 2013,
+      "citation_raw": "Fotini Christia; \"What Can Civil War Scholars Tell US about the Syrian Conflict\"; The Political Science of Syria's War, POMEPS Briefings with Foreign Policy; 2013",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Roundtable of Reviews of Alliance Formation in Civil Wars",
+      "year": 2013,
+      "citation_raw": "Fotini Christia; \"Roundtable of Reviews of Alliance Formation in Civil Wars\"; H-Diplo, 6(2); 2013",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Why I fight for a Free Syria: A graphic story of one man's struggle",
+      "year": 2013,
+      "citation_raw": "Thalia Chantziara, Fotini Christia; \"Why I fight for a Free Syria: A graphic story of one man's struggle,\"; Al Jazeera America; 2013",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "How Syrian Women are fueling the Resistance and Why Washington Should Support them",
+      "year": 2013,
+      "citation_raw": "Fotini Christia; \"How Syrian Women are fueling the Resistance and Why Washington Should Support them,\"; Foreign Affairs; 2013",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Doing the Least Harm: How to Prevent a Post-Withdrawal Resumption of Violence in Afghanistan and Iraq",
+      "year": 2012,
+      "citation_raw": "Fotini Christia; \"Doing the Least Harm: How to Prevent a Post-Withdrawal Resumption of Violence in Afghanistan and Iraq,\"; Ethnopolitics, 11(1): 98–100; 2012",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Letter from Kabul: Fear and Abandonment in Afghanistan",
+      "year": 2011,
+      "citation_raw": "Fotini Christia; \"Letter from Kabul: Fear and Abandonment in Afghanistan,\"; Foreign Affairs; 2011",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Defining Success in Afghanistan: What can the United States Accept",
+      "year": 2010,
+      "citation_raw": "Stephen Biddle, J. Alexander Thier, Fotini Christia; \"Defining Success in Afghanistan: What can the United States Accept,\"; Foreign Affairs, 89(4): 48–60; 2010",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Viewpoint: Measuring Success in Afghanistan",
+      "year": 2010,
+      "citation_raw": "Thalia Chantziara, Fotini Christia; \"Viewpoint: Measuring Success in Afghanistan,\"; The BBC; 2010",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Co-opt the Commanders",
+      "year": 2009,
+      "citation_raw": "Michael Semple, Fotini Christia; \"Co-opt the Commanders,\"; The New York Times; 2009",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Sartorial Stumping",
+      "year": 2009,
+      "citation_raw": "Thalia Chantziara, Fotini Christia; \"Sartorial Stumping,\"; The New York Times Op-Ed Page; 2009",
+      "source_url": "https://fotini.mit.edu/research/"
+    },
+    {
+      "title": "Flipping the Taliban How to Win in Afghanistan",
+      "year": 2009,
+      "citation_raw": "Michael Semple, Fotini Christia; \"Flipping the Taliban How to Win in Afghanistan,\"; Foreign Affairs, 88(4): 34–45; 2009",
+      "source_url": "https://fotini.mit.edu/research/"
+    }
+  ]
 }

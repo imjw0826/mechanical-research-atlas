@@ -2,18 +2,184 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Mohamed Zaki",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/mehyz2",
+  "lab_name": "Cambridge Service Alliance (Deputy Director)",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/",
   "publication_urls": [
+    "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications",
+    "https://www.ifm.eng.cam.ac.uk/people/mehyz2/",
     "https://www.eng.cam.ac.uk/profiles/mehyz2"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트, 학과·기관 프로필에서 논문 23건을 옮김(화면 문구 기준, 사람 검수 전). IfM 프로필의 논문 20편(2010~2020)과, Zaki 교수가 부소장인 Cambridge Service Alliance 논문 페이지에서 Zaki가 저자인 2026년 3편을 옮김. 2021~2025년 논문은 두 곳 모두에 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications",
+        "kind": "lab_site",
+        "total_on_page": 5,
+        "copied": 3,
+        "truncated": false
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/",
+        "kind": "department_profile",
+        "total_on_page": 20,
+        "copied": 20,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://cambridgeservicealliance.eng.cam.ac.uk/people/mohamed-zaki",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Orchestrating human-AI hybrids: Agency formation and re-configuration through conversational AI agents in physical service environments",
+      "year": 2026,
+      "citation_raw": "Wilga, M., Zaki, M., Lugmair, N., & Roth, A. (2026), \"Orchestrating human-AI hybrids: Agency formation and re-configuration through conversational AI agents in physical service environments\". Electronic Markets, 36(1), Article 49. https://doi.org/10.1007/s12525-026-00900-4",
+      "source_url": "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications"
+    },
+    {
+      "title": "AI agents in service experience: Towards autonomous and conscious agency.",
+      "year": 2026,
+      "citation_raw": "Shaikh, M., Joseph, A., Zhao, H., Al Assadi, A., Bluemel, J. H., Diaz, D., & Zaki, M. (2026). \"AI agents in service experience: Towards autonomous and conscious agency.\" Journal of Service Management, 37(3), 394–417. https://doi.org/10.1108/JOSM-04-2025-0187",
+      "source_url": "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications"
+    },
+    {
+      "title": "What can service research contribute to better understand B2B",
+      "year": 2026,
+      "citation_raw": "Mohamed Zaki, Anders Gustafsson, Janet McColl-Kennedy, Lars Witell, (2026), \"What can service research contribute to better understand B2B\": Editorial for the special issue 'Service Research in Business-to-Business Marketing', Journal of Business Research, Volume 207, 2026, 116015.",
+      "source_url": "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications"
+    },
+    {
+      "title": "More than a Feeling?: Toward A Theory of Customer Delight",
+      "year": 2020,
+      "citation_raw": "Parasuraman, A; Ball, Joan; Aksoy, Lerzan; Keiningham, Timothy; Zaki, Mohamed (2020), \"More than a Feeling?: Toward A Theory of Customer Delight\", Journal of Service Management, Forthcoming.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Customer Experience Management in the Age of Big Data Analytics: A Strategic Framework",
+      "year": 2020,
+      "citation_raw": "Holmlund, Maria, Vaerenbergh, Yves Van; Ciuchita, Robert; Ravald, Annika; Sarantopoulos, Panagiotis; Villarroel Ordenes, Francisco; Zaki, Mohamed (2020), \"Customer Experience Management in the Age of Big Data Analytics: A Strategic Framework\", Journal of Business Research, Forthcoming.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Text Mining Analysis Roadmap (TMAR) for Service Research",
+      "year": 2020,
+      "citation_raw": "Zaki, Mohamed, McColl-Kennedy, Janet (2020), \"Text Mining Analysis Roadmap (TMAR) for Service Research\", Journal of Services Marketing, Forthcoming.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Digital Transformation: Harnessing Digital Technologies for the Next Generation of Services",
+      "year": 2019,
+      "citation_raw": "Zaki, Mohamed (2019), \"Digital Transformation: Harnessing Digital Technologies for the Next Generation of Services\", Journal of Services Marketing, 33(4), 429-435.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Redistributed Manufacturing and the Impact of Big Data: A Consumer Goods Perspective",
+      "year": 2019,
+      "citation_raw": "Zaki, Mohamed, Theodoulidis, Babis, Shapira, Philip, Neely, Andy, Tepel, Matthias (2019), \"Redistributed Manufacturing and the Impact of Big Data: A Consumer Goods Perspective\", Journal of Production Planning & Control, 30(7), 568-581.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Gaining customer experience insights that matter",
+      "year": 2019,
+      "citation_raw": "McColl-Kennedy, J. R., Zaki, M., Lemon, K. N., Urmetzer, F. & Neely, A. (2019), \"Gaining customer experience insights that matter\", Journal of Service Research, 21(1), 8-26.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Customer experience challenges: bringing together digital, physical and social realms",
+      "year": 2018,
+      "citation_raw": "Ruth N. Bolton, Janet R. McColl-Kennedy, Lilliemay Cheung, Andrew Gallan, Chiara Orsingher, Lars Witell, Mohamed Zaki (2018), \"Customer experience challenges: bringing together digital, physical and social realms\", Journal of Service Management, 29(5), 776-808.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "The interplay of customer experience and commitment",
+      "year": 2017,
+      "citation_raw": "Keiningham, Timothy, Ball, Joan, Benoit (née Moeller), Sabine, Bruce, Helen L., Buoye, Alexander, Dzenkovska, Julija, Nasr, Linda, Oh, Yi-Chun, Zaki, Mohamed (2017), \"The interplay of customer experience and commitment\", Journal of Services Marketing, 31(2).",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "The Role of Big Data to Facilitate Redistributed Manufacturing Using a Co-creation Lens: Patterns from Consumer Goods",
+      "year": 2017,
+      "citation_raw": "Zaki, Mohamed, Babis Theodoulidis, Philip Shapira, Andy Neely, and Efe Surekli (2017), \"The Role of Big Data to Facilitate Redistributed Manufacturing Using a Co-creation Lens: Patterns from Consumer Goods\", Procedia CIRP, 0, 680-85.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "An Examination of Not-For-Profit Stakeholder Networks for Relationship Management: A Small-Scale Analysis on Social Media",
+      "year": 2016,
+      "citation_raw": "Wyllie, Jessica, Benjamin Lucas, Jamie Carlson, Brent Kitchens, Ben Kozary, and Mohamed Zaki (2016), \"An Examination of Not-For-Profit Stakeholder Networks for Relationship Management: A Small-Scale Analysis on Social Media\", PLoS ONE, 11(10), e0163914.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Capturing Value from Big Data - A Taxonomy of Data-Driven Business Models Used by Start-Up Firms",
+      "year": 2016,
+      "citation_raw": "Hartmann, Philipp Max, Mohamed Zaki, Niels Feldmann, and Andy Neely (2016), \"Capturing Value from Big Data - A Taxonomy of Data-Driven Business Models Used by Start-Up Firms\", International Journal of Operations & Production Management, 36(10), 1382-1406.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Analyzing Customer Experience Feedback Using Text Mining: A Linguistics-Based Approach",
+      "year": 2014,
+      "citation_raw": "Villarroel Ordenes, Francisco, Babis Theodoulidis, Jamie Burton, Thorsten Gruber, and Mohamed Zaki (2014), \"Analyzing Customer Experience Feedback Using Text Mining: A Linguistics-Based Approach\", Journal of Service Research, 17(3), 278-295.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "'Stock-touting' through spam e-mails: a data mining case study",
+      "year": 2011,
+      "citation_raw": "Zaki, Mohamed, Theodoulidis, Babis, and David Díaz (2011), \"'Stock-touting' through spam e-mails: a data mining case study\", Journal of Manufacturing Technology Management, 22(6), 770-787. DOI: 10.1108/17410381111149639.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "An evaluation of equity diversified mutual funds: the case of the Indian market",
+      "year": 2010,
+      "citation_raw": "Duggimpudi, R., Abdou, H., and Mohamed Zaki (2010), \"An evaluation of equity diversified mutual funds: the case of the Indian market\", Investment Management and Financial Innovations, 7(4), 77-84.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": null,
+      "year": 2018,
+      "citation_raw": "Satzger, G., Patricio, L., Zaki, M., Kühl, N., Hottum, P. (2018), Exploring Service Science, 9th International Conference, IESS 2018, Karlsruhe, Germany, September 19-21, 2018, Proceedings.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Customer Experience Analytics: Dynamic Customer-Centric Model",
+      "year": 2018,
+      "citation_raw": "Zaki, Mohamed and Andy Neely (2018, forthcoming), \"Customer Experience Analytics: Dynamic Customer-Centric Model\", in Handbook of Service Science, Vol. 2, Springer.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Ontology-Driven Framework for Stock Market Monitoring and Surveillance",
+      "year": 2018,
+      "citation_raw": "Zaki, Mohamed, Theodoulidis, Babis, Diaz, David (2018, forthcoming), \"Ontology-Driven Framework for Stock Market Monitoring and Surveillance\", in Handbook of Global Financial Market: Transformations, Dependence, and Risk Spillovers, World Scientific.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Digital Redistributed Manufacturing (RdM) Studio: A Data-Driven Approach to Business Model Development",
+      "year": 2017,
+      "citation_raw": "Turner, Christopher, Ashutosh Tiwari, Jose Luis Rivas Pizarroso, Mariale Morenol, Doroteya Vladimirova, Mohamed Zaki, and Martin Geißdörfer (2017), \"Digital Redistributed Manufacturing (RdM) Studio: A Data-Driven Approach to Business Model Development\", in Sustainable Design and Manufacturing 2017, Springer.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "Lo 'Big' y lo no tanto",
+      "year": 2017,
+      "citation_raw": "David Diaz and Mohamed Zaki (2017), \"Lo 'Big' y lo no tanto\", in Dinámicas de la innovación made in LATAM",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    },
+    {
+      "title": "A Transition Towards a Data-Driven Business Model (DDBM): A Case Study of Nettavisen Online Newspaper Publishing",
+      "year": 2016,
+      "citation_raw": "Zaki, Mohamed, Bøe-lillegraven, T., and Andy Neely (2016), \"A Transition Towards a Data-Driven Business Model (DDBM): A Case Study of Nettavisen Online Newspaper Publishing\", SAGE Publishing. DOI: http://dx.doi.org/10.4135/9781473970113.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mehyz2/"
+    }
+  ]
 }

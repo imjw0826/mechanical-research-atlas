@@ -3,18 +3,113 @@
   "university_key": "nus",
   "pi": "TEO Chiang Juay",
   "lab_name": null,
-  "lab_url": "http://blog.nus.edu.sg/teocj/",
+  "lab_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/",
   "publication_urls": [
+    "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/",
     "http://blog.nus.edu.sg/teocj/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 개인 블로그는 NUS 로그인으로 넘어가 접근 불가. 학과 프로필의 'Selected Publications' 12편을 옮겼으나 페이지에 논문 제목이 없어 저자·연도·게재지만 있음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/",
+        "kind": "department_profile",
+        "total_on_page": 12,
+        "copied": 12,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://blog.nus.edu.sg/teocj/",
+        "result": "redirects to NUS Microsoft login (not accessible)"
+      },
+      {
+        "url": "https://cde.nus.edu.sg/about-us/leadership/teo-chiang-juay",
+        "result": "no list (CDE leadership page)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": null,
+      "year": 2000,
+      "citation_raw": "Khoo, B. C., Chew, Y. T., and Teo, C. J. 2000. Exp. Fluids, Vol. 29, 448-460.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2001,
+      "citation_raw": "Teo, C. J., Khoo, B. C., and Chew, Y. T. 2001. Meas. Sci. Technol., Vol. 12, 37-51.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2001,
+      "citation_raw": "Khoo, B. C., Chew, Y. T., and Teo, C. J. 2001. Exp. Fluids, Vol. 31, 494-505.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2003,
+      "citation_raw": "Miki, N., Teo, C. J., Ho, L. C., and Zhang, X. 2003. Sensors and Actuators A, Vol. 104, 263-267.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2005,
+      "citation_raw": "Liu, L. X., Teo, C. J., Epstein, A. H., and Spakovszky Z. S. 2005. ASME J. of Vibration and Acoustics, Vol. 127, 157-164.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2008,
+      "citation_raw": "Savoulides, N., Jacobson S. A., Li H., Ho L., Khanna R., Teo C. J., ... 2008. J. Microelectromech. Syst., Vol. 17, 1270-1282.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2008,
+      "citation_raw": "Teo, C. J., Spakovszky, Z. S., and Jacobson, S. A. 2008. ASME J. of Tribology, Vol. 130, 011001",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2009,
+      "citation_raw": "Teo C. J. and Khoo B. C. 2009. Microfluid. Nanofluid., Vol. 7, 353-382.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2009,
+      "citation_raw": "Cheng Y. P., Teo C. J., and Khoo B. C. 2009. Phys. Fluids, Vol. 21, 122004.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2010,
+      "citation_raw": "Sui, Y., Teo, C. J., Lee, P. S., Chew, Y. T., and Shu, C. 2010. Int. J. Heat and Mass Transfer, Vol. 53 (13-14), 2760-2772.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2010,
+      "citation_raw": "Teo, C. J. and Khoo, B. C. 2010. Microfluid. Nanofluid., Vol. 9, 499-511.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    },
+    {
+      "title": null,
+      "year": 2013,
+      "citation_raw": "Sahay, R., Teo, C. J., and Chew, Y. T. 2013. J. Fluid Mechanics, Vol. 735, 150-175.",
+      "source_url": "https://cde.nus.edu.sg/me/staff/teo-chiang-juay/"
+    }
+  ]
 }

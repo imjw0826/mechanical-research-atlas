@@ -3,13 +3,31 @@
   "university_key": "delft",
   "pi": "G.J.F. van Heijst",
   "lab_name": null,
-  "lab_url": null,
+  "lab_url": "https://www.tudelft.nl/staff/g.j.f.vanheijst",
   "publication_urls": [],
-  "accessed_at": "2026-11-11T13:56:24.282Z",
-  "coverage_notes": [
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. TU Delft 직원 페이지는 404이고 검색으로도 TU Delft 공식 프로필·포털 페이지를 찾지 못함. 유체역학 분야의 G.J.F. van Heijst는 주로 TU Eindhoven 소속으로 알려져 있어 로스터 오류 가능성이 있음(확인 필요).",
+  "status": "partial",
+  "investigation_stage": "full_site_attempted",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.tudelft.nl/staff/g.j.f.vanheijst",
+        "result": "404 (per batch)"
+      },
+      {
+        "url": "WebSearch: \"van Heijst\" G.J.F. TU Delft staff",
+        "result": "no TU Delft staff/portal page found"
+      }
+    ],
+    "identity_ok": false
+  },
+  "papers": [],
+  "previous_coverage_notes": [
     "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
     "Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL."
-  ],
-  "status": "blocked",
-  "papers": []
+  ]
 }

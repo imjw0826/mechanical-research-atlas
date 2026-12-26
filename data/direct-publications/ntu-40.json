@@ -3,30 +3,452 @@
   "university_key": "ntu",
   "pi": "Murukeshan Vadakke Matham",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00135",
+  "lab_url": "https://personal.ntu.edu.sg/MMurukeshan/index.html",
   "publication_urls": [
+    "https://personal.ntu.edu.sg/MMurukeshan/Publication.html",
     "https://dr.ntu.edu.sg/cris/rp/rp00135",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00135",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Murukeshan-Vadakke-Matham",
-      "identity_evidence": "Assoc Prof Murukeshan Vadakke Matham",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "http://www3.ntu.edu.sg/home/mmurukeshan/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 69건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(personal.ntu.edu.sg/MMurukeshan) 'Publications List'(총 236건, 2025~2001 이전)에서 최신 저널 70건을 복사함(특허·책·학회 및 2016년 이전은 생략, truncated). 페이지에 2020 Applied Optics 논문이 중복 게재돼 있어 그대로 둠.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html",
+        "kind": "personal_site",
+        "total_on_page": 236,
+        "truncated": true,
+        "copied": 70
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00135",
+        "result": "profile only (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A derivative approach for efficient hydroponic vertical farm monitoring using hyperspectral vision",
+      "year": 2025,
+      "citation_raw": "MM Antony, MM Bijeesh, CSS Sandeep, MV Matham, A derivative approach for efficient hydroponic vertical farm monitoring using hyperspectral vision, Computers and Electronics in Agriculture 239, 111029 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Ultrafast excitation of nonlinear optical absorption and refraction in dual-emitting carbon dots at visible and NIR wavelengths",
+      "year": 2025,
+      "citation_raw": "A Neerkattil, S Perumbilavil, MV Matham, J Bhattacharyya, Ultrafast excitation of nonlinear optical absorption and refraction in dual-emitting carbon dots at visible and NIR wavelengths, Optical Materials, 117559 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "A non-destructive and precise root monitoring system for hydroponic crops using SWIR hyperspectral imaging",
+      "year": 2025,
+      "citation_raw": "MM Antony, CSS Sandeep, K Keerthi, S Perumbilavil, MM Bijeesh, MV Matham, A non-destructive and precise root monitoring system for hydroponic crops using SWIR hyperspectral imaging, Plant Science 357, 112544 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Early and accurate nutrient deficiency detection in hydroponic crops using ensemble machine learning and hyperspectral imaging",
+      "year": 2025,
+      "citation_raw": "S Nagarajan, MM Antony, MV Matham, Early and accurate nutrient deficiency detection in hydroponic crops using ensemble machine learning and hyperspectral imaging, Smart Agricultural Technology 11, 100952 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Unconventional z-scan signatures in water arising from the interplay of repetition rate dependent electronic and thermal nonlinearities",
+      "year": 2025,
+      "citation_raw": "S Perumbilavil, CSS Sandeep, MV Matham, Unconventional z-scan signatures in water arising from the interplay of repetition rate dependent electronic and thermal nonlinearities, Journal of Molecular Liquids 425, 127181 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Human Platelets in Intravenous Fluids Probed by Raman Tweezers Spectroscopy",
+      "year": 2025,
+      "citation_raw": "M Nelliat, G Mohan, S Shastry, J Lukose, MV Matham, S Chidangil, Human Platelets in Intravenous Fluids Probed by Raman Tweezers Spectroscopy, Analytical Chemistry 97 (13), 7028-7036 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Activation dynamics study of trapped platelets using a lab-built optical tweezers micro-raman spectrometer",
+      "year": 2025,
+      "citation_raw": "N Mithun, S Shastry, G Mohan, J Lukose, MV Matham, S Chidangil, Activation dynamics study of trapped platelets using a lab-built optical tweezers micro-raman spectrometer, Scientific Reports 15 (1), 6049 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Polarity-sensitive dual emissive fluorescent carbon dots as highly specific targeting probes for lipid droplets in live cells",
+      "year": 2025,
+      "citation_raw": "A Neerkattil, MM Bijeesh, KK Ghosh, P Padmanabhan, B Gulyás, MV Matham, Jayeeta Bhattacharyya, Polarity-sensitive dual emissive fluorescent carbon dots as highly specific targeting probes for lipid droplets in live cells, Nanoscale Advances 7 (9), 2686-2694 (2025)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Oxygen Vacancies and Ti3+ In-Gap Defects Dictate Photocatalytic H2 Generation in BaTiO3",
+      "year": 2024,
+      "citation_raw": "S Chandrappa, PS Sankara Rama Krishnan, S Nagaraju Myakala, MV Matham, Oxygen Vacancies and Ti3+ In-Gap Defects Dictate Photocatalytic H2 Generation in BaTiO3, ACS Applied Energy Materials 7 (23), 11076-11085 (2024)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Single-shot LIBS: A rapid method for in situ and precise nutritional evaluation of hydroponic lettuce",
+      "year": 2024,
+      "citation_raw": "K Keerthi, MM Antony, MV Matham, Single-shot LIBS: A rapid method for in situ and precise nutritional evaluation of hydroponic lettuce, Chemical and Biological Technologies in Agriculture 11 (1), 138 (2024)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "A real-time on-site precision nutrient monitoring system for hydroponic cultivation utilizing LIBS",
+      "year": 2024,
+      "citation_raw": "D Lim, K Keerthi, S Perumbilavil, CS Suchand Sandeep, MM Antony, MV Matham, A real-time on-site precision nutrient monitoring system for hydroponic cultivation utilizing LIBS, Chemical and Biological Technologies in Agriculture 11 (1), 111 (2024)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Hyperspectral vision beyond 3D: A review",
+      "year": 2024,
+      "citation_raw": "MM Antony, CSS Sandeep, MV Matham, Hyperspectral vision beyond 3D: A review, Optics and Lasers in Engineering 178, 108238 (2024)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Ultrafast laser pulse repetition rate dependent switching of nonlinearity in water",
+      "year": 2023,
+      "citation_raw": "S Perumbilavil, CSS Sandeep, MV Matham, Ultrafast laser pulse repetition rate dependent switching of nonlinearity in water, Optical Materials 146, 114562 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Random lasing for bimodal imaging and detection of tumor",
+      "year": 2023,
+      "citation_raw": "R Gayathri, CS Suchand Sandeep, C Vijayan, VM Murukeshan, Random lasing for bimodal imaging and detection of tumor, Biosensors 13 (12), 1003 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Lasing from micro-and nano-scale photonic disordered structures for biomedical applications",
+      "year": 2023,
+      "citation_raw": "R Gayathri, CS Suchand Sandeep, C Vijayan, VM Murukeshan, Lasing from micro-and nano-scale photonic disordered structures for biomedical applications, Nanomaterials 13 (17), 2466 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Bessel beams in ophthalmology: a review",
+      "year": 2023,
+      "citation_raw": "CS Suchand Sandeep, A Khairyanto, T Aung, M Vadakke Matham, Bessel beams in ophthalmology: a review, Micromachines 14 (9), 1672 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "An optodigital system for visualizing the leaf epidermal surface using embedded speckle SIM: A 3D non-destructive approach",
+      "year": 2023,
+      "citation_raw": "MM Antony, A Haridas, CSS Sandeep, MV Matham, An optodigital system for visualizing the leaf epidermal surface using embedded speckle SIM: A 3D non-destructive approach, Computers and Electronics in Agriculture 211, 107962 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Raman spectroscopy for viral diagnostics",
+      "year": 2023,
+      "citation_raw": "J Lukose, AK Barik, N Mithun, S Pavithran, SD George, VM Murukeshan, Santhosh Chidangil, Raman spectroscopy for viral diagnostics, Biophysical Reviews 15 (2), 199-221 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "High-resolution ultra-spectral imager for advanced imaging in agriculture and biomedical applications",
+      "year": 2023,
+      "citation_raw": "MM Antony, CSS Sandeep, HT Lim, MV Matham, High-resolution ultra-spectral imager for advanced imaging in agriculture and biomedical applications, Journal of Biomedical Photonics & Engineering 9 (3), 030304 (2023)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Hyperspectral vision based probe for in situ corrosion monitoring in saline environments",
+      "year": 2022,
+      "citation_raw": "MM Antony, CSS Sandeep, HT Lim, MV Matham, Hyperspectral vision based probe for in situ corrosion monitoring in saline environments, IEEE Transactions on Instrumentation and Measurement 71, 1-7 (2022)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "High-resolution, non-contact, cellular level imaging of the cornea of the eye in vivo",
+      "year": 2022,
+      "citation_raw": "CSS Sandeep, NC Lwin, YC Liu, VA Barathi, T Aung, M Baskaran, MV Matham, High-resolution, non-contact, cellular level imaging of the cornea of the eye in vivo, Optics & Laser Technology 150, 107922 (2022)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "A review on optical bandgap engineering in TiO2 nanostructures via doping and intrinsic vacancy modulation towards visible light applications",
+      "year": 2022,
+      "citation_raw": "RV Nair, VS Gummaluri, MV Matham, A review on optical bandgap engineering in TiO2 nanostructures via doping and intrinsic vacancy modulation towards visible light applications, Journal of Physics D: Applied Physics 55 (31), 313003 (2022)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Refractive-diffractive hybrid optics array: comparative analysis of simulation and experiments",
+      "year": 2022,
+      "citation_raw": "MJ Low, TM Rohith, B Kim, SW Kim, CSS Sandeep, VM Murukeshan, Young-Jin Kim, Refractive-diffractive hybrid optics array: comparative analysis of simulation and experiments, Journal of Optics 24 (5), 055401 (2022)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Plasmonic random laser enabled artefact-free wide-field fluorescence bioimaging: uncovering finer cellular features",
+      "year": 2022,
+      "citation_raw": "R Gayathri, CSS Sandeep, VS Gummaluri, RM Asik, P Padmanabhan, Balázs Gulyás, C Vijayan, VM Murukeshan, Plasmonic random laser enabled artefact-free wide-field fluorescence bioimaging: uncovering finer cellular features, Nanoscale Advances 4 (10), 2278-2287 (2022)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Direct laser writing of graphene‐based electrical interconnects for printed circuit board repair",
+      "year": 2021,
+      "citation_raw": "CHJ Lim, CS Suchand Sandeep, VM Murukeshan, YJ Kim, Direct laser writing of graphene‐based electrical interconnects for printed circuit board repair, Advanced Materials Technologies 6 (12), 2100514 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Hyperspectral z-scan: Measurement of spectrally resolved nonlinear optical properties",
+      "year": 2021,
+      "citation_raw": "MM Antony, CSS Sandeep, VM Murukeshan, Hyperspectral z-scan: Measurement of spectrally resolved nonlinear optical properties, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy 261, 120005 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Amyloid Beta42 (Aβ42) Peptide Functionalized Iron Oxide Nanoparticles for Specific Targeting of SH-SY5Y Neuroblastoma Cells",
+      "year": 2021,
+      "citation_raw": "Y Xia, P Padmanabhan, V Vijayaragavan, VM Murukeshan, B Gulyás, Amyloid Beta42 (Aβ42) Peptide Functionalized Iron Oxide Nanoparticles for Specific Targeting of SH-SY5Y Neuroblastoma Cells, Journal of Nanoscience and Nanotechnology 21 (10), 5044-5050 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Low threshold incoherent random lasing with spectral overlap optimization of size-tuned plasmonic nanorods",
+      "year": 2021,
+      "citation_raw": "R Gayathri, K Monika, VM Murukeshan, C Vijayan, Low threshold incoherent random lasing with spectral overlap optimization of size-tuned plasmonic nanorods, Optics & Laser Technology 139, 106959 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Plasma processed tungsten for fusion reactor first-wall material",
+      "year": 2021,
+      "citation_raw": "JV Vas, JQ Pan, NL Wang, JH Xu, R Medwal, M Mishra, JY Pae, MV Matham, LCK Paul, Rajdeep Singh Rawat, Plasma processed tungsten for fusion reactor first-wall material, Journal of Materials Science 56 (17), 10494-10509 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Fluorescence resonance energy transfer (FRET)-based ThT free sensing of beta-amyloid fibrillation by carbon dot-Ag composites",
+      "year": 2021,
+      "citation_raw": "RV Nair, P Padmanabhan, B Gulyás, MV Matham, Fluorescence resonance energy transfer (FRET)-based ThT free sensing of beta-amyloid fibrillation by carbon dot-Ag composites, Plasmonics 16 (3), 863-872 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Thermally controlled localized porous graphene for integrated graphene‐paper electronics",
+      "year": 2021,
+      "citation_raw": "NCY Tham, PK Sahoo, Y Kim, C Hegde, SW Lee, YJ Kim, MV Matham, Thermally controlled localized porous graphene for integrated graphene‐paper electronics, Advanced Materials Technologies 6 (5), 2001156 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Gold nano-urchins enhanced surface plasmon resonance (SPR) BIOSENSORS for the detection of estrogen receptor alpha (ERα)",
+      "year": 2021,
+      "citation_raw": "JY Pae, RV Nair, P Padmanabhan, G Radhakrishnan, B Gulyás, MV Matham, Gold nano-urchins enhanced surface plasmon resonance (SPR) BIOSENSORS for the detection of estrogen receptor alpha (ERα), IEEE Journal of Selected Topics in Quantum Electronics 27 (5), 1-6 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Bio-inspired wrinkle microstructures for random lasing governed by surface roughness",
+      "year": 2021,
+      "citation_raw": "VS Gummaluri, R Gayathri, C Vijayan, MV Matham, Bio-inspired wrinkle microstructures for random lasing governed by surface roughness, Optics Letters 46 (5), 1033-1036 (2021)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Long working distance high resolution reflective sample imaging via structured embedded speckle illumination",
+      "year": 2020,
+      "citation_raw": "A Haridas, SM Perinchery, A Shinde, O Buchnev, VM Murukeshan, Long working distance high resolution reflective sample imaging via structured embedded speckle illumination, Optics and Lasers in Engineering 134, 106296 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Electro-ionic control of surface plasmons in graphene-layered heterostructures",
+      "year": 2020,
+      "citation_raw": "JY Pae, R Medwal, RV Nair, A Chaurasiya, M Battiato, RS Rawat, VM Murukeshan, Electro-ionic control of surface plasmons in graphene-layered heterostructures, Nano Letters 20 (11), 8305-8311 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Laser-induced reduced-graphene-oxide micro-optics patterned by femtosecond laser direct writing",
+      "year": 2020,
+      "citation_raw": "MJ Low, H Lee, CHJ Lim, CSS Sandeep, VM Murukeshan, SW Kim, Young-Jin Kim, Laser-induced reduced-graphene-oxide micro-optics patterned by femtosecond laser direct writing, Applied Surface Science 526, 146647 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Surface roughness mapping of large area curved aerospace components through spectral correlation of speckle images",
+      "year": 2020,
+      "citation_raw": "A Haridas, P Prabhathan, K Pulkit, K Chan, VM Murukeshan, Surface roughness mapping of large area curved aerospace components through spectral correlation of speckle images, Applied Optics 59 (16), 5041-5051 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Gold nano-urchins for plasmonic enhancement of random lasing in a dye-doped polymer",
+      "year": 2020,
+      "citation_raw": "VS Gummaluri, R Gayathri, C Vijayan, VM Murukeshan, Gold nano-urchins for plasmonic enhancement of random lasing in a dye-doped polymer, Journal of Optics 22 (6), 065003 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Attachable micropseudocapacitors using highly swollen laser-induced-graphene electrodes",
+      "year": 2020,
+      "citation_raw": "YA Lee, J Lim, Y Cho, H Lee, S Park, GW Lee, CY Yoo, SH Park, V M Murukeshan, S Kim, YJ Kim, H Yoon, Attachable micropseudocapacitors using highly swollen laser-induced-graphene electrodes, Chemical Engineering Journal 386, 123972 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Noninvasive and noncontact sequential imaging of the iridocorneal angle and the cornea of the eye",
+      "year": 2020,
+      "citation_raw": "XJJ Hong, CSS Sandeep, VK Shinoj, T Aung, VA Barathi, M Baskaran, V M Murukeshan, Noninvasive and noncontact sequential imaging of the iridocorneal angle and the cornea of the eye, Translational vision science & technology 9 (5), 1-1 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "(Cu2O-Au) – Graphene - Au layered structures as efficient near Infra - Red SERS substrates",
+      "year": 2020,
+      "citation_raw": "RV Nair, VM Murukeshan, (Cu2O-Au) – Graphene - Au layered structures as efficient near Infra - Red SERS substrates, Scientific Reports 10 (1), 4152 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Non-focusing dense plasma focus device based alternative synthesis technology for ZnO thin films",
+      "year": 2020,
+      "citation_raw": "SA Hussain, JV Vas, R Medwal, Z Zheng, Y Wang, S Handong, JY Pae, VM Murukeshan, Ijaz A Khan, Rajdeep Singh Rawat, Non-focusing dense plasma focus device based alternative synthesis technology for ZnO thin films, Ceramics International 46 (4), 4690-4699 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Au nano-urchins enabled localized surface plasmon resonance sensing of beta amyloid fibrillation",
+      "year": 2020,
+      "citation_raw": "RV Nair, PJ Yi, P Padmanabhan, B Gulyás, VM Murukeshan, Au nano-urchins enabled localized surface plasmon resonance sensing of beta amyloid fibrillation, Nanoscale Advances 2 (7), 2693-2698 (2020)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Optical sectioning and high resolution visualization of trabecular meshwork using Bessel beam assisted light sheet fluorescence microscopy",
+      "year": 2019,
+      "citation_raw": "CS Suchand Sandeep, S Sarangapani, XJJ Hong, T Aung, M Baskaran, MV Matham, Optical sectioning and high resolution visualization of trabecular meshwork using Bessel beam assisted light sheet fluorescence microscopy, Journal of Biophotonics 12 (12), e201900048 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Grating-coupled plasmonic sensor for sucrose sensing fabricated using optical fiber-based interference lithography (OFIL) system",
+      "year": 2019,
+      "citation_raw": "JY Pae, PK Sahoo, MV Matham, Grating-coupled plasmonic sensor for sucrose sensing fabricated using optical fiber-based interference lithography (OFIL) system, IEEE Sensors Journal 19 (22), 10477-10481 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Transferable ultra-thin multi-level micro-optics patterned by tunable photoreduction and photoablation for hybrid optics",
+      "year": 2019,
+      "citation_raw": "H Lee, MJ Low, CHJ Lim, J An, CSS Sandeep, TM Rohith, HG Rhee, V M Murukeshan, YJ Kim, Transferable ultra-thin multi-level micro-optics patterned by tunable photoreduction and photoablation for hybrid optics, Carbon 149, 572-581 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Enhanced absorption in a graphene embedded 1D guided-mode-resonance structure without back-reflector and interferometrically written gratings",
+      "year": 2019,
+      "citation_raw": "PK Sahoo, JY Pae, VM Murukeshan, Enhanced absorption in a graphene embedded 1D guided-mode-resonance structure without back-reflector and interferometrically written gratings, Optics Letters 44 (15), 3661-3664 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Remote plasma-assisted low-temperature large-area graphene synthesis",
+      "year": 2019,
+      "citation_raw": "JY Pae, R Medwal, JV Vas, MV Matham, RS Rawat, Remote plasma-assisted low-temperature large-area graphene synthesis, Journal of Vacuum Science & Technology B 37 (4) (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Bifunctional fluorescent/Raman nanoprobe for the early detection of amyloid",
+      "year": 2019,
+      "citation_raw": "Y Xia, P Padmanabhan, S Sarangapani, B Gulyás, M Vadakke Matham, Bifunctional fluorescent/Raman nanoprobe for the early detection of amyloid, Scientific Reports 9 (1), 8497 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Ultrafast volume holography for stretchable photonic structures",
+      "year": 2019,
+      "citation_raw": "NCY Tham, PK Sahoo, YJ Kim, VM Murukeshan, Ultrafast volume holography for stretchable photonic structures, Optics Express 27 (9), 12196-12212 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Breaking diffraction limit of far-field imaging via structured illumination Bessel beam microscope (SIBM)",
+      "year": 2019,
+      "citation_raw": "SM Perinchery, A Haridas, A Shinde, O Buchnev, VM Murukeshan, Breaking diffraction limit of far-field imaging via structured illumination Bessel beam microscope (SIBM), Optics Express 27 (5), 6068-6082 (2019)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Surface roughness evaluation of additive manufactured metallic components from white light images captured using a flexible fiberscope",
+      "year": 2018,
+      "citation_raw": "A Haridas, MV Matham, A Crivoi, P Patinharekandy, TM Jen, K Chan, Surface roughness evaluation of additive manufactured metallic components from white light images captured using a flexible fiberscope, Optics and Lasers in Engineering 110, 262-271 (2018)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Particle free optical imaging of flow field by liquid crystal polarization",
+      "year": 2018,
+      "citation_raw": "Y Huang, VK Shinoj, TN Wong, MV Matham, Particle free optical imaging of flow field by liquid crystal polarization, Optics Express 26 (8), 10452-10461 (2018)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Gold nanocages entering into the realm of high-contrast photoacoustic ocular imaging",
+      "year": 2018,
+      "citation_raw": "S Raveendran, HT Lim, T Maekawa, MV Matham, DS Kumar, Gold nanocages entering into the realm of high-contrast photoacoustic ocular imaging, Nanoscale 10 (29), 13959-13968 (2018)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Hyperspectral imaging of polymer banknotes for building and analysis of spectral library",
+      "year": 2017,
+      "citation_raw": "HT Lim, VM Murukeshan, Hyperspectral imaging of polymer banknotes for building and analysis of spectral library, Optics and Lasers in Engineering 98, 168-175 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Nondestructive characterization of thermal damages and its interactions in carbon fibre composite panels",
+      "year": 2017,
+      "citation_raw": "A Haridas, C Song, K Chan, VM Murukeshan, Nondestructive characterization of thermal damages and its interactions in carbon fibre composite panels, Fatigue & Fracture of Engineering Materials & Structures 40 (10), 1562-1580 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Lasers in additive manufacturing: A review",
+      "year": 2017,
+      "citation_raw": "H Lee, CHJ Lim, MJ Low, N Tham, VM Murukeshan, YJ Kim, Lasers in additive manufacturing: A review, International Journal of Precision Engineering and Manufacturing-Green Technology, Vol. 4, No. 3, pp. 307-322 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "A targeted illumination optical fiber probe for high resolution fluorescence imaging and optical switching",
+      "year": 2017,
+      "citation_raw": "A Shinde, SM Perinchery, VM Murukeshan, A targeted illumination optical fiber probe for high resolution fluorescence imaging and optical switching, Scientific reports 7 (1), 45654 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Preclinical imaging of iridocorneal angle and fundus using a modified integrated flexible handheld probe",
+      "year": 2017,
+      "citation_raw": "XJJ Hong, VK Shinoj, VM Murukeshan, M Baskaran, T Aung, Preclinical imaging of iridocorneal angle and fundus using a modified integrated flexible handheld probe, Journal of Medical Imaging 4 (2), 026001-026001 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Note: Design considerations and characterization of a flexible snapshot hyperspectral probe",
+      "year": 2017,
+      "citation_raw": "HT Lim, VM Murukeshan, Note: Design considerations and characterization of a flexible snapshot hyperspectral probe, Review of Scientific Instruments 88 (3) (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Speckle lithography for fabricating biomimetic spindle structures of desert beetle skin",
+      "year": 2017,
+      "citation_raw": "J Bingi, VM Murukeshan, Speckle lithography for fabricating biomimetic spindle structures of desert beetle skin, Biomedical Physics & Engineering Express 3 (2), 025003 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Imaging of trabecular meshwork using Bessel–Gauss light sheet with fluorescence",
+      "year": 2017,
+      "citation_raw": "XJJ Hong, VK Shinoj, VM Murukeshan, M Baskaran, T Aung, Imaging of trabecular meshwork using Bessel–Gauss light sheet with fluorescence, Laser Physics Letters 14 (3), 035602 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Hyperspectral photoacoustic spectroscopy of highly-absorbing samples for diagnostic ocular imaging applications",
+      "year": 2017,
+      "citation_raw": "HT Lim, VM Murukeshan, Hyperspectral photoacoustic spectroscopy of highly-absorbing samples for diagnostic ocular imaging applications, International Journal of Optomechatronics 11 (1), 36-46 (2017)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Quantitative optical coherence microscopy for the in situ investigation of the biofilm",
+      "year": 2016,
+      "citation_raw": "RK Meleppat, C Shearwood, SL Keey, MV Matham, Quantitative optical coherence microscopy for the in situ investigation of the biofilm, Journal of Biomedical Optics 21 (12), 127002-127002 (2016)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Progress in anterior chamber angle imaging for glaucoma risk prediction–A review on clinical equipment, practice and research",
+      "year": 2016,
+      "citation_raw": "VK Shinoj, XJJ Hong, VM Murukeshan, M Baskaran, A Tin, Progress in anterior chamber angle imaging for glaucoma risk prediction–A review on clinical equipment, practice and research, Medical Engineering & Physics 38 (12), 1383-1391 (2016)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Imaging behind opaque obstacle: a potential method for guided in vitro needle placement",
+      "year": 2016,
+      "citation_raw": "SM Perinchery, A Shinde, MV Matham, Imaging behind opaque obstacle: a potential method for guided in vitro needle placement, Biomedical Optics Express 7 (12), 5308-5324 (2016)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Spectral phase-based automatic calibration scheme for swept source-based optical coherence tomography systems",
+      "year": 2016,
+      "citation_raw": "KM Ratheesh, LK Seah, VM Murukeshan, Spectral phase-based automatic calibration scheme for swept source-based optical coherence tomography systems, Physics in Medicine & Biology 61 (21), 7652 (2016)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Plasmon resonant silica-coated silver nanoplates as contrast agents for optical coherence tomography",
+      "year": 2016,
+      "citation_raw": "RK Meleppat, P Prabhathan, SL Keey, MV Matham, Plasmon resonant silica-coated silver nanoplates as contrast agents for optical coherence tomography, Journal of Biomedical Nanotechnology 12 (10), 1929-1937 (2016)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    },
+    {
+      "title": "Gold nanorods with higher aspect ratio as potential contrast agent in optical coherence tomography and for photothermal applications around 1300 nm imaging window",
+      "year": 2016,
+      "citation_raw": "KM Ratheesh, P Prabhathan, LK Seah, VM Murukeshan, Gold nanorods with higher aspect ratio as potential contrast agent in optical coherence tomography and for photothermal applications around 1300 nm imaging window, Biomedical Physics & Engineering Express 2 (5), 055005 (2016)",
+      "source_url": "https://personal.ntu.edu.sg/MMurukeshan/Publication.html"
+    }
+  ]
 }

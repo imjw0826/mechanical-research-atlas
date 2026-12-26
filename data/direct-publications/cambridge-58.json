@@ -2,20 +2,135 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Rob Phaal",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/rp108",
+  "lab_name": "Centre for Technology Management (CTM), Institute for Manufacturing",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/",
   "publication_urls": [
+    "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/",
     "https://www.eng.cam.ac.uk/profiles/rp108",
     "http://www.ifm.eng.cam.ac.uk/people/rp108/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://www.ifm.eng.cam.ac.uk/people/rp108/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 14건을 옮김(화면 문구 기준, 사람 검수 전). IfM 프로필은 ORCID로만 연결되어(JS 전용) 대신 Phaal이 속한 기술경영센터(CTM)의 2015~2016년 연구논문 목록에서 Phaal이 저자인 14편을 옮김. 2013~2014년 페이지에도 약 30편이 있으나 원문 그대로 받지 못해 제외했고, 2017년 이후 목록은 공식 페이지에 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/",
+        "kind": "lab_site",
+        "total_on_page": 14,
+        "copied": 14,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/rp108/",
+        "result": "no list; publications link goes to ORCID (js_only)"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-5585-1548",
+        "result": "js_only (not fetched; ORCID)"
+      },
+      {
+        "url": "https://www.cambridgeroadmapping.net/",
+        "result": "personal site, no publications page"
+      },
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/ctm/paper13/",
+        "result": "list exists (2013-14) but the reader tool would only return truncated/condensed citations, so not copied"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Translating technology management research into practice: system design characterization as an example",
+      "year": 2016,
+      "citation_raw": "Yip, M.H., Ilevbare, I.M., Phaal, R. and Probert, D., (2016), 'Translating technology management research into practice: system design characterization as an example', Proceedings of the Portland International Conference on Management of Engineering and Technology (PICMET), Portland, Honolulu, Hawaii, 4-8 September.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "An evidence-based approach for entrepreneurs to assess technology ventures",
+      "year": 2016,
+      "citation_raw": "Zhao, B. and Phaal, R., (2016), 'An evidence-based approach for entrepreneurs to assess technology ventures', R&D Management Conference, Cambridge, 3-6 June.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Customising and deploying roadmapping in an organisation setting: the LEGO Group experience",
+      "year": 2016,
+      "citation_raw": "Kerr, C., Phaal, R. and Thams, K., (2016), 'Customising and deploying roadmapping in an organisation setting: the LEGO Group experience', R&D Management Conference, Cambridge, 3-6 June.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "A retrospective visual mapping approach for understanding the emergence of technology ventures",
+      "year": 2016,
+      "citation_raw": "Hirose, Y. and Phaal, R., (2016), 'A retrospective visual mapping approach for understanding the emergence of technology ventures', R&D Management Conference, Cambridge, 3-6 June.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Technology management as a profession and the challenges ahead",
+      "year": 2015,
+      "citation_raw": "Cetindamar, D., Phaal, R. and Probert, D., (2015), 'Technology management as a profession and the challenges ahead', Journal of Engineering and Technology Management, 41, pp. 1-13.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Development of a patent roadmap through the generative topographic mapping and bass diffusion model",
+      "year": 2015,
+      "citation_raw": "Jeong, Y., Lee, K., Yoon, B. and Phaal, R., (2015), 'Development of a patent roadmap through the generative topographic mapping and bass diffusion model', Journal of Engineering and Technology Management, 38, Oct-Dec, pp. 53-70.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "A framework for characterising technology ventures for valuation purposes",
+      "year": 2015,
+      "citation_raw": "Zhao, B., Hirose, Y. and Phaal, R. (2015), 'A framework for characterising technology ventures for valuation purposes', R&D Management Conference, Pisa, 23-26 June.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "A scalable toolkit platform: configurations for deployment in technology and innovation strategy workshops",
+      "year": 2015,
+      "citation_raw": "Kerr, C. and Phaal, R. (2015), 'A scalable toolkit platform: configurations for deployment in technology and innovation strategy workshops', R&D Management Conference, Pisa, 23-26 June.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Self-facilitating templates for technology and innovation strategy workshops",
+      "year": 2015,
+      "citation_raw": "Phaal, R., Kerr, C., Ilevbare, I., Farrukh, C., Routley, M. and Athanasopoulou, N., (2015), 'Self-facilitating templates for technology and innovation strategy workshops', R&D Management Conference, Pisa, 23-26 June.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Characterising product-service systems in the healthcare industry",
+      "year": 2015,
+      "citation_raw": "Yip M.H, Phaal R., Probert D.R., 'Characterising product-service systems in the healthcare industry', Technology in Society (2015), doi:10.1016/j.techsoc.2015.05.014.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "Decision making at the front end of innovation: the hidden influence of decision criteria",
+      "year": 2015,
+      "citation_raw": "Oliveira, M.G., Rozenfeld, H., Phaal, R. and Probert, D., (2015), 'Decision making at the front end of innovation: the hidden influence of decision criteria', R&D Management, 45 (2), pp. 161-180.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "A strategy process for early stage ventures to develop sustainable value opportunities",
+      "year": 2015,
+      "citation_raw": "Bocken, N.M.P., Rana, P., Athanassopoulou, N., Llevbare, I. and Phaal, R., (2015), 'A strategy process for early stage ventures to develop sustainable value opportunities', 2nd International Conference on Sustainable Design and Manufacturing, Seville, 12-14 April.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "A technology roadmap of assistive technologies for dementia care in Japan",
+      "year": 2015,
+      "citation_raw": "Sugihara, T., Fujinami, T., Phaal, R. and Ikawa, Y., (2015), 'A technology roadmap of assistive technologies for dementia care in Japan', Dementia, 14 (1), pp. 80-103.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    },
+    {
+      "title": "A Conceptual Framework for the Scalable Integration of Roadmapping and Innovation System Functions for Industrial Emergence",
+      "year": 2015,
+      "citation_raw": "Hirose, Y., Phaal, R. and Probert, D., (2015), 'A Conceptual Framework for the Scalable Integration of Roadmapping and Innovation System Functions for Industrial Emergence', In: DRUID Academy Conference 2015, 21/1/2015 to 23/1/2015, Aalborg, Denmark.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/research/ctm/papers2015/"
+    }
+  ]
 }

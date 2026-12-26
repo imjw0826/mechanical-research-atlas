@@ -2,18 +2,146 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Martin Sparkes",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/mrs46",
+  "lab_name": "Centre for Industrial Photonics, Institute for Manufacturing (Research Professor; centre headed by Prof. Bill O'Neill)",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/research/cip/",
   "publication_urls": [
+    "https://www.ifm.eng.cam.ac.uk/people/mrs46",
     "https://www.eng.cam.ac.uk/profiles/mrs46"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 18건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. IfM 프로필(산업 포토닉스 연구교수)의 학술지 논문 18편(1997~2017)을 옮김. 같은 페이지의 학회 논문 26편, 특허 2건, 잡지 기사 1건은 원문 그대로 받지 못해 제외.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/mrs46",
+        "kind": "department_profile",
+        "total_on_page": 47,
+        "copied": 18,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/research/cip/cippubs",
+        "result": "centre-wide list; ~21 journal entries with Sparkes (overlaps profile)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Laser surface melting of stainless steel anodes for reduced hydrogen outgassing.",
+      "year": 2017,
+      "citation_raw": "D. Gortat, P.T. Murray, S.B. Fairchild, M. Sparkes, T.C. Back, G.J. Gruen, M.M. Cahay, N.P. Lockwood, W. O'Neill. 2017. \"Laser surface melting of stainless steel anodes for reduced hydrogen outgassing.\" Materials Letters, Volume 190, 1 March 2017, Pages 5–8.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Investigation of plume dynamics during picosecond laser ablation of H13 steel using high-speed digital holography.",
+      "year": 2017,
+      "citation_raw": "Krste Pangovski, Omonigho B. Otanocha, Shan Zhong, Martin Sparkes, Zhu Liu, William O'Neill, Lin Li. 2017. \"Investigation of plume dynamics during picosecond laser ablation of H13 steel using high-speed digital holography.\" Applied Physics A, February 2017. DOI: 10.1007/s00339-016-0589-3.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "A holographic method for optimisation of laser-based production processes",
+      "year": 2016,
+      "citation_raw": "Krste Pangovski, Martin Sparkes, William O'Neill. 2016. \"A holographic method for optimisation of laser-based production processes\". Advanced Opt. Technol., Volume 5, Issue 2, Pages 177–186, April 2016.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Tunable Broadband Radiation Generated Via Ultrafast Laser Illumination of an Inductively Charged Superconducting Ring.",
+      "year": 2015,
+      "citation_raw": "John Bulmer, Thomas Bullard, Brian Dolasinski, John Murphy, Martin Sparkes, Krste Pangovski, William O'Neill, Peter Powers, Timothy Haugan. 2015. \"Tunable Broadband Radiation Generated Via Ultrafast Laser Illumination of an Inductively Charged Superconducting Ring.\" Sci Rep. 2015; 5: 18151.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Control System for Ultra Precision Processing",
+      "year": 2015,
+      "citation_raw": "K.X.Z. Yu, M. Sparkes, W. O'Neill. 2015. \"Control System for Ultra Precision Processing\", Mikroniek, Volume: 55, Issue: 5.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Comparison between Single Shot Micromachining of Silicon with Nanosecond Pulse Shaped IR Fiber Laser and DPSS UV Laser.",
+      "year": 2014,
+      "citation_raw": "K. Li, M. Sparkes, W. O'Neill. 2014. \"Comparison between Single Shot Micromachining of Silicon with Nanosecond Pulse Shaped IR Fiber Laser and DPSS UV Laser.\" IEEE Journal of Selected Topics in Quantum Electronics, Volume: 20, Issue: 5, September/October 2014.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Control of Material Transport Through Pulse Shape Manipulation-A Development Toward Designer Pulses.",
+      "year": 2014,
+      "citation_raw": "K. Pangovski, M. Sparkes, A. Cockburn, W. O'Neill, P.S. Teh, D. Lin, D. Richardson. 2014. \"Control of Material Transport Through Pulse Shape Manipulation-A Development Toward Designer Pulses.\" IEEE Journal of Selected Topics in Quantum Electronics, 20, ISSN 1077-260X.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Field emission from laser cut CNT fibers and films.",
+      "year": 2014,
+      "citation_raw": "Steven B. Fairchild, John S. Bulmer, Martin Sparkes, John Boeckl, Marc Cahay, Tyson Back, P. Terrence Murray, Gregg Gruen, Matthew Lange, Nathaniel P. Lockwood, Francisco Orozco, William O'Neill, Catharina Paukner, Krzysztof K.K. Koziol. 2014. \"Field emission from laser cut CNT fibers and films.\" Journal of Materials Research, Volume 29, Issue 03, 2014, pp 392-402.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Improved micromachining of silicon with a pulse shapeable IR fiber laser – a direct performance comparison with the DPSS UV laser",
+      "year": 2013,
+      "citation_raw": "K. Li, M. Sparkes, W. O'Neill. 2013. \"Improved micromachining of silicon with a pulse shapeable IR fiber laser – a direct performance comparison with the DPSS UV laser,\" submitted to the Journal of Selected Topics in Quantum Electronics, paper number JSTQE-CON-FL2014-04957-2013.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Characteristics of Stellite 6 Deposited by Supersonic Laser Deposition Under Optimized Parameters.",
+      "year": 2013,
+      "citation_raw": "L. Fang, L. Rocco, C. Andrew, S. Martin, O. William, Y. Jian-hua. 2013. \"Characteristics of Stellite 6 Deposited by Supersonic Laser Deposition Under Optimized Parameters.\" Journal of Iron and Steel Research International, 20, pp. 52-57, ISSN 1006-706X.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Effect of laser power on the performance of stellite-6 deposited onto medium carbon steel by Supersonic Laser Deposition",
+      "year": null,
+      "citation_raw": "F. Luo, R. Lupoi, A. Cockburn, M. Sparkes, W. O'Neill. \"Effect of laser power on the performance of stellite-6 deposited onto medium carbon steel by Supersonic Laser Deposition,\" in preparation.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Performance comparison of Stellite 6® deposited on steel using supersonic laser deposition and laser cladding.",
+      "year": 2012,
+      "citation_raw": "Luo, F, Cockburn, A, Lupoi, R, Sparkes, M, O'Neill, W. 2012. \"Performance comparison of Stellite 6® deposited on steel using supersonic laser deposition and laser cladding.\" Surface and Coatings Technology, ISSN 0257-8972.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Hardfacing Steel with Nanostructured Coatings of Stellite-6 by Supersonic Laser Deposition.",
+      "year": 2012,
+      "citation_raw": "Rocco Lupoi, Andrew Cockburn, Chris Bryan, Martin Sparkes, Fang Luo, William O'Neill. 2012. \"Hardfacing Steel with Nanostructured Coatings of Stellite-6 by Supersonic Laser Deposition.\" Light: Science & Applications, (2012) 1, e10; doi:10.1038/lsa.2012.10.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "High speed titanium coatings by supersonic laser deposition.",
+      "year": 2011,
+      "citation_raw": "Lupoi, R., Sparkes, M., Cockburn, A., O'Neill, W. 2011. \"High speed titanium coatings by supersonic laser deposition.\" Materials Letters, 65(21-22), 3205-3207.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "A novel non-intrusive sampling technique for CO2 laser on-line beam monitoring utilising a silicon mirror.",
+      "year": 2008,
+      "citation_raw": "Sparkes, M., Gross, M., O'Neill, W. 2008. \"A novel non-intrusive sampling technique for CO2 laser on-line beam monitoring utilising a silicon mirror.\" Optics and Lasers in Engineering, 46(8), 620-627.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "Practical and theoretical investigations into inert gas cutting of 304 stainless steel using a high brightness fiber laser.",
+      "year": 2008,
+      "citation_raw": "Sparkes, M., Gross, M., Celotto, S., Zhang, T., O'Neill, W. 2008. \"Practical and theoretical investigations into inert gas cutting of 304 stainless steel using a high brightness fiber laser.\" Journal of Laser Applications, 20(1), 59-67.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "On-line measurement of critical laser beam properties.",
+      "year": 2003,
+      "citation_raw": "Sparkes, M., O'Neill, W. 2003. \"On-line measurement of critical laser beam properties.\" The Industrial Laser User, 32, p. 38.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    },
+    {
+      "title": "An investigation of the performance of a trihedral planing hull.",
+      "year": 1997,
+      "citation_raw": "Sparkes, M. R., Millward, A. 1997. \"An investigation of the performance of a trihedral planing hull.\" Transactions of The Institute of Marine Engineers, 109(3), 301-311.",
+      "source_url": "https://www.ifm.eng.cam.ac.uk/people/mrs46"
+    }
+  ]
 }

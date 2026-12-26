@@ -1,0 +1,683 @@
+{
+ "id": "cambridge-2",
+ "pi": "Anurag Agarwal",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "Acoustics Lab, University of Cambridge",
+ "lab_url": "https://acoustics.eng.cam.ac.uk/",
+ "sources": [
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/publications/",
+   "kind": "lab_site",
+   "total_on_page": 20,
+   "copied": 20,
+   "truncated": false
+  },
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr=",
+   "kind": "lab_site",
+   "total_on_page": 20,
+   "copied": 20,
+   "truncated": false
+  },
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr=",
+   "kind": "lab_site",
+   "total_on_page": 20,
+   "copied": 20,
+   "truncated": false
+  },
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr=",
+   "kind": "lab_site",
+   "total_on_page": 20,
+   "copied": 20,
+   "truncated": false
+  },
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr=",
+   "kind": "lab_site",
+   "total_on_page": 20,
+   "copied": 20,
+   "truncated": false
+  },
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr=",
+   "kind": "lab_site",
+   "total_on_page": 3,
+   "copied": 3,
+   "truncated": false
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://www.eng.cam.ac.uk/profiles/aa406",
+   "result": "no list (ORCID link only)"
+  },
+  {
+   "url": "https://acoustics.eng.cam.ac.uk/about-us",
+   "result": "identity: 'Anurag is the Head of Fluids group and the Acoustics lab'"
+  }
+ ],
+ "note": "Agarwal이 이끄는 Acoustics Lab(acoustics.eng.cam.ac.uk) 출판물 페이지 6쪽에서 103편 전부 복사함. 1·3쪽은 읽기 도구가 서식을 일부 재구성해 제목·저자·학회·연도 위주로 기록됨(제목은 원문 그대로).",
+ "papers": [
+  {
+   "citation_raw": "Mark Gales, Andrew McDonald, Bushra S Rana. Development and validation of AI-Enhanced auscultation for valvular heart disease screening through a multi-centre study. In: Nature npj Cadriovascular Health, 2026.",
+   "title": "Development and validation of AI-Enhanced auscultation for valvular heart disease screening through a multi-centre study",
+   "year": 2026,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Kate Bassil, Anurag Agarwal. Underestimation of systolic pressure in cuff-based blood pressure measurement. In: PNAS Nexus, 2025.",
+   "title": "Underestimation of systolic pressure in cuff-based blood pressure measurement",
+   "year": 2025,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "M. Nussbaumer, A. McDonald, N. Rathnayake, Agarwal, A. A Flexible Multi-Sensor Device Enabling Handheld Sensing of Heart Sounds by Untrained Users. In: IEEE Journal of Biomedical and Health Informatics, 2025.",
+   "title": "A Flexible Multi-Sensor Device Enabling Handheld Sensing of Heart Sounds by Untrained Users",
+   "year": 2025,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "A, McDonald; MJF, Gales; A, Agarwal. A recurrent neural network and parallel hidden Markov model algorithm to segment and detect heart murmurs in phonocardiograms. In: PLOS DIGITAL HEALTH, 2024.",
+   "title": "A recurrent neural network and parallel hidden Markov model algorithm to segment and detect heart murmurs in phonocardiograms",
+   "year": 2024,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "McDonald, Andrew; Matos, Jose Novo; Silva, Joel; Partington, Catheryn; Lo, Eve J. Y.; Fuentes, Virginia Luis; Barron, Lara; Watson, Penny; Agarwal, Anurag. A machine-learning algorithm to grade heart murmurs and stage preclinical myxomatous mitral valve disease in dogs. In: Journal of Veterinary Internal Medicine, 2024.",
+   "title": "A machine-learning algorithm to grade heart murmurs and stage preclinical myxomatous mitral valve disease in dogs",
+   "year": 2024,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Bassil, KJ.; Agarwal, A.; Celler, BG. Unravelling the mechanics of cuff-based blood pressure measurement and the resulting sources of error. In: Proceedings of the 26th International Congress of Theoretical and Applied Mechanics, 2024.",
+   "title": "Unravelling the mechanics of cuff-based blood pressure measurement and the resulting sources of error",
+   "year": 2024,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "McDonald, A.; Agarwal, A.; Williams, B.; Liu, N-C; Ladlow, J. Neural network analysis of pharyngeal sounds can detect obstructive upper respiratory disease in brachycephalic dogs. In: PLOS ONE, 2024.",
+   "title": "Neural network analysis of pharyngeal sounds can detect obstructive upper respiratory disease in brachycephalic dogs",
+   "year": 2024,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Bugeat, Benjamin; Karban, Ugur; Agarwal, Anurag; Lesshafft, Lutz; Jordan, Peter. Acoustic resolvent analysis of turbulent jets. In: Theoretical and Computational Fluid Dynamics, 2024.",
+   "title": "Acoustic resolvent analysis of turbulent jets",
+   "year": 2024,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Bassil, KJ.; Agarwal, A.; Celler, BG. An explanation for underestimation of systolic pressure in cuff-based measurement. In: Journal of Hypertension, 2024.",
+   "title": "An explanation for underestimation of systolic pressure in cuff-based measurement",
+   "year": 2024,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Karban, U.; Bugeat, B.; Towne, A.; Lesshafft, L.; Agarwal, A.; Jordan, P. An empirical model of noise sources in subsonic jets. In: Journal of Fluid Mechanics, 2023.",
+   "title": "An empirical model of noise sources in subsonic jets",
+   "year": 2023,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Nussbaumer, M.; Agarwal, A. Stethoscope acoustics. In: Journal of Sound and Vibration, 2022.",
+   "title": "Stethoscope acoustics",
+   "year": 2022,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "McDonald, A.; Agarwal, A.; Gales, M. J. F. Detection of heart murmurs in phonocardiograms with parallel hidden semi-Markov models. In: Proceedings of Computing in Cardiology 2022, 2022.",
+   "title": "Detection of heart murmurs in phonocardiograms with parallel hidden semi-Markov models",
+   "year": 2022,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "W. Jiang, J. Håkansson, Q. Xue; Elemans, C. P. H. Aerodynamics and motor control of ultrasonic vocalizations for social communication in mice and rats. In: BMC Biology, 2022.",
+   "title": "Aerodynamics and motor control of ultrasonic vocalizations for social communication in mice and rats",
+   "year": 2022,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "McDonald, A.; Agarwal, A.; Marr, C. Machine intelligence for the detection of equine heart murmurs. In: Equine Veterinary Journal, 2022.",
+   "title": "Machine intelligence for the detection of equine heart murmurs",
+   "year": 2022,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Gregory, A. L.; Agarwal, A.; Lasenby, J. An experimental investigation to model wheezing in lungs. In: Royal Society Open Science, 2021.",
+   "title": "An experimental investigation to model wheezing in lungs",
+   "year": 2021,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Anurag Agarwal, Martin Thoenes, David Grundmann. Narrative review of the role of artificial intelligence to improve aortic valve disease management. In: Journal of Thoracic Disease, 2021.",
+   "title": "Narrative review of the role of artificial intelligence to improve aortic valve disease management",
+   "year": 2021,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Karban, U.; Bugeat, B.; Martini, E.; Towne, A.; Cavalieri, A. V. G.; Lesshafft, L.; Agarwal, A.; Jordan, P.; Colonius, T. Ambiguity in mean-flow-based linear analysis. In: Journal of Fluid Mechanics, 2020.",
+   "title": "Ambiguity in mean-flow-based linear analysis",
+   "year": 2020,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Nussbaumer, M.; Martinez, L. T.; Agarwal, A. A theory for stethoscope acoustics. In: Proceedings of the 23rd International Congress on Acoustics, 2019.",
+   "title": "A theory for stethoscope acoustics",
+   "year": 2019,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Phillips, Sam; Agarwal, Anurag; Jordan, Peter. The annoying dripping tap. In: Physics Today, 2018.",
+   "title": "The annoying dripping tap",
+   "year": 2018,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "Vincent Jaunet, Peter Jordan, Aaron Towne. Jet–flap interaction tones. In: Journal of Fluid Mechanics, 2018.",
+   "title": "Jet–flap interaction tones",
+   "year": 2018,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/"
+  },
+  {
+   "citation_raw": "A. Agarwal S. Phillips, P. Jordan: The sound produced by a dripping tap is driven by resonant oscillations of an entrapped air bubble (Journal Article) In: Scientific Reports, vol. 8, no. 1, pp. 1-12, 2018.",
+   "title": "The sound produced by a dripping tap is driven by resonant oscillations of an entrapped air bubble",
+   "year": 2018,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "A. Agarwal A. L. Gregory, J. Lasenby: Using geometric algebra to represent curvature in shell theory with applications to Starling resistors (Journal Article) In: Royal Society Open Science, vol. 4, no. 171212, pp. 1-13, 2017.",
+   "title": "Using geometric algebra to represent curvature in shell theory with applications to Starling resistors",
+   "year": 2017,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Gregory, A.; Agarwal, A.; Lasenby, J.: Using Geometric Algebra to understand bending in the deformation of flexible tubes (Conference) 11th International Conference on Clifford Algebras and Their Applications in Mathematical Physics, Ghent, Belgium, 2017.",
+   "title": "Using Geometric Algebra to understand bending in the deformation of flexible tubes",
+   "year": 2017,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kay, E.; Agarwal, A.: DropConnected neural networks trained on time-frequency and inter-beat features for classifying heart sounds (Journal Article) In: Physiological Measurement, vol. 38, no. 8, pp. 1645-1657, 2017.",
+   "title": "DropConnected neural networks trained on time-frequency and inter-beat features for classifying heart sounds",
+   "year": 2017,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Fu, Z.; Agarwal, A.; Cavalieri, A. V. G.; Jordan, P.; Bres, G. A.: Turbulent jet noise in the absence of coherent structures (Journal Article) In: Physical Review Fluids, vol. 2, no. 6, pp. 064601, 2017.",
+   "title": "Turbulent jet noise in the absence of coherent structures",
+   "year": 2017,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Gregory, A. L.; Lasenby, J.; Agarwal, A.: The elastic theory of shells using geometric algebra (Journal Article) In: Royal Society Open Science, vol. 4, no. 170065, pp. 1-15, 2017.",
+   "title": "The elastic theory of shells using geometric algebra",
+   "year": 2017,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Grimble, T. A.; Agarwal, A.; Juniper, M. P.: Local linear stability analysis of cyclone separators (Journal Article) In: Journal of Fluid Mechanics, vol. 816, pp. 507-538, 2017.",
+   "title": "Local linear stability analysis of cyclone separators",
+   "year": 2017,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kanjere, K.; Desvard, L.; Nicolas, F.; Henrywood, R. H.; Agarwal, A.: Empirical modelling of noise from high aspect ratio rectangular jets (Journal Article) In: International Journal of Heat and Fluid Flow, vol. 62, no. A, pp. 1-9, 2016.",
+   "title": "Empirical modelling of noise from high aspect ratio rectangular jets",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Nussbaumer, M.; Agarwal, A.: Aeroacoustics of free reeds (Conference) 24th International Congress on Acoustics, Buenos Aires, 2016, (8pp).",
+   "title": "Aeroacoustics of free reeds",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Cesonis, J.; Agarwal, A.; Palma, C. B.; Cavalieri, A. V. G.: Acoustics of tearing velcro (Conference) 24th International Congress on Acoustics, Buenos Aires, 2016, (8pp).",
+   "title": "Acoustics of tearing velcro",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kay, E.; Agarwal, A.: Mitral valve honks (Conference) 24th International Congress of Theoretical and Applied Mechanics, Montreal, 2016, (2pp).",
+   "title": "Mitral valve honks",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Fu, Z.; Agarwal, A.; Cavalieri, A. V. G; Jordan, P.: On removing the near field coherent structures in a jet and its impact on the radiated sound (Conference) 22nd AIAA/CEAS Aeroacoustics Conference, Lyon, 2016, (15pp).",
+   "title": "On removing the near field coherent structures in a jet and its impact on the radiated sound",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Fu, Z.; Agarwal, A.; Cavalieri, A. V. G; Jordan, P.: Jet noise reduction through filtering small-scale structures (Conference) 22nd AIAA/CEAS Aeroacoustics Conference, Lyon, 2016, (15pp).",
+   "title": "Jet noise reduction through filtering small-scale structures",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Mahrt, E.; Agarwal, A.; Perkel, D.; Portfors, C.; Elemans, C. P. H.: Mice produce ultrasonic vocalizations by intra-laryngeal planar impinging jets (Journal Article) In: Current Biology, vol. 26, no. R1--R3, 2016.",
+   "title": "Mice produce ultrasonic vocalizations by intra-laryngeal planar impinging jets",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Rosser, C.; Agarwal, A.: Acoustics of suction (Journal Article) In: Acta Acustica unified with Acustica, vol. 102, no. 5, pp. 861–868, 2016, (8pp).",
+   "title": "Acoustics of suction",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Newman, T. J.; Agarwal, A.; Dowling, A. P.; Desvard, L.: A sound power measurement technique optimised for low-speed fan tones (Journal Article) In: International Journal of Aeroacoustics, vol. 15, pp. 59–80, 2016, (22pp).",
+   "title": "A sound power measurement technique optimised for low-speed fan tones",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kay, E.; Agarwal, A.: DropConnected neural network trained with diverse features for classifying heart sounds (Conference) 17th Annual Computing in Cardiology Challenge, Vancouver, 2016, (4pp).",
+   "title": "DropConnected neural network trained with diverse features for classifying heart sounds",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Gregory, A. L.; Agarwal, A.: Modelling biological phenomena with rocket balloon buzz (Conference) 24th International Congress of Theoretical and Applied Mechanics, Montreal, 2016, (2pp).",
+   "title": "Modelling biological phenomena with rocket balloon buzz",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Henrywood, R. H.; Agarwal, A.; Kanjere, K.: The aeroacoustics of a subsonic rectangular jet (Conference) 22nd AIAA/CEAS Aeroacoustics Conference, Lyon, 2016, (18pp).",
+   "title": "The aeroacoustics of a subsonic rectangular jet",
+   "year": 2016,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Zhidong, F.; Agarwal, A.; Cavalieri, A. V. G.; Jordan, P.: Extracting Coherent Structures to Explore the Minimum Jet Noise (Conference) IUTAM Proceedings on Advances in Computation Modeling and Control of Transitional and Turbulent Flows, Goa, India, 2015, (6pp).",
+   "title": "Extracting Coherent Structures to Explore the Minimum Jet Noise",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=2&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Gregory et al. Geometric algebra and an acoustic space time for propagation in non-uniform flow. Conference, 22nd International Congress on Sound and Vibration, 2015.",
+   "title": "Geometric algebra and an acoustic space time for propagation in non-uniform flow",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kanjere et al. Empirical Modelling of Noise from High Aspect Ratio Jets. Conference, 5th International Conference on Jets Wakes and Separated Flows, 2015.",
+   "title": "Empirical Modelling of Noise from High Aspect Ratio Jets",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Grimble and Agarwal. Characterisation of acoustically linked oscillations in cyclone separators. Journal of Fluid Mechanics, vol. 780, 2015.",
+   "title": "Characterisation of acoustically linked oscillations in cyclone separators",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Baqui et al. A coherence-matched linear source mechanism for subsonic jet noise. Journal of Fluid Mechanics, vol. 776, 2015.",
+   "title": "A coherence-matched linear source mechanism for subsonic jet noise",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Gregory et al. An acoustic space-time and the Lorentz transformation in aeroacoustics. International Journal of Aeroacoustics, vol. 14, 2015.",
+   "title": "An acoustic space-time and the Lorentz transformation in aeroacoustics",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Zhidong et al. On filtering coherent structures in jets and its impact on jet noise. Conference, 22nd International Congress on Sound and Vibration, 2015.",
+   "title": "On filtering coherent structures in jets and its impact on jet noise",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Karlsson and Agarwal. Linear stability analysis of in-duct deep cavities. Conference, Inter-Noise, Dubrovnik, 2015.",
+   "title": "Linear stability analysis of in-duct deep cavities",
+   "year": 2015,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Grimble et al. Aeroacoustics of cyclone separators. Conference, 10th European Fluid Mechanics Conference, 2014.",
+   "title": "Aeroacoustics of cyclone separators",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kay et al. The effect of base-flow changes on Kelvin-Helmholtz instability and noise radiation in jets. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.",
+   "title": "The effect of base-flow changes on Kelvin-Helmholtz instability and noise radiation in jets",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Henrywood et al. An experimental investigation into noise radiation from thin rectangular jets. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.",
+   "title": "An experimental investigation into noise radiation from thin rectangular jets",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Zhang et al. Just enough jitter for jet noise? Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.",
+   "title": "Just enough jitter for jet noise?",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Baqui et al. A coherence-matched linear model for subsonic jet noise. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.",
+   "title": "A coherence-matched linear model for subsonic jet noise",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Newman et al. Tonal noise generation mechanisms in low-speed mixed-flow fans. Conference, 20th AIAA/CEAS Aeroacoustics Conference, 2014.",
+   "title": "Tonal noise generation mechanisms in low-speed mixed-flow fans",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Cavalieri and Agarwal. Coherence decay and its impact on sound radiation by wavepackets. Journal of Fluid Mechanics, vol. 748, 2014.",
+   "title": "Coherence decay and its impact on sound radiation by wavepackets",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal et al. On the wavenumber spectra for sound within subsonic jets. Journal of the Acoustical Society of America, vol. 136, 2014.",
+   "title": "On the wavenumber spectra for sound within subsonic jets",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Rosser and Agarwal. The acoustics of suction. Conference, 7th Forum Acusticum, Krakow, 2014.",
+   "title": "The acoustics of suction",
+   "year": 2014,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Newman et al. A six sensor method for measuring acoustic properties in ducts. Conference, 21st International Congress on Acoustics, 2013.",
+   "title": "A six sensor method for measuring acoustic properties in ducts",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko and Agarwal. Instantaneous power spectral density and effect of blade acceleration on trailing edge noise radiation from high speed rotor blades. Conference, 19th AIAA/CEAS Aeroacoustics Conference, 2013.",
+   "title": "Instantaneous power spectral density and effect of blade acceleration on trailing edge noise radiation from high speed rotor blades",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Cavalieri and Agarwal. The effect of base-flow changes in Kelvin-Helmholtz instability. Conference, 19th AIAA/CEAS Aeroacoustics Conference, 2013.",
+   "title": "The effect of base-flow changes in Kelvin-Helmholtz instability",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Baqui et al. Nonlinear and linear noise source mechanisms in subsonic jets. Conference, 19th AIAA/CEAS Aeroacoustics Conference, 2013.",
+   "title": "Nonlinear and linear noise source mechanisms in subsonic jets",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=3&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Kierkegaard, A.; Efraimsson, G.; Agarwal, A.: Linear simulations of liners sandwiched with a metal foam. 19th AIAA/CEAS Aeroacoustics Conference, Berlin, 2013, (10pp).",
+   "title": "Linear simulations of liners sandwiched with a metal foam",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Henrywood, R. H.; Agarwal, A.: The Aeroacoustics of a Steam Kettle. In: Physics of Fluids, vol. 25, no. 10, pp. 1–23, 2013, (24pp).",
+   "title": "The Aeroacoustics of a Steam Kettle",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Newman, T. J.; Agarwal, A.; Dowling, A. P.; Desvard, L.; Stimpson, R.: A six sensor method for measuring acoustic properties in ducts. In: Proceedings of Meetings on Acoustics, vol. 133, no. 3404, pp. 1–13, 2013, (13pp).",
+   "title": "A six sensor method for measuring acoustic properties in ducts",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Kingan, M.; Agarwal, A.: Trailing edge noise theory for rotating blades in uniform flow. In: Proceedings of the Royal Society A: Mathematical, Physical and Engineering Science, vol. 469, no. 2157, pp. 1–21, 2013, (21pp).",
+   "title": "Trailing edge noise theory for rotating blades in uniform flow",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Agarwal,: A comparison of the silent base flow and vortex sound analogy sources in high speed subsonic jets. 19th AIAA/CEAS Aeroacoustics Conference, Berlin, 2013, (17pp).",
+   "title": "A comparison of the silent base flow and vortex sound analogy sources in high speed subsonic jets",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Newman, T. J.; Agarwal, A.; Dowling, A. P.; Desvard, L.: Aeroacoustic source measurement methods for characterizing the sound generated by ducted flow devices with higher-order modes. In: The Journal of the Acoustical Society of America, vol. 134, no. 5, pp. 4099-4099, 2013, (1pp).",
+   "title": "Aeroacoustic source measurement methods for characterizing the sound generated by ducted flow devices with higher-order modes",
+   "year": 2013,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Kingan, M.; Agarwal, A.: Trailing edge noise prediction for rotating blades: analysis and comparison of two classical approaches. 18th AIAA/CEAS Aeroacoustics Conference, Colorado Springs, 2012, (20pp).",
+   "title": "Trailing edge noise prediction for rotating blades: analysis and comparison of two classical approaches",
+   "year": 2012,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Agarwal, A.: The silent base flow and the sound sources in a laminar jet. In: The Journal of the Acoustical Society of America, vol. 131, no. 3, pp. 1959–1968, 2012, (10pp).",
+   "title": "The silent base flow and the sound sources in a laminar jet",
+   "year": 2012,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Agarwal, A.; Sandberg, R. D.: Physical sources of sound in laminar and turbulent jets. 17th AIAA/CEAS Aeroacoustics Conference, Portland, 2011, (15pp).",
+   "title": "Physical sources of sound in laminar and turbulent jets",
+   "year": 2011,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.: Book review: Advances in aeroacoustics, multi-science publishing Co. Ltd.(2010), ISBN: 978-1-907132-18-6, ii+ 331pp., Softcover. In: Applied Acoustics, vol. 72, 2011, (1pp).",
+   "title": "Book review: Advances in aeroacoustics, multi-science publishing Co. Ltd.(2010), ISBN: 978-1-907132-18-6, ii+ 331pp., Softcover",
+   "year": 2011,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Cavalieri, A. V. G.; Jordan, P.; Agarwal, A.; Gervais, Y.: Jittering wave-packet models for subsonic jet noise. In: Journal of sound and vibration, vol. 330, no. 18-19, pp. 4474–4492, 2011, (19pp).",
+   "title": "Jittering wave-packet models for subsonic jet noise",
+   "year": 2011,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Suponitsky, V.; Sandham, N. D.; Agarwal, A.: On the Mach number and temperature dependence of jet noise: Results from a simplified numerical model. In: Journal of sound and vibration, vol. 330, pp. 4123–4138, 2011, (16pp).",
+   "title": "On the Mach number and temperature dependence of jet noise: Results from a simplified numerical model",
+   "year": 2011,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Agarwal, A.; Hu, Z.: Flow decomposition and aerodynamic sound generation. In: Journal of Fluid Mechanics, vol. 668, pp. 335–350, 2011, (16pp).",
+   "title": "Flow decomposition and aerodynamic sound generation",
+   "year": 2011,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "$bmrightarrow$footnoteBest Student Paper Prize for PhD student SinayokoS. Sinayoko,; Agarwal, A.: On computing the physical sources of jet noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (11pp).",
+   "title": "On computing the physical sources of jet noise",
+   "year": 2010,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Cavalieri, A. V. G.; Jordan, P.; Agarwal, A.; Gervais, Y.: Jittering Wave-Packet Models for Subsonic Jet Noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (12pp).",
+   "title": "Jittering Wave-Packet Models for Subsonic Jet Noise",
+   "year": 2010,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Cavalieri, A. V. G.; Jordan, P.; Agarwal, A.; Gervais, Y.: A temporally-localized wave-packet model for subsonic jet noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (20pp\", % series = AIAA 2010-3957).",
+   "title": "A temporally-localized wave-packet model for subsonic jet noise",
+   "year": 2010,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "N. D. Sandham V. Suponitsky, C. L. Morfey: Application of a truncated Navier-Stokes approach to study sound radiation from subsonic jets. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (19pp\", % series = AIAA 2010-3733).",
+   "title": "Application of a truncated Navier-Stokes approach to study sound radiation from subsonic jets",
+   "year": 2010,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Salgado, A.; Agarwal, A.; Sandham, N. D.; Suponitsky, V.: A Non-linear PSE-Based Model for Jet Noise. 16th AIAA/CEAS Aeroacoustics Conference, Stockholm, 2010, (14pp).",
+   "title": "A Non-linear PSE-Based Model for Jet Noise",
+   "year": 2010,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Agarwal, A.: Flow filtering and the physical sources of aerodynamic sound. In: Procedia Engineering, vol. 6, pp. 94–103, 2010, (10pp).",
+   "title": "Flow filtering and the physical sources of aerodynamic sound",
+   "year": 2010,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Salgado, A.; Agarwal, A.: Non-linear noise prediction model for low Mach number jets. 16th International Congress on Sound and Vibration, Krakow, 2009, (8pp).",
+   "title": "Non-linear noise prediction model for low Mach number jets",
+   "year": 2009,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=4&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sinayoko, S.; Agarwal, A.; Hu, Z.: On separating propagating and non-propagating dynamics in fluid-flow equations. In: 15th AIAA/CEAS, Aeroacoustics conference, Miami, pp. 1–12, 2009, (12pp\", % series = AIAA 2009--3381).",
+   "title": "On separating propagating and non-propagating dynamics in fluid-flow equations",
+   "year": 2009,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Sandham, N. D.; Salgado, A. M.; Agarwal, A.: Jet noise from instability mode interactions. In: 14th AIAA/CEAS Aeroacoustics Conference, Vancouver, pp. 1–12, 2008, (12pp\", % series = AIAA 2008-2987).",
+   "title": "Jet noise from instability mode interactions",
+   "year": 2008,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Gabard, G.: On the separation of hydrodynamic and acoustic waves in lienar free shear flows. In: The Journal of the Acoustical Society of America, vol. 123, no. 5, pp. 3021-3021, 2008, (1pp).",
+   "title": "On the separation of hydrodynamic and acoustic waves in lienar free shear flows",
+   "year": 2008,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Astley, R. J.; Agarwal, A.; Joseph, P. F.; Self, R. H: Predicting and reducing aircraft noise. In: 14th International Congress on Sound and Vibration, Cairns, Australia, pp. 1–37, 2007, (37pp).",
+   "title": "Predicting and reducing aircraft noise",
+   "year": 2007,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Dowling, A. P.: Low-Frequency Acoustic Shielding by the Silent Aircraft Airframe. In: AIAA Journal, vol. 45, no. 2, pp. 358–365, 2007, (8pp).",
+   "title": "Low-Frequency Acoustic Shielding by the Silent Aircraft Airframe",
+   "year": 2007,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Dowling, A. P.; Shin, H-C; Graham, W.; Sefi, S.: Ray-Tracing Approach to Calculate Acoustic Shielding by a Flying Wing Airframe. In: AIAA Journal, vol. 45, no. 5, pp. 1080–1090, 2007, (11pp).",
+   "title": "Ray-Tracing Approach to Calculate Acoustic Shielding by a Flying Wing Airframe",
+   "year": 2007,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Dowling, A. P.; Shin, H. C.; Graham, W.: A ray tracing approach to calculate acoustic shielding by the silent aircraft airframe. In: Proc. 12th AIAA/CEAS Aeroacoustics Conference, Boston, pp. 1–20, % series = AIAA 2006-2618, 2006, (20pp).",
+   "title": "A ray tracing approach to calculate acoustic shielding by the silent aircraft airframe",
+   "year": 2006,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Broadband Noise From the Unsteady Flow in the Slat Cove. In: AIAA Journal, vol. 44, no. 2, pp. 301–310, 2006, (10pp).",
+   "title": "Broadband Noise From the Unsteady Flow in the Slat Cove",
+   "year": 2006,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Numerical Computation of the Linear Convective and Absolute Stability of Free-Shear Flows. In: Computers & Fluids, vol. 35, pp. 1282–1289, 2006, (8pp).",
+   "title": "Numerical Computation of the Linear Convective and Absolute Stability of Free-Shear Flows",
+   "year": 2006,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Dowling, A. P.: The Calculation of Acoustic Shielding of Engine Noise by the Silent Aircraft Airframe. In: Proc. 11th AIAA/CEAS Aeroacoustics Conference, Monterey, pp. 1–17, % series = AIAA 2005-2996, 2005, (17pp).",
+   "title": "The Calculation of Acoustic Shielding of Engine Noise by the Silent Aircraft Airframe",
+   "year": 2005,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.; Mani, R.: The Calculation of Sound Propagation in Nonuniform Flows: Suppression of Instability Waves. In: AIAA Journal, vol. 42, no. 1, pp. 80–88, 2004, (9pp).",
+   "title": "The Calculation of Sound Propagation in Nonuniform Flows: Suppression of Instability Waves",
+   "year": 2004,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Long, L. N.; Morris, P. J.; Agarwal, A.: A Review of Parallel Computing in Computational Aeroacoustics. In: International Journal of Computational Fluid Dynamics, vol. 18, no. 6, pp. 493–502, 2004, (10pp).",
+   "title": "A Review of Parallel Computing in Computational Aeroacoustics",
+   "year": 2004,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Hall, C. A.; Crichton, D.; Freuler, P.; Agarwal, A.: Integration of the Silent Aircraft propulsion system. In: 8th Aeroacoustics Workshop of the CEAS, Budapest, pp. 11–12, 2004, (2pp).",
+   "title": "Integration of the Silent Aircraft propulsion system",
+   "year": 2004,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.: Acoustic Shielding of Engine Noise by the Silent Aircraft Airframe. In: Journal of the Acoustical Society of America, vol. 116, no. 4, pp. 2539–2539, 2004, (1pp).",
+   "title": "Acoustic Shielding of Engine Noise by the Silent Aircraft Airframe",
+   "year": 2004,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Radiation and Refraction of Sound Waves Through a 2-Đ Shear Layer: Numerical Solution. In: Fourth Computational Aeroacoustics (CAA) Workshop on Benchmark Problems, pp. 155–158, Ohio Aerospace Institute 2003, (4pp).",
+   "title": "Radiation and Refraction of Sound Waves Through a 2-Đ Shear Layer: Numerical Solution",
+   "year": 2003,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Morris, P. J.; Agarwal, A.: Radiation and Refraction of Sound Waves Through a 2-Đ Shear Layer: Analytical Solution. In: Fourth Computational Aeroacoustics (CAA) Workshop on Benchmark Problems, pp. 23–24, Ohio Aerospace Institute 2003, (2pp).",
+   "title": "Radiation and Refraction of Sound Waves Through a 2-Đ Shear Layer: Analytical Solution",
+   "year": 2003,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Generation and Radiation of Acoustic Waves From a 2-Đ Shear Layer. In: Third Computational Aeroacoustics (CAA) Workshop on Benchmark Problems, pp. 309–314, NASA Glenn Research Center 2000, (6pp).",
+   "title": "Generation and Radiation of Acoustic Waves From a 2-Đ Shear Layer",
+   "year": 2000,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Direct Simulation of Acoustic Scattering by a Rotorcraft Fuselage. In: 6th AIAA/CEAS, Aeroacoustics Conference and Exhibit, Hawaii, pp. 1–9, 2000, (9pp\", % series = AIAA 2000--2030).",
+   "title": "Direct Simulation of Acoustic Scattering by a Rotorcraft Fuselage",
+   "year": 2000,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Ananthkrishnan, N.: Bifurcation Analysis for Onset and Cessation of Surge in Axial Flow Compressors. In: International Journal of Turbo and Jet Engines, vol. 17, pp. 207–217, 2000, (11pp).",
+   "title": "Bifurcation Analysis for Onset and Cessation of Surge in Axial Flow Compressors",
+   "year": 2000,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Ananthkrishnan, N.; Sudershan, S.; Sudhakar, K.; Agarwal, A.: Application of Secondary Bifurcations to Large-Amplitude Limit Cycles in Mechanical Systems. In: Journal of Sound and Vibration, vol. 215, no. 1, pp. 183–188, 1998, (6pp).",
+   "title": "Application of Secondary Bifurcations to Large-Amplitude Limit Cycles in Mechanical Systems",
+   "year": 1998,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=5&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.; Mani, R.: The calculation of sound propagation in nonuniform flows (Inproceedings). In: 41st Aerospace Sciences Meeting, Reno, pp. 1–12, 0000, (12pp).",
+   "title": "The calculation of sound propagation in nonuniform flows",
+   "year": null,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Investigation of the Physical Mechanisms of Tonal Sound Generation by Slats (Inproceedings). In: 8th AIAA/CEAS Aeroacoustics Conference, Breckenridge, pp. 1–12, 0000, (12pp).",
+   "title": "Investigation of the Physical Mechanisms of Tonal Sound Generation by Slats",
+   "year": null,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr="
+  },
+  {
+   "citation_raw": "Agarwal, A.; Morris, P. J.: Prediction method for broadband noise from unsteady flow in a slat cove (Inproceedings). In: 42nd Aerospace Sciences Meeting, Reno, pp. 1–12, 0000, (12pp).",
+   "title": "Prediction method for broadband noise from unsteady flow in a slat cove",
+   "year": null,
+   "source_url": "https://acoustics.eng.cam.ac.uk/publications/?limit=6&tgid=&yr=&type=&usr=&auth=&tsr="
+  }
+ ]
+}

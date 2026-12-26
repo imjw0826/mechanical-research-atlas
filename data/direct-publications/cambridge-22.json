@@ -2,20 +2,505 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "David Cebon",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/dc29",
+  "lab_name": "Cambridge Vehicle Dynamics Consortium (CVDC)",
+  "lab_url": "https://www-cvdc.eng.cam.ac.uk/",
   "publication_urls": [
+    "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs",
+    "https://www-cvdc.eng.cam.ac.uk/publications/active-steering",
+    "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking",
+    "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption",
+    "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements",
+    "https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping",
+    "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design",
+    "https://www-cvdc.eng.cam.ac.uk/node/110",
     "https://www.eng.cam.ac.uk/profiles/dc29",
     "https://www.repository.cam.ac.uk/search?query=david%20Cebon%23&spc.page=1"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Publications: https://www.repository.cam.ac.uk/search?query=david%20Cebon%23&spc.page=1"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 67건을 옮김(화면 문구 기준, 사람 검수 전). Cebon이 이끄는 Cambridge Vehicle Dynamics Consortium 사이트의 분야별 논문 페이지 8곳(총 76건, 1986~2015)을 읽고, 페이지 간 중복 항목을 빼고 복사함. 일부 페이지는 읽기 도구가 저자명을 성만 남기는 식으로 축약함. 2015년 이후 논문은 이 사이트에 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs",
+        "kind": "lab_site",
+        "total_on_page": 11,
+        "copied": 11,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering",
+        "kind": "lab_site",
+        "total_on_page": 13,
+        "copied": 10,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking",
+        "kind": "lab_site",
+        "total_on_page": 15,
+        "copied": 12,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption",
+        "kind": "lab_site",
+        "total_on_page": 5,
+        "copied": 5,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements",
+        "kind": "lab_site",
+        "total_on_page": 6,
+        "copied": 6,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping",
+        "kind": "lab_site",
+        "total_on_page": 7,
+        "copied": 4,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design",
+        "kind": "lab_site",
+        "total_on_page": 8,
+        "copied": 8,
+        "truncated": false
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/node/110",
+        "kind": "lab_site",
+        "total_on_page": 11,
+        "copied": 11,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/dc29",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www.repository.cam.ac.uk/search?query=david%20Cebon%23&spc.page=1",
+        "result": "js_only (previous pass)"
+      },
+      {
+        "url": "https://www-cvdc.eng.cam.ac.uk/taxonomy/term/15",
+        "result": "CVDC home; lists Professor David Cebon; no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Full-scale testing of a novel slip control braking system for heavy vehicles",
+      "year": 2015,
+      "citation_raw": "Henderson, L. and Cebon, D.: Full-scale testing of a novel slip control braking system for heavy vehicles. IMechE, Part D: Journal of Automobile Engineering, 22 Jan, 2015. Accepted 7/8/2015.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Tyre Curve estimation in slip-controlled braking",
+      "year": 2015,
+      "citation_raw": "Miller, JI and Cebon, D.: Tyre Curve estimation in slip-controlled braking. IMechE J Auto Eng, Published online before print June 10, 2015.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "An Automatically-Reconfigurable Software-Based Safety System for Rear-Steering Multi-Unit Vehicles",
+      "year": 2015,
+      "citation_raw": "Roebuck, RL, Odhams, AMC and Cebon, D.: An Automatically-Reconfigurable Software-Based Safety System for Rear-Steering Multi-Unit Vehicles. IMechE J Auto Eng. Vol 229 No 2, pp143-162, 2015",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Synthesising Spatially Repeatable Tyre Forces from Axle Load Probability Distributions",
+      "year": 2015,
+      "citation_raw": "Goodrum, WJ and Cebon, D.: Synthesising Spatially Repeatable Tyre Forces from Axle Load Probability Distributions. IMechE Proceedings Part C, Journal of Mechanical Engineering Science, published online March 13, 2015",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Relationship between Heavy Vehicle Speed Limit and Fleet Fuel Consumption on Minor Roads",
+      "year": 2015,
+      "citation_raw": "Wilson, G. Morrison, G. Midgley, W. Cebon, D.: Relationship between Heavy Vehicle Speed Limit and Fleet Fuel Consumption on Minor Roads. IMechE Proceedings Part C, Journal of Mechanical Engineering Science, published online March 12, 2015",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Implementation of trailer steering control on a multi-unit articulated vehicle at high speeds",
+      "year": 2014,
+      "citation_raw": "Roebuck, RL, Odhams, AMC, Tagesson, K, Cheng, C. Cebon, D.: Implementation of trailer steering control on a multi-unit articulated vehicle at high speeds. ASME Journal of Dynamic Systems, Measurement and Control, 136(2), 021016, 2014.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Modelling the Magnetic Performance of a Fast Pneumatic Brake Actuator",
+      "year": 2014,
+      "citation_raw": "Miller, JI, Flack, TJ and Cebon, D.: Modelling the Magnetic Performance of a Fast Pneumatic Brake Actuator. ASME J. Dyn. Sys., Meas., Control 136(2), 021022 (Jan 15, 2014)",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Effect of heavy vehicle size on traffic congestion",
+      "year": 2014,
+      "citation_raw": "Morrison, G, Roebuck, RL and Cebon, D.: Effect of heavy vehicle size on traffic congestion. Proc IMechE J Mech Eng Sci, 2014, Vol. 228(6) 970–988",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Modelling of Hydraulic Regenerative Braking Systems for Heavy Vehicles",
+      "year": 2013,
+      "citation_raw": "Midgley, W, Cathcart, H, Cebon, D.: Modelling of Hydraulic Regenerative Braking Systems for Heavy Vehicles. IMech E J Auto Eng, 2013, 227(7), pp1072-1084, 2013",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Path-following steering control for articulated vehicles",
+      "year": 2013,
+      "citation_raw": "Jujnovich, BA and Cebon, D.: Path-following steering control for articulated vehicles. ASME J. Dyn. Sys., Meas., Control Vol 135 Number 3, 031006 May 2013, 15pp",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Designing and testing an advanced pneumatic braking system for heavy vehicles",
+      "year": 2013,
+      "citation_raw": "Miller, JI, Henderson L and Cebon, D.: Designing and testing an advanced pneumatic braking system for heavy vehicles. IMechE J Mech Eng Sci, vol. 227 no. 8, pp1715-1729, 2013",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Recent_Pubs"
+    },
+    {
+      "title": "Comparative performance of semi-trailer steering systems",
+      "year": 2002,
+      "citation_raw": "Jujnovich, Cebon: Comparative performance of semi-trailer steering systems. Proc. 7th Int. Symposium on Heavy Vehicle Weights and Dimensions, Delft",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Validation of a semi-trailer steering model",
+      "year": 2004,
+      "citation_raw": "Jujnovich, Cebon: Validation of a semi-trailer steering model. 8th Int. Symposium on Heavy Vehicle Weights and Dimensions, South Africa",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Path-following steering control for articulated vehicles",
+      "year": 2008,
+      "citation_raw": "Jujnovich, Cebon: Path-following steering control for articulated vehicles. Submitted to ASME J. Dynamic Systems, Measurement and Control",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Implementation of active rear steering of a tractor-semi-trailer",
+      "year": 2008,
+      "citation_raw": "Jujnovich, Roebuck, Odhams, Cebon: Implementation of active rear steering of a tractor-semi-trailer. Proc. 10th Int. Symposium on Heavy Vehicle Transport Technology, Paris",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Active Rear Steering Control of a Tractor - Semi-Trailer",
+      "year": 2008,
+      "citation_raw": "Jujnovich, Odhams, Roebuck, Cebon: Active Rear Steering Control of a Tractor - Semi-Trailer. Proc. 9th Int. Symposium on Advanced Vehicle Control (AVEC'08), Kobe, Japan",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Improving roll stability of articulated heavy vehicles using active semi-trailer steering",
+      "year": 2008,
+      "citation_raw": "Cheng, Cebon: Improving roll stability of articulated heavy vehicles using active semi-trailer steering. Vehicle System Dynamics, Vol. 46, Issue S1&2, pp. 373–388",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Dynamic safety of active trailer steering systems",
+      "year": 2008,
+      "citation_raw": "Odhams, Roebuck, Cebon, Winkler: Dynamic safety of active trailer steering systems. Proc. IMechE Part K: J. Multi-body Dynamics, 222(K4), pp. 367–380",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Parameter and State Estimation for Articulated Heavy Vehicles",
+      "year": 2010,
+      "citation_raw": "Cheng, Cebon: Parameter and State Estimation for Articulated Heavy Vehicles. Vehicle System Dynamics, Vol. 49, No. 1, pp. 399–418",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "High-speed optimal steering of a tractor-semitrailer",
+      "year": 2011,
+      "citation_raw": "Cheng, Roebuck, Odhams, Cebon: High-speed optimal steering of a tractor-semitrailer. Vehicle System Dynamics, Vol. 49, Issue 4, pp. 561–593",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Active Steering of a Tractor Semitrailer",
+      "year": 2011,
+      "citation_raw": "Odhams, Roebuck, Jujnovich, Cebon: Active Steering of a Tractor Semitrailer. Proc. IMechE Part D: J. Automobile Engineering, Vol. 225, No. 7, pp. 847–869",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/active-steering"
+    },
+    {
+      "title": "Influence of heavy vehicle suspensions on ABS performance",
+      "year": 1993,
+      "citation_raw": "Hardy & Cebon: Influence of heavy vehicle suspensions on ABS performance. SAE Transactions, paper 932990",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "An investigation of anti–lock braking strategies for heavy goods vehicles",
+      "year": 1995,
+      "citation_raw": "Hardy & Cebon: An investigation of anti–lock braking strategies for heavy goods vehicles. J. Auto. Eng., IMechE, vol. 209, no. D4, pp. 263–271",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "Design Concept for an Alternative Heavy Vehicle ABS System",
+      "year": 2008,
+      "citation_raw": "Kienhöfer, Miller & Cebon: Design Concept for an Alternative Heavy Vehicle ABS System. Vehicle System Dynamics, vol. 46, suppl. 1–2, pp. 571–583",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "Design concept for an alternative heavy vehicle slip control brake actuator",
+      "year": 2008,
+      "citation_raw": "Miller, Kienhöfer & Cebon: Design concept for an alternative heavy vehicle slip control brake actuator. Proc. 10th Int. Symposium on Heavy Vehicle Transport Technology, Paris (Best Paper Award)",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "The Design and Evaluation of an Alternative Heavy Vehicle Braking System",
+      "year": 2008,
+      "citation_raw": "Miller, Kienhöfer & Cebon: The Design and Evaluation of an Alternative Heavy Vehicle Braking System. Proc. 9th Int. Symposium on Advanced Vehicle Control (AVEC'08), Kobe, Japan",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "A high performance pneumatic braking system for heavy vehicles",
+      "year": 2010,
+      "citation_raw": "Miller & Cebon: A high performance pneumatic braking system for heavy vehicles. Vehicle System Dynamics, vol. 48, no. 1, pp. 373–392",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "An investigation of the effects of pneumatic actuator design on slip control for heavy vehicles",
+      "year": 2012,
+      "citation_raw": "Miller & Cebon: An investigation of the effects of pneumatic actuator design on slip control for heavy vehicles. Vehicle System Dynamics, preview manuscript",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "The effects of tyre dynamics on slip control braking for heavy goods vehicles",
+      "year": 2011,
+      "citation_raw": "Henderson & Cebon: The effects of tyre dynamics on slip control braking for heavy goods vehicles. Proc. 22nd IAVSD Symposium, Manchester, UK",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "A High Performance Slip Control Braking System for Heavy Goods Vehicles",
+      "year": 2012,
+      "citation_raw": "Henderson, Miller & Cebon: A High Performance Slip Control Braking System for Heavy Goods Vehicles. Proc. AVEC 12, Korea",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "Design and implementation of a high-bandwidth pneumatic actuator for heavy goods vehicles",
+      "year": 2012,
+      "citation_raw": "Henderson, Miller, Cebon & Prescott: Design and implementation of a high-bandwidth pneumatic actuator for heavy goods vehicles. EuroBrake 2012, Dresden",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "Modelling and performance of a pneumatic brake actuator",
+      "year": 2012,
+      "citation_raw": "Miller & Cebon: Modelling and performance of a pneumatic brake actuator. Proc. IMechE, J. Mech. Eng. Sci., vol. 226, no. 8, pp. 2076–2092",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "An investigation of the effects of pneumatic actuator design on slip control for heavy vehicles",
+      "year": 2013,
+      "citation_raw": "Miller & Cebon: An investigation of the effects of pneumatic actuator design on slip control for heavy vehicles. Vehicle System Dynamics, vol. 51, no. 1, pp. 139–164",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/Slip-control-braking"
+    },
+    {
+      "title": "Factors influencing the energy consumption of road freight transport",
+      "year": 2010,
+      "citation_raw": "Odhams, AMC, Roebuck, RL, Lee, YJ, Hunt, SW, and Cebon, D.: Factors influencing the energy consumption of road freight transport. Proc IMechE Part C, J Mech Eng Sci, Vol 24, No 9, pp 1995-2010",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption"
+    },
+    {
+      "title": "Parameter measurement for heavy vehicle fuel consumption modelling",
+      "year": null,
+      "citation_raw": "Hunt, SW, Odhams, AMC, Roebuck, RL, and Cebon, D.: Parameter measurement for heavy vehicle fuel consumption modelling. IMechE J Auto Eng, (in press)",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption"
+    },
+    {
+      "title": "Comparison of Regenerative Braking Technologies for Heavy Vehicles",
+      "year": 2010,
+      "citation_raw": "Midgley, WJB and Cebon, D.: Comparison of Regenerative Braking Technologies for Heavy Vehicles. Technical Report CUED/C-MECH/TR.96, ISSN 0309-7420, May 2010",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption"
+    },
+    {
+      "title": "Architecture of Regenerative Braking Systems for Heavy Goods Vehicles",
+      "year": 2010,
+      "citation_raw": "Midgley, W and Cebon, D.: Architecture of Regenerative Braking Systems for Heavy Goods Vehicles. Proc AVEC 10, Loughborough, August 2010",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption"
+    },
+    {
+      "title": "Comparison of Regenerative Braking Technologies for Heavy Vehicles",
+      "year": 2010,
+      "citation_raw": "Midgley, WJ. and Cebon, D.: Comparison of Regenerative Braking Technologies for Heavy Vehicles. Sub to IMechE J. Mech. Eng. Sci, August, 2010",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/vehicle-fuel-consumption"
+    },
+    {
+      "title": "Simulation of the response of leaf springs to broad band random excitation",
+      "year": 1986,
+      "citation_raw": "Cebon, D.: Simulation of the response of leaf springs to broad band random excitation. Vehicle System Dynamics, Volume 15, Number 6",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements"
+    },
+    {
+      "title": "Damper models for heavy vehicle ride dynamics",
+      "year": 1995,
+      "citation_raw": "Besinger FH, Cebon, D and Cole DJ: Damper models for heavy vehicle ride dynamics. Vehicle System Dynamics, Vol 24, No 1, pp35–64, January 1995",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements"
+    },
+    {
+      "title": "Force control of a semi–active damper",
+      "year": 1995,
+      "citation_raw": "Besinger FH, Cebon, D and Cole DJ: Force control of a semi–active damper. Vehicle System Dynamics, 24, pp 695–723",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements"
+    },
+    {
+      "title": "Performance of a Semi-Active Damper for Heavy Vehicles",
+      "year": 2000,
+      "citation_raw": "Kitching, KJ, Cole, DJ, and Cebon, D.: Performance of a Semi-Active Damper for Heavy Vehicles. ASME Journal of Dynamic Systems Measurement and Control, Vol 122, No 3, pp498-506, Sept 2000",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements"
+    },
+    {
+      "title": "Laboratory measurement of rolling resistance in truck tyres under dynamic vertical load",
+      "year": 2003,
+      "citation_raw": "Popov, AA Cole, DJ Cebon, D and Winkler, CB.: Laboratory measurement of rolling resistance in truck tyres under dynamic vertical load. IMechE J Auto Eng",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements"
+    },
+    {
+      "title": "Modelling rolling-lobe air springs",
+      "year": 2007,
+      "citation_raw": "Fox, MN, Roebuck, RL, Cebon, D.: Modelling rolling-lobe air springs. Int. J. HVS, Vol. 14, No. 3, pp254-270",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/modelling-suspension-elements"
+    },
+    {
+      "title": "Control strategies for semi–active lorry suspensions",
+      "year": 1996,
+      "citation_raw": "Cebon, D, Besinger FH, and Cole DJ.: Control strategies for semi–active lorry suspensions. J. Auto. Eng, IMech E, Vol 210, No D2, pp161-178, 1996.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping"
+    },
+    {
+      "title": "Use of Controllable Suspensions to Minimise Road Damage",
+      "year": 2000,
+      "citation_raw": "Kitching, KJ, Cole, DJ, and Cebon, D.: Use of Controllable Suspensions to Minimise Road Damage. IMechE J. Auto. Eng, Vol 214, pp13-31, 2000.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping"
+    },
+    {
+      "title": "An Experimental Investigation of Preview Control",
+      "year": 1999,
+      "citation_raw": "Kitching, KJ, Cebon, D, and Cole, DJ: An Experimental Investigation of Preview Control. Vehicle System Dynamics, Vol 32, pp 459-478, 1999.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping"
+    },
+    {
+      "title": "Implementation of Semi-Active Damping on a Tri-Axle Heavy Vehicle Suspension",
+      "year": 2008,
+      "citation_raw": "Roebuck RL and Cebon, D.: Implementation of Semi-Active Damping on a Tri-Axle Heavy Vehicle Suspension. IMechE J Auto Eng, Vol 222, No D12, pp2353-2372, 2008.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/semi-active-damping"
+    },
+    {
+      "title": "Modification of heavy vehicle suspension to reduce road damage",
+      "year": 1995,
+      "citation_raw": "Cole, DJ, and Cebon, D.: Modification of heavy vehicle suspension to reduce road damage. J. Auto. Eng, IMech E, Vol 209, No D3, pp 183–194, 1995.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Truck suspension design to minimise road damage",
+      "year": 1996,
+      "citation_raw": "Cole, DJ and Cebon, D.: Truck suspension design to minimise road damage. J. Auto. Eng, IMech E, Vol 210, No D2, pp95-107, 1996. (IMechE Crompton Lanchester Award and IMechE Thomas Hawksley Gold medal)",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Influence of tractor-trailer interaction on assessment of road-damaging performance",
+      "year": 1998,
+      "citation_raw": "Cole, DJ and Cebon, D.: Influence of tractor-trailer interaction on assessment of road-damaging performance. J. Auto. Eng, Part D1, Vol 212, pp1-10, IMech E, 1998.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Front-rear interaction of a pitch-plane truck model",
+      "year": 1998,
+      "citation_raw": "Cole, DJ and Cebon, D.: Front-rear interaction of a pitch-plane truck model. Vehicle System Dynamics, 30, pp117-141, 1998.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Predicting Fatigue Lives for Bi-Modal Stress Spectra",
+      "year": 1999,
+      "citation_raw": "TT Fu and D Cebon: Predicting Fatigue Lives for Bi-Modal Stress Spectra. International Journal of Fatigue, 22 (2000), pp11-21, 1999.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Analysis of a truck suspension database",
+      "year": 2002,
+      "citation_raw": "TT Fu and D Cebon: Analysis of a truck suspension database. Int. J. Heavy Vehicle Systems, Vol 9, No 4, pp281-297, 2002.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Economic Evaluation and the Design of Vehicle Suspensions",
+      "year": 2003,
+      "citation_raw": "TT Fu and D Cebon: Economic Evaluation and the Design of Vehicle Suspensions. Int. J. Vehicle. Design, Vol. 31, No. 2, pp125-161, 2003.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "An analysis of ride coupling in automobile suspensions",
+      "year": 2006,
+      "citation_raw": "Odhams, AMC and Cebon, D.: An analysis of ride coupling in automobile suspensions. IMechE J Auto Eng. Vol 220, No 8, pp1041 - 1061, 2006.",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/publications/suspension-design"
+    },
+    {
+      "title": "Optimal roll–control of a single-unit lorry",
+      "year": 1996,
+      "citation_raw": "Lin, RC, Cebon, D, Cole, DJ.: Optimal roll–control of a single-unit lorry. J. Auto. Eng, IMech E, Vol 210, No D1, pp45-55",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Active roll–control of articulated vehicles",
+      "year": 1996,
+      "citation_raw": "Lin, RC, Cebon, D, Cole, DJ.: Active roll–control of articulated vehicles. Vehicle System Dynamics, Volume 26, No 1, pp17–43",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Achievable Roll Stability of Heavy Vehicles",
+      "year": 2003,
+      "citation_raw": "Sampson, DJM and Cebon, D.: Achievable Roll Stability of Heavy Vehicles. Proc. IMechE, Journal of Automobile Engineering, Part D4, Vol 217, pp269-287",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Active Roll Control of Single Unit Heavy Road Vehicles",
+      "year": 2003,
+      "citation_raw": "Sampson, DJM and Cebon, D.: Active Roll Control of Single Unit Heavy Road Vehicles. Vehicle System Dynamics Vol 40 No 4, pp 229-270",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Active roll control of an experimental articulated vehicle",
+      "year": 2005,
+      "citation_raw": "Miege, AJP, and Cebon, D.: Active roll control of an experimental articulated vehicle. IMechE J Auto Eng. Vol 219, No 6, pp791-806 (IMechE Crompton-Lanchester Medal, and and IMechE Safety Award in Mechanical Engineering, 2005.)",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Analytical Redundancy Techniques for Fault Detection in an Active Heavy Vehicle Suspension",
+      "year": 2004,
+      "citation_raw": "Jeppesen, BP and Cebon, D.: Analytical Redundancy Techniques for Fault Detection in an Active Heavy Vehicle Suspension. Vehicle System Dynamics Vol 42, Nos 1-2, pp75-88",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "A systems approach to controlled heavy vehicle suspensions",
+      "year": 2005,
+      "citation_raw": "Roebuck, RL, Cebon, D, Jeppesen, BP, Haque, J.: A systems approach to controlled heavy vehicle suspensions. Int. J. Heavy Vehicle Systems, Vol 12, No 3, pp169-192",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Optimal roll control of an articulated vehicle: theory and model validation.",
+      "year": 2005,
+      "citation_raw": "Miege, A. and Cebon, D.: Optimal roll control of an articulated vehicle: theory and model validation.. Vehicle System Dynamics, Vol 43, Number 12, pp 867 – 884",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "An experimental semi-active anti-roll system",
+      "year": 2008,
+      "citation_raw": "Stone, EJ and Cebon, D.: An experimental semi-active anti-roll system. IMechE J Auto Eng, Vol 222, No D12, pp2415-2433",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Application of observer-based fault detection in vehicle roll control",
+      "year": 2009,
+      "citation_raw": "Jeppesen, BP and Cebon, D.: Application of observer-based fault detection in vehicle roll control. VSD, Vol. 47, No. 4, April 2009, 465–495",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    },
+    {
+      "title": "Control of semi-active anti-roll systems on heavy vehicles",
+      "year": 2010,
+      "citation_raw": "Stone, EJ and Cebon, D.: Control of semi-active anti-roll systems on heavy vehicles. VSD, Vol 48 No 10, pp1215-1243",
+      "source_url": "https://www-cvdc.eng.cam.ac.uk/node/110"
+    }
+  ]
 }

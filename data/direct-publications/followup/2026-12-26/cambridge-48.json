@@ -1,0 +1,60 @@
+{
+ "id": "cambridge-48",
+ "pi": "Michael De Volder",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "NanoManufacturing group",
+ "lab_url": "https://www.nanomanufacturing.eng.cam.ac.uk/",
+ "sources": [
+  {
+   "url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers",
+   "kind": "lab_site",
+   "total_on_page": 6,
+   "copied": 3,
+   "truncated": false
+  }
+ ],
+ "papers": [
+  {
+   "citation_raw": "Michael De Volder, Sameh H. Tawfick, Sei Jin Park, Davor Copic, Zhouzhou Zhao, Wei Lu, A. John Hart, Diverse 3D Microarchitectures Made by Capillary Forming of Carbon Nanotubes, Advanced Materials, 22 (39), pages 4384–4389, 2010.",
+   "title": "Diverse 3D Microarchitectures Made by Capillary Forming of Carbon Nanotubes",
+   "year": 2010,
+   "source_url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers"
+  },
+  {
+   "citation_raw": "Michaël F. L. De Volder, Sameh Tawfick, Sei Jin Park, A. John Hart, Corrugated Carbon Nanotube Microstructures with Geometrically Tunable Compliance, ACS Nano, 5 (9), pp 7310–7317, 2011.",
+   "title": "Corrugated Carbon Nanotube Microstructures with Geometrically Tunable Compliance",
+   "year": 2011,
+   "source_url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers"
+  },
+  {
+   "citation_raw": "Michael De Volder, A. John Hart, Angewandte Chemie, Engineering Hierarchical Nanostructures by Elastocapillary Self-Assembly, 52 (9), p. 2412–2425, 2013.",
+   "title": "Engineering Hierarchical Nanostructures by Elastocapillary Self-Assembly",
+   "year": 2013,
+   "source_url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers"
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Scholar",
+   "result": "no list; points to Google Scholar only"
+  },
+  {
+   "url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications",
+   "result": "no list (hub page)"
+  },
+  {
+   "url": "http://www.ifm.eng.cam.ac.uk/people/mfld2/",
+   "result": "no list (previous pass)"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/mfld2",
+   "result": "not fetched; same research_db host failed for every other PI in this batch (client_error)"
+  },
+  {
+   "url": "http://publications.eng.cam.ac.uk/",
+   "result": "robots.txt unreachable (CUED Publications database)"
+  }
+ ],
+ "note": "De Volder 교수의 NanoManufacturing 그룹 사이트는 논문 목록을 Google Scholar로만 연결함. 같은 사이트 'Cover Articles' 페이지에서 본인 논문 3편(2010~2013)만 옮겼고, 나머지 3건은 그룹을 다룬 언론·잡지 기사라 제외. 공학과 논문 DB 페이지(research_db/mfld2)는 존재하지만 이 환경에서 열리지 않음."
+}

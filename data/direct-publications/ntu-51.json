@@ -2,26 +2,111 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Sameer Alam",
-  "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00160?ST_EMAILID=sameeralam",
+  "lab_name": "Saab-NTU Joint Lab",
+  "lab_url": "https://ntu.edu.sg/saab-ntu-joint-lab/research-focus",
   "publication_urls": [
+    "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications",
     "https://dr.ntu.edu.sg/cris/rp/rp00160?ST_EMAILID=sameeralam",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00160?ST_EMAILID=sameeralam",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Sameer-Alam",
-      "identity_evidence": "Assoc Prof Sameer Alam",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). Sameer Alam 교수가 PI·공동소장으로 명시된 NTU Saab-NTU Joint Lab 공식 논문 페이지(총 14건)에서 Alam이 저자인 12건을 복사함(2019 ICNS 논문은 페이지에 중복 게재). 공동연구소 목록이라 PI 전체 이력은 아님.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications",
+        "kind": "lab_site",
+        "total_on_page": 14,
+        "truncated": false,
+        "copied": 12
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00160?ST_EMAILID=sameeralam",
+        "result": "profile only (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A Computer Vision Framework using Convolutional Neural Networks for Airport-Airside Surveillance",
+      "year": 2022,
+      "citation_raw": "Phat Thai, Sameer Alam, Nimrod Lilith and Binh T. Nguyen, \"A Computer Vision Framework using Convolutional Neural Networks for Airport-Airside Surveillance\", Transportation Research. (2022)",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Predicting Runway Configuration Transition Timings using Machine Learning Methods",
+      "year": 2021,
+      "citation_raw": "Lau En Cheng Max, Lam Jun Guang Andy, Sameer Alam, \"Predicting Runway Configuration Transition Timings using Machine Learning Methods\", 2021 Winter Simulation Conference.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Embodied Multimodal Interaction with a Portable Mixed Reality-based Digital Tower",
+      "year": 2021,
+      "citation_raw": "Pallavi Mohan, Sameer Alam, T. N. Md. Nadirsha, Åsa Svensson and Nimord Lilith, \"Embodied Multimodal Interaction with a Portable Mixed Reality-based Digital Tower\", submitted to Air Traffic Management Research and Development Seminar 2021.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Deep4Air: A Novel Deep Learning Framework for Airport Airside Surveillance.",
+      "year": 2021,
+      "citation_raw": "Van Phat, Thai, Sameer Alam, Nimrod Lilith, Phu N. Tran, and Binh T. Nguyen, \"Deep4Air: A Novel Deep Learning Framework for Airport Airside Surveillance.\", IEEE International Conference on Multimedia and Expo Workshop, 2021.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "A Decision-Tree based Continuous Learning framework for Real-Time Prediction of Runway Capacities",
+      "year": 2021,
+      "citation_raw": "Lam Jun Guang Andy, Sameer Alam, Rajesh Piplani, Nimrod Lilith and Imen Dhief, \"A Decision-Tree based Continuous Learning framework for Real-Time Prediction of Runway Capacities\", Integrated Communications, Navigation and Surveillance Conference IEEE ICNS 2021.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "NIRS-based Cognitive Assessment of Safety-Critical Air Traffic Operations",
+      "year": 2021,
+      "citation_raw": "Weixian Zhong, Sameer Alam, Yix Lim, Nimrod Lilith, Billy Josefsson, Jonas Lundberg, Magnus Bang, \"NIRS-based Cognitive Assessment of Safety-Critical Air Traffic Operations\", International Winter Conference on Brain-Computer Interface (BCI 2021), South Korea.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Aircraft Push-back Prediction and Turnaround Monitoring by Vision-based Object Detection and Activity Identification",
+      "year": 2020,
+      "citation_raw": "Van Phat Thai, Sameer Alam, Nimrod Lilith, Phu N. Tran, and Binh T. Nguyen, \"Aircraft Push-back Prediction and Turnaround Monitoring by Vision-based Object Detection and Activity Identification\", SESAR Innovation Days 2020.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Model Generalization in Arrival Runway Occupancy Time Prediction by Feature Equivalences",
+      "year": 2020,
+      "citation_raw": "An-Dan Nguyen, Duc-Thinh Pham, Nimrod Lilith and Sameer Alam, \"Model Generalization in Arrival Runway Occupancy Time Prediction by Feature Equivalences\", Proceedings of the 9th International Conference for Research in Air Transportation (ICRAT) 2020.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Detection, Tracking and Classification of Aircraft and Drones in Digital Towers Using Machine Learning on Motion Patterns.",
+      "year": 2019,
+      "citation_raw": "Van Phat Thai, Weixian Zhong, Thinh Pham, Sameer Alam and Vu Duong, \"Detection, Tracking and Classification of Aircraft and Drones in Digital Towers Using Machine Learning on Motion Patterns.\", Integrated Communications, Navigation and Surveillance Conference, IEEE ICNS 2019.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Detection, Tracking and Classification of Aircraft and Drones in Digital Towers Using Machine Learning on Motion Patterns",
+      "year": 2019,
+      "citation_raw": "Thai, Van-Phat & Zhong, Weixian & Pham, Thinh & Alam, Sameer & Duong, Vu, \"Detection, Tracking and Classification of Aircraft and Drones in Digital Towers Using Machine Learning on Motion Patterns\", 2019 AIAA ICNS, USA. DOI:10.1109/ICNSURV.2019.8735240.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "A Tree-based Machine Learning Model for Go-around Detection and Prediction",
+      "year": 2021,
+      "citation_raw": "Imen Dhief, Sameer Alam, Chan Chea Mean and Nimrod Lilith, \"A Tree-based Machine Learning Model for Go-around Detection and Prediction\", 11th SESAR Innovation Days, 2021.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    },
+    {
+      "title": "Variable Taxi-Out Time Prediction Using Graph Neural Networks",
+      "year": 2021,
+      "citation_raw": "Y. Lim, F. Tan, N. Lilith, and S. Alam, \"Variable Taxi-Out Time Prediction Using Graph Neural Networks\", 11th SESAR Innovation Days, 2021.",
+      "source_url": "https://www.ntu.edu.sg/saab-ntu-joint-lab/publications"
+    }
+  ]
 }

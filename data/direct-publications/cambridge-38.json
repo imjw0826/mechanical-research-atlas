@@ -9,11 +9,37 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. 공학과·EPRG 프로필에는 논문 목록이 없음. 공학과 논문 DB의 'Publications by Prof. John Miles' 페이지(research_db/jcm91)가 공식 목록이지만 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+  "status": "blocked",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "blocked",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/jcm91",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www.eprg.group.cam.ac.uk/john-miles/",
+        "result": "EPRG profile, no list"
+      },
+      {
+        "url": "http://www3.eng.cam.ac.uk/research_db/publications/jcm91",
+        "result": "client_error (official 'Publications by ...' page in the Engineering Department publications database, found via search; research_db pages would not load from this environment)"
+      },
+      {
+        "url": "http://publications.eng.cam.ac.uk/",
+        "result": "robots.txt unreachable (CUED Publications database)"
+      },
+      {
+        "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+        "result": "browser: 403 Forbidden (same server for all research_db pages)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

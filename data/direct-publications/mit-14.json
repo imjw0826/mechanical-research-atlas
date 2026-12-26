@@ -2,9 +2,10 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Michael Richard Benjamin",
-  "lab_name": null,
-  "lab_url": "http://oceanai.mit.edu/mikerb/",
+  "lab_name": "Marine Autonomy Lab (Pavlab)",
+  "lab_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php",
   "publication_urls": [
+    "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab",
     "http://oceanai.mit.edu/mikerb/",
     "https://meche.mit.edu/people/faculty/mikerb@mit.edu"
   ],
@@ -64,8 +65,8 @@
   ],
   "discovered_publication_links": [],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": "게시 목록 후보 페이지에서 인용 형태 항목이 5건 미만이라 논문 목록으로 쓰지 않음(프로필 경력·뉴스 문구 혼입 가능). 원본은 dropped_low_confidence에 보존.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
   "dropped_low_confidence": [
     {
       "title": "Team of MechE and CSAIL Students Wins Grand Prize in Maritime RobotX Challenge",
@@ -74,8 +75,691 @@
       "source_url": "https://meche.mit.edu/people/faculty/mikerb@mit.edu"
     }
   ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 109건을 옮김(화면 문구 기준, 사람 검수 전). Benjamin 본인 페이지에 Marine Autonomy Lab(Pavlab) 책임자로 명시되어 있고, 그 연구실 Publications 페이지에서 111건(학위논문·기술보고서 포함) 수집. 읽기 도구 제한으로 일부 긴 제목은 '...'로 잘렸고 학술지명은 약어로 기록됨.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab",
+        "kind": "lab_site",
+        "total_on_page": 111,
+        "copied": 111,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://oceanai.mit.edu/mikerb/",
+        "result": "empty page"
+      },
+      {
+        "url": "https://oceanai.mit.edu/mikerb/pmwiki/pmwiki.php",
+        "result": "personal page, no list (says he leads the Marine Autonomy Lab)"
+      },
+      {
+        "url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php",
+        "result": "lab home, links to Publications"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Decentralized Declustering of Multiple Underactuated Autonomous Surface Vehicles: Managing Robot Swarms in the Field",
+      "year": 2025,
+      "citation_raw": "Filip Traasdahl Stromstad, Michael R. Benjamin; \"Decentralized Declustering of Multiple Underactuated Autonomous Surface Vehicles: Managing Robot Swarms in the Field\"; IEEE/RSJ IROS; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Decentralized Declustering of Multiple Underactuated Autonomous Surface Vehicles",
+      "year": 2025,
+      "citation_raw": "Filip Traasdahl Stromstad; \"Decentralized Declustering of Multiple Underactuated Autonomous Surface Vehicles\"; MIT thesis; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Deploying Fixed-Wing Unmanned Aerial Vehicles for Rapid Detection and Management of Wildfires Implemented with...",
+      "year": 2025,
+      "citation_raw": "Steve Carter Feujo Nomeny; \"Deploying Fixed-Wing Unmanned Aerial Vehicles for Rapid Detection and Management of Wildfires Implemented with...\"; NTNU/MIT thesis; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Census-based Population Autonomy for Marine Robots: Theory and Experiments",
+      "year": 2025,
+      "citation_raw": "Tyler Paine; \"Census-based Population Autonomy for Marine Robots: Theory and Experiments\"; MIT thesis; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Detection efficiency of fish tracking by autonomous sailboat while underway",
+      "year": 2025,
+      "citation_raw": "Ching-Tang Hung, Michael J. Sacarny, Adrian Jordaan, Michael R. Benjamin, Michael Triantafyllou, Chi-Fang Chen; \"Detection efficiency of fish tracking by autonomous sailboat while underway\"; Animal Biotelemetry; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "ASV-Aided AUV Navigation: A Field Study on Nonlinear Estimation for Localization of Low-Cost, Scalable Systems",
+      "year": 2025,
+      "citation_raw": "Raymond Turrisi, Daniel A. Duecker, John Morrison, Fabian Steinmetz, Michael Benjamin; \"ASV-Aided AUV Navigation: A Field Study on Nonlinear Estimation for Localization of Low-Cost, Scalable Systems\"; IEEE/RSJ IROS; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Characterizing Mathematically Parameterized Toroidal Propellers for AUV Applications",
+      "year": 2025,
+      "citation_raw": "Haojing Huang, Raymond Turrisi, Ryan Leonard, Michael Benjamin; \"Characterizing Mathematically Parameterized Toroidal Propellers for AUV Applications\"; IEEE/OES OCEANS; 2025",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "The Spurdog AUV: A Field Configurable and Optionally A-Sized Low-Cost AUV",
+      "year": 2024,
+      "citation_raw": "Raymond Turrisi, Haojing Huang, Filip Stromstad, John Morrison, Alan Papalia, John Leonard, Michael Benjamin; \"The Spurdog AUV: A Field Configurable and Optionally A-Sized Low-Cost AUV\"; IEEE/OES AUV Symposium; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Model for Multi-Agent Autonomy That Uses Opinion Dynamics and Multi-Objective Behavior Optimization",
+      "year": 2024,
+      "citation_raw": "Tyler Paine, Michael Benjamin; \"A Model for Multi-Agent Autonomy That Uses Opinion Dynamics and Multi-Objective Behavior Optimization\"; ICRA; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Online Data-Driven Safety Certification for Systems Subject to Unknown Disturbances",
+      "year": 2024,
+      "citation_raw": "Nicholas Rober, Karan Mahesh, Tyler M. Paine, Max L. Greene, Steven Lee, Sildomar T. Monteiro, Michael R, Benjamin, Jonathan P. How; \"Online Data-Driven Safety Certification for Systems Subject to Unknown Disturbances\"; ICRA; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Evaluating Collaborative Autonomy in Opposed Environments using Maritime Capture-the-Flag Competitions",
+      "year": 2024,
+      "citation_raw": "Jordan Beason, Michael Novitzky, John Kliem, Tyler Errico, Zachary Serlin, Kevin Becker, Tyler Paine, Michael Benjamin, Prithviraj Dasgupta, Peter Crowley, Charles O'Donnell, John James; \"Evaluating Collaborative Autonomy in Opposed Environments using Maritime Capture-the-Flag Competitions\"; Not listed; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Adaptive bias for dissensus in nonlinear opinion dynamics with application to evolutionary division of labor games",
+      "year": 2024,
+      "citation_raw": "Tyler M. Paine, Anastasia Bizyaeva, Michael R. Benjamin; \"Adaptive bias for dissensus in nonlinear opinion dynamics with application to evolutionary division of labor games\"; IEEE CDC; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Safe Autonomy for Uncrewed Surface Vehicles Using Adaptive Control and Reachability Analysis",
+      "year": 2024,
+      "citation_raw": "Karan Mahesh, Tyler M. Paine, Max L. Greene, Nicholas Rober, Steven Lee, Sildomar T. Monteiro, Anuradha Annaswamy, Michael R. Benjamin, Jonathan P. How; \"Safe Autonomy for Uncrewed Surface Vehicles Using Adaptive Control and Reachability Analysis\"; IEEE Trans. Control Systems Technology; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Using Multiple Objective Optimization for Autonomous Sailing Vessels",
+      "year": 2024,
+      "citation_raw": "Jason Webb; \"Using Multiple Objective Optimization for Autonomous Sailing Vessels\"; MIT thesis; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Development of a Distributed Simulation Cluster for MOOS-IvP",
+      "year": 2024,
+      "citation_raw": "Kevin Becker; \"Development of a Distributed Simulation Cluster for MOOS-IvP\"; MIT thesis; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "An Adaptive Observer for an Underactuated Unmanned Surface Vessel",
+      "year": 2024,
+      "citation_raw": "Filip Traasdahl Stromstad, Michael R. Benjamin; \"An Adaptive Observer for an Underactuated Unmanned Surface Vessel\"; OCEANS 2024 Halifax; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Wingsail Design Methodology and Performance Evaluation Metrics for Autonomous Sailing",
+      "year": 2024,
+      "citation_raw": "Blake Ian Barry Cole; \"Wingsail Design Methodology and Performance Evaluation Metrics for Autonomous Sailing\"; MIT thesis; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Geometric Stochastic Ray Propagation Using the Special Euclidean Group",
+      "year": 2024,
+      "citation_raw": "Tyler Paine, EeShan Bhatt; \"Geometric Stochastic Ray Propagation Using the Special Euclidean Group\"; JASA Express Letters; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Decentralized Linear Convoying for Underactuated Surface Craft with Partial State Coupling",
+      "year": 2024,
+      "citation_raw": "Raymond Turrisi, Michael Benjamin; \"Decentralized Linear Convoying for Underactuated Surface Craft with Partial State Coupling\"; IEEE/RSJ IROS; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Feature-Rich and Modular Aft Section for Autonomous Underwater Vehicles: The Trident Series of Tailcones",
+      "year": 2024,
+      "citation_raw": "Raymond Turrisi, Michael R. Benjamin; \"A Feature-Rich and Modular Aft Section for Autonomous Underwater Vehicles: The Trident Series of Tailcones\"; OCEANS 2024; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Methods for Testing COLREGS Compliance in AutonomousSurface Vehicles",
+      "year": 2024,
+      "citation_raw": "Mikala Molina; \"Methods for Testing COLREGS Compliance in AutonomousSurface Vehicles\"; MIT thesis; 2024",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Adaptive and Collaborative Bathymetric Channel-Finding Approach for Multiple Autonomous Marine Vehicles",
+      "year": 2023,
+      "citation_raw": "Nikolai Gershfeld, Tyler Paine, Michael Benjamin; \"Adaptive and Collaborative Bathymetric Channel-Finding Approach for Multiple Autonomous Marine Vehicles\"; IEEE RA-L; 2023",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "MassMIND: Massachusetts Maritime INfrared Dataset",
+      "year": 2023,
+      "citation_raw": "Shailesh Nirgudkar, Michael DeFilippo, Michael Sacarny, Michael Benjamin, Paul Robinette; \"MassMIND: Massachusetts Maritime INfrared Dataset\"; IJRR; 2023",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Perseus AUV: Towards Linear Convoying of Agile A-Sized AUVs Through Acoustic Track-and-Trail",
+      "year": 2023,
+      "citation_raw": "Nicholas R. Rypkema, Supun Randeni, Michael Sacarny, Michael Benjamin, Michael Triantafyllou; \"Perseus AUV: Towards Linear Convoying of Agile A-Sized AUVs Through Acoustic Track-and-Trail\"; IEEE/RSJ IROS; 2023",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "An Ensemble of Online Estimation Methods for One Degree-of-freedom models of Unmanned Surface Vehicles; Applied Theory and...",
+      "year": 2023,
+      "citation_raw": "Tyler Paine, Michael Benjamin; \"An Ensemble of Online Estimation Methods for One Degree-of-freedom models of Unmanned Surface Vehicles; Applied Theory and...\"; IROS; 2023",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Bioinspired morphing fins to provide optimal maneuverability, stability, and response to turbulence in rigid hull AUVs",
+      "year": 2022,
+      "citation_raw": "Supun Randeni, Emily M. Mellin, Michael Sacarny, Skyler Cheung, Michael Benjamin, Michael Triantafyllou; \"Bioinspired morphing fins to provide optimal maneuverability, stability, and response to turbulence in rigid hull AUVs\"; Bioinspiration & Biomimetics; 2022",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Adaptive Collaborative Channel Finding Approaches for Autonomous Marine Vehicles",
+      "year": 2022,
+      "citation_raw": "Nikolai Gershfeld; \"Adaptive Collaborative Channel Finding Approaches for Autonomous Marine Vehicles\"; MIT thesis; 2022",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Practical Search with Voronoi Distributed Autonomous Marine Swarms",
+      "year": 2022,
+      "citation_raw": "Nicholas Craig Evans; \"A Practical Search with Voronoi Distributed Autonomous Marine Swarms\"; MIT thesis; 2022",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A high-resolution AUV navigation framework with integrated communication and tracking for under-ice deployments",
+      "year": 2022,
+      "citation_raw": "Supun Randeni, Toby Schneider, EeShan Bhatt, Oscar A. Víquez, Henrik Schmidt; \"A high-resolution AUV navigation framework with integrated communication and tracking for under-ice deployments\"; J. Field Robotics; 2022",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Morpheus: An A-sized AUV with morphing fins and algorithms for agile maneuvering",
+      "year": 2022,
+      "citation_raw": "Supun Randeni, Michael Sacarny, Michael Benjamin, Michael Triantafyllou; \"Morpheus: An A-sized AUV with morphing fins and algorithms for agile maneuvering\"; Not listed; 2022",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Passive acoustic tracking of an unmanned underwater vehicle using bearing-Doppler-speed measurements",
+      "year": 2022,
+      "citation_raw": "Kristen Railey Kita, Supun Randeni, Dino DiBiaso, Henrik Schmidt; \"Passive acoustic tracking of an unmanned underwater vehicle using bearing-Doppler-speed measurements\"; JASA; 2022",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Fast, Cheap and Good: Development of a high performance communications and navigation system for High Latitude AUV deployments...",
+      "year": 2021,
+      "citation_raw": "Toby Schneider, Supun Randeni, Henrik Schmidt; \"Fast, Cheap and Good: Development of a high performance communications and navigation system for High Latitude AUV deployments...\"; Antarctic and Southern Ocean Forum; 2021",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "AIS-Based Collision Avoidance in MOOS-IvP using a Geodetic Unscented Kalman Filter",
+      "year": 2021,
+      "citation_raw": "Blake Cole, Michael Benjamin, Supun Randeni; \"AIS-Based Collision Avoidance in MOOS-IvP using a Geodetic Unscented Kalman Filter\"; OCEANS 2021; 2021",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Coordinating Multiple Autonomies to Improve Mission Performance",
+      "year": 2021,
+      "citation_raw": "Conlan Cesar, Benjamin Whetton, Michael DeFilippo, Michael Benjamin, Michael Sacarny, Scott Reed, Andrea Munafo; \"Coordinating Multiple Autonomies to Improve Mission Performance\"; OCEANS 2021; 2021",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "RoboWhaler: A Robotic Vessel for Marine Autonomy and Dataset Collection",
+      "year": 2021,
+      "citation_raw": "Michael DeFilippo, Michael Sacarny, Paul Robinette; \"RoboWhaler: A Robotic Vessel for Marine Autonomy and Dataset Collection\"; OCEANS 2021; 2021",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomy Algorithms for Stable Dynamic Linear Convoying of Autonomous Marine Vehicles",
+      "year": 2021,
+      "citation_raw": "Michael Benjamin, Tyler Paine, Supun Randeni; \"Autonomy Algorithms for Stable Dynamic Linear Convoying of Autonomous Marine Vehicles\"; OCEANS 2021; 2021",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Bioinspired Dorsal Fins to Provide Optimal Maneuverability, Stability, and Response to Turbulence in Rigid Hull AUVs",
+      "year": 2021,
+      "citation_raw": "Supun Randeni, Emily Mellin, Michael Sacarny, Skyler Cheung, Michael Benjamin, Michael Triantafyllou; \"Bioinspired Dorsal Fins to Provide Optimal Maneuverability, Stability, and Response to Turbulence in Rigid Hull AUVs\"; Submitted and under review; 2021",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Construction of a high-resolution under-ice AUV navigation framework using a multidisciplinary virtual environment",
+      "year": 2020,
+      "citation_raw": "Supun Randeni, Toby Schneider, Henrik Schmidt; \"Construction of a high-resolution under-ice AUV navigation framework using a multidisciplinary virtual environment\"; IEEE/OES AUV Symposium; 2020",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Self-Adapting Under-Ice Integrated Communications and Navigation Network",
+      "year": 2020,
+      "citation_raw": "Toby Schneider, Henrik Schmidt, Supun Randeni; \"Self-Adapting Under-Ice Integrated Communications and Navigation Network\"; UComms; 2020",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "An AUV dynamic model, based on the conservation of energy, for underwater navigation aiding",
+      "year": 2020,
+      "citation_raw": "Supun Randeni, Erin Fischell, Henrik Schmidt; \"An AUV dynamic model, based on the conservation of energy, for underwater navigation aiding\"; IEEE JOE (under review); 2020",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Updated: Virtual Reality for Immersive Simulated Experiments of Human-Robot Interactions in the Marine Environment",
+      "year": 2019,
+      "citation_raw": "Michael Novitzky, Caileigh Fitzgerald, Paul Robinette, Michael R. Benjamin, Henrik Schmidt; \"Updated: Virtual Reality for Immersive Simulated Experiments of Human-Robot Interactions in the Marine Environment\"; ACM/IEEE HRI workshop; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Quantifying Protocol Evaluation for Autonomous Collision Avoidance",
+      "year": 2019,
+      "citation_raw": "Kyle Woerner, Michael R. Benjamin, Michael Novitzky, John J. Leonard; \"Quantifying Protocol Evaluation for Autonomous Collision Avoidance\"; Autonomous Robots; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "The Remote Explorer IV: An Autonomous Vessel for Oceanographic Research",
+      "year": 2019,
+      "citation_raw": "Michael DeFilippo, Paul Robinette, Michael Sacarny, Michael R Benjamin; \"The Remote Explorer IV: An Autonomous Vessel for Oceanographic Research\"; OCEANS 2019; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Marine Perception Datasets: a Work in Progress",
+      "year": 2019,
+      "citation_raw": "Paul Robinette, Michael Sacarny, Michael DeFilippo, Michael Novitzky, Michael R. Benjamin; \"Marine Perception Datasets: a Work in Progress\"; ICRA workshop; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Exploring Human-Robot Trust During Teaming in a Real-World Testbed",
+      "year": 2019,
+      "citation_raw": "Paul Robinette, Michael Novitzky, Michael R. Benjamin, Caileigh Fitzgerald, Henrik Schmidt; \"Exploring Human-Robot Trust During Teaming in a Real-World Testbed\"; ACM/IEEE HRI Companion; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Issues and Mitigation Strategies for Deploying Human-Robot Experiments on the Water for Competitive Games...",
+      "year": 2019,
+      "citation_raw": "Michael Novitzky, Paul Robinette, Caileigh Fitzgerald, Hugh R. R Dougherty, Michael Benjamin, Henrik Schmidt; \"Issues and Mitigation Strategies for Deploying Human-Robot Experiments on the Water for Competitive Games...\"; ACM/IEEE HRI workshop; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Dealing With the Novelty of Robots: observations of Interactions with an Autonomous Surface Vessel on a...",
+      "year": 2019,
+      "citation_raw": "Paul Robinette, Michael Sacarny, Michael DeFilippo, Michael Novitzky, Michael R. Benjamin; \"Dealing With the Novelty of Robots: observations of Interactions with an Autonomous Surface Vessel on a...\"; ACM/IEEE HRI workshop; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Aquaticus: Publicly Available Datasets from a Marine Human-Robot Teaming Testbed",
+      "year": 2019,
+      "citation_raw": "Michael Novitzky, Paul Robinette, Michael R. Benjamin, Caileigh Fitzgerald, Henrik Schmidt; \"Aquaticus: Publicly Available Datasets from a Marine Human-Robot Teaming Testbed\"; ACM/IEEE HRI Companion; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Robot Vessels Versus Centuries of Maritime Tradition: How Should Robots React to Authorities and Emergencies on the Water?",
+      "year": 2019,
+      "citation_raw": "Paul Robinette, Michael Sacarny, Michael Novitzky, Michael R. Benjamin, Michael DeFilippo; \"Robot Vessels Versus Centuries of Maritime Tradition: How Should Robots React to Authorities and Emergencies on the Water?\"; ACM/IEEE HRI workshop; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Obstacle Avoidance Using Multi-Objective Optimization and a Dynamic Obstacle Manager",
+      "year": 2019,
+      "citation_raw": "Michael R. Benjamin, Michael Defilippo, Paul Robinette, Michael Novitzky; \"Obstacle Avoidance Using Multi-Objective Optimization and a Dynamic Obstacle Manager\"; IEEE JOE; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Sensor Evaluation for Autonomous Surface Vehicles in Inland Waterways",
+      "year": 2019,
+      "citation_raw": "Paul Robinette, Michael Sacarny, Michael DeFilippo, Michael Novitzky, Michael R. Benjamin; \"Sensor Evaluation for Autonomous Surface Vehicles in Inland Waterways\"; OCEANS 2019; 2019",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Enabling Tactical Autonomy for Unmanned Surface Vehicles in Defensive Swarm Engagements",
+      "year": 2018,
+      "citation_raw": "Adam Michael Campbell; \"Enabling Tactical Autonomy for Unmanned Surface Vehicles in Defensive Swarm Engagements\"; MIT thesis; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Late Breaking Report: Preliminary Interactions of Human-Robot Trust, Cognitive Load, and Robot Intellig ence Levels...",
+      "year": 2018,
+      "citation_raw": "Michael Novitzky, Paul Robinette, Michael R. Benjamin, Danielle K. Gleason, Caileigh Fitzgerald, Henrik Schmidt; \"Late Breaking Report: Preliminary Interactions of Human-Robot Trust, Cognitive Load, and Robot Intellig ence Levels...\"; HRI; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Learning Autonomous Marine Behaviors in MOOS-IvP",
+      "year": 2018,
+      "citation_raw": "Arjun Gupta, Michael Novitzky, Michael R. Benjamin; \"Learning Autonomous Marine Behaviors in MOOS-IvP\"; OCEANS 2018; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Implementation of a Hydrodynamic Model-Based Navigation System for a Low-Cost AUV Fleet",
+      "year": 2018,
+      "citation_raw": "Randeni P, Supun A. T, Rypkema, Nicholas R, Fischell, Erin M, Forrest, Alexander L, Benjamin, Michael R, Schmidt, Henrik; \"Implementation of a Hydrodynamic Model-Based Navigation System for a Low-Cost AUV Fleet\"; IEEE/OES AUV Workshop; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Implementation of a Hydrodynamic Model-Based Navigation System for a Low-Cost AUV Fleet",
+      "year": 2018,
+      "citation_raw": "Supun Randeni, Nicholas R. Rypkema, Erin M. Fischell, Alexander L. Forrest, Michael R. Benjamin, Henrik Schmidt; \"Implementation of a Hydrodynamic Model-Based Navigation System for a Low-Cost AUV Fleet\"; IEEE OES AUV Symposium; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Relative Navigation for Command and Control of Multiple Low-Cost Autonomous Underwater Vehicles",
+      "year": 2018,
+      "citation_raw": "Nicholas R. Rypkema, Erin Fischell, Henrik Schmidt; \"Relative Navigation for Command and Control of Multiple Low-Cost Autonomous Underwater Vehicles\"; JASA; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Real-time Automated Evaluation of COLREGS-Constrained Interactions Between Autonomous Surface Vessels and Human Operated...",
+      "year": 2018,
+      "citation_raw": "Kyle L. Woerner, Michael R. Benjamin; \"Real-time Automated Evaluation of COLREGS-Constrained Interactions Between Autonomous Surface Vessels and Human Operated...\"; OCEANS 2018; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Closed-Loop Single-Beacon Passive Acoustic Navigation for Low-Cost Autonomous Underwater Vehicles",
+      "year": 2018,
+      "citation_raw": "Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; \"Closed-Loop Single-Beacon Passive Acoustic Navigation for Low-Cost Autonomous Underwater Vehicles\"; IEEE/RSJ IROS; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Virtual Reality for Immersive Simulated Experiments of Human-Robot Interactions in the Marine Environment",
+      "year": 2018,
+      "citation_raw": "Michael Novitzky, Michael R. Benjamin, Paul Robinette, Hugh R. Dougherty, Caileigh Fitzgerald, Henrik Schmidt; \"Virtual Reality for Immersive Simulated Experiments of Human-Robot Interactions in the Marine Environment\"; HRI 2018 workshop; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Longitudinal Interactions Between Human and Robot Teammates in a Marine Environment",
+      "year": 2018,
+      "citation_raw": "Paul Robinette, Michael Novitzky, Michael R. Benjamin; \"Longitudinal Interactions Between Human and Robot Teammates in a Marine Environment\"; HRI 2018 workshop; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Preliminary Interactions of Human-Robot Trust, Cognitive Load, and Robot Intelligence Levels in a Competitive Game",
+      "year": 2018,
+      "citation_raw": "Michael Novitzky, Paul Robinette, Michael R. Benjamin, Danielle K. Gleason, Caileigh Fitzgerald, Henrik Schmidt; \"Preliminary Interactions of Human-Robot Trust, Cognitive Load, and Robot Intelligence Levels in a Competitive Game\"; HRI Companion; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Capturing Velocity Function Plateaus for Efficient Marine Vehicle Collision Avoidance Calculations",
+      "year": 2018,
+      "citation_raw": "Michael R. Benjamin; \"Capturing Velocity Function Plateaus for Efficient Marine Vehicle Collision Avoidance Calculations\"; OCEANS 2018; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Formation Control of a Drifting Group of Marine Robotic Vehicles",
+      "year": 2018,
+      "citation_raw": "Nicholas R. Rypkema, Henrik Schmidt; \"Formation Control of a Drifting Group of Marine Robotic Vehicles\"; Springer; 2018",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Trusting a Robot as a User Versus as a Teammate",
+      "year": 2017,
+      "citation_raw": "Paul Robinette, Michael Novitzky, Michael R. Benjamin; \"Trusting a Robot as a User Versus as a Teammate\"; RSS 2017 workshop; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Platform for Studying Human-Machine Teaming on the Water with Physiological Sensors",
+      "year": 2017,
+      "citation_raw": "Michael Novitzky, Paul Robinette, Danielle Gleason, Michael R. Benjamin; \"A Platform for Studying Human-Machine Teaming on the Water with Physiological Sensors\"; RSS 2017 workshop; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "{Fast-CPA}: A Layered Caching Algorithm for Rapid Closest Point of Approach Calculations in Marine Collision Avoidance",
+      "year": 2017,
+      "citation_raw": "Michael R. Benjamin; \"{Fast-CPA}: A Layered Caching Algorithm for Rapid Closest Point of Approach Calculations in Marine Collision Avoidance\"; OCEANS 2017; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Collaborative Autonomous Multi-vessel Detection, Bounding, and Containment for Maritime Environmental Disasters",
+      "year": 2017,
+      "citation_raw": "Kyle L. Woerner, Michael R. Benjamin, Henrik Schmidt; \"Collaborative Autonomous Multi-vessel Detection, Bounding, and Containment for Maritime Environmental Disasters\"; OCEANS 2017; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "The Interval Programming Model Solution Algorithm Experimentation Tools and Results",
+      "year": 2017,
+      "citation_raw": "Michael R. Benjamin; \"The Interval Programming Model Solution Algorithm Experimentation Tools and Results\"; MIT CSAIL TR-2017-013; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous COLREGS Modes and Velocity Functions",
+      "year": 2017,
+      "citation_raw": "Michael R. Benjamin; \"Autonomous COLREGS Modes and Velocity Functions\"; MIT CSAIL TR-2017-009; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Legibility and Predictability of Protocol-Constrained Motion: Evaluating Human-Robot Ship Interactions Under...",
+      "year": 2017,
+      "citation_raw": "Kyle L. Woerner, Michael Novitzky, Michael R. Benjamin, John J. Leonard; \"Legibility and Predictability of Protocol-Constrained Motion: Evaluating Human-Robot Ship Interactions Under...\"; RSS 2017 workshop; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Intent-Aware Collision Avoidance for Autonomous Marine Vehicles",
+      "year": 2017,
+      "citation_raw": "Joseph W. Leavitt; \"Intent-Aware Collision Avoidance for Autonomous Marine Vehicles\"; MIT thesis; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "One-Way Travel-Time Inverted Ultra-Short Baseline Localization for Low-Cost Autonomous Underwater Vehicles",
+      "year": 2017,
+      "citation_raw": "Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; \"One-Way Travel-Time Inverted Ultra-Short Baseline Localization for Low-Cost Autonomous Underwater Vehicles\"; ICRA; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Underwater Vehicle Self-Localization Using a Tetrahedral Array and Passive Acoustics",
+      "year": 2017,
+      "citation_raw": "Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; \"Autonomous Underwater Vehicle Self-Localization Using a Tetrahedral Array and Passive Acoustics\"; JASA; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Deployment of a passive acoustic detection for reactive collision avoidance in autonomous underwater vehicles",
+      "year": 2017,
+      "citation_raw": "Oscar A. Viquez; \"Deployment of a passive acoustic detection for reactive collision avoidance in autonomous underwater vehicles\"; MIT thesis; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Platform for Studying Human-Machine Teaming on the Water with Physiological Sensors",
+      "year": 2017,
+      "citation_raw": "Michael Novitzky, Paul Robinette, Danielle K. Gleason, Michael R. Benjamin; \"A Platform for Studying Human-Machine Teaming on the Water with Physiological Sensors\"; RSS 2017 workshop; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Supervised Machine Learning for Estimation of Target Aspect Angle From Bistatic Acoustic Scattering",
+      "year": 2017,
+      "citation_raw": "Erin M. Fischell, Henrik Schmidt; \"Supervised Machine Learning for Estimation of Target Aspect Angle From Bistatic Acoustic Scattering\"; IEEE JOE; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Unlocking Marine Mysteries with Artificial Intelligence",
+      "year": 2017,
+      "citation_raw": "Mary Beth O'Leary; \"Unlocking Marine Mysteries with Artificial Intelligence\"; MIT Mechanical Engineering News; 2017",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Multi-Contact Protocol-Constrained Collision Avoidance for Autonomous Marine Vehicles",
+      "year": 2016,
+      "citation_raw": "Kyle L. Woerner; \"Multi-Contact Protocol-Constrained Collision Avoidance for Autonomous Marine Vehicles\"; MIT thesis; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "AUV Behaviors for Collection of Bistatic and Multistatic Acoustic Scattering Data from Seabed Targets",
+      "year": 2016,
+      "citation_raw": "Erin M. Fischell, Henrik Schmidt; \"AUV Behaviors for Collection of Bistatic and Multistatic Acoustic Scattering Data from Seabed Targets\"; ICRA; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "An Overview of MIT-Olin's Approach in the AUVSI RobotX Competition",
+      "year": 2016,
+      "citation_raw": "Arthur Anderson, Erin Fischell, Thom Howe, Tom Miller, Arturo Parrales-Salinas, Nick Rypkema, David Barrett, Michael Benjamin, Alex Brennen, Michael DeFillipo, John J. Leonard, Liam Paull, Henrik Schmidt, Nick Wang, Alon Yaari; \"An Overview of MIT-Olin's Approach in the AUVSI RobotX Competition\"; Springer; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Nested Autonomy for Distributed Ocean Sensing",
+      "year": 2016,
+      "citation_raw": "Henrik Schmidt, Michael R. Benjamin, Stephanie M. Petillo, Raymond Lum; \"Nested Autonomy for Distributed Ocean Sensing\"; Springer Handbook of Ocean Engineering; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Human-Robot Speech Interface for an Autonomous Marine Teammate",
+      "year": 2016,
+      "citation_raw": "Michael Novitzky, Hugh Dougherty, Michael Benjamin; \"A Human-Robot Speech Interface for an Autonomous Marine Teammate\"; Springer; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Relative Acoustic Navigation for Sensing with Low-Cost AUVs",
+      "year": 2016,
+      "citation_raw": "Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; \"Relative Acoustic Navigation for Sensing with Low-Cost AUVs\"; ICRA Workshop; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Formation Control of a Drifting Group of Marine Robotic Vehicles",
+      "year": 2016,
+      "citation_raw": "Nicholas R. Rypkema, Henrik Schmidt; \"Formation Control of a Drifting Group of Marine Robotic Vehicles\"; DARS; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Design of a General Autonomy Payload for Low-Cost AUV",
+      "year": 2016,
+      "citation_raw": "Oscar A. Viquez, Erin M. Fischell, Nicholas R. Rypkema, Henrik Schmidt; \"Design of a General Autonomy Payload for Low-Cost AUV\"; IEEE/OES AUV; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Relative Acoustic Navigation for Sensing with Low-Cost AUVs",
+      "year": 2016,
+      "citation_raw": "Erin M. Fischell, Nicholas R. Rypkema, Henrik Schmidt; \"Relative Acoustic Navigation for Sensing with Low-Cost AUVs\"; ICRA Workshop; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Acoustic Communication and Navigation in the New Arctic - A Model Case for Environmental Adaptation",
+      "year": 2016,
+      "citation_raw": "Henrik Schmidt, Toby Schneider; \"Acoustic Communication and Navigation in the New Arctic - A Model Case for Environmental Adaptation\"; UComms; 2016",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Collision Avoidance Tradespace Analysis for High-Speed Vessels",
+      "year": 2015,
+      "citation_raw": "Kyle L. Woerner, Michael R. Benjamin; \"Autonomous Collision Avoidance Tradespace Analysis for High-Speed Vessels\"; Fast Sea Transportation Conference; 2015",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Classification of Underwater Targets from Autonomous Underwater Vehicle Sampled Bistatic Acoustic Scattered Fields",
+      "year": 2015,
+      "citation_raw": "Erin M. Fischell, Henrik Schmidt; \"Classification of Underwater Targets from Autonomous Underwater Vehicle Sampled Bistatic Acoustic Scattered Fields\"; JASA; 2015",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Characterization of underwater target geometry from autonomous underwater vehicle sampling of bistatic acoustic scattered fields",
+      "year": 2015,
+      "citation_raw": "Erin Marie Fischell; \"Characterization of underwater target geometry from autonomous underwater vehicle sampling of bistatic acoustic scattered fields\"; MIT thesis; 2015",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Distributed Autonomy and Formation Control of a Drifting Swarm of Autonomous Underwater Vehicles",
+      "year": 2015,
+      "citation_raw": "Nicholas Rahardiyan Rypkema; \"Distributed Autonomy and Formation Control of a Drifting Swarm of Autonomous Underwater Vehicles\"; MIT/WHOI thesis; 2015",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Data Collection Techniques for Approximating Marine Vehicle Kinematics",
+      "year": 2015,
+      "citation_raw": "Jacob Gerlach; \"Autonomous Data Collection Techniques for Approximating Marine Vehicle Kinematics\"; MIT thesis; 2015",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Assessment of Seabed Ripple Geometry from Bistatic Acoustic Scattering Data",
+      "year": 2015,
+      "citation_raw": "Erin M. Fischell, Henrik Schmidt; \"Autonomous Assessment of Seabed Ripple Geometry from Bistatic Acoustic Scattering Data\"; SAS Conference; 2015",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Safety and Efficiency Analysis of Autonomous Collision Avoidance Using Multi-objective Optimization with Interval Programming",
+      "year": 2014,
+      "citation_raw": "Kyle Woerner, Michael Benjamin; \"Safety and Efficiency Analysis of Autonomous Collision Avoidance Using Multi-objective Optimization with Interval Programming\"; Naval Engineers Journal; 2014",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "COLREGS-Compliant Autonomous Collision Avoidance Using Multi-Objective Optimization with Interval Programming",
+      "year": 2014,
+      "citation_raw": "Kyle Woerner; \"COLREGS-Compliant Autonomous Collision Avoidance Using Multi-Objective Optimization with Interval Programming\"; MIT thesis; 2014",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Adaptation and Collaboration of Unmanned Vehicles for Tracking Submerged Contacts",
+      "year": 2012,
+      "citation_raw": "Andrew J. Privette; \"Autonomous Adaptation and Collaboration of Unmanned Vehicles for Tracking Submerged Contacts\"; MIT thesis; 2012",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Unmanned Marine Vehicle Autonomy with MOOS-IvP",
+      "year": 2012,
+      "citation_raw": "Michael R. Benjamin, Henrik Schmidt, Paul M. Newman, John J. Leonard; \"Unmanned Marine Vehicle Autonomy with MOOS-IvP\"; Springer; 2012",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Nested Autonomy for Unmanned Marine Vehicles with MOOS-IvP",
+      "year": 2010,
+      "citation_raw": "Michael R. Benjamin, Henrik Schmidt, Paul M. Newman, John J. Leonard; \"Nested Autonomy for Unmanned Marine Vehicles with MOOS-IvP\"; J. Field Robotics; 2010",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Stabilized target bearing estimation and tracking for AUVs with towed hydrophone arrays",
+      "year": 2009,
+      "citation_raw": "Andrew J. Poulsen, Donald P. Eickstedt, Henrik Schmidt; \"Stabilized target bearing estimation and tracking for AUVs with towed hydrophone arrays\"; US Navy J. Underwater Acoustics; 2009",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Cooperation of Heterogeneous Platforms for Sea-Based Search Tasks",
+      "year": 2008,
+      "citation_raw": "Andrew Shafer, Michael Benjamin, John Leonard; \"Autonomous Cooperation of Heterogeneous Platforms for Sea-Based Search Tasks\"; OCEANS 2008; 2008",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Autonomous Control of an Autonomous Underwater Vehicle Towing a Vector Sensor Array",
+      "year": 2007,
+      "citation_raw": "Michael Benjamin, David Battle, Don Eickstedt, Henrik Schmidt, Arjuna Balasuriya; \"Autonomous Control of an Autonomous Underwater Vehicle Towing a Vector Sensor Array\"; ICRA; 2007",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Behavior Based Adaptive Control for Autonomous Oceanographic Sampling",
+      "year": 2007,
+      "citation_raw": "Don Eickstedt, Michael Benjamin, Ding Wang, Henrik Schmidt, Joseph Curcio; \"Behavior Based Adaptive Control for Autonomous Oceanographic Sampling\"; ICRA; 2007",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Navigation of Unmanned Marine Vehicles in Accordance with the Rules of the Road",
+      "year": 2006,
+      "citation_raw": "Michael Benjamin, Joe Curcio, John Leonard, Paul Newman; \"Navigation of Unmanned Marine Vehicles in Accordance with the Rules of the Road\"; ICRA; 2006",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Cooperative Target Tracking in a Distributed Autonomous Sensor Network",
+      "year": 2006,
+      "citation_raw": "Donald P. Eickstedt, Michael R. Benjamin; \"Cooperative Target Tracking in a Distributed Autonomous Sensor Network\"; OCEANS 2006; 2006",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Adaptive Tracking of Underwater Targets with Autonomous Sensor Networks",
+      "year": 2006,
+      "citation_raw": "Donald P. Eickstedt, Michael R. Benjamin, Jack P. Iannello, Henrik Schmidt, John J. Leonard; \"Adaptive Tracking of Underwater Targets with Autonomous Sensor Networks\"; J. Underwater Acoustics; 2006",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Adaptive Control of Heterogeneous Marine Sensor Platforms in an Autonomous Sensor Network",
+      "year": 2006,
+      "citation_raw": "Donald P. Eickstedt, Michael R. Benjamin, Henrik Schmidt, John J. Leonard; \"Adaptive Control of Heterogeneous Marine Sensor Platforms in an Autonomous Sensor Network\"; IEEE/RSJ IROS; 2006",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "Multi-objective Optimization of Sensor Quality with Efficient Marine Vehicle Task Execution",
+      "year": 2006,
+      "citation_raw": "Michael Benjamin, Mathew Grund, Paul Newman; \"Multi-objective Optimization of Sensor Quality with Efficient Marine Vehicle Task Execution\"; ICRA; 2006",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    },
+    {
+      "title": "A Method for Protocol-Based Collision Avoidance between Autonomous Marine Vehicles",
+      "year": 2006,
+      "citation_raw": "Michael Benjamin, John Leonard, Joe Curcio, Paul Newman; \"A Method for Protocol-Based Collision Avoidance between Autonomous Marine Vehicles\"; J. Field Robotics; 2006",
+      "source_url": "https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab"
+    }
+  ]
 }

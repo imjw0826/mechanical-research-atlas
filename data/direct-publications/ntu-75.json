@@ -2,39 +2,125 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Yang Jianfei",
-  "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp01917",
+  "lab_name": "Multimodal AI and Robotic Systems (MARS) Lab",
+  "lab_url": "https://marslab.tech/",
   "publication_urls": [
+    "https://chuhaozhou99.github.io/marslab.github.io.dev/research",
     "https://dr.ntu.edu.sg/cris/rp/rp01917",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp01917",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Yang-Jianfei",
-      "identity_evidence": "Asst Prof Yang Jianfei",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://marsyang.site/"
-        },
-        {
-          "label": "Website",
-          "url": "https://scholar.google.com/citations?user=V25k08UAAAAJ&hl=en"
-        },
-        {
-          "label": "Website",
-          "url": "https://marslab.tech/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 13건을 옮김(화면 문구 기준, 사람 검수 전). NTU RRC 페이지로 Yang Jianfei 교수의 MARS Lab(marslab.tech)을 확인했으나 공식 사이트에 목록이 없어, 같은 연구실 사이트의 github.io 개발판(교수를 PI로 명시) 'research' 페이지의 대표 논문 13건(2023–2025)을 복사함. 개발용 사본이라 신뢰도는 다소 낮음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research",
+        "kind": "lab_site",
+        "total_on_page": 13,
+        "copied": 13,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp01917",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://ntu.edu.sg/rrc/robotics-research-centre-groups/mars-lab",
+        "result": "no list (names Asst Prof Yang Jianfei as lead, links marslab.tech)"
+      },
+      {
+        "url": "https://marslab.tech/",
+        "result": "no list and no publications link"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "HoloLLM: Multisensory Foundation Model for Language-Grounded Human Sensing and Reasoning",
+      "year": 2025,
+      "citation_raw": "HoloLLM: Multisensory Foundation Model for Language-Grounded Human Sensing and Reasoning | NeurIPS 2025",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "REI-Bench: Can Embodied Agents Understand Vague Human Instructions in Task Planning?",
+      "year": 2025,
+      "citation_raw": "REI-Bench: Can Embodied Agents Understand Vague Human Instructions in Task Planning? | arXiv 2025",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "Latte++: Spatial-Temporal Voxel-based Test-Time Adaptation for Multi-Modal Segmentation",
+      "year": 2025,
+      "citation_raw": "Latte++: Spatial-Temporal Voxel-based Test-Time Adaptation for Multi-Modal Segmentation | European Conference on Computer Vision (ECCV), 2024",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "X-Fi: A Modality-Invariant Foundation Model for Multimodal Human Sensing",
+      "year": 2025,
+      "citation_raw": "X-Fi: A Modality-Invariant Foundation Model for Multimodal Human Sensing | ICLR 2025",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "Video Unsupervised Domain Adaptation with Deep Learning: A Comprehensive Survey",
+      "year": 2024,
+      "citation_raw": "Video Unsupervised Domain Adaptation with Deep Learning: A Comprehensive Survey | ACM Computing Surveys",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "MoPA: Multi-Modal Prior Aided Domain Adaptation for 3D Semantic Segmentation",
+      "year": 2024,
+      "citation_raw": "MoPA: Multi-Modal Prior Aided Domain Adaptation for 3D Semantic Segmentation | 2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "Can We Evaluate Domain Adaptation Models Without Target-Domain Labels?",
+      "year": 2024,
+      "citation_raw": "Can We Evaluate Domain Adaptation Models Without Target-Domain Labels? | ICLR 2024",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "Going Deeper into Recognizing Actions in Dark Environments: A Comprehensive Benchmark Study",
+      "year": 2023,
+      "citation_raw": "Going Deeper into Recognizing Actions in Dark Environments: A Comprehensive Benchmark Study | International Journal of Computer Vision",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "Multi-Modal Continual Test-Time Adaptation for 3D Semantic Segmentation",
+      "year": 2023,
+      "citation_raw": "Multi-Modal Continual Test-Time Adaptation for 3D Semantic Segmentation | 2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "MetaFi++: WiFi-Enabled Transformer-Based Human Pose Estimation for Metaverse Avatar Simulation",
+      "year": 2023,
+      "citation_raw": "MetaFi++: WiFi-Enabled Transformer-Based Human Pose Estimation for Metaverse Avatar Simulation | IEEE Internet of Things Journal (IoT-J)",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "MM-Fi: Multi-Modal Non-Intrusive 4D Human Dataset for Versatile Wireless Sensing",
+      "year": 2023,
+      "citation_raw": "MM-Fi: Multi-Modal Non-Intrusive 4D Human Dataset for Versatile Wireless Sensing | NeurIPS 2023 Datasets and Benchmarks Track",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "SenseFi: A library and benchmark on deep-learning-empowered WiFi human sensing",
+      "year": 2023,
+      "citation_raw": "SenseFi: A library and benchmark on deep-learning-empowered WiFi human sensing | Patterns, Cell Press",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    },
+    {
+      "title": "Divide to Adapt: Mitigating Confirmation Bias for Domain Adaptation of Black-Box Predictors",
+      "year": 2023,
+      "citation_raw": "Divide to Adapt: Mitigating Confirmation Bias for Domain Adaptation of Black-Box Predictors | ICLR 2023",
+      "source_url": "https://chuhaozhou99.github.io/marslab.github.io.dev/research"
+    }
+  ]
 }

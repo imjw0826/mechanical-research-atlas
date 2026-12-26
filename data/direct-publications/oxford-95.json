@@ -2,31 +2,32 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Victor Adrian Prisacariu",
-  "lab_name": null,
+  "lab_name": "Active Vision Lab",
   "lab_url": "https://eng.ox.ac.uk/people/victor-prisacariu",
   "publication_urls": [
     "https://eng.ox.ac.uk/people/victor-prisacariu"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
-    {
-      "discovered_links": []
-    },
-    {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/victor-prisacariu",
-        "visible_name_line": "Victor Adrian Prisacariu BSc DPhil (Oxon)",
-        "following_lines": [
-          "PROFESSOR",
-          "Professor of Artificial Intelligence"
-        ]
-      }
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학부 프로필과 연구실 코드 저장소(avlcode.org)에는 논문 목록이 없음. 검색으로 나온 다른 목록은 Scholar·PapersWithCode 등 비공식 출처뿐이었음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/victor-prisacariu",
+        "result": "no list"
+      },
+      {
+        "url": "http://avlcode.org/",
+        "result": "no list (Active Vision Lab 코드 저장소, 소프트웨어 프로젝트 목록만)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

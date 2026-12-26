@@ -2,9 +2,10 @@
   "university": "POSTECH",
   "university_key": "postech",
   "pi": "박성민",
-  "lab_name": null,
-  "lab_url": "https://me.postech.ac.kr/ko/page/professor26",
+  "lab_name": "혁신의료솔루션연구실 (Innovative Medical Solution Lab)",
+  "lab_url": "https://www.ims-postech.com",
   "publication_urls": [
+    "https://www.ims-postech.com/papers",
     "https://me.postech.ac.kr/ko/page/professor26"
   ],
   "investigation_stage": "full_site_attempted",
@@ -25,14 +26,331 @@
       "characters": 1730
     }
   ],
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Attempted https://me.postech.ac.kr/ko/page/professor26 error Error: Selector \"body\" not found",
-    "Actual official lab publication page visited; visible text saved. Conservative quoted-title extraction only. Full category/pagination/detail and publication-status verification remains incomplete.",
-    "Audit: uncertain metadata left null rather than inferred; year only populated when a single distinct year occurs in citation block. Raw source preserved for further parsing. All records remain partial."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 학과 프로필이 연결한 박성민 교수 IMS Lab 사이트 Papers 페이지(112건)에서 최신순 50건(2026~2023)을 복사함. 권·쪽 정보는 페이지에 없는 항목이 많음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ims-postech.com/papers",
+        "kind": "lab_site",
+        "total_on_page": 112,
+        "copied": 50,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://me.postech.ac.kr/ko/page/professor26",
+        "result": "no list (profile links to lab site)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Recurrent latent dynamics in spinal circuits enable a digital twin of autonomic state transitions",
+      "year": 2026,
+      "citation_raw": "Choo, Minhye; Cho, Mingeun; Lee, Jiho; Oh, Changhwa; Hong, Sungjun; Heo, Chaewon; Shon, Young-Min; Park, Sungmin | Recurrent latent dynamics in spinal circuits enable a digital twin of autonomic state transitions | iScience | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "A sparse-data-driven personalization framework for glucose–insulin modeling of parenteral nutrition administration",
+      "year": 2026,
+      "citation_raw": "Jung, Sooyeon; Lee, Yein; Yoo, Junyoung; Rachim, Vega Pradana; Park, Sung-min | A sparse-data-driven personalization framework for glucose–insulin modeling of parenteral nutrition administration | Computer Methods and Programs in Biomedicine | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "On-device reinforcement learning-based insulin dosing controller for fully automated insulin delivery",
+      "year": 2026,
+      "citation_raw": "Lee, Jina; Park, Sung-Min | On-device reinforcement learning-based insulin dosing controller for fully automated insulin delivery | Frontiers in Digital Health | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "A personalized glucose-aware meal guidance agent for type 2 diabetes self-management",
+      "year": 2026,
+      "citation_raw": "Lee, Seongjae; Jeong, Kawon; Hwang, Wonjun; Kim, Gwanwoo; Jeon, Hyokyoung; Kim, Nan Hee; Moon, Sun-Joon; Lee, Da Young; Park, Sung-Min | A personalized glucose-aware meal guidance agent for type 2 diabetes self-management | International Journal of Medical Informatics | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Wafer-Scale Dendritic Nanoporous Platinum Films for Neural Electrodes",
+      "year": 2026,
+      "citation_raw": "Kang, Kyeongbin; Oh, Joosung; Dutta, Soumen; Jang, Sun Woo; Gu, Byeong Su; Cho, Woosung; Kwak, Mingyu; Hong, Sunguk; Lee, Seongjae; Jeon, Hyo Kyoung; Han, Juwan; Kim, Keehoon; Park, Sung-Min; Jeong, Unyong; Lee, In Su | Wafer-Scale Dendritic Nanoporous Platinum Films for Neural Electrodes | Advanced Science | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Pulse Repetition Frequency Tuned Low-Intensity Focused Ultrasound Neuromodulation for Tibial Nerve Targeted Bladder Function Modulation",
+      "year": 2026,
+      "citation_raw": "Lim, Young-Soo; Kim, Hyunhee; Kim, Chulhong; Park, Sung-Min | Pulse Repetition Frequency Tuned Low-Intensity Focused Ultrasound Neuromodulation for Tibial Nerve Targeted Bladder Function Modulation | IEEE Transactions on Biomedical Engineering | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Deep Brain Stimulation: Past, Present, and Future",
+      "year": 2026,
+      "citation_raw": "Choo, Minhye; Oh, Yoonbae; Hong, Lydia S.; Scheitler, Kristen M.; Tang-Cabrera, Jennifer; Shin, Jennifer; Blaha, Charles D.; Shin, Hojin; Park, Sung-Min; Lee, Kendall H. | Deep Brain Stimulation: Past, Present, and Future | IEEE Transactions on Biomedical Engineering | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Soft Multiaxial Strain Mapping Interface with AI-Driven Decoding for Silent Speech in Noise",
+      "year": 2026,
+      "citation_raw": "Hong, Sunguk; Yoo, Junyoung; Park, Sung-Min | Soft Multiaxial Strain Mapping Interface with AI-Driven Decoding for Silent Speech in Noise | Cyborg and Bionic Systems | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Unidirectional dynamic stiffness modulation enables easily insertable and conformally attachable spinal bioelectronic device",
+      "year": 2026,
+      "citation_raw": "Hong, Sunguk; Pak, Sungah; Cho, Mingeun; Ko, Matthew; Lee, Seongjae; Kim, Hyebin; Choo, Minhye; Kang, Wonok; Mun, Hyeok Jae; Park, Jiyoon; Ahn, Yong Joo; Park, Sung-Min | Unidirectional dynamic stiffness modulation enables easily insertable and conformally attachable spinal bioelectronic device | npj Flexible Electronics | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Universal cryogenic transfer of liquid metal particles in polymers for wafer-scale stretchable integrated electronics",
+      "year": 2026,
+      "citation_raw": "Lee, Do Hoon; Lee, Seungkyu; Park, Minyong; Kim, Junehyeok; Jin, Hanbit; Kim, Su Yeong; Lee, Donghyun; Lim, Young-Soo; Yang, Jun Chang; Lee, Taehoon; Oh, Byungkook; Sun, Sang Yu; Kim, Do-Wan; Wang, Sihong; Im, Sung Gap; Kim, Hye Jin; Park, Sung-Min; Kim, Jihan; Choi, Yang-Kyu; Park, Steve | Universal cryogenic transfer of liquid metal particles in polymers for wafer-scale stretchable integrated electronics | Nature Communications | 2026",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Real-Time Rodent Pupillometry on an Embedded Platform for Neuromodulation",
+      "year": 2025,
+      "citation_raw": "Hong, Sunguk; Cho, Mingeun; Park, Sung-Min | Real-Time Rodent Pupillometry on an Embedded Platform for Neuromodulation | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Neuroprosthetic closed-loop strategy for sustained blood pressure reduction via simultaneous stimulation and recording from the spinal cord",
+      "year": 2025,
+      "citation_raw": "Cho, Mingeun; Choo, Minhye; Koh, Matthew; Hong, Sunguk; Mun, Junseung; Koo, Juho; Oh, ChangHwa; Park, Sung-Min | Neuroprosthetic closed-loop strategy for sustained blood pressure reduction via simultaneous stimulation and recording from the spinal cord | Neurotherapeutics | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Generalized multi task learning framework for glucose forecasting and hypoglycemia detection using simulation to reality",
+      "year": 2025,
+      "citation_raw": "Hwang, Minjoo; Rachim, Vega Pradana; Yoo, Junyoung; Lee, Yein; Park, Sung-Min | Generalized multi task learning framework for glucose forecasting and hypoglycemia detection using simulation to reality | npj Digital Medicine | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Cell-Stress-Free Percutaneous Bioelectrodes",
+      "year": 2025,
+      "citation_raw": "Lee, Jungho; Yun, Gaeun; Jeon, Juhyeong; Le, Phuong Thao; Hwang, Tae Sik; Park, Jeongwoo; Baek, Jin-Hyeok; Kim, Seung Whan; Lee, Hyoun Wook; Kwon, Kisang; Kim, Jihee; Lim, Hoon; Kim, Chulhong; Park, Sung-Min; Lim, Geunbae | Cell-Stress-Free Percutaneous Bioelectrodes | Advanced Materials | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Enhanced Post-Prandial Glycemic Response Prediction in Type 2 Diabetes with Microbiome Data and Deep Learning",
+      "year": 2025,
+      "citation_raw": "Jeong, Kawon; Moon, Sun-Joon; Rachim, Vega Pradana; Song, YoonJu; Cho, Young-Min; Park, Sung-Min | Enhanced Post-Prandial Glycemic Response Prediction in Type 2 Diabetes with Microbiome Data and Deep Learning | IEEE Journal of Biomedical and Health Informatics | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Pointcaré plot-based On-Device CGM Prediction Model and its Personalization for Smart Insulin Pump : A Step Towards Autonomous Diabetes Management",
+      "year": 2025,
+      "citation_raw": "Lee, Jina; Rachim, Vega Pradana; Park, Sung-Min | Pointcaré plot-based On-Device CGM Prediction Model and its Personalization for Smart Insulin Pump : A Step Towards Autonomous Diabetes Management | Biomedical Signal Processing and Control | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "The Analgesic and Antispastic Effects of Epidural Spinal Stimulation Depending on the Frequency and Intensity After Spinal Cord Injury",
+      "year": 2025,
+      "citation_raw": "Lee, Jinseung; Kang, Wonok; Choi, Wonsuk; Park, Eui Ho; Kwon, Jinju; Kwon, Minji; Ok, Hogwang; Kim, Jinseok; Park, Sung-Min; Kim, Junesun | The Analgesic and Antispastic Effects of Epidural Spinal Stimulation Depending on the Frequency and Intensity After Spinal Cord Injury | Neuromodulation | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Intranasal administration of temozolomide conjugated nanoparticles with transcranial magnetic stimulation improves the survival in glioblastoma xenograft models",
+      "year": 2025,
+      "citation_raw": "Koh, Matthew; Lee, Jung Eun; Ye, Eunbi; Lee, Seohee; Kim, Hong-Lim; Song, Ha Eun; Yoo, Hyun Ju; Kim, Won Jong; Park, Sung-Min; Yang, Seung Ho | Intranasal administration of temozolomide conjugated nanoparticles with transcranial magnetic stimulation improves the survival in glioblastoma xenograft models | Drug Delivery and Translational Research | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Precise control of tibial nerve stimulation for bladder regulation via evoked compound action potential feedback mechanisms",
+      "year": 2025,
+      "citation_raw": "Lim, Young-Soo; Kim, Ji Hong; Kim, Junho; Hoang, MinhDuc; Kang, Wonok; Koh, Mattew; Choi, Won Hyuk; Park, Steve; Jeong, Unyong; Kim, Do Hwan; Park, Sung-Min | Precise control of tibial nerve stimulation for bladder regulation via evoked compound action potential feedback mechanisms | Nature Communications | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Fully Wireless Implantable Device Capable of Multichannel Neural Spike Recording and Stimulation for Long-Term Freely Moving Rodent Study",
+      "year": 2025,
+      "citation_raw": "Hoang, Minh Duc; Kang, Wonok; Koh, Matthew; Park, Sung-Min | Fully Wireless Implantable Device Capable of Multichannel Neural Spike Recording and Stimulation for Long-Term Freely Moving Rodent Study | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Predictive modeling of hemodynamics during viscerosensory neurostimulation via neural computation mechanism in the brainstem",
+      "year": 2025,
+      "citation_raw": "Lee, Jiho; Mun, Junseung; Choo, Minhye; Park, Sung-Min | Predictive modeling of hemodynamics during viscerosensory neurostimulation via neural computation mechanism in the brainstem | npj Digital Medicine | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Generalized reinforcement learning control algorithm for fully automated insulin delivery system",
+      "year": 2025,
+      "citation_raw": "Rachim, Vega Pradana; Yoo, Junyoung; Lee, Jaeyeon; Lee, Yein; Park, Sung-Min | Generalized reinforcement learning control algorithm for fully automated insulin delivery system | Expert Systems with Applications | 2025",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Intelligent Dual Basal–Bolus Calculator for Multiple Daily Insulin Injections Via Offline Reinforcement Learning",
+      "year": 2024,
+      "citation_raw": "Yoo, Junyoung; Rachim, Vega Pradana; Jung, Suyeon; Park, Sung-Min | Intelligent Dual Basal–Bolus Calculator for Multiple Daily Insulin Injections Via Offline Reinforcement Learning | IEEE Access | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Fabrication and Characterization of Biocompatible Multilayered Elastomer Hybrid with EnhancedWater Permeation Resistance for Packaging of Implantable Biomedical Devices",
+      "year": 2024,
+      "citation_raw": "An, Dae Hyeok; Kang, Hee Cheol; Lim, Jun Woo; Kim, Junho; Lee, Hojin; Jeong, Jae Hyun; Park, Sung-Min; Chung, JaeWoo | Fabrication and Characterization of Biocompatible Multilayered Elastomer Hybrid with EnhancedWater Permeation Resistance for Packaging of Implantable Biomedical Devices | Micromachines | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Shuffled ECA-Net for stress detection from multimodal wearable sensor data",
+      "year": 2024,
+      "citation_raw": "Kim, Namho; Lee, Seongjae; Kim, Junho; Choi, So Yoon; Park, Sung-Min | Shuffled ECA-Net for stress detection from multimodal wearable sensor data | Computers in Biology and Medicine | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Automated Arrhythmia Classification System: Proof-of-Concept with Lightweight Model on an Ultra-Edge Device",
+      "year": 2024,
+      "citation_raw": "Kim, Namho; Lee, Seongjae; Kim, Seungmin; Park, Sung-Min | Automated Arrhythmia Classification System: Proof-of-Concept with Lightweight Model on an Ultra-Edge Device | IEEE Access | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Real-time closed-loop brainstem stimulation modality for enhancing temporal blood pressure reduction",
+      "year": 2024,
+      "citation_raw": "Mun, Junseung; Lee, Jiho; Park, Sung-Min | Real-time closed-loop brainstem stimulation modality for enhancing temporal blood pressure reduction | Brain Stimulation | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "3D printable and biocompatible PEDOT:PSS-ionic liquid colloids with high conductivity for rapid on-demand fabrication of 3D bioelectronics",
+      "year": 2024,
+      "citation_raw": "Oh, Byungkook; Baek, Seunghyeok; Nam, Kum Seok; Sung, Changhoon; Yang, Congqi; Lim, Young-Soo; Ju, Min Sang; Kim, Soomin; Kim, Taek-Soo; Park, Sung-Min; Park, Seongjun; Park, Steve | 3D printable and biocompatible PEDOT:PSS-ionic liquid colloids with high conductivity for rapid on-demand fabrication of 3D bioelectronics | Nature Communications | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Biohybrid Printing Approaches for Cardiac Pathophysiological Studies",
+      "year": 2024,
+      "citation_raw": "Hwang, Dong Gyu; Kang, Wonok; Park, Sung-Min; Jang, Jinah | Biohybrid Printing Approaches for Cardiac Pathophysiological Studies | Biosensors and Bioelectronics | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Bioprinting-assisted Tissue Assembly for Structural and Functional Modulation of Engineered Heart Tissue Mimicking Left Ventricular Myocardial Fiber Orientation",
+      "year": 2024,
+      "citation_raw": "Hwang, Dong Gyu; Choi, Hwanyong; Yong, Uijung; Kim, Donghwan; Kang, Wonok; Park, Sung-Min; Jang, Jinah | Bioprinting-assisted Tissue Assembly for Structural and Functional Modulation of Engineered Heart Tissue Mimicking Left Ventricular Myocardial Fiber Orientation | Advanced Materials | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Optimization of magnetoactive polymer membranes using radial magnetization",
+      "year": 2024,
+      "citation_raw": "Kim, YoungChan; Lee, Jina; Park, Sung-Min | Optimization of magnetoactive polymer membranes using radial magnetization | Materials Today Communications | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Generative adversarial network-based data augmentation for improving hypoglycemia prediction: A proof-of-concept study",
+      "year": 2024,
+      "citation_raw": "Seo, Wonju; Kim, Namho; Park, Sung-Woon; Jin, Sang-Man; Park, Sung-Min | Generative adversarial network-based data augmentation for improving hypoglycemia prediction: A proof-of-concept study | Biomedical Signal Processing and Control | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Modular-Hybrid wearable cardiopulmonary monitoring sensor for unobstructive critical care: with a demonstration in practice",
+      "year": 2024,
+      "citation_raw": "Lee, Jina; Rachim, Vega Pradana; Hwang, YouMi; Park, Sung-Min | Modular-Hybrid wearable cardiopulmonary monitoring sensor for unobstructive critical care: with a demonstration in practice | IEEE Sensors Journal | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Flex-to-Stretch Hybrid Electronics–Bonding-Free Robust Interface for Wearable Wireless Physiological Monitoring",
+      "year": 2024,
+      "citation_raw": "Gandla, Srinivas; Kang, Sunju; Kim, Junho; Yu, Yunjeong; Kim, Jaeseong; Lim, Hyeongtae; Kwon, Hyuk-Jun; Park, Sung-Min; Kim, Sunkook | Flex-to-Stretch Hybrid Electronics–Bonding-Free Robust Interface for Wearable Wireless Physiological Monitoring | IEEE Internet of Things Journal | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Rationale and Design of a Wearable Cardiopulmonary Monitoring System for Improving the Efficiency of Critical Care Monitoring",
+      "year": 2024,
+      "citation_raw": "Lee, Jina; Hwang, You-Mi; Park, Sung-Min | Rationale and Design of a Wearable Cardiopulmonary Monitoring System for Improving the Efficiency of Critical Care Monitoring | Applied Science | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "High-Performing and Capacitive-Matched Triboelectric Implants Driven by Ultrasound",
+      "year": 2024,
+      "citation_raw": "Kim, Young-Jun; Lee, Jiho; Hwang, Joon-Ha; Chung, Youngwook; Park, Byung-Joon; Kim, Junho; Kim, So-Hee; Mun, Junseung; Yoon, Hong-Joon; Park, Sung-Min; Kim, Sang-Woo | High-Performing and Capacitive-Matched Triboelectric Implants Driven by Ultrasound | Advanced Materials | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Cuffless Blood Pressure Estimation Model Using Clustering Technique",
+      "year": 2024,
+      "citation_raw": "Baek, JinHyeok; Lee, Bongjin; Rachim, Vega Pradana; Jang, Jaeseong; Kim, Sangkyu; Kim, Heechan; Park, Sung-Min | Cuffless Blood Pressure Estimation Model Using Clustering Technique | IEEE Sensors | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Fully Implantable Neurostimulation System for Long-term Behavioral Animal Study",
+      "year": 2024,
+      "citation_raw": "Kang, Wonok; Lee, Jinseung; Choi, Wonsuk; Kim, Jinseok; Kim, Junesun; Park, Sung-Min | Fully Implantable Neurostimulation System for Long-term Behavioral Animal Study | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Clinical and Lifestyle Determinants of Continuous Glucose Monitoring Metrics in Insulin-Treated Patients with Type 2 Diabetes",
+      "year": 2024,
+      "citation_raw": "Lee, Da Young; Kim, Namho; Jung, Inha; Park, So Young; Yu, Ji Hee; Seo, Ji A; Park, Sung-Min; Kim, Nan Hee | Clinical and Lifestyle Determinants of Continuous Glucose Monitoring Metrics in Insulin-Treated Patients with Type 2 Diabetes | Diabetes and Metabolism Journal | 2024",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Implantable Multi-Cross-Linked Membrane-Ionogel Assembly for Reversible Non-Faradaic Neurostimulation",
+      "year": 2023,
+      "citation_raw": "Kim, Joo Sung; Kim, Junho; Lim, Jun Woo; Kim, Dong Jun; Lee, Jong Ik; Choi, Hanbin; Kweon, Hyukmin; Lee, Jiho; Yee, Hyeono; Kim, Ji Hong; Kim, Bokyung; Kang, Moon Sung; Jeong, Jae Hyun; Park, Sung-Min; Kim, Do Hwan | Implantable Multi-Cross-Linked Membrane-Ionogel Assembly for Reversible Non-Faradaic Neurostimulation | ACS Nano | 2023",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Real-time multiaxial strain mapping using computer vision integrated optical sensors",
+      "year": 2023,
+      "citation_raw": "Hong, Sunguk; Rachim, Vega Pradana; Baek, Jin-Hyeok; Park, Sung-Min | Real-time multiaxial strain mapping using computer vision integrated optical sensors | npj Flexible Electronics | 2023",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Subcutaneous mechano-electrocardiogram (MECG) sensor for complementary cardiac diagnosis",
+      "year": 2023,
+      "citation_raw": "Oh, Joosung; Kim, Junho; Moon, Sungmin; Lee, YoungHyun; Park, Daejong; Joo, Jaesoon; Shon, Young-Min; Park, Sung-Min; Jeong, Unyong | Subcutaneous mechano-electrocardiogram (MECG) sensor for complementary cardiac diagnosis | Biosensors and Bioelectronics | 2023",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "In vivo photoacoustic monitoring of vasoconstriction induced by acute hyperglycemia",
+      "year": 2023,
+      "citation_raw": "Ahn, Joongho; Baik, Jin Woo; Kim, Donggyu; Choi, Karam; Lee, Seunghyun; Park, Sung-Min; Kim, Jin Young; Nam, Sung Hyun; Kim, Chulhong | In vivo photoacoustic monitoring of vasoconstriction induced by acute hyperglycemia | Photoacoustics | 2023",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Blood pressure estimation and its recalibration assessment using wrist cuff blood pressure monitor",
+      "year": 2023,
+      "citation_raw": "Seo, Youjung; Kwon, Saehim; Sunarya, Unang; Park, Sung-Min; Park, Kwangsuk; Jung, Dawoon; Cho, Youngho; Park, Cheolsoo | Blood pressure estimation and its recalibration assessment using wrist cuff blood pressure monitor | Biomedical Engineering Letters | 2023",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Transcranial application of magnetic pulses for improving brain drug delivery efficiency via intranasal injection of magnetic nanoparticles",
+      "year": 2023,
+      "citation_raw": "Ye, Eunbi; Park, Eunkyoung; Kim, Eunseon; Lee, Jung Eun; Yang, Seung Ho; Park, Sung-Min | Transcranial application of magnetic pulses for improving brain drug delivery efficiency via intranasal injection of magnetic nanoparticles | Biomedical Engineering Letters | 2023",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Optimization Framework for Temporal Interference Current Tibial Nerve Stimulation in Tibial Nerves Based on In-Silico Studies",
+      "year": 2023,
+      "citation_raw": "Kim, Eunseon; Ye, Eunbi; Lee, Jiho; Kim, Taekyung; Choi, Dongil; Lee, Kyusung; Park, Sung-Min | Optimization Framework for Temporal Interference Current Tibial Nerve Stimulation in Tibial Nerves Based on In-Silico Studies | Applied Sciences | 13(4), 2430 (2023)",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Monolithically printed all-organic flexible photosensor active matrix",
+      "year": 2023,
+      "citation_raw": "Ruiz-Preciado, Luis Arturo; Baek, Sanghoon; Strobel, Noah; Xia, Kai; Seiberlich, Mervin; Park, Sung-Min; Lemmer, Uli; Jung, Sungjune; Hernandez-Sosa, Gerardo | Monolithically printed all-organic flexible photosensor active matrix | Nature npj Flexible Electronics | 7, 6 (2023)",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "WavelNet: A Novel Convolutional Neural Network Architecture for Arrhythmia Classification from Electrocardiograms",
+      "year": 2023,
+      "citation_raw": "Kim, Namho; Seo, Wonju; Kim, Ju-ho; Choi, So Yoon; Park, Sung-Min | WavelNet: A Novel Convolutional Neural Network Architecture for Arrhythmia Classification from Electrocardiograms | Computer Methods and Programs in Biomedicine | in press (2023)",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "Ultra-soft and highly stretchable tissue-adhesive hydrogel based multifunctional implantable sensor for monitoring of overactive bladder",
+      "year": 2023,
+      "citation_raw": "Oh, Byungkook; Lim, Young-Soo; Ko, Kun Woo; Seo, Hyeonyeob; Kim, Dong Jun; Kong, Dukyoo; You, Jae Min; Kim, Hansoul; Kim, Taek-Soo; Park, Seongjun; Kwon, Dong-Soo; Na, Joon Chae; Han, Woong Kyu; Park, Sung-Min; Park, Steve | Ultra-soft and highly stretchable tissue-adhesive hydrogel based multifunctional implantable sensor for monitoring of overactive bladder | Biosensors and Bioelectronics | 225, 115060 (2023)",
+      "source_url": "https://www.ims-postech.com/papers"
+    },
+    {
+      "title": "High Sampling Rate Smartphone-PPG via built-in Rolling Shutter Image Sensor",
+      "year": 2023,
+      "citation_raw": "Rachim, Vega Pradana; Baek, Jin-Hyeok; Kim, Young Soo; Kim, Younho; Park, Sung-Min | High Sampling Rate Smartphone-PPG via built-in Rolling Shutter Image Sensor | IEEE Internet of Things Journal | 10(1), 512-525 (2023)",
+      "source_url": "https://www.ims-postech.com/papers"
+    }
+  ]
 }

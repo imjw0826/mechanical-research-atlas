@@ -48,11 +48,11 @@
 
 ## Nanyang Technological University — Du Hejun
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T13:54:12.303Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위:  / Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported. / 
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. NTU 개인 홈페이지(www3.ntu.edu.sg/home/mhdu, Du Hejun)는 열리지만 'Publication List' 항목이 'To be edited'로 비어 있음. 다른 공식 논문 목록은 찾지 못함.
 
 ## Nanyang Technological University — Erkan Kayacan
 
@@ -456,23 +456,51 @@ Hirotaka Sato Group · 논문·원고 73건 · 기타 성과 0건 · 상태: com
 
 ## Nanyang Technological University — Ho Jin Yao
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 7건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). DR-NTU 프로필(rp01016, Dr Ho Jin Yao, MAE) 본문에 라벨 없이 실린 저널 논문 7편(2019–2021)을 복사함. 이 사본은 박사후연구원 시절 프로필이라 최근 논문은 없음.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01016>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. J.Y. Ho, Y.S. See, K.C. Leong, T.N. Wong, An experimental investigation of a PCM-based heat sink enhanced with a topology-optimized tree-like structure, Energy Conversion and Management, 245, Article 114608 (2021)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
+1. J.Y. Ho, K.F. Rabbi, S. Sett, T.N. Wong, N. Miljkovic, Dropwise condensation of low surface tension fluids on lubricant infused surfaces: droplet size distribution and heat transfer analysis, International Journal of Heat and Mass Transfer, 172, Article 121149 (2021)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
+1. J.Y. Ho, P. Liu, K.C. Leong, T.N. Wong, N. Miljkovic, A theoretical analysis of filmwise condensation on three-dimensional pin fins fabricated by additive manufacturing, International Journal of Heat and Mass Transfer, 171, Article 121092 (2021)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
+1. J.Y. Ho, K.C. Leong, T.N. Wong, Additively-manufactured metallic porous lattice heat exchangers for air-side heat transfer enhancement, International Journal of Heat and Mass Transfer, 150, Article 119262 (2020)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
+1. J.Y. Ho, K.C. Leong, Effects of fin pitch on the filmwise condensation of steam on three-dimensional conical pin fin arrays: a comparative study, International Journal of Heat and Mass Transfer, 150, Article 119328 (2020)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
+1. J.Y. Ho, K.C. Leong, T.N. Wong, Convective condensation and pressure drop of R134a in horizontal tubes with three-dimensional conical pin fin structures, International Journal of Heat and Mass Transfer, 114, Article 118599 (2019)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
+1. J.Y. Ho, K.C. Leong, T.N. Wong, Filmwise condensation of steam on sinusoidal pin fin arrays: Effects of fin height and fin pitch, International Journal of Heat and Mass Transfer, 130, 1004 - 1015 (2019)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp01016>
+
 ## Nanyang Technological University — Hong Li
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU·ERI@N 프로필(Prof Li Hong/Colin, MAE·EEE)에는 논문 목록이 없고, DR-NTU의 selected publications 탭은 이 도구로 열리지 않음(client_error). 연구실 사이트도 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00952>
 
@@ -1809,19 +1837,89 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
 ## Nanyang Technological University — Ang Wei Tech
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Ability Research Group (NTU Robotics Research Centre) · 논문·원고 17건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T13:52:28.813Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위:  / Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported. /  / 
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 17건을 옮김(화면 문구 기준, 사람 검수 전). 개인 연구실 사이트는 사라졌고, NTU 공식 R3I(구 RRIS) 연구소 논문 페이지(약 98건, 2023–2026)에서 저자에 'Ang WT'가 포함된 17건만 골라 복사함(연구소 전체 목록이라 PI 전체 이력은 아님). 'Ang W'로만 표기된 1건은 동일인 확인이 안 돼 제외.
+
+출처: <https://www.ntu.edu.sg/rris/publications>
+
+1. Sidarta A, Lim YC, Kuah CWK, Chua KSG, Ang WT, Relearning upper-limb proprioception after stroke through robotic therapy: a feasibility analysis, J Clin Med. 2025;14(7):2189.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Zhang L, Sidarta A, Wu TL, Jatesiktat P, Wang H, Li L, Kwong PW, Long A, Long X, Ang WT, Towards clinical application of enhanced Timed Up and Go with markerless motion capture and machine learning for balance and gait assessment, IEEE J Biomed Health Inform. 2025;PP:10.1109/JBHI.2025.3543095.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Sidarta A, Soh LJ, Lie E, Kwong WHP, Yeh IL, Liang P, Ang WT, Establishing normative pinch and grip strengths across adult age groups in Singapore, BMC Sports Sci Med Rehabil. 2025;17(1):84.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Soh LJ, Lim LS, Law WC, Lau JL, Lie E, Yeh IL, Gonzalez PC, Sidarta A, Ang WT, Technical properties of a sensor-aided key rig for hand-function measurement: a proof-of-concept study, IEEE Sens J. 2025;1(1):260-265.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Jatesiktat P, Lim GM, Lim WS, Ang WT, Anatomical-marker-driven 3D markerless human-motion capture, IEEE J Biomed Health Inform. 2025;29(9):6186-6199.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Pan JW, Sidarta A, Wu TL, Kwong WHP, Ong PL, Tay MRJ, Phua MW, Chong WB, Ang WT, Chua KSG, Unraveling stroke-gait deviations with movement analytics: more than meets the eye, Front Neurosci. 2024;18:1425183.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Jatesiktat P, Lim GM, Ang WT, Multi-camera calibration using far-range dual-LED wand and near-range chessboard fused in bundle adjustment, Sensors (Basel). 2024;24(23):7416.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Yow JA, Garg NP, Ramanathan M, Ang WT, ExTraCT: explainable trajectory corrections for language-based human–robot interaction using textual feature descriptions, Front Robot AI. 2024;11:1345693.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Alhossary AA, Pataky TC, Ang WT, Chua KSG, Kwong WH, Donnelly CJ, MovementRx: versatile clinical movement analysis using statistical parametric mapping, Sci Rep. 2023;13:2414.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Yan X, Yau WY, Tan IO, Zhang L, Wang Y, Roberts O, Wee SK, Ang WT, Design and evaluation of a single-sided mobility assistive exoskeleton (SMAEXO) for hemiplegia, IEEE International Conference on Rehabilitation Robotics. 2025; 597–602.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Zhang L, Sidarta A, Lim YC, Er C, Yan X, Wu TL, Ang WT, Muscle activation and postural sway in response to task complexity: a study of balance control in older adults, IEEE International Conference on Rehabilitation Robotics. 2025; 82–7.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Lim GM, Jatesiktat P, Ang WT, Multi-view 3D markerless hand-motion capture system with key-point triangulation, Proceedings of the International Convention on Rehabilitation Engineering and Assistive Technology (i-CREATe). 2024; 1–4.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Lim GM, Jatesiktat P, Kuah CWK, Ang WT, Wireless pressure sensor array module for sensorized object, 45th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). 2023; 1–5.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Lim GM, Jatesiktat P, Ang WT, Real-time tracking of handheld object from color or depth images, 45th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). 2023; 1–6.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Jatesiktat P, Lim WS, Lau JL, Chou SM, Lie DT, Ang WT, Markerless Mocap for Active Shoulder Range of Motion Measurement in a Clinic Room: a Pilot Trial, Proceedings of the 16th International Convention on Rehabilitation Engineering and Assistive Technology (i-CREATe). 2023; 47-51.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Yan X, Yau WY, Tan IO, Zhang L, Wang Y, Roberts O, Wee SK, Ang WT, A user-centred adaptive-control framework for hemiplegic gait assistance, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS); 2025; Singapore.
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
+
+1. Sidarta, A., Lim, Y.C., Gonzalez, P.C., Omar, N.B., Er, J.K., Kwong, W.H.P., Ang, W.T., Evidence of brain-evoked potentials from a forward trip on a sloped terrain in old adults, Presented at 18th International Society of Physical and Rehabilitation Medicine (ISPRM), Sydney, NSW, Australia. (2024)
+
+    게시 페이지: <https://www.ntu.edu.sg/rris/publications>
 
 ## Nanyang Technological University — Huang Weimin
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. NTU 개인 홈페이지(personal.ntu.edu.sg/mwmhuang)에는 약력·연구관심사·학생 프로젝트 목록만 있고 논문 목록은 없음. 다른 공식 목록도 검색으로 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00167>
 
@@ -1831,9 +1929,9 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Prof James Wang, MAE 실무교수, eVTOL·드론)은 '논문 40편 이상'만 언급하고 목록이 없음. 검색 결과는 뉴스 기사뿐이라 공식 논문 목록을 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00734?ST_EMAILID=james.wang>
 
@@ -2165,23 +2263,265 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
 ## Nanyang Technological University — Li Hua
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Multiphysics Modeling – LI Hua at NTU · 논문·원고 60건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 60건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU personal 사이트 'Multiphysics Modeling – LI Hua at NTU' 논문 페이지(총 221건: 저서4·챕터2·저널215)에서 최신 저널 60건을 복사함(나머지 생략, truncated). 페이지 텍스트에 저널 논문 제목이 나오지 않아 title은 null.
+
+출처: <https://personal.ntu.edu.sg/LiHua/publication.htm>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00511>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. S.J. Zheng, H. You, K.Y. Lam & H. Li, Advanced Theory and Simulations, 2300776, 2024
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. S.J. Zheng, H. You, K.Y. Lam & H. Li, Giant, 17, 100242, 2024
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. H. You, S.J. Zheng, H. Li & K.Y. Lam, International Journal of Mechanical Sciences, 262, 108713, 2024
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Z.X. Zhan, X.F. He, D.C. Tang, L.W. Dang, A. Li, Q.Y. Xia, F. Berto & H. Li, Fatigue & Fracture of Engineering Materials & Structures, 46, 4425–4464, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. H. You, S.J. Zheng, K.Y. Lam & H. Li, Extreme Mechanics Letters, 64, 102083, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. S..J. Zheng, H. You, H. Li & K.Y. Lam, Engineering Fracture Mechanics, 281, 109138, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.T. Kang & H. Li, RSC Physical Chemistry Chemical Physics, 25(4), 2882–2889, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.T. Kang, S.X. Liu & H. Li, Physical Review E, 107, L022701, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Y. Liu, H. Li, M.Y. Liu, G.T. Luo, H.B. Tan & Q.M. Liu, Journal of Materials Research and Technology, 23, 5341–5356, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Y. Liu, M.Y. Liu, G.T. Luo, H. Li, H.B. Tan & Q.M. Liu, Ceramics International, 49(1), 974–985, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Y. Liu, M.Y. Liu, H. Li, G.T Luo, H.B. Tan & Q.M. Liu, Materials & Design, 233, 112228, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Stanley J.L. Wong, C.X. Chen, Eddie Z.E. Tan & H. Li, International Journal of AI for Material and Design, 1(1), 1–18, 2024
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. K.W. Chen, H. Li, D.J. Huang, X.J. Shen & N. Jia, Scripta Materialia, 222, 115051, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. C.H. Lim, H. Li, M. Krishnan, K.W. Chen & J.R. Li, Virtual and Physical Prototyping, 18(1), e2131583 (19 pages), 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Y.F. Shou, L. Liu, Q.M. Liu, Z.C. Le, K.L. Lee, H. Li, X.L. Li, Dion Z.Y. Koh, Y.W. Wang, T.M. Liu, Z. Yang, C.T. Lim, Christine Cheung & Andy Tay, Bioactive Materials, 24, 387–400, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Y.F. Shou, Z.C. Le, H.S. Cheng, Q.M. Liu, Y.Z. Ng, David L. Becker, X.L. Li, L. Liu, C.C. Xue, Natalie J.Y. Yeo, R.C. Tan, J. Low, Arun R.K. Kumar, Kenny Z.R. Wu, H. Li, C. Cheung, C.T. Lim, N.S. Tan, Y.M. Chen, Z.J. Liu & A. Tay, Advanced Materials, 35, 2304638, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.Z. Li, H. Li, R. Zhao & K.P. Yu, European Journal of Mechanics / A Solids, 97, 104829, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.Z. Li, H. Li, Y.W. Lian, K.P. Yu & R. Zhao, International Journal of Applied Mechanics, 15(3), 2250101, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.Z. Li, H. Li, Y.W. Lian, K.P. Yu & R. Zhao, International Journal for Numerical Methods in Engineering, 124(22), 4880-4940, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.Z. Li, H. Li, Y.W. Lian, R. Zhao & K.P. Yu, Applied Mathematical Modelling, 114, 601–626, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.Z. Li, N.G. Cui, H. Li, Y.W. Lian, K.P. Yu & R. Zhao, International Journal of Structural Stability and Dynamics (in press)
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. R. Chen, Y. Zhou, W.W. Yan & H. Li, Fractals, 31(8), 2340179, 2023
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. C.X. Chen, Stanley J.L. Wong, S. Raghavan & H. Li, Materials & Design, 222, 111098, 2022
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. L.W. He, H. Li, W.T. Chow, B.Q. Zeng & Y. Qian, Materials & Design, 223, 111117, 2022
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. C. Hegde, C.H. Joel Lim, T.H. Teng, D.B. Liu, Y.J. Kim, Q.Y. Yan & H. Li, Small, 18(39), 2203126, 2022
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. K.W. Chen, D.J. Huang, H. Li, N. Jia & Warren Chong, Scripta Materialia, 209, 114377, 2022
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. K.W. Chen, H. Li, C.H. Lim, N. Jia & W.L. Yan, Scripta Materialia, 219, 114882, 2022
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Q. Shi, M.S.B. Ibrahim, X.Y. Zhang, Y.K. Hwang, H.K. Chin, S.Y. Chen, W.S. Tan, H. Li, J. Song & N.J. Cho, Applied Materials Today, 27, 101471, 2022
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. D.J. Huang & H. Li, Materials and Design, 203, 109606, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Z.X. Zhan & H. Li, International Journal of Fatigue, 145, 106089, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Z.X. Zhan & H. Li, International Journal of Fatigue, 142, 105941, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. L.W. He, Jolyn Z.M. Tan, W.T. Chow, H. Li & J.H. Pan, Additive Manufacturing, 48, 102452, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.X. Zhang, Q.H. Qin, J.T. Zhang, H. Yuan, J.L. Du & H. Li, Composite Structures, 259, 113461, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.X. Zhang, Y.G. Miao, Q.H. Qin, T.Q. Lu, Y. Ye, H. He, J.K. Wang & H. Li, Mechanics of Materials, 154, 103717, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.X. Zhang, Q.H. Qin & H. Li, Journal of Sandwich Structures and Materials, 23(7), 2671–2699, 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. T.F. Fan, S. Park, Q. Shi, X.Y. Zhang, Q.M. Liu, Y. Song, H. Chin, M.S.B. Ibrahim, N. Mokrzecka, Y. Yang, H. Li, J. Song, S. Suresh & N.J. Cho, Nature Communications, 11, 1449, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. C. Hegde, X.L. Sun, K.N. Dinh, A.J. Huang, H. Ren, B. Li, R. Dangol, C.T. Liu, Z.G. Wang, Q.Y. Yan & H. Li, ACS Applied Materials & Interfaces, 12(2), 2380−2389, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. C. Hegde, X.L. Sun, H. Ren, A.J. Huang, D.B. Liu, B. Li, R. Dangol, C.T. Liu, S.Q. Li, H. Li & Q.Y. Yan, RSC Nanoscale, 12(15), pp.8432–8442, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Y.F. Wang & H. Li, Bioelectrochemistry, 134, 107533, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. X.Y. Zhang & H. Li, Computers and Mathematics with Applications, 80(5), 1360–1374, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. X.Y. Zhang & H. Li, Journal of Cleaner Production, 248, 119289, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Z. Ding, H. Li, G.M. Zou & J.Y. Kong, Journal of Sound and Vibration, 469, 115129, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. X.L. Bao, H. Li & H. Zhang, Physical Review E, 101, 062118, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. X. Chen, H. Li & K.Y. Lam, Bioelectrochemistry, 135, 107584, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. L.W. He, W.T. Chow & H. Li, Additive Manufacturing, 36, 101390, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Q.M. Liu, M.Y. Liu & H. Li, International Journal of Mechanical Sciences, 182, 105765, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Q.M. Liu, M.Y. Liu, H. Li & K.Y. Lam, International Journal of Solids and Structures, 190, 76–92, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. T. Chaudhuri, Y.C. Soh, H. Li & L.H. Xie, Building and Environment, 170, 106615, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. H.L. Hu, Z. Li, W. Sun, R.T. Li, H. Li & K.A. Khor, Frontiers in Materials, 7, 564624, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. J.J. Wang, M. Zhang, X.P. Tan, T. Liu, G.J. Bi, H. Li, S.B. Tor & E.J. Liu, Materials Science and Engineering A, 777, 139049, 2020
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Q.M. Liu, H. Li & K.Y. Lam, RSC Physical Chemistry Chemical Physics, 21(4), 1852−1862, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Q.M. Liu, H. Li & K.Y. Lam, Bioelectrochemistry, 129, 90–99, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. K.B. Goh, H. Li & K.Y. Lam, Electrochimica Acta, 297, 307−318, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. K.B. Goh, H. Li & K.Y. Lam, Sensors and Actuators: B. Chemical, 286, 421–428, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. Z.X. Zhan, H. Li & K.Y. Lam, International Journal of Mechanical Sciences, 155, 110–124, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. T. Wu, H. Li & Z.C. Deng, Mechanics of Soft Materials, 1, 11, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. M. Zhang, C.N. Sun, X. Zhang, P.C. Goh, J. Wei, D. Hardacre & H. Li, International Journal of Fatigue, 128, 105194, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. M. Zhang, C.N. Sun, X. Zhang, J. Wei, D. Hardacre & H. Li, International Journal of Fatigue, 121, 252–264, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. T. Chaudhuri, Y.C. Soh, H. Li & L.H. Xie, Applied Energy, 248, 44−53, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
+1. L. Teng, Y.Y. Wang, W.J. Cai & H. Li, IEEE Transactions on Fuzzy Systems, 27(2), 262−272, 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/LiHua/publication.htm>
+
 ## Nanyang Technological University — Li King Ho, Holden
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Assoc Prof Li King Ho, Holden, MAE)에는 특허 1건과 프로젝트만 있고 논문 목록·연구실 링크가 없음. 검색에서도 공식 논문 목록(연구실 사이트)은 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00608>
 
@@ -2191,9 +2531,9 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필 페이지는 이 도구로 열리지 않았고(client_error), 검색 두 번으로도 Li Hongying 본인의 연구실 사이트나 공식 논문 목록을 찾지 못함(검색 결과는 동명이인·Li Hua 페이지뿐).
 
 출처: <https://dr.ntu.edu.sg/entities/person/Li-Hongying>
 
@@ -2205,9 +2545,9 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Dr Li Dong, MAE Senior Lecturer, 공급망·운영 연구)에는 게재 저널명만 있고 논문 목록·웹사이트가 없음. 검색 결과는 동명이인(리버풀대 등)뿐이라 공식 목록을 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp02326>
 
@@ -2217,9 +2557,9 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Asst Prof Liang Xuan, MAE, 적층제조·산업 AI)에는 라벨 없는 제목 2개와 Google Scholar 링크만 있음. 연구실 사이트나 공식 논문 목록은 검색으로 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp02364>
 
@@ -2229,9 +2569,9 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Assoc Prof Anutosh Chakraborty, MAE)은 논문 수(150편 이상)만 밝히고 목록·연구실 링크가 없음. 검색 3회에서도 연구실 사이트나 공식 목록을 찾지 못함(aggregator·타 도서관 레코드만 나옴).
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00753>
 
@@ -2241,9 +2581,9 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필은 열리지 않았고 NTU 교수 디렉터리 페이지는 이름만 보이는 JS 셸임. 검색으로 연구실 사이트나 공식 논문 목록을 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/entities/person/76e06a18-76ea-48b3-b6ba-a4e076fdf14d>
 
@@ -2255,11 +2595,29 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
 ## Nanyang Technological University — Liu Lerwen
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Human Centred Sustainability Research and Education Lab (HCSREL) · 논문·원고 4건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:52:05.671Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위:  / Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported. / 
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 4건을 옮김(화면 문구 기준, 사람 검수 전). 로스터 URL(rp02364)은 Liang Xuan 페이지라 오류. 대신 ntu-6에 잘못 붙어 있던 hcsrel.com(NTU MAE 소속 HCSREL)의 논문 페이지 4건이 모두 Lerwen Liu 저작(주로 저서)이라 여기에 넣음. 사이트가 Liu를 랩 책임자로 명시하진 않아 확인 필요.
+
+출처: <https://hcsrel.com/publications>
+
+1. Lerwen Liu, Shabbir H. Gheewala, Maw-Der Foo, Jan Vincent Jordan, Handbook of Circular Economy and Sustainability Global Leadership, Springer Nature (handbook) (2025)
+
+    게시 페이지: <https://hcsrel.com/publications>
+
+1. Lerwen Liu, Seeram Ramakrishna, An Introduction to Circular Economy (2021)
+
+    게시 페이지: <https://hcsrel.com/publications>
+
+1. Lerwen Liu, STEAM Platform: Transforming Youth Leadership for a Smart Circular Economy (2020)
+
+    게시 페이지: <https://hcsrel.com/publications>
+
+1. Lerwen Liu, Emerging Nanotechnology Power: Nanotechnology R&D and Business Trends in the Asia Pacific Rim (2009)
+
+    게시 페이지: <https://hcsrel.com/publications>
 
 ## Nanyang Technological University — Liu Shukui
 
@@ -3271,17 +3629,287 @@ C.J. Huang Research Group · 논문·원고 76건 · 기타 성과 0건 · 상�
 
 ## Nanyang Technological University — Marvin Carl May
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 67건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 67건을 옮김(화면 문구 기준, 사람 검수 전). NTU에는 공식 논문 목록이 없어, NTU 신임교수 소개(2025, MAE·KIT 박사/포닥)로 동일인을 확인한 뒤 전 소속 KIT wbk 연구소의 공식 프로필(Dr.-Ing. Marvin May)에 실린 67건을 모두 복사함(DOI 제외).
+
+출처: <https://wbk.kit.edu/english/21_3733.php>
 
 출처: <https://dr.ntu.edu.sg/entities/person/Marvin-Carl-May>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
 출처: <https://dr.ntu.edu.sg/entities/person/Marvin-Carl-May/selectedpublications>
+
+1. Frey, A. M.; Maul, T.; Hörsting, R.; Stindt, J.; May, M. C.; Mark, P.; Lanza, G., A method for considering aleatory and epistemic uncertainties as well as product variance in discrete event simulation of production systems, Journal of Manufacturing Systems, 82, 547 – 560 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Wurster, M.; Feuerstein, T.; Bail, F.; May, M. C.; Wang, L.; Lanza, G., Condition-aware capacity planning for agile hybrid disassembly systems in remanufacturing, CIRP Journal of Manufacturing Science and Technology, 60, 234 – 247 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Schäfer, L.; Tse, S.; May, M. C.; Lanza, G., Assisted production system planning by means of complex robotic assembly line balancing, Journal of Manufacturing Systems, 78, 109 – 123 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Theuner, K.; Elmgren, T. M.; Götling, A.; May, M. C.; Akay, H., Weaving Knowledge Graphs and Large Language Models (LLMs): Leveraging Semantics for Contextualized Design Knowledge Retrieval, Procedia CIRP, 134, 1125 – 1130 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Hart, C.; Duffie, N., A decision aid for Aggregate Production Planning (APP) strategies, Procedia CIRP, 134, 97 – 102 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Hermann, Y.; Patlakis, C.; Hörger, M.; May, M. C.; Lanza, G., Digital product passport enabled production control in the context of circular economy, Procedia CIRP, 132, 221 – 226 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Rechkemmer, D.; Korth, M.; May, M. C.; Lanza, G., Development of a concept for the design of user-friendly simulation models, Procedia CIRP, 132, 110–115 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Schäfer, L.; Lachnit, T.; Lanza, G., Product-Production-CoDesign Thinking for Sustainable Manufacturing, Sustainable Manufacturing as a Driver for Growth – Proceedings of the 19th Global Conference on Sustainable Manufacturing, December 4–6, 2023, Buenos Aires, Argentina, 185–193 (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Behrendt, S.; Altenmüller, T.; May, M. C.; Kuhnle, A.; Lanza, G., Real-to-sim: automatic simulation model generation for a digital twin in semiconductor manufacturing, Journal of Intelligent Manufacturing (2025)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Kiefer, L.; Lanza, G., Digital Twin Based Uncertainty Informed Time Constraint Control in Semiconductor Manufacturing, 2024 Winter Simulation Conference (WSC), 1943 – 1954
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kim, Y. H.; Ye, W.; Kumar, R.; Bail, F.; Dvorak, J.; Tan, Y.; May, M. C.; Chang, Q.; Athinarayanan, R.; Lanza, G.; Sutherland, J. W.; Li, X.; Nath, C., Unlocking the Potential of Remanufacturing Through Machine Learning and Data-Driven Models - A Survey, Algorithms, 17 (562) (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Loffredo, A.; May, M. C.; Matta, A.; Lanza, G., Reinforcement learning for sustainability enhancement of production lines, Journal of Intelligent Manufacturing, 35 (8), 3775–3791 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Gartner, P.; Bilger, M.; Wurster, M.; Kandler, M.; May, M.; Lanza, G., The Bio-inspired Changeable Production System – A Stem Cell Approach, Procedia CIRP, 130, 1256 – 1261 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Ye, W.; Dvorak, J.; Li, X.; May, M. C., Dynamic integrated simulative layout planning and production control for matrix production in a semiconductor environment, 57th CIRP Conference on Manufacturing Systems 2024, 130, 1695–1700
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Alt, B.; Zahn, J.; Kienle, C.; Dvorak, J.; May, M.; Katic, D.; Jäkel, R.; Kopp, T.; Beetz, M.; Lanza, G., Human-AI Interaction in Industrial Robotics: Design and Empirical Evaluation of a User Interface for Explainable AI-Based Robot Program Optimization, Procedia CIRP, 130, 591–596 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kaiser, J.-P.; Koch, D.; Gäbele, J.; May, M. C.; Lanza, G., View planning in the visual inspection for remanufacturing using supervised- and reinforcement learning approaches, CIRP Journal of Manufacturing Science and Technology, 53, 128–138 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Fleischer, J.; Zanger, F.; Schulze, V.; Neumann, G.; Stricker, N.; Furmans, K.; Pfrommer, J.; Lanza, G.; Hansjosten, M.; Fischmann, P.; Dvorak, J.; Klein, J.-F.; Rauscher, F.; Ebner, A.; May, M. C.; Gönnheimer, P., Self-learning and autonomously adapting manufacturing equipment for the circular factory, at - Automatisierungstechnik, 72 (9), 861–874 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Dvorak, J.; Hörsting, R.; Gleich, K.; Litterst, J.; May, M. C.; Lanza, G., Circular Production in Learning Factories: A Teaching Concept, Learning Factories of the Future; Proceedings of the 14th Conference on Learning Factories 2024, Volume 1, 358 – 365
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Schäfer, L.; Tse, S.; May, M. C.; Lanza, G., Multi-Objective Mathematical Optimization in Assisted Production Planning, EurOMA - Transforming People and Processes for a better World, Barcelona (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Dvorak, J.; Amma, C.; Kandler, M.; Clever, F.; May, M. C.; Lanza, G., Unterstützung von Mitarbeitenden in Montagelinien Gezielter Einsatz und Verknüpfung von Sensorik [Support of Employees in Assembly Lines Targeted Use and Linking of Sensor Technology], ZWF Zeitschrift fuer Wirtschaftlichen Fabrikbetrieb, 119 (6), 470 – 473 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Glatter, D.; Arnold, D.; Pfeffer, D.; Lanza, G., IIoT System Canvas — From architecture patterns towards an IIoT development framework, Journal of Manufacturing Systems, 72, 437 – 459 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Nestroy, C.; Overbeck, L.; Lanza, G., Automated model generation framework for material flow simulations of production systems, International Journal of Production Research, 62 (1-2), 141–156 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Wehrend, S.; Frischkorn, K.; Berkhahn, M.; Eickhoff, T.; Reißmann, J.; May, M.; Lanza, G.; Schleich, B.; Hasse, A.; Stark, R.; Göbel, J. C.; Jacobs, G.; Krause, D., Produkt-Produktions-Ökosysteme für die Wiederverwendung von Modulen im erweiterten Produktlebenszyklus [Product production ecosystems for the reuse of modules in the extended product life cycle], DS 133: Proceedings of the 35th Symposium Design for X (DFX2024), 153–162
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Finke, A.; Theuner, K.; Lanza, G., Framework for automatic production simulation tuning with machine learning, Procedia CIRP, 121, 49 – 54 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Tabar, R. S.; Magnanini, M. C.; Stamer, F.; May, M. C.; Lanza, G.; Wärmefjord, K.; Söderberg, R., Selective disassembly planning considering process capability and component quality utilizing reinforcement learning, Procedia CIRP, 121, 1 – 6 (2024)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Behrendt, S.; Stamer, F.; May, M. C.; Lanza, G., Towards a Service-Oriented Architecture for Production Planning and Control: A Comprehensive Review and Novel Approach, Proceedings of the 5th Conference on Production Systems and Logistics (CPSL-2), 255–267 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Behrendt, S.; Wurster, M.; Strljic, M.; Klein, J.-F.; May, M. C.; Lanza, G., Interoperable Architecture For Logical Reconfigurations Of Modular Production Systems, Proceedings of the 5th Conference on Production Systems and Logistics (CPSL-2), 622–633 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Loffredo, A.; May, M. C.; Matta, A., Reinforcement learning for energy-efficient control of multi-stage production lines with parallel machine workstations, Italian Manufacturing Association Conference, 428 – 436 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Behrendt, S.; Ungen, M.; Fisel, J.; Hung, K.-C.; May, M.-C.; Leberle, U.; Lanza, G., Improving Production System Flexibility and Changeability Through Software-Defined Manufacturing, Production at the Leading Edge of Technology – Proceedings of the 12th Congress of the German Academic Association for Production Technology (WGP), 705–716 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Loffredo, A.; May, M. C.; Schäfer, L.; Matta, A.; Lanza, G., Reinforcement learning for energy-efficient control of parallel and identical machines, CIRP Journal of Manufacturing Science and Technology, 44, 91–103 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Overbeck, L.; Glaser, V.; May, M. C.; Lanza, G., Generalization of Reinforcement Learning Agents for Production Control, Production Processes and Product Evolution in the Age of Disruption, 338–346 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Hermeler, S.; Mauch, E.; Dvorak, J.; Schäfer, L.; Lanza, G., Reinforcement Learning for Improvement Measure Selection in Learning Factories, Proceedings of the 13th Conference on Learning Factories (CLF 2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Bilen, A.; Stamer, F.; May, M. C.; Lanza, G., A development approach for a standardized quality data model using asset administration shell technology in the context of autonomous quality control loops for manufacturing processes, Conference Proceedings: 23rd International Conference & Exhibition, 1–4 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Behrendt, S.; Martin, M.; Puchta, A.; Ströbel, R.; Fisel, J.; May, M.; Gönnheimer, P.; Fleischer, J.; Lanza, G., Software-Defined Manufacturing for the Entire Life Cycle at Different Levels of Production, Advances in Automotive Production Technology – Towards Software-Defined Manufacturing and Resilient Supply Chains, 25–34 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Behrendt, S.; Wurster, M.; May, M. C.; Lanza, G., Extended Production Planning of Reconfigurable Manufacturing Systems by Means of Simulation-based Optimization, 4th Conference on Production Systems and Logistics (CPSL 2023), 210–220
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Chen, T.; Sampath, V.; May, M. C.; Shan, S.; Jorg, O. J.; Aguilar Martín, J. J.; Stamer, F.; Fantoni, G.; Tosello, G.; Calaon, M., Machine Learning in Manufacturing towards Industry 4.0: From 'For Now' to 'Four-Know', Applied Sciences (Switzerland), 13 (3), Art.-Nr.: 1903 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Kiefer, L.; Frey, A.; Duffie, N. A.; Lanza, G., Applying frequency based forecasting for resource allocation, Procedia CIRP, 120, 147 – 152 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kandler, M.; Seibert, C.; May, M. C.; Lanza, G., Human-centered Digital Shopfloor Management Implementation and Acceptance Model, Procedia CIRP, 120, 1321 – 1326 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Schäfer, L.; Kochendörfer, P.; May, M. C.; Lanza, G., Planning and Multi-Objective Optimization of Production Systems by means of Assembly Line Balancing, Procedia CIRP, 120, 1125 – 1130 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Beiner, S.; Kandler, M.; May, M. C.; Kinkel, S.; Lanza, G.; Richter, D., Artificial Intelligence Implementation Strategy for Industrial Companies Using the AI Tool Box - A Morphology for Selecting Relevant AI Use Cases, Production Processes and Product Evolution in the Age of Disruption, 763 – 773 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Dvorak, J.; Merforth, M.; Kandler, M.; Clever, F.; May, M. C.; Lanza, G., Assessment of the potential of gamification in manual assembly, 13th Conference on Learning Factories (CLF 2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Schäfer, L.; Frey, A.; Krahe, C.; Lanza, G., Towards Product-Production-CoDesign for the Production of the Future, Procedia CIRP, 119, 944–949 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Schäfer, L.; Treml, N.; May, M. C.; Lanza, G., Classifying Parts using Feature Extraction and Similarity Assessment, Procedia CIRP, 119, 822–827 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Frey, A. M.; May, M. C.; Lanza, G., Creation and validation of systems for product and process configuration based on data analysis, Production Engineering, 12 (2), 263–277 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Fang, Z.; Eitel, M. B. M.; Stricker, N.; Ghoshdastidar, D.; Lanza, G., Graph-based prediction of missing KPIs through optimization and random forests for KPI systems, Production Engineering, 17 (2), 211–222 (2023)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kuhnle, A.; May, M. C.; Schäfer, L.; Lanza, G., Explainable reinforcement learning in production control of job shop manufacturing system, International Journal of Production Research, 60 (19), 5812–5834 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Brützel, O.; Thiery, D.; May, M.; Lanza, G., Optimierung einer Materialflusssteuerung zur Energieeffizienzerhöhung in der Produktion, ZWF Zeitschrift fuer Wirtschaftlichen Fabrikbetrieb, 117 (9), 591–596 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Valet, A.; Altenmüller, T.; Waschneck, B.; May, M. C.; Kuhnle, A.; Lanza, G., Opportunistic maintenance scheduling with deep reinforcement learning, Journal of Manufacturing Systems, 64, 518–534 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kandler, M.; Gabriel, P.; Schröttle, V.; May, M. C.; Lanza, G., Modular, Digital Shopfloor Management Model – A Maturity Assessment For A Human-Oriented Transformation Process, Proceedings CPSL 2022, 642–651
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Neidhöfer, J.; Körner, T.; Schäfer, L.; Lanza, G., Applying Natural Language Processing in Manufacturing, Procedia CIRP, 115, 184–189 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kandler, M.; Dierolf, L.; Bender, M.; Schäfer, L.; May, M. C.; Lanza, G., Shopfloor Management Acceptance in Global Manufacturing, Procedia CIRP, 115, 190–195 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kuhn, A. M.; May, M. C.; Liu, Y.; Kuhnle, A.; Tekouo, W.; Lanza, G., Towards narrowing the reality gap in electromechanical systems: error modeling in virtual commissioning, Production Engineering, 17 (3-4), 739–752 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Hofmann, C.; Liu, X.; May, M.; Lanza, G., Hybrid Monte Carlo tree search based multi-objective scheduling, Production Engineering, 17, 133–144 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Schäfer, L.; Frank, A.; May, M. C.; Lanza, G., Automated Derivation of Optimal Production Sequences from Product Data, Procedia CIRP, 107, 469–474 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Krahe, C.; Marinov, M.; Schmutz, T.; Hermann, Y.; Bonny, M.; May, M.; Lanza, G., AI based geometric similarity search supporting component reuse in engineering design, 32nd CIRP Design Conference (CIRP Design 2022), 275–280
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Kiefer, L.; Kuhnle, A.; Lanza, G., Ontology-Based Production Simulation with OntologySim, Applied Sciences (Switzerland), 12 (3), Art.-Nr.: 1608 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Wurster, M.; Michel, M.; May, M. C.; Kuhnle, A.; Stricker, N.; Lanza, G., Modelling and condition-based control of a flexible and hybrid disassembly system with manual and autonomous workstations using reinforcement learning, Journal of Intelligent Manufacturing, 33 (2), 575–591 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kandler, M.; May, M. C.; Kurtz, J.; Kuhnle, A.; Lanza, G., Development of a Human-Centered Implementation Strategy for Industry 4.0 Exemplified by Digital Shopfloor Management, Towards Sustainable Customization: Bridging Smart Products and Manufacturing Systems, 738–745 (2022)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Kiefer, L.; Kuhnle, A.; Stricker, N.; Lanza, G., Decentralized Multi-Agent Production Control through Economic Model Bidding for Matrix Production Systems, Procedia CIRP, 96, 3–8 (2021)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Fleischer, J.; Lanza, G.; Wirth, F.; Gönnheimer, P.; Peukert, S.; May, M.; Hausmann, L.; Fraider, F.; Netzer, M.; Oexle, F.; Silbernagel, R.; Overbeck, L., Leitfaden Antriebstechnik 4.0: Digitalisierungstrends für Produkt, Produktion und Lieferkette, VDMA Antriebstechnik (2021)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Albers, A.; Fischer, M. D.; Mayerhofer, F.; Schäfer, L.; Lanza, G., Queue Length Forecasting in Complex Manufacturing Job Shops, Forecasting, 2021 (2), 322–338
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Behnen, L.; Holzer, A.; Kuhnle, A.; Lanza, G., Multi-variate time-series for time constraint adherence prediction in complex job shops, 9th CIRP Global Web Conference, 55–60 (2021)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Overbeck, L.; Hugues, A.; May, M. C.; Kuhnle, A.; Lanza, G., Reinforcement Learning Based Production Control of Semi-automated Manufacturing Systems, 9th CIRP Global Web Conference, 170–175 (2021)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Overbeck, L.; Wurster, M.; Kuhnle, A.; Lanza, G., Foresighted digital twin for situational agent selection in production control, Procedia CIRP, 99, 27–32 (2021)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. May, M. C.; Maucher, S.; Holzer, A.; Kuhnle, A.; Lanza, G., Data analytics for time constraint adherence prediction in a semiconductor manufacturing use-case, Procedia CIRP, 100, 49–54 (2021)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kapp, V.; May, M. C.; Lanza, G.; Wuest, T., Pattern Recognition in Multivariate Time Series: Towards an Automated Event Detection Method for Smart Manufacturing Systems, Journal of Manufacturing and Materials Processing, 4 (3), 88 (2020)
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
+
+1. Kain, M.; Nadimpalli, V. K.; Miqueo, A.; May, M. C.; Yagüe-Fabra, J. A.; Häfner, B.; Pedersen, D. B.; Calaon, M.; Tosello, G., Metal additive manufacturing of multi-material dental strut implants, Proceedings of the 20th International Conference of the European Society for Precision Engineering and Nanotechnology, EUSPEN 2020, 175–176
+
+    게시 페이지: <https://wbk.kit.edu/english/21_3733.php>
 
 ## Nanyang Technological University — Mir Feroskhan
 
@@ -4369,15 +4997,293 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Murukeshan Vadakke Matham
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 69건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 69건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(personal.ntu.edu.sg/MMurukeshan) 'Publications List'(총 236건, 2025~2001 이전)에서 최신 저널 70건을 복사함(특허·책·학회 및 2016년 이전은 생략, truncated). 페이지에 2020 Applied Optics 논문이 중복 게재돼 있어 그대로 둠.
+
+출처: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00135>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
+
+1. MM Antony, MM Bijeesh, CSS Sandeep, MV Matham, A derivative approach for efficient hydroponic vertical farm monitoring using hyperspectral vision, Computers and Electronics in Agriculture 239, 111029 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Neerkattil, S Perumbilavil, MV Matham, J Bhattacharyya, Ultrafast excitation of nonlinear optical absorption and refraction in dual-emitting carbon dots at visible and NIR wavelengths, Optical Materials, 117559 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MM Antony, CSS Sandeep, K Keerthi, S Perumbilavil, MM Bijeesh, MV Matham, A non-destructive and precise root monitoring system for hydroponic crops using SWIR hyperspectral imaging, Plant Science 357, 112544 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. S Nagarajan, MM Antony, MV Matham, Early and accurate nutrient deficiency detection in hydroponic crops using ensemble machine learning and hyperspectral imaging, Smart Agricultural Technology 11, 100952 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. S Perumbilavil, CSS Sandeep, MV Matham, Unconventional z-scan signatures in water arising from the interplay of repetition rate dependent electronic and thermal nonlinearities, Journal of Molecular Liquids 425, 127181 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. M Nelliat, G Mohan, S Shastry, J Lukose, MV Matham, S Chidangil, Human Platelets in Intravenous Fluids Probed by Raman Tweezers Spectroscopy, Analytical Chemistry 97 (13), 7028-7036 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. N Mithun, S Shastry, G Mohan, J Lukose, MV Matham, S Chidangil, Activation dynamics study of trapped platelets using a lab-built optical tweezers micro-raman spectrometer, Scientific Reports 15 (1), 6049 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Neerkattil, MM Bijeesh, KK Ghosh, P Padmanabhan, B Gulyás, MV Matham, Jayeeta Bhattacharyya, Polarity-sensitive dual emissive fluorescent carbon dots as highly specific targeting probes for lipid droplets in live cells, Nanoscale Advances 7 (9), 2686-2694 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. S Chandrappa, PS Sankara Rama Krishnan, S Nagaraju Myakala, MV Matham, Oxygen Vacancies and Ti3+ In-Gap Defects Dictate Photocatalytic H2 Generation in BaTiO3, ACS Applied Energy Materials 7 (23), 11076-11085 (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. K Keerthi, MM Antony, MV Matham, Single-shot LIBS: A rapid method for in situ and precise nutritional evaluation of hydroponic lettuce, Chemical and Biological Technologies in Agriculture 11 (1), 138 (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. D Lim, K Keerthi, S Perumbilavil, CS Suchand Sandeep, MM Antony, MV Matham, A real-time on-site precision nutrient monitoring system for hydroponic cultivation utilizing LIBS, Chemical and Biological Technologies in Agriculture 11 (1), 111 (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MM Antony, CSS Sandeep, MV Matham, Hyperspectral vision beyond 3D: A review, Optics and Lasers in Engineering 178, 108238 (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. S Perumbilavil, CSS Sandeep, MV Matham, Ultrafast laser pulse repetition rate dependent switching of nonlinearity in water, Optical Materials 146, 114562 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. R Gayathri, CS Suchand Sandeep, C Vijayan, VM Murukeshan, Random lasing for bimodal imaging and detection of tumor, Biosensors 13 (12), 1003 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. R Gayathri, CS Suchand Sandeep, C Vijayan, VM Murukeshan, Lasing from micro-and nano-scale photonic disordered structures for biomedical applications, Nanomaterials 13 (17), 2466 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. CS Suchand Sandeep, A Khairyanto, T Aung, M Vadakke Matham, Bessel beams in ophthalmology: a review, Micromachines 14 (9), 1672 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MM Antony, A Haridas, CSS Sandeep, MV Matham, An optodigital system for visualizing the leaf epidermal surface using embedded speckle SIM: A 3D non-destructive approach, Computers and Electronics in Agriculture 211, 107962 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. J Lukose, AK Barik, N Mithun, S Pavithran, SD George, VM Murukeshan, Santhosh Chidangil, Raman spectroscopy for viral diagnostics, Biophysical Reviews 15 (2), 199-221 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MM Antony, CSS Sandeep, HT Lim, MV Matham, High-resolution ultra-spectral imager for advanced imaging in agriculture and biomedical applications, Journal of Biomedical Photonics & Engineering 9 (3), 030304 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MM Antony, CSS Sandeep, HT Lim, MV Matham, Hyperspectral vision based probe for in situ corrosion monitoring in saline environments, IEEE Transactions on Instrumentation and Measurement 71, 1-7 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. CSS Sandeep, NC Lwin, YC Liu, VA Barathi, T Aung, M Baskaran, MV Matham, High-resolution, non-contact, cellular level imaging of the cornea of the eye in vivo, Optics & Laser Technology 150, 107922 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. RV Nair, VS Gummaluri, MV Matham, A review on optical bandgap engineering in TiO2 nanostructures via doping and intrinsic vacancy modulation towards visible light applications, Journal of Physics D: Applied Physics 55 (31), 313003 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MJ Low, TM Rohith, B Kim, SW Kim, CSS Sandeep, VM Murukeshan, Young-Jin Kim, Refractive-diffractive hybrid optics array: comparative analysis of simulation and experiments, Journal of Optics 24 (5), 055401 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. R Gayathri, CSS Sandeep, VS Gummaluri, RM Asik, P Padmanabhan, Balázs Gulyás, C Vijayan, VM Murukeshan, Plasmonic random laser enabled artefact-free wide-field fluorescence bioimaging: uncovering finer cellular features, Nanoscale Advances 4 (10), 2278-2287 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. CHJ Lim, CS Suchand Sandeep, VM Murukeshan, YJ Kim, Direct laser writing of graphene‐based electrical interconnects for printed circuit board repair, Advanced Materials Technologies 6 (12), 2100514 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MM Antony, CSS Sandeep, VM Murukeshan, Hyperspectral z-scan: Measurement of spectrally resolved nonlinear optical properties, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy 261, 120005 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. Y Xia, P Padmanabhan, V Vijayaragavan, VM Murukeshan, B Gulyás, Amyloid Beta42 (Aβ42) Peptide Functionalized Iron Oxide Nanoparticles for Specific Targeting of SH-SY5Y Neuroblastoma Cells, Journal of Nanoscience and Nanotechnology 21 (10), 5044-5050 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. R Gayathri, K Monika, VM Murukeshan, C Vijayan, Low threshold incoherent random lasing with spectral overlap optimization of size-tuned plasmonic nanorods, Optics & Laser Technology 139, 106959 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. JV Vas, JQ Pan, NL Wang, JH Xu, R Medwal, M Mishra, JY Pae, MV Matham, LCK Paul, Rajdeep Singh Rawat, Plasma processed tungsten for fusion reactor first-wall material, Journal of Materials Science 56 (17), 10494-10509 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. RV Nair, P Padmanabhan, B Gulyás, MV Matham, Fluorescence resonance energy transfer (FRET)-based ThT free sensing of beta-amyloid fibrillation by carbon dot-Ag composites, Plasmonics 16 (3), 863-872 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. NCY Tham, PK Sahoo, Y Kim, C Hegde, SW Lee, YJ Kim, MV Matham, Thermally controlled localized porous graphene for integrated graphene‐paper electronics, Advanced Materials Technologies 6 (5), 2001156 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. JY Pae, RV Nair, P Padmanabhan, G Radhakrishnan, B Gulyás, MV Matham, Gold nano-urchins enhanced surface plasmon resonance (SPR) BIOSENSORS for the detection of estrogen receptor alpha (ERα), IEEE Journal of Selected Topics in Quantum Electronics 27 (5), 1-6 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. VS Gummaluri, R Gayathri, C Vijayan, MV Matham, Bio-inspired wrinkle microstructures for random lasing governed by surface roughness, Optics Letters 46 (5), 1033-1036 (2021)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Haridas, SM Perinchery, A Shinde, O Buchnev, VM Murukeshan, Long working distance high resolution reflective sample imaging via structured embedded speckle illumination, Optics and Lasers in Engineering 134, 106296 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. JY Pae, R Medwal, RV Nair, A Chaurasiya, M Battiato, RS Rawat, VM Murukeshan, Electro-ionic control of surface plasmons in graphene-layered heterostructures, Nano Letters 20 (11), 8305-8311 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. MJ Low, H Lee, CHJ Lim, CSS Sandeep, VM Murukeshan, SW Kim, Young-Jin Kim, Laser-induced reduced-graphene-oxide micro-optics patterned by femtosecond laser direct writing, Applied Surface Science 526, 146647 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Haridas, P Prabhathan, K Pulkit, K Chan, VM Murukeshan, Surface roughness mapping of large area curved aerospace components through spectral correlation of speckle images, Applied Optics 59 (16), 5041-5051 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. VS Gummaluri, R Gayathri, C Vijayan, VM Murukeshan, Gold nano-urchins for plasmonic enhancement of random lasing in a dye-doped polymer, Journal of Optics 22 (6), 065003 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. YA Lee, J Lim, Y Cho, H Lee, S Park, GW Lee, CY Yoo, SH Park, V M Murukeshan, S Kim, YJ Kim, H Yoon, Attachable micropseudocapacitors using highly swollen laser-induced-graphene electrodes, Chemical Engineering Journal 386, 123972 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. XJJ Hong, CSS Sandeep, VK Shinoj, T Aung, VA Barathi, M Baskaran, V M Murukeshan, Noninvasive and noncontact sequential imaging of the iridocorneal angle and the cornea of the eye, Translational vision science & technology 9 (5), 1-1 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. RV Nair, VM Murukeshan, (Cu2O-Au) – Graphene - Au layered structures as efficient near Infra - Red SERS substrates, Scientific Reports 10 (1), 4152 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. SA Hussain, JV Vas, R Medwal, Z Zheng, Y Wang, S Handong, JY Pae, VM Murukeshan, Ijaz A Khan, Rajdeep Singh Rawat, Non-focusing dense plasma focus device based alternative synthesis technology for ZnO thin films, Ceramics International 46 (4), 4690-4699 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. RV Nair, PJ Yi, P Padmanabhan, B Gulyás, VM Murukeshan, Au nano-urchins enabled localized surface plasmon resonance sensing of beta amyloid fibrillation, Nanoscale Advances 2 (7), 2693-2698 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. CS Suchand Sandeep, S Sarangapani, XJJ Hong, T Aung, M Baskaran, MV Matham, Optical sectioning and high resolution visualization of trabecular meshwork using Bessel beam assisted light sheet fluorescence microscopy, Journal of Biophotonics 12 (12), e201900048 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. JY Pae, PK Sahoo, MV Matham, Grating-coupled plasmonic sensor for sucrose sensing fabricated using optical fiber-based interference lithography (OFIL) system, IEEE Sensors Journal 19 (22), 10477-10481 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. H Lee, MJ Low, CHJ Lim, J An, CSS Sandeep, TM Rohith, HG Rhee, V M Murukeshan, YJ Kim, Transferable ultra-thin multi-level micro-optics patterned by tunable photoreduction and photoablation for hybrid optics, Carbon 149, 572-581 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. PK Sahoo, JY Pae, VM Murukeshan, Enhanced absorption in a graphene embedded 1D guided-mode-resonance structure without back-reflector and interferometrically written gratings, Optics Letters 44 (15), 3661-3664 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. JY Pae, R Medwal, JV Vas, MV Matham, RS Rawat, Remote plasma-assisted low-temperature large-area graphene synthesis, Journal of Vacuum Science & Technology B 37 (4) (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. Y Xia, P Padmanabhan, S Sarangapani, B Gulyás, M Vadakke Matham, Bifunctional fluorescent/Raman nanoprobe for the early detection of amyloid, Scientific Reports 9 (1), 8497 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. NCY Tham, PK Sahoo, YJ Kim, VM Murukeshan, Ultrafast volume holography for stretchable photonic structures, Optics Express 27 (9), 12196-12212 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. SM Perinchery, A Haridas, A Shinde, O Buchnev, VM Murukeshan, Breaking diffraction limit of far-field imaging via structured illumination Bessel beam microscope (SIBM), Optics Express 27 (5), 6068-6082 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Haridas, MV Matham, A Crivoi, P Patinharekandy, TM Jen, K Chan, Surface roughness evaluation of additive manufactured metallic components from white light images captured using a flexible fiberscope, Optics and Lasers in Engineering 110, 262-271 (2018)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. Y Huang, VK Shinoj, TN Wong, MV Matham, Particle free optical imaging of flow field by liquid crystal polarization, Optics Express 26 (8), 10452-10461 (2018)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. S Raveendran, HT Lim, T Maekawa, MV Matham, DS Kumar, Gold nanocages entering into the realm of high-contrast photoacoustic ocular imaging, Nanoscale 10 (29), 13959-13968 (2018)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. HT Lim, VM Murukeshan, Hyperspectral imaging of polymer banknotes for building and analysis of spectral library, Optics and Lasers in Engineering 98, 168-175 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Haridas, C Song, K Chan, VM Murukeshan, Nondestructive characterization of thermal damages and its interactions in carbon fibre composite panels, Fatigue & Fracture of Engineering Materials & Structures 40 (10), 1562-1580 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. H Lee, CHJ Lim, MJ Low, N Tham, VM Murukeshan, YJ Kim, Lasers in additive manufacturing: A review, International Journal of Precision Engineering and Manufacturing-Green Technology, Vol. 4, No. 3, pp. 307-322 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. A Shinde, SM Perinchery, VM Murukeshan, A targeted illumination optical fiber probe for high resolution fluorescence imaging and optical switching, Scientific reports 7 (1), 45654 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. XJJ Hong, VK Shinoj, VM Murukeshan, M Baskaran, T Aung, Preclinical imaging of iridocorneal angle and fundus using a modified integrated flexible handheld probe, Journal of Medical Imaging 4 (2), 026001-026001 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. HT Lim, VM Murukeshan, Note: Design considerations and characterization of a flexible snapshot hyperspectral probe, Review of Scientific Instruments 88 (3) (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. J Bingi, VM Murukeshan, Speckle lithography for fabricating biomimetic spindle structures of desert beetle skin, Biomedical Physics & Engineering Express 3 (2), 025003 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. XJJ Hong, VK Shinoj, VM Murukeshan, M Baskaran, T Aung, Imaging of trabecular meshwork using Bessel–Gauss light sheet with fluorescence, Laser Physics Letters 14 (3), 035602 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. HT Lim, VM Murukeshan, Hyperspectral photoacoustic spectroscopy of highly-absorbing samples for diagnostic ocular imaging applications, International Journal of Optomechatronics 11 (1), 36-46 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. RK Meleppat, C Shearwood, SL Keey, MV Matham, Quantitative optical coherence microscopy for the in situ investigation of the biofilm, Journal of Biomedical Optics 21 (12), 127002-127002 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. VK Shinoj, XJJ Hong, VM Murukeshan, M Baskaran, A Tin, Progress in anterior chamber angle imaging for glaucoma risk prediction–A review on clinical equipment, practice and research, Medical Engineering & Physics 38 (12), 1383-1391 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. SM Perinchery, A Shinde, MV Matham, Imaging behind opaque obstacle: a potential method for guided in vitro needle placement, Biomedical Optics Express 7 (12), 5308-5324 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. KM Ratheesh, LK Seah, VM Murukeshan, Spectral phase-based automatic calibration scheme for swept source-based optical coherence tomography systems, Physics in Medicine & Biology 61 (21), 7652 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. RK Meleppat, P Prabhathan, SL Keey, MV Matham, Plasmon resonant silica-coated silver nanoplates as contrast agents for optical coherence tomography, Journal of Biomedical Nanotechnology 12 (10), 1929-1937 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
+
+1. KM Ratheesh, P Prabhathan, LK Seah, VM Murukeshan, Gold nanorods with higher aspect ratio as potential contrast agent in optical coherence tomography and for photothermal applications around 1300 nm imaging window, Biomedical Physics & Engineering Express 2 (5), 055005 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/MMurukeshan/Publication.html>
 
 ## Nanyang Technological University — New Tze How, Daniel
 
@@ -4479,23 +5385,265 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Ng Bing Feng​
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 60건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 60건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 블로그 사이트(blogs.ntu.edu.sg/ngbf) 논문 페이지(저널 60·책 1·챕터 1·학회 52, 총 114)에서 저널 60편을 모두 복사함(학회 등은 생략, truncated). 페이지가 소유자를 명시하진 않지만 NTU 도메인·'ngbf' 주소·대부분 'Ng, B.F.' 저자라 본인 사이트로 판단함. 2023년까지만 갱신됨.
+
+출처: <https://blogs.ntu.edu.sg/ngbf/?p=108>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01026?ST_EMAILID=BINGFENG>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Mohamed, M.A., Teo, Z.W., New, T.H. and Ng, B.F., On the numerical assessment of engine exhaust plumes with a scaled cowling, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Han, D., Fei, J., Wan, M. P., Li, H. and Ng, B.F., Investigation of recycled materials for radiative cooling under tropical climate, Nanophotonics (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Jing, P., He, G., Chen, B., Zhang, C., Ng, B. F., Effects of roll motion on linear and nonlinear gap resonances in a moonpool excited by various incident-wave heights, Physics of Fluid (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Arikrishnan, S., Roberts, A.C., Lau, W.S., Wan, M.P. and Ng, B.F., Experimental study on the impact of indoor air quality on creativity by Serious Brick Play method, Scientific Reports (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Liu, Y., Wang, L. and Ng, B.F., Load-independent multi-objective sensor placement method for localization and reconstruction of external excitations under interval uncertainties, Computer Methods in Applied Mechanics and Engineering (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhang, E.T., Liu, H. and Ng, B.F., Mechanics of Re-Entrant Anti-Trichiral Honeycombs with Nature-Inspired Gradient Distributions, International Journal of Mechanical Sciences (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Mohamed, M.A., Wood, D. and Ng, B.F., Adding a Simple Production Term to Reynolds Averaged Navier-Stokes Turbulence Models for Flows over Two-Dimensional Hills, Physics of Fluid (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Mohamed, M.A., New, T.H. and Ng, B.F., Modelling of fire-suppressant injection into engine nacelle for various flight regimes, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ang, E.H.W., Wang, G. and Ng, B.F., Physics-Informed Neural Networks for Low Reynolds Number Flows over Cylinder, Energies (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhou, J., Ng, B.F., Han, N., Chen, L., Wang, Z., Li, X. and Zou, M., Structure and mechanical properties of ladybird elytra as biological sandwich panels, Journal of the Mechanical Behavior of Biomedical Materials (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Thanaraj, T., Low, K.H. and Ng, B.F., Actuator fault detection and isolation on multi-rotor UAV using extreme learning neuro-fuzzy systems, ISA Transactions (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Wang, G. and Ng, B.F., Energy harvesting performance of a tandem-hydrofoil based closely-interconnected tidal array, Energy Conversion and Management (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhou, J., Ng, B.F., Han, N., Xu, S. and Zou, M., Crashworthiness and optimization of bionic sandwich cores under out-of-plane compression, International Journal of Mechanical Sciences (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Cheawchan, A., Mohamed, M.A., Ng, B.F. and New, T.H., Flow Structures of Wishbone Vortex Generators and Their Interactions with a Backward-Facing Ramp, Journal of Aerospace Engineering (2023)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Gong, L., Zhu, H., Huan, C., Bao, Y., Zhou, D., Han, Z. and Ng, B.F., Energy harnessing of multiple semi-active flapping ellipses in V-shape formation, Physics of Fluids (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Han, D., Fei, J., Li, H. and Ng, B.F., The criteria to achieving sub-ambient radiative cooling and its limits in tropical daytime, Building and Environment (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Fei, J., Han, D., Ge, J., Wang, X., Koh, S. W., Gao, S., Sun, Z., Wan, M.P., Ng, B.F., Cai, L., and Li, H., Switchable Surface Coating for Bifunctional Passive Radiative Cooling and Solar Heating, Advanced Functional Materials (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Han, D., Fei, J., Mandal, J., Liu, Z., Raman, A.P. and Ng, B.F., Sub-ambient radiative cooling under tropical climate using highly reflective polymeric coating, Solar Energy Materials and Solar Cells (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Liu, H., Zhang, E.T., Wang, G. and Ng, B.F., In-plane crushing behavior and energy absorption of a novel graded honeycomb from hierarchical architecture, International Journal of Mechanical Sciences (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Cheawchan, A., Mohamed, M.A., Ng, B.F. and New, T.H., A numerical investigation on flow past skewed vortex generators ahead of a backward facing ramp, Aerospace Science and Technology (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ding, S., Lee, J.S., Mohamed, M.A. and Ng, B.F., Infection risk of SARS-CoV-2 in a dining setting: Deposited droplets and aerosols, Building and Environment (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Liu, H. and Ng, B.F., Dynamic response of density-graded foam subjected to soft impact, Composite Structures (2022)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhang, E.T., Liu, H. and Ng, B.F., Novel arc-shaped ligaments to enhance energy absorption capabilities of re-entrant anti-trichiral structures, J Composites Part B: Engineering, vol. 227, pp. 109366 (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Liu, H., Chng, Z.X.C., Wang, G. and Ng, B.F., Crashworthiness improvements of multi-cell thin-walled tubes through lattice structure enhancements, International Journal of Mechanical Sciences (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ma, X.Y.D., Zeng, Z., Wang, Z., Xu, L., Zhang, Y., Ang, J.M., Wan, M.P., Ng, B.F. and Lu, X., Robust microhoneycomb-like nanofibrous aerogels derived from cellulose and lignin as highly efficient, low-resistant and anti-clogging air filters, Journal of Membrane Science (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ding, S., Teo, Z.W., Wan, M.P. and Ng, B.F., Aerosols from Speaking can Linger in the Air for up to Nine Hours, Building and Environment (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Toh, Y.H. and Ng, B.F., Eddy Viscosity Modelling around Curved Boundaries through Bifurcation Approach and Theory of Rotating Turbulence, Physics of Fluid (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Wang, G., Ng, B.F., Teo, Z.W., Lua, K.B. and Bao, Y., Performance augmentation of tandem flapping wings in asymmetric flapping strokes, Aerospace Science and Technology (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ding, S. and Ng, B.F., Particle Emission Levels in the User Operating Environment of Powder, Ink and Filament-based 3D Printers, Rapid Prototyping Journal (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Liu, H., Zhang, E.T. and Ng, B.F., In-plane dynamic crushing of a novel honeycomb with functionally graded fractal self-similarity, Composite Structures (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., Ng, B.F., Dubey, S., Henze, G.P., Chen, W. and Baskaran, K., Model predictive control for integrated control of air-conditioning and mechanical ventilation, lighting and shading systems, Applied Energy (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Cheawchan,., Wen, Y., Teo, Z.W., Ng, B.F. and New, T.H., Flow behavior of skewed vortex-generators on a backward-facing ramp, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., W. Chen, Ng, B.F. and Dubey, S., Experiment study of machine-learning-based approximate model predictive control for energy-efficient building control, Applied Energy (2021)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ding, S., Wan, M.P. and Ng, B.F., Dynamic Analysis of Particle Emissions from FDM 3D Printers through a Comparative Study of Chamber and Flow Tunnel Measurements, Environmental Science and Technology (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Teo, Z.W., Wong, W.H., Lee, Z.W., New, T. H. and Ng, B.F., Characteristics of helicopter engine exhaust through scaled experiments using stereoscopic particle image velocimetry, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhang, N., Liu, H., Ng, B.F. and Low, K.H., Collision probability between intruding drone and commercial aircraft in airport restricted area based on collision-course trajectory planning, Transportation Research Part C: Emerging Technologies (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., Chen, W., Ng, B.F. and Dubey, S., Model predictive control with adaptive machine-learning-based model for building energy efficiency and comfort optimization, Applied Energy (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhou, M., Long, Y., Zhang, X., Kiran Kumar, D.E.V.S., Ng, B.F. and Wan, M.P., Sensitivity Study of WRF Physical Schemes and Evaluation of Cool Coating Effects in Singapore by WRF-UCM simulations, Journal of Geophysical Research: Atmospheres (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Shang, X., Ng, B.F., Wan, M.P. and Ding, S., Investigation of CFD-PBM simulations based on fixed pivot method: Influence of the moment closure, Chemical Engineering Journal (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Shang, X., Wan, M.P., Ng, B.F., and Ding, S., A CFD-sectional algorithm for population balance equation coupled with multi-dimensional flow dynamics, Powder Technology (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., Ng, B.F., Dubey, S., Henze, G.P., Chen, W. and Baskaran, K., Experimental study of model predictive control for an air-conditioning system with dedicated outdoor air system, Applied Energy (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Xiong, J.W., Wan, M.P., Ng, B.F. and You, S., Quantification of Viable Bioaerosol Emanation from an ACMV System and its Impact on Indoor Bioaerosol Pollution, Aerosol and Air Quality Research (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Han, D., Ng, B.F. and Wan, M.P., Preliminary Study of Passive Radiative Cooling under Singapore's Tropical Climate, Solar Energy Materials and Solar Cells (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Wang, Z., Zhang, Y., Ma, X.Y.D., Ang, J.M., Zeng, Z., Ng, B.F., Wan, M.P., Wong, S-C. and Lu, X., Polymer/MOF-derived multilayer fibrous membranes for moisture-wicking and efficient capturing both fine and ultrafine airborne particles, Separation and Purification Technology (2020)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ding, S., Ng, B.F., Shang, X., Liu, H., Lu, X. and Wan, M.P., The characteristics and formation mechanisms of emissions from thermal decomposition of 3D printer polymer filaments, Science of the Total Environment (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. X. Wei, Ng, B.F. and Zhao, X., Aeroelastic Load Control of Large and Flexible Wind Turbines through Mechanically Driven Flaps, Journal of the Franklin Institute (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., Ng, B.F., Dubey, S., Henze, G.P., Rai, S. K. and Baskaran, K., Experimental study of a model predictive control system for active chilled beam (ACB) air-conditioning system, Energy and Buildings (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., Chen, W., Ng, B.F. and Zhai, D., An adaptive robust model predictive control for indoor climate optimization and uncertainties handling in buildings, Building and Environment (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Liu, H., Ding, S. and Ng, B.F., Impact response and energy absorption of functionally graded foam under temperature gradient environment, J Composites Part B: Engineering (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ma, X.Y.D., Ang, J.M., Zhang, Y., Zeng, Z., Zhao, C., Chen, F., Ng, B.F., Wan, M.P., Wong, S-C., Li, Z., He, C. and Lu, X., Highly porous polymer nanofibrous aerogels cross-linked via spontaneous inter-fiber stereocomplexation and their potential for capturing ultrafine airborne particles, Polymer (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zeng, Z., Ma, X.Y.D., Zhang, Y., Wang, Z., Ng, B.F., Wan, M.P. and Lu, X., Robust Lignin-Based Aerogel Filters: High-Efficiency Capture of Ultrafine Airborne Particulates and the Mechanism, ACS Sustainable Chemistry & Engineering (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Zhang, Y., Zeng, Z., Ma, X.Y.D., Zhao, C., Ang, J.M., Ng, B.F., Wan, M.P., Wong, S-C. Wang, Z. and Lu, X., Mussel-inspired approach to cross-linked functional 3D nanofibrous aerogels for energy-efficient filtration of ultrafine airborne particles, Applied Surface Science (2019)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yan, T., Wang, R., Bao, Y., Zhou, D., Zhu, H.B., Ping, H., Han, Z.L. and Ng, B.F., Modification of turbulent wake characteristics by two small control cylinders at a subcritical Reynolds number, Physics of Fluids (2018)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Shang, X., Ng, B.F., Wan, M.P., Xiong, J.W. and Arikrishnan, S., Numerical Investigation of Spatially Nonhomogeneous Acoustic Agglomeration Using Sectional Algorithm, Aerosol Science and Technology (2018)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Yang, S., Wan, M.P., Ng, B.F., Zhang, T., Babu, S., Zhang, Z., Chen, W., and Dubey, S., A State-Space Thermal Model Incorporating Humidity and Thermal Comfort for Model Predictive Control in Buildings, Energy and Buildings (2018)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ng, B.F., Xiong, J.W., and Wan, M.P., Application of acoustic agglomeration to enhance air filtration efficiency in air-conditioning and mechanical ventilation (ACMV) systems, PloS one (2017)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ng, B.F., Palacios, R., and Graham, J.M.R., Model-based aeroelastic analysis and blade load alleviation of offshore wind turbines, International Journal Control (2017)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ng, B.F., New, T. H. and Palacios, R., Effects of Leading-Edge Tubercles on Wing Flutter Speeds, Bioinspiration & Biomimetics (2016)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ng, B.F., Palacios, R., Graham, J.M.R., Kerrigan, E.C., and Hesse, H., Aerodynamic Load Control in Horizontal Axis Wind Turbines with Combined Aeroelastic Tailoring and Trailing-Edge Flaps, Wind Energy (2016)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
+1. Ng, B.F., Hesse, H., Palacios, R., Graham, J.M.R., and Kerrigan, E.C., Aeroservoelastic state-space vortex lattice modeling and load alleviation of wind turbine blades, Wind Energy (2015)
+
+    게시 페이지: <https://blogs.ntu.edu.sg/ngbf/?p=108>
+
 ## Nanyang Technological University — Ng Teng Yong
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU 프로필(Assoc Prof Ng Teng Yong, MAE, 계산역학·SC3DP)에 논문 목록·웹사이트가 없고, 검색 2회에서도 연구실 사이트나 공식 목록을 찾지 못함(aggregator만 나옴).
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00106?ST_EMAILID=mtyng>
 
@@ -4791,15 +5939,97 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Phee Soo Jay, Louis
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Prof. Louis Phee's Lab (Pheelab) · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). NTU Louis Phee 교수 연구실 사이트(pheelab.github.io)의 연구/논문 페이지에서 20건(2018–2024, 일부 특허 포함)을 복사함. 페이지에 저자·게재지 정보가 없어 제목과 연도만 있음.
+
+출처: <https://pheelab.github.io/research>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00081>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
+
+1. A Detachable FBG-Based Contact Force Sensor for Capturing Gripper-Vegetable Interactions (2024)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Smart Grow-and-Twine Gripper for Vegetable Harvesting in Vertical Farms (2024)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Device And Method For Providing A Volume In A Lumen (2024)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. low-cost magnet tracking device in confirming nasogastric tube placement (2024)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Force sensor for tendon-actuated mechanisms (2024)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Magnetic field based tracking methods and systems (2023)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Trimanipulation：Evaluation of human performance in a 3-handed coordination task (2022)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Friction Modeling of Flexible Surgical Tools (2021)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. A Low-Cost, Point-of-Care Test for Confirmation of Nasogastric Tube Placement via Magnetic Field Tracking (2021)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Flexible and Deployable Colon Support Structure for Endoluminal Interventions (2021)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Robotic flexible endoscopic grasper with a three-axis force sensor (2021)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Two Magnetic Sensor Based Real-Time Tracking of Magnetically Inflated Swallowable Intragastric Balloon (2021)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Sewing up the Wounds： A Robotic Suturing System for Flexible Endoscopy (2020)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. A Subject-Specific Four-Degree-of-Freedom Foot Interface to Control a Surgical Robot (2020)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Magnet-actuated capsule for Weight Management (2020)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Force Sensing With 1 mm Fiber Bragg Gratings for Flexible Endoscopic Surgical Robots (2019)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. An Integrated Sensor-Model Approach for Haptic Feedback of Flexible Endoscopic Robots (2019)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Foot-controlled Human-Machine Interface for Robotic Surgery (2019)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Deep learning for haptic force estimation (2018)
+
+    게시 페이지: <https://pheelab.github.io/research>
+
+1. Variable Stiffness Manipulator for Surgical Robotic Application (2018)
+
+    게시 페이지: <https://pheelab.github.io/research>
 
 ## Nanyang Technological University — Punit Kumar
 
@@ -4911,43 +6141,209 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Chai Gin Boay
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 5건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T13:52:28.822Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위:  / Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported. / 
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). 개인 홈페이지는 삭제됨. DR-NTU 프로필(rp00486, Assoc Prof Chai Gin Boay, MAE) 'Academic Profile' 아래 대표 논문 5건(2013–2014, 저널 3·학회 2)을 복사함 — 전체 목록이 아닌 선별 목록.
+
+출처: <https://dr.ntu.edu.sg/cris/rp/rp00486>
+
+1. Chai GB, Manikandan P., Low velocity impact response of fibre-metal laminates - A review., Composite Structures, 107, 363-381. (2014)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp00486>
+
+1. Satrio Wicaksono and Chai, Gin Boay., A review of advances in fatigue and life prediction of fiber-reinforced composites., Institution of Mechanical Engineers. Proceedings. Part L: Journal of Materials: Design and Applications, , 1-17. (2013)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp00486>
+
+1. Satrio Wicaksono, Chai G.B., Fatigue Life Prediction of Woven CFRP Structure, Paper presented at 17 International Conference on Composite Structures, Porto, Protugal. (2013)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp00486>
+
+1. Satrio Wicaksono, Chai G.B., Failure of Laminated Panels with Initial Delamination in Tension, Paper presented at The 5th Regional Conference on Mechanical and Aerospace Technology, Bangkok ,Thailand. (2013)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp00486>
+
+1. Zhu S, Chai GB., Damage and failure mode maps of composite sandwich panel subjected to quasi-static indentation and low velocity impact, Composite Structures, 101, 204-214. (2013)
+
+    게시 페이지: <https://dr.ntu.edu.sg/cris/rp/rp00486>
 
 ## Nanyang Technological University — Rajesh Piplani
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 23건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 23건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(www3.ntu.edu.sg/home/MRPiplani) 논문 페이지에서 'Selected Journal Papers' 23편을 모두 복사함(워킹페이퍼·학회·메모 33건은 생략, truncated). 2009년까지만 갱신된 오래된 목록이며, 1995년 논문 제목은 추출 도구 한계로 끝이 잘림(…).
+
+출처: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00150>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. H. Widiarta, S. Viswanathan and R. Piplani, "Forecasting Aggregate Demand: An Analytical Evaluation of Top-Down versus Bottom-Up Forecasting in a Production Planning Framework", International Journal of Production Economics, 118(1), 87-94. (2009)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Widiarta, H., Viswanathan, S., Piplani, R., "Evaluation of Hierarchical Forecasting for Substitutable Products", International Journal of Services and Operations Management, 4, 277-295. (2008)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Zou, X., Pokharel, S, Piplani, R., "A two-period supply contract model for a decentralized assembly system", European Journal of Operational Research, vol. 187, no. 1, 257-274. (2008)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Kusumastuti, R.D., Piplani, R., Lim, G.H., "Redesigning closed-loop service network at a computer manufacturer: a case study", International Journal of Production Economics, Special Issue on Sustainable Supply Chain Management, Vol. 111 (2), 244-260. (2008)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. S. Viswanathan, H. Widiarta, and R. Piplani, "Forecasting aggregate time series with lumpy sub-aggregate components: Top-down versus bottom-up Forecasting", IMA Journal of Management Mathematics (accepted and forthcoming) (2007)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. H. Widiarta, S. Viswanathan, and R. Piplani, "Forecasting Item-Level Demands: An Analytical Evaluation of Top-Down versus Bottom-Up Forecasting in a Production Planning Framework", IMA Journal of Management Mathematics (accepted and forthcoming) (2007)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Viswanathan, S, Widiarta, H., Piplani, R, "Value of Information Exchange and Synchronization in a Multi-tier Supply Chain", International Journal of Production Research, 45, 5057-5074. (2007)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Widiarta, H., Viswanathan, S., Piplani, R., "On the Effectiveness of Top-Down Approach for Forecasting Autoregressive Demands", Naval Research Logistics, vol. 54, no. 2, 176-188. (2007)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Wetjens, D., "Entropy-based dispatching rules for Flexible Manufacturing Systems", European Journal of Operational Research, vol. 176, no. 1, 317-331. (2007)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., "Coordination in the Supply Chain: Vendor-managed Inventory is the way to go", Serbian Journal of Management, Vol. 1, Issue 1, 41-47. (2006)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Yonghui Fu, "A coordination framework for supply chain inventory alignment", Journal of Manufacturing Technology Management, Vol. 16, Issue 8. (2005)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Zou, X., Pokharel, S, Piplani, R., "Channel coordination in an assembly system facing uncertain demand: synchronizing process time and delivery quantity", International Journal of Production Research, Vol. 42, No. 22, pp. 4673-4689. (2004)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Viswanathan, S., "Supply Chain Inventory Coordination through Multiple, Common replenishment Epochs and Selective Discount", International Journal of Logistics, Vol. 7, No. 2, 109-118. (2004)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Pokharel, S., Tan, A., "Perspectives on the use of Information Technology at Third Party Logistics Service Providers in Singapore", Asia Pacific Journal of Marketing and Logistics, Vol. 16, No. 1, 27-41. (2004)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Fu, Yonghui, Piplani, R., "Supply-side collaboration and its value in supply-chains", European Journal of Operational Research, Vol. 152, Issue 1, 281-288. (2004)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Puah, Sen Ann, "Simplification Strategies for Simulation Models of Semiconductor Facilities", Journal of Manufacturing Technology Management, Vol. 15, No. 7, 618-625. (2004)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Viswanathan, S., "A model for Evaluating Supplier Owned Inventory Strategy", International Journal of Production Economics, Volume 81-82 (C), 565-571. (2003)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Ng, Woon Kian, Piplani, R., Viswanathan, S., "Simulation Workbench for analysing Multi-echelon Supply-chains", Integrated Manufacturing Systems, Vol. 14, no. 5, 449-457. (2003)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., "Curing Myopia in Automated Analysis of Manufacturing Systems: A Model-based Reasoning Approach", Journal of the Institution of Engineers Singapore, Vol. 42, No. 5, 45-49. (2002)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Viswanathan, S., Piplani, R., "Coordinating Supply-chain Inventories through Common Replenishment Epochs", European Journal of Operational Research, 129, 277-286. (2001)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Hubele, N., "Enhancement and Evaluation of Pattern Recognition in Control Charts", International Journal of Quality and Reliability Management, 18 (3), 237-253. (2001)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Talavage, J., "An Integrated Approach to Multi-criteria Design and Control of Manufacturing Systems using Simulation and Goal-regression", International Journal of Production Research, 35(12), 3433-3446. (1997)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
+1. Piplani, R., Talavage, J., "Loading and Dispatching Strategies for Multi-criteria Control of Closed Manufacturing Systems with Flexible Routing…", International Journal of Production Research, 33(8), 2181-2196. (1995)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MRPiplani/publications.html>
+
 ## Nanyang Technological University — Sameer Alam
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Saab-NTU Joint Lab · 논문·원고 12건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). Sameer Alam 교수가 PI·공동소장으로 명시된 NTU Saab-NTU Joint Lab 공식 논문 페이지(총 14건)에서 Alam이 저자인 12건을 복사함(2019 ICNS 논문은 페이지에 중복 게재). 공동연구소 목록이라 PI 전체 이력은 아님.
+
+출처: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00160?ST_EMAILID=sameeralam>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Phat Thai, Sameer Alam, Nimrod Lilith and Binh T. Nguyen, "A Computer Vision Framework using Convolutional Neural Networks for Airport-Airside Surveillance", Transportation Research. (2022)
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Lau En Cheng Max, Lam Jun Guang Andy, Sameer Alam, "Predicting Runway Configuration Transition Timings using Machine Learning Methods", 2021 Winter Simulation Conference.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Pallavi Mohan, Sameer Alam, T. N. Md. Nadirsha, Åsa Svensson and Nimord Lilith, "Embodied Multimodal Interaction with a Portable Mixed Reality-based Digital Tower", submitted to Air Traffic Management Research and Development Seminar 2021.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Van Phat, Thai, Sameer Alam, Nimrod Lilith, Phu N. Tran, and Binh T. Nguyen, "Deep4Air: A Novel Deep Learning Framework for Airport Airside Surveillance.", IEEE International Conference on Multimedia and Expo Workshop, 2021.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Lam Jun Guang Andy, Sameer Alam, Rajesh Piplani, Nimrod Lilith and Imen Dhief, "A Decision-Tree based Continuous Learning framework for Real-Time Prediction of Runway Capacities", Integrated Communications, Navigation and Surveillance Conference IEEE ICNS 2021.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Weixian Zhong, Sameer Alam, Yix Lim, Nimrod Lilith, Billy Josefsson, Jonas Lundberg, Magnus Bang, "NIRS-based Cognitive Assessment of Safety-Critical Air Traffic Operations", International Winter Conference on Brain-Computer Interface (BCI 2021), South Korea.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Van Phat Thai, Sameer Alam, Nimrod Lilith, Phu N. Tran, and Binh T. Nguyen, "Aircraft Push-back Prediction and Turnaround Monitoring by Vision-based Object Detection and Activity Identification", SESAR Innovation Days 2020.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. An-Dan Nguyen, Duc-Thinh Pham, Nimrod Lilith and Sameer Alam, "Model Generalization in Arrival Runway Occupancy Time Prediction by Feature Equivalences", Proceedings of the 9th International Conference for Research in Air Transportation (ICRAT) 2020.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Van Phat Thai, Weixian Zhong, Thinh Pham, Sameer Alam and Vu Duong, "Detection, Tracking and Classification of Aircraft and Drones in Digital Towers Using Machine Learning on Motion Patterns.", Integrated Communications, Navigation and Surveillance Conference, IEEE ICNS 2019.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Thai, Van-Phat & Zhong, Weixian & Pham, Thinh & Alam, Sameer & Duong, Vu, "Detection, Tracking and Classification of Aircraft and Drones in Digital Towers Using Machine Learning on Motion Patterns", 2019 AIAA ICNS, USA. DOI:10.1109/ICNSURV.2019.8735240.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Imen Dhief, Sameer Alam, Chan Chea Mean and Nimrod Lilith, "A Tree-based Machine Learning Model for Go-around Detection and Prediction", 11th SESAR Innovation Days, 2021.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
+1. Y. Lim, F. Tan, N. Lilith, and S. Alam, "Variable Taxi-Out Time Prediction Using Graph Neural Networks", 11th SESAR Innovation Days, 2021.
+
+    게시 페이지: <https://www.ntu.edu.sg/saab-ntu-joint-lab/publications>
+
 ## Nanyang Technological University — Seah Leong Keey
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU는 불러오지 못했고 NTU 교수 디렉터리는 내용이 비어 있으며, 검색으로도 개인·연구실 홈페이지나 공식 논문 목록을 찾지 못함(비공식 집계 사이트만 존재).
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00717>
 
@@ -4959,9 +6355,9 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 검색으로 NTU 개인 홈페이지(personal.ntu.edu.sg)나 연구실 사이트를 찾지 못했고 DR-NTU는 불러오지 못함; 비공식 편집위원 프로필만 확인됨.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01043?ST_EMAILID=msrajendran>
 
@@ -4971,9 +6367,9 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 검색 결과가 동명·유사 이름(Shen Jie, Shen Xiaojun 등)뿐이라 해당 교수의 공식 페이지를 특정하지 못함; DR-NTU는 불러오지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp02188>
 
@@ -4981,27 +6377,759 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Shu Dong Wei, David
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 87건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 87건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(personal.ntu.edu.sg/mdshu, 이메일 ID mdshu와 일치)의 'Publications by Dong Wei SHU' 페이지에서 2008–2025년 학술지 논문을 복사함. 페이지 전체는 약 235건(학술지 약 165건+학회 등)이며 2007년 이전·학회 논문은 미수록; 가져오기 도구의 인용 길이 제한으로 저자명 없이 제목(과 일부 저널 정보)만 기록함.
+
+출처: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00949?ST_EMAILID=mdshu>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Local stress/strain field analysis of die-casting Al alloys via 3D model simulation with realistic defect distribution and RVE modelling
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Vehicle giga-casting Al alloys technologies, applications, and beyond
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Repeatable Energy Absorption Characteristics of the Oil-Negative Stiffness Honeycomb Damping System
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of casting pressure on porosity, microstructure, and mechanical properties of large die casting Aluminum alloy parts
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of ultra vacuum assisted high pressure die casting on the mechanical properties of Al-Si-Mn-Mg alloy
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. 3D printable spatial fractal structures undergoing auxetic elasticity
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Elastic wave propagation in a porous composite with gradient porosity
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Multimodal origami shape memory metamaterials undergoing compression-twist coupling
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Undirected graphical model of adjacency matrix for dynamic elasticity in polyelectrolyte hydrogels
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. 3D printing shape memory polymer of laminated multi-component metamaterial towards optimization of auxetic and shape recovery behaviors
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. An epigenetic bi-stability of structural metamaterials undergoing dual matching shape-memory effects
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Optimization and thermal-performance deep learning on carbon/epoxy composite panels with microchannel structure for battery cooling
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. 3D Printed Nonuniform Auxetic Structure: Programmable Local Stiffness to Improve Mechanical Property by Avoiding Buckling
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Non-Euclidean geometry model for chemo-mechanical coupling in self-assembled polymers towards dynamic elasticity
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Very-Low-Cost Powered Air-Purifying Respirator (PAPR) "Distancing-Free Mask Industry (DFM-I) Prototype No.1" and Proposal for a Lockdown-Free Industry
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Low-Cost Powered Air-Purifying Respirator (PAPR) "Distancing-Free Mask Frontline (DFM-F) Prototype No.1" for the Operational Tests in Hospitals in Cebu City, Philippines
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. 3D printing auxetic draft-angle structures towards tunable buckling complexity
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Untangling the mechanics of entanglements in slide-ring gels towards both super-deformability and toughness
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Tunable hyperbolic out-of-plane deformation of 3D-printed auxetic PLA shape memory arrays
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. 低コスト個人用呼吸空気浄化デバイス開発と,フィリピン・セブ市内の病院での運用試験(第一報)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. 1st Report on the International Collaboration Project: Development of Low-Cost Powered Air-Purifying Respirator and Tests in Hospitals in Cebu, Philippines
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Sequentially tunable buckling in 3D printing auxetic metamaterial undergoing twofold viscoelastic resonances
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Mechanical properties and energy absorption characteristics of tropical fruit durian (Durio zibethinus)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of L/D on penetration performance of tungsten fibre/Zr-based bulk metallic glass matrix composite rod | International Journal of Refractory Metals & Hard Materials. 85 (Dec 2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Round-Robin test of split Hopkinson pressure bar | International Journal of Impact Engineering. Vol.126 (2019) pp62-75
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Promising Magnesium Alloys for Mobility and Portability | Journal of Technology and Social Science. 2018 Vol 2 No 2 page 1-6
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Comparison between numerical analysis and the levitation mass method measurement test of a spherical structure early impacting water | ADVANCES IN MECHANICAL ENGINEERING Volume: 10 Issue: 1 Article Number: 1687814017748076 Published: JAN 6 2018
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. A New Design of Energy Absorbing Bolt | Key Engineering Materials, Vol. 725, pp. 162-167, 2017
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Blast response of sandwich beams with thin-walled tubes as core | Engineering Structures. 127 (2016) 40-48
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effects of disk surface roughness on static flying characteristics of air bearing slider by using a combined method of Reynolds equation and rough disk surface | Microsystem Technologies. Accepted: 27 August 2015 DOI 10.1007/s00542-015-2672-7
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Frictional Characteristics of a Small Aerostatic Linear Bearing | Lubricants. 2015, 3, 132-141; doi:10.3390/lubricants3020132.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Experimental and Constitutive Study of Tensile Behavior of AZ31B Wrought Magnesium Alloy | JOURNAL OF ENGINEERING MECHANICS Vol 141(3) MAR 2015
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of strain rate and temperature on the mechanical behavior of magnesium nanocomposites | International Journal of Mechanical Sciences 89(2014)381–390.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Coupled bending-torsion vibration of a homogeneous beam with a single delamination subjected to axial loads and static end moments | ACTA MECHANICA SINICA Vol 30(4) P607-614, Aug 2014
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Dynamic behavior and constitutive modeling of magnesium alloys AZ91D and AZ31B under high strain rate compressive loading | MODERN PHYSICS LETTERS B Vol 28(8) MAR 30 2014
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Free vibration analysis of exponential functionally graded beams with a single delamination | COMPOSITES PART B-ENGINEERING vol 59 pp166-172 Mar 2014
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Compressive and constitutive analysis of AZ31B magnesium alloy over a wide range of strain rates | MATERIALS SCIENCE AND ENGINEERING A-STRUCTURAL MATERIALS PROPERTIES MICROSTRUCTURE AND PROCESSING Vol592 pp40-49 Jan 2014
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of Temperature on the Dynamic Compressive Properties of Magnesium Alloy and its Nanocomposite | Proceedings of SPIE Vol(9234) 2014
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Free Vibration of Delaminated Beams with an Edge Crack | Procedia Engineering Volume 75, 2014, Pages 78–82.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Free Vibration of Exponential Functionally Graded Beams with Single Delamination | Procedia Engineering. Volume 75, 2014, Pages 164–168.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Performance of 1-3 piezoelectric composites with porous piezoelectric matrix | APPLIED PHYSICS LETTERS
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Analytical Solution of the Vibration of Delaminated Bimaterial Beams Fully or Partially Supported by Elastic Foundation | Applied Mechanics and Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Dynamic Response of Magnesium Alloy and its Nanocomposite under High Strain Rate Compressive Loading | Applied Mechanics and Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. The effect of specimen size on the dynamic compressive behaviour of magnesium alloy AZ31B | Key Engineering Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of Temperature on the Dynamic Compressive Properties of Magnesium Alloy AZ91D | Key Engineering Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Strain rate effect on microstructure of dynamically compressed Magnesium Alloy AZ31B | Key Engineering Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Free vibration analysis of rotating Timoshenko beams with multiple delaminations | COMPOSITES PART B-ENGINEERING
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Anisotropic Behaviour of AZ31B sheet at high strain rates | Journal of Applied Mechanics and Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Magnesium Alloys a Promising Option as Protection Materials | Journal of Solid State Phenomena
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Vibration of beams with a single delamination under axial loading | Materials Science Forum
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of Specimen Diameter in Compression at High Strain Rates | Journal of Engineering Mechanics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Magnesium alloys: An alternative for aluminium in structural applications | Advanced Materials Research
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Dynamic response of magnesium alloy AZ31B under high strain rate compressive loading | Applied Mechanics and Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Tensile Properties of die-cast magnesium alloy AZ91D at high strain rates in the range between 300 s-1 and 1500 s-1 | Journal of Applied Mechanics and Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Mechanical Behaviour of Magnesium Alloy AZ91D Using Split Hopkinson Tensile Bar (SHTB). | Proc. of SPIE Vol. 7522 75222C-1
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of disk clamping conditions on the operational shock response of hard disk drives | Digest of the Asia-Pacific Magnetic Recording Conference 2010, APMRC 2010
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Dynamic response measurement of 1-inch HDD head arm assembly | Applied Mechanics and Materials
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Kinematics of dragonfly (Sympetrum flaveolum) flight | IFMBE Proceedings
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Influence of intermolecular force on dynamic performance of air-bearing sliders with ultra-low flying heights | Binggong Xuebao/Acta Armamentarii
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Modal analysis and damping measurement of the head arm assembly of a small form factor hard disk drive | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Shock pulse amplitude and width effects on the shock response of an operational disk drive | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Effect of specimen dimensions in dynamic torsion testing | Advanced Materials Research
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Compressive properties of AM50 and AZ91D alloys using split Hopkinson pressure bar | Proceedings of SPIE - The International Society for Optical Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Finite element analysis of dynamic performance of the Read/Write arm of HDD | Machinery & Electronics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Shock effects on the performance of the interface between the moving suspension lift-tab and the ramp in a load/unload drive | Microsystem Technologies-Micro-And Nanosystems-Information Storage And Processing Systems
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Free Vibration Analysis of Multiple Delaminated Beams under Axial Compressive Load | Journal of Reinforced Plastics and Composites
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Shock pulse width effects in operational drop test simulation of a small form factor disk drive with sub-10 nm air bearing slider | Physics Procedia
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Material tester with static and dynamic micro forces | Physics Procedia
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Dynamic force measurement of a head arm assembly of a hard disk drive by numerical analysis and experiments | IEEE Transactions on Magnetics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Research and advances on shock and vibration resistance of hard disk drives | Jisuan Lixue Xuebao/Chinese Journal of Computational Mechanics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Free vibrations of delaminated beams in prebuckled states: Lower and Upper Bounds | Structural Engineering and Mechanics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Dynamic Contact Performance of Rubber Materials for Designing Wiper Blades | Journal of Materials Engineering and Performance
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Tearing of metallic sandwich panels subjected to air shock loading | Structural Engineering and Mechanics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Nonlinear air-bearing slider modeling for hard disk drives with ultra-low flying heights | Communications in Numerical Methods in Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Mechanical Properties of Carbon Nanotubes Reinforced Ultra High Molecular Weight Polyethylene | Solid State Phenomena
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. The performance of 1-3 piezoelectric composite with a porous non-piezoelectric matrix | Acta Materialia
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Delamination buckling of Kevlar and Twaron stitched glass\epoxy composite laminates by experiments | Diffusion and Defect Data Pt.B: Solid State Phenomena
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. A comparative study of the hydrostatic performances of 1-3 piezoelectric composites with a porous matrix | Advanced Materials Research
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Numerical Simulation of the Influence of Striker Bar Length on SHPB Measurements | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Load-Carrying Capactities for Circular Metal Foam Core Sandwich Panels at Large Deflection | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. response measurement of the head arm assembly of a hard disk drive by numerical analysis and experiments | International Journal of Precision Engineering and Manufacturing
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Buckling of Composite Beams with Two Enveloped Delaminations: Lower and Upper bounds | Computers & Structures
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Inertial force measurement of an actuator arm of a hard disk drive in free oscillation by numerical analysis and experiments | Proceedings SPIE
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. SHOCK RESPONSE OF THE CLAMPED DISK IN SMALL FORM FACTOR HARD DISK DRIVE | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. STATIC AND DYNAMIC ANALYIS OF AIR BEARING SLIDER FOR SMALL FORM FACTOR DRIVES | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Plastic energy and tearing energy of a NiTi shape memory alloy wire | Materials and Design
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
+1. Impact Force Measurement of an Actuator Arm of a Hard Disk Drive | International Journal of Impact Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mdshu/index_files/Publications.htm>
+
 ## Nanyang Technological University — Shu Jian Jun
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 95건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 95건을 옮김(화면 문구 기준, 사람 검수 전). NTU MAE 개인 홈페이지(personal.ntu.edu.sg/mjjshu, Jian-Jun SHU 명시)의 'Selected Publication List' 95건을 모두 복사함. 가져오기 도구의 인용 길이 제한으로 저자명은 빠지고 연도·제목·게재지만 기록함.
+
+출처: <https://personal.ntu.edu.sg/mjjshu>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00895>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
+
+1. Scaling rules for multiphase flow in vertical Venturis | Experimental and Computational Multiphase Flow, 7(1), 1-22 (2025)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Insurance on financial option | Proceedings of the 24th Annual Conference of Central Eurasian Studies Society, (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer characteristics of draining film flow | Proceedings of the 15th International Conference on Thermal Engineering and Applications, (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Predicting potential SARS-CoV-2 spillover and spillback in animals | Journal of Microbiology Immunology and Infection, 57(2), 225-237 (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Turning the unfavorable into the favorable | Proceedings of the 10th International Conference on Humanity and Social Sciences, (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Programmable biomolecule-mediated processors | Journal of the American Chemical Society, 145(46), 25033-25042 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Fat-tail test of regulatory DNA sequence | Proceedings of the International Conference on Mathematical Methods and Models in Biosciences, (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Influence of design parameters of upstream Venturi pipeline on multiphase flow measurement | Engineering Applications of Computational Fluid Mechanics, 17(1), 2182831 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Microwave probe sensing location for Venturi-based real-time multiphase flowmeter | Journal of Petroleum Science and Engineering, 218, 111027 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Evolution of viral pathogens follows a linear order | Microbiology Spectrum, 10(1), e01655-21 (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Basic properties of incomplete Macdonald function with applications | Journal of Function Spaces, 2020, 6548298 (2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Similarity solutions for condensation on a non-isothermal vertical plate | Proceedings of the Second Pacific Rim Thermal Engineering Conference, (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. DNA-mediated global positioning system | Proceedings of the 3rd World Chemistry Conference and Exhibition, 62 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Slip of fluid molecules on solid surfaces by surface diffusion | PLoS One, 13(10), e0205443 (2018)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Asymptotic expansion of the Korteweg-de Vries-Burgers equation | Proceedings of the 19th International Conference on Industrial and Applied Mathematics, 19(12), 2312 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Dual solutions for opposing mixed convection in porous media | Journal of Heat Transfer-Transactions of the ASME, 139(10), 102501 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Programmable DNA-mediated decision maker | International Journal of Bio-Inspired Computation, 10(1), 51-55 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Two-dimensional unsteady viscous flows | Proceedings of the ASME 36th International Conference on Ocean, Offshore and Arctic Engineering, 7B, V07BT06A045 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer of an impinging jet on a plane surface | Proceedings of the 10th International Conference on Computational Heat, Mass and Momentum Transfer, 160111 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Fourier-based classification of protein secondary structures | Biochemical and Biophysical Research Communications, 485(4), 731-735 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Fluid velocity slip and temperature jump at a solid surface | Applied Mechanics Reviews, 69(2), 020801 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Financial option insurance | Risk Management-Journal of Risk Crisis and Disaster, 19(1), 72-101 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A new integrated symmetrical table for genetic codes | BioSystems, 151, 21-26 (2017)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A new model for temperature jump at a fluid-solid interface | PLoS One, 11(10), e0165175 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A new model for fluid velocity slip on a solid surface | Soft Matter, 12(40), 8388-8397 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer across a vertical plate separating forced and free convection | Proceedings of the 12th International Conference on Diffusion in Solids and Liquids, 12-13 (2016)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Identification of DNA motif with mutation | Computational Science at the Gates of Nature, Proceedings of the Fifteenth Annual International Conference on Computational Science, 51, 602-609 (2015)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Magnetic fields facilitate DNA-mediated charge transport | Biochemistry, 54(21), 3392-3399 (2015)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Programmable DNA-mediated multitasking processor | Journal of Physical Chemistry B, 119(17), 5639-5644 (2015)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Quaternion approach to DNA sequence alignment | Proceedings of the Tenth Conference on Computability in Europe, 231-240 (2014)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Effects of variable surface heat flux on thermal boundary layer | Proceedings of the World Symposium on Mechatronics Engineering & Applied Physics, 59 (2014)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Beyond Parrondo's paradox | (Nature) Scientific Reports, 4(4244), 1-9 (2014)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Identifying DNA motifs based on match and mismatch alignment information | Journal of Mathematical Chemistry, 51(7), 1720-1728 (2013)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. An accurate numerical method for systems of differentio-integral equations | Proceedings of the 13th International Conference on Computational Science and Its Applications, 7975(V), 65-76 (2013)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer in the flow of a cold, axisymmetric jet over a hot sphere | Journal of Heat Transfer-Transactions of the ASME, 135(3), 032201 (2013)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A statistical thin-tail test of predicting regulatory regions in the Drosophila genome | Theoretical Biology and Medical Modelling, 10(11), 1-11 (2013)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A statistical fat-tail test of predicting regulatory regions in the Drosophila genome | Computers in Biology and Medicine, 42(9), 935-941 (2012)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Laminar film condensation heat transfer on a vertical, non-isothermal, semi-infinite plate | Arabian Journal for Science and Engineering, 37(6), 1711-1721 (2012)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Natural convection from inclined wall plumes in porous media | Proceedings of the 4th International Conference on Porous Media and Its Applications in Science, Engineering, and Industry, 1453, 179-184 (2012)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On generalized Tian Ji's horse racing strategy | Interdisciplinary Science Reviews, 37(2), 187-193 (2012)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. An improved scoring matrix for multiple sequence alignment | Mathematical Problems in Engineering, 2012(490649), 1-9
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On micropolar fluid flow | Proceedings of the 8th International Conference on Heat Transfer, Fluid Mechanics and Thermodynamics, 516-522
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Wisdom in Tian Ji's horse racing strategy | Contributions to Game Theory and Management, Proceedings of the 5th International Conference Game Theory and Management, V, 304-309
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Lecture notes in computer science: multiple DNA sequence alignment using joint weight matrix | Lecture Notes in Computer Science 6784, Proceedings of the 11th International Conference on Computational Science and Its Applications, III, 668-675
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. DNA-based computing of strategic assignment problems | Physical Review Letters, 106(18), 188702
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Hypercomplex cross-correlation of DNA sequences | Journal of Biological Systems, 18(4), 711-725
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Insured financial options | Proceedings of the 24th Mini EURO Conference on Continuous Optimization and Information-Based Technologies in the Financial Sector, 46-50
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer on a hot surface impinged by a cold circular liquid jet | Proceedings of the Fifth European Conference on Computational Fluid Dynamics, 365
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer in the flow of a cold, two-dimensional draining sheet over a hot, horizontal cylinder | European Journal of Mechanics B-Fluids, 28(1), 185-190
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Plunging wave impact on a wall | Proceedings of the ASME 27th International Conference on Offshore Mechanics and Arctic Engineering, 4(57127), 1-5
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Fundamental solutions for micropolar fluids | Journal of Engineering Mathematics, 61(1), 69-79
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer in the flow of a cold, axisymmetric vertical liquid jet against a hot, horizontal plate | Journal of Heat Transfer-Transactions of the ASME, 130(1), 012202
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Developing classification indices for Chinese pulse diagnosis | Complementary Therapies in Medicine, 15(3), 190-198
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On mathematical strategame theory | Proceedings of the 13th International Conference on Teaching of Mathematical Modelling and Applications, 48
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Jet over a hot sphere | Proceedings of the 12th International Conference on Aerospace Sciences and Aviation Technology, 50
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Cross-correlation of DNA sequences using hypercomplex number encoding | Proceedings of the International Conference on Biomedical and Pharmaceutical Engineering, 1/2(4), 453-458
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Transient free-surface waves due to impulsive motion of a submerged source | Underwater Technology, 26(4), 133-137
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Characteristics of a hydraulic jump in Bingham fluid | Journal of Hydraulic Research, 44(3), 421-426
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On detection of wide linear features | Proceedings of the International Conference on Mathematical Modelling and Computation, 13
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Slamming of a breaking wave on a wall | Physical Review E, 70(6), 066306
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Pairwise alignment of DNA sequence using hypercomplex number representation | Proceedings of the 1st International Conference "From Scientific Computing to Computational Engineering", 81
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Pairwise alignment of the DNA sequence using hypercomplex number representation | Bulletin of Mathematical Biology, 66(5), 1423-1438
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Transient Marangoni waves due to impulsive motion of a submerged body | International Applied Mechanics, 40(6), 709-714
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Tidal harmonic analysis and prediction | Proceedings of the Tenth Asian Congress of Fluid Mechanics, 105
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Microscale heat transfer in a free jet against a plane surface | Superlattices and Microstructures, 35(3-6), 645-656
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Impact of an oblique breaking wave on a wall | Physics of Fluids, 16(3), 610-614
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Exact N-envelope-soliton solutions of the Hirota equation | Optica Applicata, 33(2-3), 539-546
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Prediction and analysis of tides and tidal currents | International Hydrographic Review, 4(2), 24-29
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Microscale heat transfer in a free jet against a plane surface | Proceedings of the Eurotherm Conference "Microscale Heat Transfer 2", 39
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Modelling vaporous cavitation on fluid transients | International Journal of Pressure Vessels and Piping, 80(3), 187-195
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A finite element model and electronic analogue of pipeline pressure transients with frequency-dependent friction | Journal of Fluids Engineering-Transactions of the ASME, 125(1), 194-199
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Studies on a DNA double helicoidal structure immersed in viscous bio-fluid | Proceedings of the Second International Conference on Computational Nanoscience and Nanotechnology, 387-390
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On DNA modelling: interaction of a double helicoidal structure with viscous bio-fluid | Automedica, 20(3-4), 297-312
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Generalized fundamental solutions for unsteady viscous flows | Physical Review E, 63(5), 051201
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Electronic analogue of fluid transients by a finite element method | State-of-the Art Technology on Offshore Systems, Proceedings of the First Asia-Pacific Conference on Offshore Systems, 57-62
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. The additivity of the soliton equation and exact N-envelope-soliton solutions of the Hirota equation | Proceedings of the International Conference on Applied Mathematics & Mathematical Physics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Impact of breaking wave on a wall | Proceedings of the International Conference on Applied Mathematics & Mathematical Physics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Hydrodynamic force on a wall due to breaking waves | Proceedings of the Tenth International Offshore and Polar Engineering Conference, 3, 277-280
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Transient Marangoni waves due to impulsive motion of a submerged body | Proceedings of the Fourteenth Engineering Mechanics Conference of the American Society of Civil Engineers, 236
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Transient free surface waves due to impulsive motion of a submerged body | Proceedings of the Eighth Asian Congress of Fluid Mechanics, 321-324
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Thermal interaction between free convection and forced convection along a vertical conducting wall | Heat and Mass Transfer, 35(1), 33-38
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. A new method for the control of size of pellets in the melt pelletization process with a high-shear mixer | Chemical & Pharmaceutical Bulletin, 47(5), 633-638
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Thermal interaction between free convection and forced convection along a conducting plate embedded in a porous medium | Hybrid Methods in Engineering: Modeling, Programming, Analysis, Animation, 1(1), 55-66
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On thermal boundary layers on a flat plate subjected to a variable heat flux | International Journal of Heat and Fluid Flow, 19(1), 79-84
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Transient conjugate free convection from a vertical flat plate in a porous medium subjected to a sudden change in surface heat flux | International Journal of Engineering Science, 36(2), 207-214
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Pressure pulsations in reciprocating pump piping systems Part 1: Modelling | Proceedings of the Institution of Mechanical Engineers Part I-Journal of Systems and Control Engineering, 211(3), 229-237
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Inclined wall plumes in porous media | Fluid Dynamics Research, 21(4), 303-317
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Diffusion of a dilute suspension of self-propelled particles | Proceedings of the Forty-Ninth Annual Meeting of the Division of Fluid Dynamics of the American Physical Society, 41(9), 1831
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Heat transfer in the flow of a cold, two-dimensional vertical liquid jet against a hot, horizontal plate | International Journal of Heat and Mass Transfer, 39(16), 3367-3379
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Mixed-convection laminar film condensation on a semi-infinite vertical plate | Journal of Fluid Mechanics, 300, 207-229
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. On modelling vaporous cavitation | Proceedings of the Second Academic Conference of Young Scientists, 124-135 (in Chinese)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. An accurate numerical method for systems of differentio-integral equations associated with multiphase flow | Computers & Fluids, 24(6), 625-652
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Line detection filters | Journal of Electrical and Electronics Engineering, Australia, 14(3), 169-177
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. Transmission line modelling with vaporous cavitation | Proceedings of the 1993 American Society of Mechanical Engineers Winter Annual Meeting, 1-9
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
+
+1. The proper analytical solution of the Korteweg-de Vries-Burgers equation | Journal of Physics A-Mathematical and General, 20(2), 49-56
+
+    게시 페이지: <https://personal.ntu.edu.sg/mjjshu>
 
 ## Nanyang Technological University — Song Binyang
 
@@ -5051,15 +7179,337 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Sridhar Idapalapati
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 80건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 80건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU MAE 개인 홈페이지(personal.ntu.edu.sg/msridhar, Assoc Prof Sridhar Idapalapati 명시)에서 학술지 논문 113건 중 최근 80건(2010–2024)을 복사함(북챕터 8건·2010년 이전 논문은 미수록). 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.
+
+출처: <https://personal.ntu.edu.sg/msridhar>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01087>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
+
+1. Hybrid additive manufacturing for site specific tensile response in 316L stainless steel | to appear in Advanced Engineering Materials (Wiley Publication) (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Understanding residual stress evolution in directed energy deposition with interlayer deformation | to appear in ASME Journal of Manufacturing Science and Engineering (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Surface engineering of carbon nanotube-carbon fiber networks for enhanced strength in additive manufacturing of nylon composites | Composites A , 186, (2024), 108383
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. The Role of Metallurgical Features in the Microbially Influenced Corrosion of Carbon Steel: A Critical Review | Microorganisms 202412(5), 892
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Microstructural evolution in laser-based directed energy deposition of 316 L stainless steel with interlayer deformation | Materials Characterisation, 209, 113779 (2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Debonding-on-Demand Fe3O4-Epoxy Adhesively Bonded Dissimilar Joints via Electromagnetic Induction Heating | Journal of Adhesion, 100(8) pp: 734-764, 2024
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Effect of scarf repair geometry on the impact performance of aerospace composites | Polymers 15(10):2390 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Additive manufacturing of nylon composites with embedded multi-material piezoresistive strain sensors for structural health monitoring | Composites B : Engineering Volume 26115 July 2023, 110796
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Multi-material additive manufacturing of self-heating structures for out-of-autoclave post-processing and de-icing | Additive Manufacturing, Volume 6825 April 2023, 103519
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Enhanced cooling rates in laser directed energy deposition with interlayer peening | Rapid Prototyping 29 (6), 1289-1298 (2023)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Debonding of Bonded Composite Joints with TEP Modified Epoxy | Journal of Adhesion (2022)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Processing and Characterisation of Tailorable 3D-Printed ABS Composites with Hybrid Buckypapers | Composites Communications, Volume 32June 2022, 101162
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Comparative Study of Composite Scarf and Strap Joints for Equivalent Repair Signature Under Uniaxial Tension | Composites Part A : Applied Science and Manufacturing, Vol 158, July 2022, 106950
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Debonding of carbon fiber veil interleaved adhesively bonded GFRP joints via Joule heating | Composites Part B : Engineering 230 (2022) 109544
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Equivalent Protection Factor of Bi-layer Ceramic Metal Structures | Defence Technology 18 (3) (2022) 384-400
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Static and Fatigue Debond Resistance between the Composite Facesheet and Al Cores under Mode-1 in Sandwich Beams | Journal of Composites Science, 2022, 6, 51
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Hybrid additive manufacturing of polymer composites reinforced with buckypapers and short carbon fibres | Composites Part A : Applied Science and Manufacturing Volume 154March 2022, 106794
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Review of debonding techniques in adhesively bonded composite structures for sustainability | Sustainable Materials and Technologies, 30 (2021), e00345
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Influence of Residual Stress Distribution and Microstructural Characteristics on Fatigue Failure Mechanism in Ni-based Superalloy | Fatigue & Fracture of Engineering Materials & Structures 44(6) (2021) 1583-1601
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Fracture Toughness of the Stomatopod Dactyl Club is Enhanced by Plastic Dissipation: A Fracture Micromechanics Study | Acta Biomaterialia (2021) 126(3) March 2021
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Thermal stress relaxation in shot peened and laser peened nickel-based superalloy | Journal of Materials Science & Technology, Volume 59, 15 December 2020, Pages 100-106
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Failure analysis of GFRP single lap joints tailored with a combination of tough epoxy and hyperelastic adhesives | Composites Part B : Engineering Volume 200, 1 November 2020, 108255
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Thermo-mechanical debonding map for repairing composite-metal adhesive joints | Journal of Adhesion Science and Technology, 35 (2021) pp 3-14
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. A novel retractable stiffener-based disk-shaped active compliant polishing tool | Journal of Manufacturing Processes 51 (2020) 83-94
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Flatwise Compression and Local Indentation Response of 3D-Printed Strut-Reinforced Kagome with Polyurethane Filling | Journal of Metals (JoM) (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Temperature-dependent Peel Performance of Adhesively Rebonded Hybrid Joints | International Journal of Adhesion and Adhesives 97, March 2020, 102474
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Fatigue of Surface Treated Nickel Based Superalloy at High Temperature | Journal of Materials Engineering and Performance, 28(12) (2019) pp 7181-7187
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Effect of Surface Mechanical Treatments on the Microstructural Property Performance of Engineering Alloys | Materials 12(16):2503 · August 2019
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Uniaxial tensile failure of multi-core asymmetric sandwich composite structures with bonded repair | Composite Structures, Volume 224, 15 September 2019, 111025
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Microstructural Characteristics and Strengthening Mechanisms in a Polycrystalline Ni-Based Superalloy under Deep Cold Rolling | Materials Science and Engineering A 753 (2019) 285 – 299
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Compressive properties of additively manufactured functionally graded Kagome lattice structure | Metals 95(5) : 517 (2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Performance of strut-reinforced Kagome truss core structure under compression fabricated by selective laser melting | Materials & Design 164 (2019) 107541
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Microstructure-mechanical property correlation in shot peened and vibro-peened Ni-based superalloy | Journal of Materials Processing Technology 267 (2019) pp 215-229
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Effect of residual epoxy on single lap join performance | Journal of Adhesion, 96 (10) 2020 : 883-901
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Material removal analysis for compliant polishing tool using adaptive meshing technique and Archard wear model | Wear 418-419 (2019) pp: 140-150
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Influence of stiffener configuration on post-buckled response of composite panels with impact damages | Composite Structures 194 (2018) 433-444
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Failure Analysis of a Failed Anchor Chain Link | Engineering Failure Analysis, 89 (2018) 258 – 270
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Flexural fatigue life prediction of CFRP-Nomex honeycomb sandwich beams | Composite Structures 192 (2018) 225 – 231
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. A numerical and experimental study of distribution of the residual stress on the shot peened low alloy steel. | ASME Journal of Engineering Materials and Technology, 140(4) (2018), 041006
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Three-dimensional topography modelling of regular prismatic grain coated abrasive discs | The International Journal of Advanced Manufacturing Technology 96 (2018) pp 3521-3532
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Printing and characterisation of Kagome lattice structures by fused deposition modelling | Materials and Design, 137 (2018) 266-275
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Criterion for interface defeat to penetration transition of long rod projectile impact on ceramic armor | Thin-Walled Structures, 126 (2018) pp: 266 – 284
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Development of Z-type hexaferrites for high frequency EMI shielding applications | Journal of Magnetism and Magnetic Materials, 441 (2017) 303 – 309
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Failure Investigation of welded high nickel stainless steel flange-elbow joint | Engineering Failure Analysis, 78 (2017) 99-109
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Influence of geometry and hardness of the backing plate on ballistic performance of bi-layer ceramic armor | Procedia Engineering, 173 (2017) 93-100
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Self-pumping magnetic cooling | Journal of Physics D; Applied Physics, 50 (2017) 03LT03
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. On Improving Ballistic Limit of Bi-Layer Ceramic-Metal Armor | International Journal of Impact Engineering, 105 (2017) pp 54-67
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Fracture characterization of glass fiber composite laminate under experimental biaxial loading | Composite Structures 138 (2016) 17-29
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Long-term life prediction of woven CFRP laminates under three point flexural fatigue | Composites B: Engineering 91 (2016) 539–547
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Indentation Failure of Circular Composite Sandwich Panels | Materials & Design 89 (2016) 439-447
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Empirical ballistic limit velocity model for bi-layer ceramic metal armor | International Journal of Protective Structures 6(3) (2015) 509-527
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. The role of quasi-plasticity on the extreme contact damage tolerance of the stomatopod dactyl club | Nature Materials 14(9) (2015):943-950
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Pre-stress effect on confined ceramic armor ballistic performance | International Journal of Impact Engineering 84 (2015) 159–170
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Nondimensional analysis of single lap joint subjected to out-of-plane loading | International Journal of Solids and Structures 62 (2015) 229-238
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Multi-criteria decision making techniques for compliant polishing tool selection | The International Journal of Advanced Manufacturing Technology 79 (2015) 519–530
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Experimental validation of BLV model on bi-layer ceramic-metal armor | International Journal of Impact Engineering 77 (2015) 30 – 41
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Minimum mass design of thin tubular structures under eccentric compressive loading | Thin-Walled Structures 90 (2015) 191–201
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. An Empirical Model for the Ballistic Limit of Bi-layer Ceramic/metal Armour | Procedia Engineering 75 (2014) 14-18
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Fe-Ni-Mn Nanoparticles for Magnetic Cooling Near Room Temperature | IEEE Magnetics Letters, 5 (2014) 6800104
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Magnetocaloric properties and critical behavior of high relative cooling power FeNiB nanoparticles | Journal of Applied Physics 116, 163918 (2014)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Failure mode maps for circular composites sandwich plates under bending | International Journal of Mechanical Sciences 83 (2014) 184-195
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Failure mapping of adhesively bonded single lap joints: nondimensional analysis | Engineering Fracture Mechanics 121-122 (2014) 116-128
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Relative performance of metal and polymeric foam sandwich plates under low velocity impact | International Journal of Impact Engineering 65 (2014) 126-136
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Static and fatigue failure analysis of adhesively bonded thick composite single lap joints | Composites Science and Technology 86 (2013) 18-25
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Life cycle assessment of 50 MW wind firms and strategies for impact reduction | Renewable & Sustainable Energy Reviews 21 (2013) 89-101
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Ballistic Impact on Bi-layer Alumina/Aluminium Armor: A Semi-Analytical Approach | International Journal of Impact Engineering 52 (2013) 37-46
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Fracture analysis of girth welded pipelines with 3D embedded cracks subjected to biaxial loading conditions | Engineering Fracture Mechanics 96 (2012) 570-587
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Intra-Left Ventricular Flow Distributions in Diastolic and Systolic Phases, Based on Echo Velocity Flow Mapping of Normal subjects and Heart Failure Patients, to Characterize Left Ventricular Performance Outcomes of Heart Failure | Journal of Mechanics and Medicine in Biology (JMMB) (to appear)
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Design of Alporas Foam Cored Hybrid Sandwich Plates Using Kirging Optimisation | Composite Structures 96 (2013) 17-28
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. On the design of Bi-Layer Armor Materials | Solid State Phenomena, 185 (2012) 48 -50
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Experimental and numerical investigations of the texture evolution in copper wire drawing | Applied Physics A Materials Science and Processing, 107(2) (2012) 485-495
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Multi-objective material selection for wind turbine blade and tower: Ashby's approach | Materials and Design 37 (2012) 521-532
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Impact modelling of foam cored sandwich plates with ductile or brittle faceplates | Composite Structures 94 (2012) 1745 - 1754
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Fracture capacity of girth welded pipelines with 3D surface cracks subjected to biaxial loading conditions | International Journal of Pressure Vessels and Piping 92 (2012) 115 - 126
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Impact Response of Aluminum Foam Core Sandwich Structures | Materials Science and Engineering A 529 (2011) 94-101
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Indentation of single crystal copper using rate independent crystal plasticity | Applied Physics A Materials Science and Processing, 105 (2011) 453-461
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. On the plastic zone size and crack tip opening displacement of a sub-surface crack in an infinite bi-material plater | Philosophical Magazine 91(26) 3456 – 3472
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Drilling holes in composite laminates using router tool | Transactions of the North American Manufacturing Research Institution of SME Volume 38, (2010) 275-282
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Creep Behavior of Spray-Deposited AlLi/SiCp composites | Materials Science and Engineering A 527 (2010) 4906 - 4913
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
+
+1. Optimal Design of Customised Hip Prosthesis Using Fibre Reinforced Polymer Composites Materials and Design | Materials and Design 31 (2010) 2767-2775
+
+    게시 페이지: <https://personal.ntu.edu.sg/msridhar>
 
 ## Nanyang Technological University — Su Pei-Chen
 
@@ -5091,9 +7541,9 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 로스터의 연구실 URL(hcsrel.com)은 Chan Siew Hwa가 아니라 Lerwen Liu의 HCSREL 랩이라 잘못 연결됨(ntu-31로 옮김). DR-NTU·ERI@N 프로필은 논문 수만 있고 목록이 없으며, 다른 공식 목록도 찾지 못함.
 
 출처: <https://hcsrel.com>
 
@@ -5135,35 +7585,451 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Tai Kang
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 82건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 82건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU MAE 개인 홈페이지(personal.ntu.edu.sg/mktai, K. Tai 부교수 명시; 총 175건: 학술지 100·책 1·북챕터 4·학회 70)에서 최근 항목(2024–2016 혼합 40건)과 2016–2008년 학술지 논문 42건, 합계 82건을 복사함. 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.
+
+출처: <https://personal.ntu.edu.sg/mktai/>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01104>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Modeling and Stability Analysis of Fuel Cell-Based Marine Hybrid Power Systems | IEEE Transactions on Transportation Electrification
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Metamodel-Based Multidisciplinary Design Optimization of Geostationary Debris Removal Satellites | IEEE Transactions on Aerospace and Electronic Systems
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Optimizing Nano/Micro Satellite Constellation Lifecycle Cost Based on Reliability After Acceptance Testing | Advances in Space Research
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Research on Personalized Control Strategy of EHB System for Consistent Braking Feeling Considering Driving Behaviors | Energy
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Design of a Two-Stage Compliant Asymmetric Piezoelectrically Actuated Microgripper With Parasitic Motion Compensation | Mechanical Systems and Signal Processing
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Design of Low Parasitic Motion Microgripper Based on Symmetrical Parallelogram Mechanism | Sensors and Actuators A : Physical
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Comprehensive Numerical Study Based on Topology Optimization for Cooling Plates Thermal Design of Battery Packs | Applied Thermal Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Assessing Resilience in Urban Systems Using Dynamic Multi Regional Input Output Model | Advances in Reliability, Safety and Security — Proceedings of the 34th European Safety and Reliability Conference
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Multi-Regional Urban Systems Vulnerability and Disaster Impact Analysis | Proceedings of the 2024 IEEE International Systems Conference (SYSCON 2024)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Optimal Power and Energy Management Control for Hybrid Fuel Cell-Fed Shipboard DC Microgrid | IEEE Transactions on Intelligent Transportation Systems
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Design and Mechanical Modeling of High-Magnification and Low-Parasitic Displacement Microgripper with Three-Stage Displacement Amplification | Mechanism and Machine Theory
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. High-Magnification Microgripper With Low Output Displacement Loss | Sensors and Actuators A : Physical
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Robust Real-Time Shipboard Energy Management System with Improved Adaptive Model Predictive Control | IEEE Access
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Design and Test a Pneumatically Actuated Microgripper Based on Structural Stiffness | Review of Scientific Instruments
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Lifecycle Cost Model Considering Both Component and System Burn-in for Operationally Unrepairable Systems | International Journal of Quality & Reliability Management
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. DC-Distributed Power System Modelling and Hardware-in-the-Loop (HIL) Evaluation of Fuel Cell-Powered Marine Vessel | IEEE Journal of Emerging and Selected Topics in Industrial Electronics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Data-Driven Propulsion Load Profile Prediction for All-Electric Ships | 2022 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. An Alternating Renewal Process to Model Constellation Availability | Advances in Space Research
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Vulnerability Analysis of Critical Infrastructure Network | International Journal of Critical Infrastructure Protection
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Topological Network and GIS Approach to Modeling Earthquake Risk of Infrastructure Systems : A Case Study in Japan | Applied Geography
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Optimal Design of Electro-Hydraulic Active Steering System for Intelligent Transportation Environment | Energy
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Network Topological Approach to Modeling Accident Causations and Characteristics: Analysis of Railway Incidents in Japan | Reliability Engineering and System Safety
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. On the Modelling of Fuel Cell-Fed Power System in Electrified Vessels | 2020 IEEE 21st Workshop on Control and Modeling for Power Electronics (COMPEL 2020)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Novel Self-Adaptive Hybrid Multi-Objective Meta-Heuristic for Reliability Design of Trusses with Simultaneous Topology, Shape and Sizing Optimisation Design Variables | Structural and Multidisciplinary Optimization
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Modelling Critical Infrastructure Network Interdependencies and Failure | International Journal of Critical Infrastructures
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Towards an Optimized Acceptance Test Plan for Micro and Nano Satellites | Proceedings of the 70th International Aeronautical Congress (IAC 2019)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Material Yield Strain Identification Using Energy Absorption | Journal of Strain Analysis for Engineering Design
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Modeling Infrastructure Interdependencies by Integrating Network and Fuzzy Set Theory | International Journal of Critical Infrastructure Protection
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Development of Frame Finite Element Model for Truss Structures with Semi-Rigid Connections | Engineering and Applied Science Research
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. An Application of Evolutionary System Identification Algorithm in Modelling of Energy Production System | Measurement
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Modeling of a Magneto-Rheological (MR) Damper Using Genetic Programming | Journal of Vibroengineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Analysing Impact on Critical Infrastructure Using Input-Output Interdependency Model : Case Studies | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. True Stress Measurement of Nuclear Fuel Rod Cladding Material Subjected to DSA Regime | Neural Computing and Applications
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Thermo-Mechanical Modeling of Metallic Alloys for Nuclear Engineering Applications | Measurement
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. System Identification: Survey on Modeling Methods and Models | Artificial Intelligence and Evolutionary Computations in Engineering Systems : Proceedings of ICAIECES 2016
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Gene Expression Programming in Nanotechnology Applications | Evolutionary Computation : Techniques and Applications
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Analytical Gradient-Based Optimization of Offshore Wind Turbine Substructures Under Fatigue and Extreme Loads | Marine Structures
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Novel Evolutionary Approach in Modeling Wear Depth of Laser Engineering Titanium Coatings | Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Constraint Handling in Probability Collectives using A Modified Feasibility-Based Rule | International Journal of Computational Science and Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Framework Based on Number of Basis Functions Complexity Measure in Investigation of the Power Characteristics of Direct Methanol Fuel Cell | Chemometrics and Intelligent Laboratory Systems
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Probability Collectives for Solving Discrete and Mixed Variable Problems | International Journal of Computer Aided Engineering and Technology
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Density Characteristics of Laser-Sintered Three-Dimensional Printing Parts Investigated by Using an Integrated Finite Element Analysis Based Evolutionary Algorithm Approach | Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Model Development Based on Evolutionary Framework for Condition Monitoring of a Lathe Machine | Measurement
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. An Ensemble Evolutionary Approach in Evaluation of Surface Finish Reduction of Vibratory Finishing Process | Engineering Computations
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A New Simulation Approach of Genetic Programming in Modelling of Soil Water Retention Property of Unsaturated Soil | Engineering Computations
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Optimization of Offshore Wind Turbine Support Structures Using an Analytical Gradient-Based Method | Energy Procedia
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Evolving Genetic Programming Models of Higher Generalization Ability in Modelling of Turning Process | Engineering Computations
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Application of Artificial Intelligence Technique for Modelling Elastic Properties of 2D Nanoscale Material | Molecular Simulation
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Investigation of Mechanical Strength of 2D Nanoscale Structures Using a Molecular Dynamics Based Computational Intelligence Approach | International Journal of Modern Physics B
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. An Integrated Computational Approach for Determining the Elastic Properties of Boron Nitride Nanotubes | International Journal of Mechanics and Materials in Design
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Multi-Criteria Probability Collectives | International Journal of Bio-Inspired Computation
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Stepwise Approach for the Evolution of Generalized Genetic Programming Model in Prediction of Surface Finish of the Turning Process | Advances in Engineering Software
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Molecular Dynamics Based Artificial Intelligence Approach for Characterizing Thermal Transport in Nanoscale Material | Thermochimica Acta
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. On the Study of Machining Characteristics of 2-D Nanoscale Material | Nanoscience and Nanotechnology Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Combined CI-MD Approach in Formulation of Engineering Moduli of Single Layer Graphene Sheet | Simulation Modelling Practice and Theory
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Estimation of Pore Water Pressure of Soil Using Genetic Programming | Geotechnical and Geological Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Computational Intelligence-Based Genetic Programming Approach for the Simulation of Soil Water Retention Curves | Transport in Porous Media
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Formulation of Bead Width Model of an SLM Prototype Using Modified Multi-Gene Genetic Programming Approach | International Journal of Advanced Manufacturing Technology
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Mathematical Modelling of Burr Height of the Drilling Process Using a Statistical Based Multi-Gene Genetic Programming Approach | International Journal of Advanced Manufacturing Technology
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. An Embedded Simulation Approach for Modeling the Thermal Conductivity of 2D Nanoscale Material | Simulation Modelling Practice and Theory
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Estimation of Mechanical Properties of Nanomaterials Using Artificial Intelligence Methods | Applied Physics A - Materials Science & Processing
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. An Integrated SRM-Multi-Gene Genetic Programming Approach for Prediction of Factor of Safety of 3-D Soil Nailed Slopes | Engineering Applications of Artificial Intelligence
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Hybrid M5 -Genetic Programming Approach for Ensuring Greater Trustworthiness of Prediction Ability in Modelling of FDM Process | Journal of Intelligent Manufacturing
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Offshore Wind Turbine Jacket Substructure: A Comparison Study Between Four-Legged and Three-Legged Designs | Journal of Ocean and Wind Energy
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Modified Multi-Gene Genetic Programming Approach for Modelling True Stress of Dynamic Strain Aging Regime of Austenitic Stainless Steel 304 | Meccanica
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Multi-Gene Genetic Programming Model for Estimating Stress-Dependent Soil Water Retention Curves | Computational Geosciences
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. State-of-the-Art in Empirical Modelling of Rapid Prototyping Processes | Rapid Prototyping Journal
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Measurement of Properties of Graphene Sheets Subjected to Drilling Operation Using Computer Simulation | Measurement
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Estimation of Factor of Safety of Rooted Slope Using an Evolutionary Approach | Ecological Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Performance Evaluation of Microbial Fuel Cell by Artificial Intelligence Methods | Expert Systems with Applications
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Predicting the Mechanical Characteristics of Hydrogen Functionalized Graphene Sheets Using Artificial Neural Network Approach | Journal of Nanostructure in Chemistry
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Aircraft Morphing Wing Design by Using Partial Topology Optimization | Structural and Multidisciplinary Optimization
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Classification-Driven Model Selection Approach of Genetic Programming in Modelling of Turning Process | International Journal of Advanced Manufacturing Technology
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Review of Empirical Modelling Techniques for Modelling of Turning Process | International Journal of Modelling, Identification and Control
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Comparison of Statistical and Machine Learning Methods in Modelling of Data with Multicollinearity | International Journal of Modelling, Identification and Control
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Identifying Vulnerabilities in Critical Infrastructures by Network Analysis | International Journal of Critical Infrastructures
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Solving Constrained Optimization Problems Using Probability Collectives and a Penalty Function Approach | International Journal of Computational Intelligence and Applications
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. A Probability Collectives Approach with a Feasibility-Based Rule for Constrained Optimization | Applied Computational Intelligence and Soft Computing
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Target Matching Problems and an Adaptive Constraint Strategy for Multiobjective Design Optimization Using Genetic Algorithms | Computers & Structures
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Design of 2-DOF Compliant Mechanisms to Form Grip-and-Move Manipulators for 2D Workspace | ASME Journal of Mechanical Design
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Probability Collectives : A Multi-Agent Approach for Solving Combinatorial Optimization Problems | Applied Soft Computing
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
+1. Design of Grip-and-Move Manipulators Using Symmetric Path Generating Compliant Mechanisms | ASME Journal of Mechanical Design
+
+    게시 페이지: <https://personal.ntu.edu.sg/mktai/>
+
 ## Nanyang Technological University — Tan Ming Jen
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 19건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 19건을 옮김(화면 문구 기준, 사람 검수 전). NTU 개인 홈페이지(www3.ntu.edu.sg/home/MMJTAN, Assoc Prof Tan Ming Jen 명시)에 1998–2005년 논문 19건만 있어 모두 복사함(오래된 페이지로 최근 연구는 반영 안 됨). 저자명은 도구 제한으로 빠짐.
+
+출처: <https://www3.ntu.edu.sg/home/MMJTAN>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00696>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Enhanced Superplasticity in Commercially Pure Titanium Alloy | Scripta Materialia, Vol. 52 (2005), pp651-655
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Thermal stability of single and multi-walled carbon nanotubes | Physical Review B, Vol.71, (2005), 075424 , 1-6
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Re-examination of 'Missing Strain' during Superplastic Deformation of AA7475 | Materials Sc. & Eng. A,Vol. 374 (2004), pp369-373
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Nanomechanics of single and multi-walled carbon nanotubes | Physical Review B, Vol.69, (2004) 115429,1-9
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Grain boundary Characterization in Superplastic Deformation of Al-Li Alloy Using Electron Backscattered Diffraction | Materials Science & Technology, Vol.20 (2004) pp173-180
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. A Study of the Strength of P/M Al and Composite During High Strain Rate Superplastic Deformation | Journal of Materials Science, Vol.38 (2003,) pp2505-2510
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Simulation of Superplastic Sheet Metal Forming for Cavity Sensitive Materials | ASME Journal of Engineering Materials and Technology, Vol.125(2003) pp256-259
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Two Novel Techniques for Forming Regularly Spaced Deep Recesses on Aluminium Sheet Panels | Materials Science Forum Vols 437-438 (2003), pp253-256
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Analysis of rectangular laminated composite plates via FSDT meshless method | International Journal of Mechanical Sciences, Vol. 44 (2002) pp 1275-1293
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Superplasticity in a rolled Mg-3 Al-1Zn alloy by two-stage deformation method | Scripta Materialia, Vol. 47 (2002) pp 101-106
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. High Strain Rate Superplasticity and Deformation Mechanisms of P/M 6061 AlSiCp Composites | Materials Science and Technology, Vol 18 No. 5 (2002) pp 581-585
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Mechanical design & Optimization of Capacitive micromachined switch | Sensors & Actuators A, Vol.93 (2001) pp 273-285
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Alpha Casing and Superplastic Behaviour of Ti-6Al-4V | ASME Journal of Engineering Materials and Technology, Vol.123 (2001) pp 144-147
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Inhomogeneous Cavity Distribution of Superplastically Deformed Al 7475 Alloy | Materials Science Forum, Vol.351-359 (2001) pp 333-338
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Superplastic Forming of Duplex Stainless Steel | Metallurgical Transactions, ASM,Vol.31A (Sept 2000) pp 2934-2396
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Application of superplastic forming and diffusion bonding to hollow engine blades | Journal of Materials Processing Technology Vol 99 (2000) pp 80-85
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Matrix Reinforcement Interaction in SiC/316L Stainless Steel Composite | Journal of Materials Science Letters, Vol 19 (2000) pp 613-615
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Nucleation Phenomenon in SiC Particulate Reinforced Magnesium Composite | Scripta Materialia, Vol.41(9)(1999) pp 967-971
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
+1. Powder Metal-Matrix Composites : Selection and Processing | Materials Sc. & Eng. A, Vol 244 (1998), pp 80-85
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/MMJTAN>
+
 ## Nanyang Technological University — Tay Yiwei, Daniel
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 9건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 9건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 학술지 논문 페이지(2021–2024)에서 저자 'Tay YWD'가 포함된 9건(3D 콘크리트 프린팅)의 제목을 추림. 2025년 페이지에는 해당 저자 논문 없음; 센터 소속 논문만 포함.
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+출처: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
 
 출처: <https://dr.ntu.edu.sg/entities/person/Yi-Wei-Daniel-Tay>
 
@@ -5171,13 +8037,49 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 출처: <https://dr.ntu.edu.sg/>
 
+1. Potential of carbon dioxide spraying on the properties of 3D concrete printed structures
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Sustainable Support Material for Overhang Printing in 3D Concrete Printing Technology
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. 3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Carbon capture and sequestration with in-situ CO2 and steam integrated 3D concrete printing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Exploring carbon sequestration potential through 3D concrete printing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Real Time Assessment of Smart Concrete Inspection with Piezoelectric Sensors
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Tailoring Light-Weight Aggregates for Concrete 3D Printing Applications
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Creating functionally graded concrete materials with varying 3D printing parameters
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Experimental measurement on the effects of recycled glass cullets as aggregates for construction 3D printing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
 ## Nanyang Technological University — Tran Anh Tuan
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Tran Group · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Tuan Tran 교수의 Tran Group 홈페이지(www3.ntu.edu.sg/home/ttran)는 확인했으나 논문 목록이나 그 링크가 없음; 다른 공식 목록도 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00438>
 
@@ -5189,23 +8091,81 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Upadrasta Ramamurty
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 12건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 12건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 논문 페이지(2022–2025)와 HP-NTU 디지털제조 공동연구소 Publications 페이지에서 저자에 Ramamurty가 포함된 12건을 추림. 센터 소속 논문만이라 실제 실적(수백 편)의 극히 일부임.
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+출처: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+출처: <https://ntu.edu.sg/hp-ntu-corp-lab/publications>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00754?ST_EMAILID=uram>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Tribological behavior of directed energy-deposited 316L stainless steel and its ceramic reinforced composite…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Process parameter optimisation for precision manufacturing of H13 tool steel via laser-based directed energy deposition
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Solidification in metal additive manufacturing: challenges, solutions, and opportunities
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Powder-size driven facile microstructure control in powder-fusion metal additive manufacturing processes
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Fracture behavior of PH15-5 stainless steel manufactured via directed energy deposition
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Part geometry-driven crystallographic texture control in a 3D-printed austenitic steel - a strategy for near-monocrystalline microstructure generation
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Development of hyaluronic acid-silica composites via in situ precipitation for improved penetration efficiency in fast-dissolving microneedle systems
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Fracture behavior of laser powder bed fusion fabricated Ti41Nb via in-situ alloying
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Tensile and fatigue properties of the binder jet printed and hot isostatically pressed 316L austenitic stainless steel | Materials Science and Engineering: A
+
+    게시 페이지: <https://ntu.edu.sg/hp-ntu-corp-lab/publications>
+
+1. Fatigue resistance of the binder jet printed 17-4 precipitation hardened martensitic stainless steel | Materials Science and Engineering: A
+
+    게시 페이지: <https://ntu.edu.sg/hp-ntu-corp-lab/publications>
+
+1. Microstructure and tensile properties of binder jet printed 17–4 precipitation hardened martensitic stainless steel | Materials Science and Engineering: A
+
+    게시 페이지: <https://ntu.edu.sg/hp-ntu-corp-lab/publications>
+
+1. Fatigue strength of additively manufactured 316L austenitic stainless steel | Acta Materialia
+
+    게시 페이지: <https://ntu.edu.sg/hp-ntu-corp-lab/publications>
+
 ## Nanyang Technological University — Vidya Badrinarayanan
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 검색으로 NTU 공식 프로필·연구실 페이지를 찾지 못함(비공식 집계 사이트만 존재); DR-NTU는 불러오지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp02487>
 
@@ -5215,9 +8175,9 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. NTU 에너지연구소(ERI@N) 프로필에서 신원(MAE 부교수, 지속가능 건축환경 클러스터 디렉터)은 확인했지만 논문 목록은 없고, 다른 공식 목록도 찾지 못함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00637>
 
@@ -5225,43 +8185,751 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Wang Yifan
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Robotic Materials Group · 논문·원고 76건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 76건을 옮김(화면 문구 기준, 사람 검수 전). NTU 로봇연구센터 그룹 페이지에서 Wang Yifan 교수의 Robotic Materials Group 사이트(yifanwangntu.com)를 확인하고 Publications 페이지 전체(76건, 2010–2026)를 복사함. 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.
+
+출처: <https://www.yifanwangntu.com/publications>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01291>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Suture-Inspired Interlocking Metamaterials for Energy-Efficient Morphing. | Advanced Functional Materials, e78343 (2026)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Transition of snap-through and snap-back bistability in curvature-discontinuous thin shells. | Journal of the Mechanics and Physics of Solids, 106782 (2026)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Programming fracture resistance in metamaterials via elastic instabilities. | Nature 655, 1167–1173 (2026)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Muscle coactivation-inspired stiffness-driven control strategy for antagonistic soft robots. | Science Advances 12, eaeg3346 (2026)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Rate dependence in granular matter with application to tunable metamaterials. | Matter, 9(3), (2026)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Cellular materials with tunable bistability integrating prominent soft and stiff properties. | Materials Horizons. 13, 3001-3012 (2026)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. A Simplified Convolutional Block Attention Module for Robust Hand Gesture Recognition with High Density Surface Electromyography. | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), 1–7 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. 3D Printed Hydrogels for Soft Robotic Applications. | Journal of Polymer Materials 42(2), 277–305 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Dual-bond fracture metamaterials with full-field extrinsic toughening. | Nature Communications, 16(1), 6891 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. 3D printing of electrostatic actuation and adhesion devices: future opportunities and challenges. | Journal of Applied Physics, 138(9) (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Robotic materials with bioinspired microstructures for high sensitivity and fast actuation. | Advanced Science, e09739 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Self-locking multistable metamaterials with programmable mechanical properties and static non-reciprocity. | Advanced Functional Materials, e07732 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Lace 3D printing deployable mechanical metamaterials. | Virtual and Physical Prototyping, 20(1), e2590577 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Thermally responsive multistable metanet with enhanced energy absorption capacity. | Advanced Functional Materials, e10749 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Flexible multichannel muscle impedance sensors for collaborative human-machine interfaces. | Science Advances, 11(26) eadv3359 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Thermally responsive architected actuators with programmable shape morphing and tunable stiffness. | Advanced Intelligent Systems, 2500123 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. 3D printable supramolecular Viologen-Cationic Polyurethane ionotronics for multimodal sensing and displays. | Small, 21(20) 2412798 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Negative-pressure soft pneumatic actuators enabled by asymmetrically distributed bending units. | Extreme Mechanics Letters, 102340 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Direct ink writing of coaxial electrostatic fibers with customizable cross-sections and functional properties. | Additive Manufacturing, 100, 104679 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Bioelectronic sensors for neuromuscular perception in human-machine interfaces. | Advanced Robotics Research, 202500047 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Multilayer assembly of dielectric actuators based on a reversibly crosslinkable silicone elastomer. | Advanced Functional Materials, e09974 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. 3D auxetic metamaterials with tunable multistable mechanical properties. | Mechanics of Materials, 201, 105217 (2025). Editor Invited Article.
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Corrugated sheets with loading-position-dependent bistability. | Journal of the Mechanics and Physics of Solids, 106042 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Versatile adhesive skin enhances robotic interactions with the environment. | Science Advances 11 (3), eadt4765 (2025)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. New frontiers in acoustic and elastic metamaterials and metasurfaces. | APL Materials 12(12), 120401 (2024). Editorial.
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. MMG-based real-time wrist tremor detection for exoskeleton integration. | IEEE International Conference on Cyborg and Bionic Systems (CBS), 154–159 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Tunable stiffness glove for tremor suppression based on 3D printed structured fabrics. | IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 10543–10549 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Self-contact snapping metamaterial for tensile energy dissipation. | Materials Horizons 11, 6352–6360 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Fibrillar adhesives with unprecedented adhesion strength, switchability and scalability. | National Science Review 11(10), nwae106 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Granular metamaterials with dynamic bond reconfiguration. | Science Advances, 10(49), eadq7933 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Nucleobase-driven wearable ionogel electronics for long-term human motion detection and electrophysiological signal monitoring. | Advanced Functional Materials, 2412244 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Superior fracture resistance and topology-induced intrinsic toughening mechanism in 3D shell-based lattice metamaterials. | Science Advances, 10(35), eadq2664 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Design and modeling of a programmable morphing structure with variable stiffness capability. | International Journal of Mechanical Sciences, 109699 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Multistable soft robots assembled from bistable auxetic building blocks. | Advanced Intelligent Systems, 2400529 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Scale-inspired programmable robotic structures with concurrent shape morphing and stiffness variation. | Science Robotics, 9(92), eadl0307 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. 3D printed silk-fibroin-based hydrogels with tunable adhesion and stretchability for wearable sensing. | Advanced Functional Materials, 2404451 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Active fabrics with controllable stiffness for robotic assistive interfaces. | Advanced Materials, 2404502 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Electrochemical pneumatic battery for untethered robotics. | Device, 2 (9), 100460 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Negative refraction of elastic waves in two-dimensional inertial amplification metamaterials. | International Journal of Mechanical Sciences, 209325 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Pneumatic back exoskeleton for lifting posture detection and correction. | IEEE International Conference on Robotics and Automation (ICRA), 17594-17500 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Ultrastiff metamaterials generated through a multilayer strategy and topology optimization. | Nature Communications, 15, 1 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Tunable mechanics of architectured composites from particle assemblies. | Extreme Mechanics Letters, 67, 102121 (2024). Featured in the cover!
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Elasticity-controlled jamming criticality in soft composite solids. | Nature Communications, 15(1), 1691 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Hierarchical tessellation enables programmable morphing matter. | Matter, 7(2), 603-619 (2024)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Multifunctional conductive double-network hydrogel sensors for multiscale motion detection and temperature monitoring. | ACS Applied Materials & Interfaces, 15(51), 59854-59865 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Touchless artificial perception beyond fingertip probing. | ACS Nano, 17(21) (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Morphing matter: from mechanical properties to robotic applications. | Soft Science, 3(4), 38 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. High-efficiency single-droplet energy harvester for self-sustainable environmental intelligent networks. | Advanced Energy Materials, 2302858 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Programmable and Variable-Stiffness Robotic Skins for Pneumatic Actuation. | Advanced Intelligent Systems, 2300285 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Musculoskeletal Model Construction of Deep Squat Using Low-Cost Inertial Measurement Units. | IEEE/ASME (AIM) International Conference on Advanced Intelligent Mechatronics, link (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Dynamics of time-modulated, nonlinear phononic lattices. | Physical Review E, 107, 034211 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Additively manufactured dual-faced structured fabric for shape-adaptive protection. | Advanced Science, 10, 21, 2301567 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Jamming enabled variable stiffness wrist exoskeleton for tremor suppression. | IEEE Robotics and Automation Letters, 8, 6, 3693-3700 (2023). Presented at IROS 2023.
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. A palm-shape variable-stiffness gripper based on 3D-printed fabric jamming. | IEEE Robotics and Automation Letters, 8, 6, 3238-3245 (2023). Presented at IROS 2023.
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Measuring a soft resistive strain sensor array by solving the resistor network inverse problem. | IEEE-RAS International Conference on Soft Robotics (RoboSoft), link (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. A dual-responsive artificial skin for tactile and touchless interfaces. | Small, 19, 21, 2206830 (2023). Featured on the back cover.
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Modified polymer 3D printing enables the formation of functionalized micro-metallic architectures. | Additive Manufacturing, 61, 103317 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Self-sensing robotic structures from architected particle assemblies. | Advanced Intelligent Systems, 5(1), 2200250 (2023)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Structured fabrics with tunable mechanical properties. | Nature, 596, 238-243 (2021).
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Nonlinear localized modes in two-dimensional hexagonally-packed magnetic lattices. | New Journal of Physics, 23, 043008 (2021)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Parametric oscillation of electromagnetic waves in momentum band gaps of a spatiotemporal crystal. | Photonics Research, 9, 2, 142-150 (2021)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Architected lattices with adaptive energy absorption. | Extreme Mechanics Letters, 33, 100557 (2019)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Tuning of surface-acoustic-wave dispersion via magnetically modulated contact resonances. | Physical Review Applied, 11, 044057 (2019)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Observation of nonreciprocal wave propagation in a dynamic phononic lattice. | Physical Review Letters, 121, 194301 (2018)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Conforming nanoparticle sheets to surfaces with Gaussian curvature. | Soft Matter, 14, 9107 (2018)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Modeling and Measuring Viscoelasticity with Dynamic Atomic Force Microscopy. | Physical Review Applied, 10, 024017 (2018)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Thermomechanical Response of Self-Assembled Nanoparticle Membranes. | ACS Nano, 11, 8026 (2017)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Soft, Ultrathin Frameworks Nonlinearly Organized in Tandem for Reversible and Pluripotent Wetting on Topographic Surfaces. | Advanced Materials, 29, 1605078 (2017)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Non-affine bending mode of thin cylindrical tubes. | arXiv: 1603.01808 (2016). Preprint.
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Subnanometre Ligand-shell Asymmetry Leads to Janus-like Nanoparticle Membranes. | Nature Materials, 14, 912-917 (2015)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Strong Resistance to Bending Observed for Nanoparticle Membranes. | Nano Letters, 15, 6732-6737 (2015)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Mechanical Properties of Self-Assembled Nanoparticle Membranes: Stretching and Bending. | Faraday Discussions, 181, 325-338 (2015)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Properties of Self-Assembled Nanostructures: General Discussion. | Faraday Discussions, 181, 365-381 (2015)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Fracture and Failure of Nanoparticle Monolayers and Multilayers. | Nano Letters, 14, 826-830 (2014)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Stretch-induced Stiffness Enhancement of Graphene Grown by Chemical Vapor Deposition. | ACS Nano, 7(2), 1171-1177 (2013)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
+1. Ion Irradiation Induced Structural and Electrical Transition in Graphene. | The Journal of Chemical Physics, 133, 234703 (2010)
+
+    게시 페이지: <https://www.yifanwangntu.com/publications>
+
 ## Nanyang Technological University — Wong Teck Neng
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 논문 페이지(2022–2025)에서 저자 'Wong TN'이 포함된 20건(3D 콘크리트 프린팅·금속 AM 열교환)을 추림. 이름 약칭 매칭이라 동명이인 가능성은 낮지만 완전히 배제되진 않으며, 센터 소속 논문만 포함.
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+출처: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00661>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Investigate mechanisms of different printing parameters on the mechanical anisotropy of 3D concrete printing elements…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Sustainable Support Material for Overhang Printing in 3D Concrete Printing Technology
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Metal additively manufactured air-cooled condenser for enhanced thermohydraulic performance
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Determine the effects of pore properties on the mechanical performances of 3D concrete printing units with experimental and numerical methods
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. 3D Cementitious composites printing with pretreated recycled crumb rubber: mechanical and acoustic insulation properties
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Evaluation of 3D robotic spray parameters on the performance of the developed sensing functional cementitious coating
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Three-dimensional topology-optimized structures for enhanced low-temperature thermal energy storage
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Axial performances of the steel rebar reinforced column confined by the steel cable reinforced 3D concrete printing permanent formwork
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Development of robotic sprayable self-sensing cementitious material for smart structural health monitoring
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Substitution of cement by marine clay in spray-based 3D concrete printing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. MgO/fluid catalytic cracking (FCC) ash blends for 3D printing on vertical surfaces
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Effect of Nanostructured Silica Additives on the Extrusion-Based 3D Concrete Printing Application
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Comprehensive investigations on the relationship between the 3D concrete printing failure criterion and properties of fresh-state cementitious materials
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Improving Homogeneity of 3D-Printed Cementitious Material Distribution for Radial Toolpath
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Tailoring Light-Weight Aggregates for Concrete 3D Printing Applications
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Development of a Functional Cementitious Mixture with Expanded Graphite for Automated Spray Construction
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Experimental investigation of a topology-optimized phase change heat sink optimized for natural convection
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Tunable and Robust Nanostructuring for Multifunctional Metal Additively Manufactured Interfaces
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Ultrascalable Surface Structuring Strategy of Metal Additively Manufactured Materials for Enhanced Condensation
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Experimental Study of Flow Boiling and Condensation in Tubes with Pin-Fin and Metallic Foam Structures
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
 ## Nanyang Technological University — Chen Chun-Hsien
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 78건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T13:54:12.296Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위:  / Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported. / 
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 78건을 옮김(화면 문구 기준, 사람 검수 전). NTU personal 홈페이지(personal.ntu.edu.sg/mchchen, Assoc Prof Chen Chun-Hsien, MAE)에서 저널 44편·학회 34편을 복사함. 목록이 2010년까지만 갱신된 오래된 페이지이며, 항목은 필드별(저자|제목|게재지)로 추출해 이어 붙인 것.
+
+출처: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T. and C.-H. Chen, "Customer Needs as Moving Targets of Product Development: A Review", International Journal of Advanced Manufacturing Technology, 2010. (in press)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T. and C.-H. Chen, "Management and Forecast of Dynamic Customer Needs: An Artificial Immune and Neural System Approach", Advanced Engineering Informatics, Vol. 24, No. 1, pp. 96-106 (2010)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T., C.-H. Chen and K.F. Leong, "A Heuristic-based Approach to Conceptual Design", Research in Engineering Design, Vol. 20, No. 2, pp. 97-116 (2009)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, W. Chang, "An Investigation into Sustainable Product Conceptualization Using a Design Knowledge Hierarchy and Hopfield Network", Computers and Industrial Engineering, Vol. 56, No. 4, pp. 1617-1626 (2009)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, D.F. Chang and Y.T. Chong, "A Stakeholder-oriented Innovative Product Conceptualization Strategy Based on Fuzzy Integrals", Advanced Engineering Informatics, Vol. 23, No. 2, pp. 201-209 (2009)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T., C.-H. Chen and K.F. Leong, "Human-Centric Product Conceptualization Using a Design Space Framework", Advanced Engineering Informatics, Vol. 23, No. 2, pp. 149-156 (2009)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, Y. Huang, W. Mi, "A Data Mining Approach for Product Conceptualization in a Web-based Architecture", Computers in Industry, Vol. 60, No. 1, pp. 21-34 (2009)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., W. Yan and K. Chen, "A Supply-Chain-Oriented Business Process Reengineering Strategy for On-Demand New Product Development", International Journal of Computer Applications in Technology, Vol. 32, No. 4, pp. 298-311 (2008)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chang, D.F., W. Yan, C.-H. Chen and Z.H. Jiang, "A Berth Allocation Strategy Using Heuristics Algorithm and Simulation Optimization", International Journal of Computer Applications in Technology, Vol. 32, No. 4, pp. 272-281 (2008)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H. and Z.M. Rao, "MRM: A matrix representation and mapping approach for knowledge acquisition", Knowledge-Based Systems, Vol. 21, No. 4, pp. 284-293 (2008)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H. and W. Yan, "An In-process Customer Utility Prediction System for Product Conceptualisation", Expert Systems with Applications, Vol. 34, No. 4, pp. 2555-2567 (2008)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, Y. Huang, W. Mi, "An Integration of Bidding-oriented Product Conceptualization and Supply Chain Formation", Computers in Industry, Vol. 59, No. 2-3, pp. 128-144 (2008)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Shieh, M.-D., W. Yan, C.-H. Chen, "Soliciting Customer Requirements for Product Redesign Based on Picture Sorts and ART2 Neural Network", Expert Systems with Applications, Vol. 34, No. 1, pp. 194-204 (2008)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Lin, M.-C., K. Chen, W.-C. Chang, C.-H. Chen, "A DSM-based Project Scheduling System for Collaborative Product Development", International Journal of Simulation and Process Modelling, Vol. 3, No. 4, pp. 183-194 (2007)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., Y.T. Chong and W. Yan, "Recent Patents of Product Design Technologies", Recent Patents on Engineering, Vol. 1, No. 2, pp. 195-202 (2007)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, "Identification of Different Demographical Customer Preferences for Product Conceptualization", Journal of Engineering Design, Vol. 18, No. 1, pp. 39-54 (2007)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, M.-D. Shieh, "Product Concept Generation and Selection Using Sorting Technique and Fuzzy c-means Algorithm", Computers and Industrial Engineering, Vol. 50, No. 3, pp. 273-285 (2006)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiao, J. and C.-H. Chen, "Customer Requirement Management in Product Development: A Review of Research Issues", Concurrent Engineering: Research and Applications, Vol. 14, No. 3, pp. 173-185 (2006)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., M.C. Pritchard, C.-H. Chen, L.P. Khoo, "A Strategy for Integrating Product Conceptualization and Bid Preparation", International Journal of Advanced Manufacturing Technology, Vol. 29, No. 5, pp. 616-628 (2006)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "An Investigation into Affective Design Using Sorting Technique and Kohonen Self-Organising Map", Advances in Engineering Software, Vol. 37, No. 5, pp. 334-349 (2006)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., M.C. Pritchard, C.-H. Chen, L.P. Khoo, "A Study of Bidding-oriented Collaborative Product Conceptualization", International Journal of Computer Integrated Manufacturing, Vol. 19, No. 2, pp. 161-177 (2006)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W, C.-H. Chen, L.P. Khoo, "CREAMS - a Customer Requirements Elicitation and Management System for Product Conceptualization", International Journal of Product Development, Vol. 2, No. 4, pp. 303-320 (2005)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W, C.-H. Chen, L.P. Khoo, "A Web-enabled Product Definition and Customisation System for Product Conceptualisation", Expert Systems, Vol. 22, No. 5, pp. 241-253 (2005)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "PDCS – a Product Definition and Customisation System for Product Concept Development", Expert Systems with Applications, Vol. 28, No. 3, pp. 591-602 (2005)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., L.P. Khoo, C.-H. Chen, "A QFD-enabled Product Conceptualisation Approach via Design Knowledge Hierarchy and RCE Neural Network", Knowledge-Based Systems, Vol. 18, No. 6, pp. 279-293 (2005)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiang, Q. and C.-H. Chen, "A Multi-Dimensional Fuzzy Decision Support Strategy", Decision Support Systems, Vol. 38, No. 4, pp. 591-598 (2005)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, L.M. Jiao, "Information Deduction Approach through Quality Function Deployment for the Quantification of the Dependency between Design Tasks", International Journal of Production Research, Vol. 42, No. 21, pp. 4623-4637 (2004)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiao, L.M., L.P. Khoo, C.-H. Chen, "An Intelligent Concurrent Design Task Planner for Manufacturing Systems", International Journal of Advanced Manufacturing Technology, Vol. 23, No. 9-10, pp. 672-681 (2004)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Khoo, L.P., C.-H. Chen, L.M. Jiao, "A Dynamic Fuzzy Decision Support Scheme for Concurrent Design Planning", Concurrent Engineering: Research and Applications, Vol. 11, No. 4, pp. 279-288 (2003)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "Evaluation of Multicultural Factors from Elicited Customer Requirements for New Product Development", Research in Engineering Design, Vol. 14, No. 3, pp. 119-130 (2003)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiang, Q., C.-H. Chen, L.P. Khoo, "Analytical Algorithm of Inductive Field for Realizing a Smart Eddy Current NDT System", Engineering Computations: International Journal for Computer-Aided Engineering and Software, Vol. 20, No. 7, pp. 835-854 (2003)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Xiong, M.H., S.B. Tor, L.P. Khoo and C.-H. Chen, "A Web-enhanced Dynamic BOM-based Available-To-Promise System", International Journal of Production Economics, Vol. 84, No. 2, pp. 133-147 (2003)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiang, Q. and C.-H. Chen, "A Numerical Algorithm of Fuzzy Reliability", Reliability Engineering and System Safety, Vol. 80, No. 3, pp. 299-307 (2003)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., S.F. Ling, W. Chen, "Project Scheduling for Collaborative Product Development Using DSM", International Journal of Project Management, Vol. 21, No. 4, pp. 291-299 (2003)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "A Strategy for Acquiring Customer Requirement Patterns using Laddering Technique and ART2 Neural Network", Advanced Engineering Informatics, Vol. 16, No. 3, pp. 229-240 (2002)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "Web-enabled Customer-oriented Product Concept Formation via Laddering Technique and Kohonen Association", Concurrent Engineering: Research and Applications, Vol. 10, No. 4, pp. 299-310 (2002)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Qiu, S.L., S.C. Fok, C.-H. Chen, S. Xu, "Conceptual Design Using Evolutionary Strategy", International Journal of Advanced Manufacturing Technology, Vol. 20, No. 9, pp. 683-691 (2002)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Khoo, L.P., C.-H. Chen, W. Yan, "An Investigation on a Prototype Customer-Oriented Information System for Product Concept Development", Computers in Industry, Vol. 49, No. 2, pp. 157-174 (2002)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., T. Wu, L.G. Occeña, "Knowledge Organisation of Product Design Blackboard Systems via Graph Decomposition", Knowledge-Based Systems, Vol. 15, No. 7, pp. 423-435 (2002)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, "An Integrated Approach to the Elicitation of Customer Requirements for Product Design Using Picture Sorts and Fuzzy Evaluation", AI EDAM, Vol. 16, No. 2, pp. 59-71 (2002)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, "A Radial Basis Function Neural Network Multicultural Factors Evaluation Engine for Product Concept Development", Expert Systems, Vol. 18, No. 5, pp. 219-232 (2001)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Khoo, L. P. and C.-H. Chen, "Integration of Response Surface Methodology with Genetic Algorithms", International Journal of Advanced Manufacturing Technology, Vol. 18, No. 7, pp. 483-489 (2001)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.G. Occeña, S.C. Fok, "CONDENSE – a Concurrent Design Evaluation System for Product Design", International Journal of Production Research, Vol. 39, No. 3, pp. 413-433 (2001)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H. and L.G. Occeña, "Knowledge Decomposition for a Product Design Blackboard Expert System", Artificial Intelligence in Engineering, Vol. 14, No. 1, pp. 71-82 (2000)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chang, W. and C.-H. Chen, "Iterative Design Analyzer (IDA): a Mathematical Model for Design Iteration Analysis", Proc. of the 10th Asia-Pacific Industrial Engineering and Management Systems Conference, APIEMS-2009, pp. 1675-1685, Kitakyushu, Japan, December 14-16, 2009.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., M.-C. Lin, Y.-Y. Tai, Y.T. Chong, W. Yan, "Product Concept Innovation Using Fuzzy Integral", Proc. of the 2009 International Conference on Planning and Design, 14p., Tainan, Taiwan, May 25-29, 2009.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T. and C.-H. Chen, "An Investigation into Dynamic Customer Requirement Using Computational Intelligence", Proc. of the 11th International Conference on Enterprise Information Systems, ICEIS 2009, Vol. AIDSS, pp. 113-117, Milan, Italy, May 6-10, 2009.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, K. Chen, J.H. Pang, Y. Huang, "Consumer-oriented Product Form Creation via Kansei Engineering", Proc. of the International Symposium for Emotion and Sensibility 2008 – Emotion Research in Practice, pp. 184-191, KAIST, Daejeon, South Korea, June 27-28, 2008.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Rao, Z.M. and C.-H. Chen, "A Knowledge Sorting and Matrix Representation Approach for Developing Product Design Systems", Proc. of the 11th International Conference on Knowledge-Based Intelligent Information & Engineering Systems/17th Italian Workshop on Neural Networks, pp.262-269, Vietri sul Mare, Italy, September 12-14, 2007.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Pritchard, M.C., A.P. Soma, C.-H. Chen, "A Streamlined Design for Quality Tool for Product Embodiment", Proc. of the 7th Asia-Pacific Industrial Engineering and Management Systems Conference, APIEMS-2006, pp. 658-669, Bangkok, Thailand, December 17-20, 2006.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H. and W. Yan, "An in-Process Customer Utility Prediction Approach for Product Concept Development", Proc. of the 11th Annual International Conference on Industrial Engineering Theory, Applications & Practice, Nagoya, Japan, October 24-27, 2006.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Rao, Z.M. and C.-H. Chen, "A Feature-based Case Retrieval Approach for Conceptual Design Evolution", Proc. of the 36th CIE Conference on Computers & Industrial Engineering, pp. 2989-2997, Taipei, Taiwan, June 20-23, 2006.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Rao, Z.M. and C.-H. Chen, "A CBR-based Design Evolution Approach for New Product Development", Proc. of the International Design Congress – IASDR 2005 (2005idc), 10p, Yunlin, Taiwan, November 1-4, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, "A Product Definition and Customization Approach for Product Conceptualization", Proc. of the International Design Congress – IASDR 2005 (2005idc), 10p, Yunlin, Taiwan, November 1-4, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T., C.-H. Chen, K.F. Leong, "A Heuristic-based Approach to Customer-driven Conceptual Design", Proc. of the International Design Congress – IASDR 2005 (2005idc), 14p, Yunlin, Taiwan, November 1-4, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chong, Y.T. and C.-H. Chen, "A Design Space Framework for Modeling Customer-driven Conceptual Design", Proc. of the 2005 Pan-Pacific Vocational Design Conference – Design Nexus, pp. 63-75, Yunlin, Taiwan, 29 October 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Rao, Z.M. and C.-H. Chen, "A Feature-based CBR Approach for Product Concept Development", Proc. of the 2005 Pan-Pacific Vocational Design Conference – Design Nexus, pp. 31-40, Yunlin, Taiwan, 29 October 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Rao, Z.M. and C.-H. Chen, "A Matrix Representation and Mapping Approach to Knowledge Acquisition for Product Design", Proc. of the 9th International Conference on Knowledge-Based Intelligent Information & Engineering Systems, pp.311-317, Melbourne, Australia, September 14-16, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chang, W, C.K. Koh, C.-H. Chen, "Injury Incidence and Footwear Satisfaction of Male Competitive Ballroom Dancers", Proc. of the 20th Congress of the International Society of Biomechanics and 29th Annual Meeting of the American Society of Biomechanics, p. 547, Cleveland, USA, July 31-August 5, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., W. Yan, L.P. Khoo, "A Product Definition and Customisation System for Product Conceptualisation", Proc. of the 18th International Conference on Production Research (ICPR-18), 6p., Fisciano (SA), Italy, July 31-August 4, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., W. Yan, L.P. Khoo, "Detecting Multicultural Customer Differences for Product Conceptualization", Proc. of the 2005 International Conference on Planning and Design, pp. 89-98, Tainan, Taiwan, May 14-15, 2005.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, L.M. Jiao, "An Information Deduction Approach for Quantifying the Dependency Between Design Tasks", Proc. of the 5th Asia-Pacific Industrial Engineering and Management Systems Conference, APIEMS-2004, pp. 31.6.1-31.6.14, Gold Coast, Australia, December 12-15, 2004.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, M.C. Pritchard, S.J. Passey, "A Collaborative Product Conceptualization Strategy for Bid Preparation", Proc. of the 5th Asia-Pacific Industrial Engineering and Management Systems Conference, APIEMS-2004, pp. 8.1.1-8.1.16, Gold Coast, Australia, December 12-15, 2004.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, M.C. Pritchard, S.J. Passey, "Customer-Oriented Product Conceptualization in a Collaborative Bidding Process", Proceedings of the 11th ISPE International Conference on Concurrent Engineering, CE2004, pp. 1141-1146, Beijing, China, July 26-30, 2004.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "QFD-Based Product Conceptualization via Design Knowledge Hierarchy and RCE Neural Network", Proc. of the 2003 International Conference on Planning and Design, 10 p., Tainan, Taiwan, November 8-10, 2003.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "An Affective Design System for Product Conceptualization via Sorting Technique and Kohonen Self-organizing Map", Proc. of the 6th Asian Design International Conference (Journal of the Asian Design International Conference, Vol. 1), 10 p., Tsukuba, Japan, October 14-17, 2003.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "A Web-Based Customer-Oriented Product Concept Formation System", Proc. of the 4th Asia-Pacific Conference on Industrial Engineering and Management Systems, APIEMS-2002, pp. 879-882, Taipei, Taiwan, December 18-20, 2002.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "A Customer-oriented Strategy in Product Conceptualization Based on Laddering Technique and ART2 Neural Network", Proc. of the 6th International Conference on Engineering Design and Automation, EDA-2002, pp. 290-295, Maui, Hawaii, USA, August 4-7, 2002.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiao, L.M., C.-H. Chen, L.P. Khoo, C. Li, "An Analytical Model for Design Iterations in an Integrated Manufacturing Environment", Proc. of the 6th International Conference on Engineering Design and Automation, EDA-2002, pp. 410-415, Maui, Hawaii, USA, August 4-7, 2002.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Jiao, L.M., C.-H. Chen, L.P. Khoo, "A Model-based Framework for Managing Iterative Product Development Project", Proc. of the 5th International Conference of The International Research Network on Organizing by Projects, IRNOP V, 15 p., Renesse, Netherlands, May 2002.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Qiu, S.L., S.C. Fok, C.-H. Chen, "Conceptual Design Evaluation under Fuzzy & Uncertain Environment", Proc. of the International Conference on Computational Intelligence, Robotics and Autonomous Systems (CIRAS'2001), pp. 148-152, Singapore, November 28-30, 2001.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Yan, W., C.-H. Chen, L.P. Khoo, S.L. Qiu, "A Customer-Driven Product Concept Development Strategy for Product Design", Proc. of the 5th International Conference on Engineering Design and Automation, EDA-2001, pp. 535-540, Las Vegas, USA, August 5-8, 2001.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Qiu, S.L., S.C. Fok, C.-H. Chen, "Web-Based Collaborative Design Evaluation Using DAI Technology", Proc. of the 5th International Conference on Engineering Design and Automation, EDA-2001, pp. 547-552, Las Vegas, USA, August 5-8, 2001.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "Multicultural Factors Evaluation on Elicited Customer Requirements for Product Concept Development", Proc. of the 16th International Conference on Production Research (ICPR-16), 15 p., Prague, Czech, July 2001.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., L.P. Khoo, W. Yan, "An Investigation to the Elicitation of Customer Requirements Using Sorting Techniques and Fuzzy Evaluation", Proc. of the 6th Asia Pacific Management Conference, pp. 45-55, Tainan, Taiwan, November 2000.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, W., C.-H. Chen, and S.F. Ling, "Project Management in a Global Collaborated Product Development Environment Using DSM", Proc. of the 4th International Conference on Engineering Design and Automation, EDA-2000, pp. 797-802, Orlando, USA, July 2000.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Shi, W.W., M.-C. Lin, C.-H. Chen, "Global Collaborated Concurrent Product Concept Generation under a Virtual Design Environment", Proc. of the 4th International Conference on Engineering Design and Automation, EDA-2000, pp. 803-808, Orlando, USA, July 2000.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
+
+1. Chen, C.-H., T. Wu, and L.G. Occeña, "Linguistic Evaluation with Blackboard Architecture for Generating Product Design Specification", Proc. of the 5th International Conference on Computer Integrated Manufacturing, ICCIM 2000, pp.1096-1106, Singapore, March 2000.
+
+    게시 페이지: <https://personal.ntu.edu.sg/mchchen>
 
 ## Nanyang Technological University — Wu Mao See
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 검색으로 공식 개인·연구실 페이지를 찾지 못함. SC3DP 논문 페이지의 'Wu MS' 저자 항목 1건은 동일인 여부를 확인할 수 없어 넣지 않음.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01079>
 
@@ -5271,9 +8939,9 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공식 개인·연구실 페이지를 찾지 못함(비공식 집계 사이트만 존재). SC3DP 논문 페이지의 'Xiao Z' 항목은 연구 분야(금속 AM)가 달라 동일인으로 보기 어려워 제외함.
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00819>
 
@@ -5281,15 +8949,33 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Xie Ming
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Humanoid Robotics & AI Group · 논문·원고 4건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 4건을 옮김(화면 문구 기준, 사람 검수 전). NTU 로봇연구센터(RRC) 공식 Publications 페이지에 Xie Ming 교수 이름으로 실린 저서 4권(2003–2010)만 확인해 기록함. 학술지 논문 목록은 공식 사이트에서 찾지 못함(그룹 페이지·외부 링크 모두 목록 없음).
+
+출처: <https://www.ntu.edu.sg/rrc/publications>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00965>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
+
+1. Natural Language Understanding by Robots | LAP LAMBERT Academic Publishing Co.
+
+    게시 페이지: <https://www.ntu.edu.sg/rrc/publications>
+
+1. Intelligent Robotics and Applications | Springer-Verlag Publishing Co.
+
+    게시 페이지: <https://www.ntu.edu.sg/rrc/publications>
+
+1. The Advances in Climbing and Walking Robots | World Scientific Publishing Co.
+
+    게시 페이지: <https://www.ntu.edu.sg/rrc/publications>
+
+1. The Fundamentals of Robotics: Linking Perception to Action | World Scientific Publishing Co.
+
+    게시 페이지: <https://www.ntu.edu.sg/rrc/publications>
 
 ## Nanyang Technological University — Xue Nan
 
@@ -5371,99 +9057,1767 @@ Artificial Intelligence in Medicine Group · 논문·원고 17건 · 기타 성�
 
 ## Nanyang Technological University — Yang Chun, Charles
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 142건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 142건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(personal.ntu.edu.sg/mcyang, Chun Yang) 논문 목록 224건 중 최근 150건(2019–2007)을 복사함. 목록은 2019년까지만 갱신돼 있고, 도구 제한으로 저자명 없이 연도·제목·게재지만 기록함.
+
+출처: <https://personal.ntu.edu.sg/mcyang/publications.html>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00303>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Microfluidics-based fundamental characterization of external concentration polarization in forward osmosis | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Thermal analysis of conjugated cooling configurations using phase change material and liquid cooling techniques for a battery module | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Triple Condensate Halo from a Single Water Droplet Impacting upon a Cold Surface | Applied Physics Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Scaled-up Inertial Microfluidics: Retention System for Microcarrier-based Suspension Cultures | Biotechnology Journal
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Breakup of ultra-thin liquid films on vertical fiber enhanced by Marangoni effect | Chemical Engineering Science
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Transient Characteristics of Electric Double Layer Charging and The Associated Induced-Charge Electrokinetic Flow | Physics of Fluids
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Foreword to Special Issue on Micro/Nanoscale Heat and Mass Transfer-Part II | Journal of Heat Transfer – Transactions of the ASME
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Inertial-Based Filtration Method for Removal of Microcarriers from Mesenchymal Stem Cell Suspensions | Scientific Reports
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Wetting transition of sessile and condensate droplets on copper-based superhydrophobic surface | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Comparison of direct numerical simulation with volume-averaged method on composite phase change materials for thermal energy storage | Applied Energy
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. On-chip generation of microbubbles in photoacoustic contrast agents for dual modal ultrasound/photoacoustic in vivo animal imaging | Scientific Reports
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Investigation of inertial particle focusing dynamics in a trapezoid straight microchannel: Application to particle filtration | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Continuous-Flow Trapping and Localized Enrichment of Micro- and Nano-Particles with Induced-Charge Electrokinetics | Soft Matter
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Enhanced cell trapping throughput using DC-biased AC electric field in a dielectrophoresis based fluidic device with densely packed silica beads | Electrophoresis
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Absolute instability induced by Marangoni effect in thin liquid film flows on vertical cylindrical surfaces | Chemical Engineering Science
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Numerical analysis and experimental visualization of phase change material melting process for thermal management of cylindrical power battery | Applied Thermal Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Confined Wetting of Water on CNT Web Patterned Surfaces | Applied Physics Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Rapid prototyping of single-layer microfluidic PDMS devices with abrupt depth variations under non-clean-room conditions by using laser ablation and UV-curable polymer | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electrokinetically driven continuous-flow enrichment of colloidal particles by Joule heating induced temperature gradient focusing in a convergent-divergent microfluidic structure | Scientific Reports
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Lab-on-chip microfluidic impedance measurement for laminar flow ratio sensing and dierential conductivity dierence detection | Applied Physics Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Hydrodynamic Flow Effects on Particle Deposition in Microchannel Heat Exchangers at Elevated Temperatures | Journal of Heat Transfer – Transactions of the ASME
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Induced charge effects on electrokinetic entry flow | Physics of Fluids
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A human thermal balance based evaluation of thermal comfort subject to radiant cooling system and sedentary status | Applied Thermal Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Dynamic electroosmotic flows of power-law fluids in rectangular microchannels | Micromachines
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Frost spreading on microscale wettability/morphology patterned surfaces | Applied Thermal Engineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Permeability model of micro metal foam with surface micro roughness | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Microfluidic techniques for analytes concentration | Micromachines
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A multi-module microfluidic platform for continuous pre-concentration of water-soluble ions and separation of oil droplets from oil-in-water (O/W) emulsions using a DC-biased AC electrokinetic technique | Electrophoresis
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Interdroplet freezing wave propagation of condensation frosting on micropillar patterned superhydrophobic surfaces of varying pitches | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Vortex generation and control in a microfluidic chamber with actuations | Physics of Fluids
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A membrane-free micro-fluidic microbial fuel cell for rapid characterization of exoelectrogenic bacteria | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Thermophoresis of charged colloidal particles in aqueous media - Effect of Particle Size | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Solidification of fluid saturated in open-cell metallic foams with graded morphologies | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Retarded freezing propagation on superhydrophobic surfaces patterned with micro-pillars | Applied Physics Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Combinational concentration gradient confinement through stagnation flow | Lab on a Chip
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Sample concentration in a microfluidic paper-based analytical device using ion concentration polarization | Sensors and Actuators B: Chemical
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Bubble dynamics in a microfluidic chamber under low-frequency actuation | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Freezing of sessile water droplet for various contact angles | International Journal of Thermal Sciences
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Experimental study on thermophoresis of colloids in aqueous surfactant solutions | Journal of Physics: Condensed Matter
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Fabrication of nanoporous junctions using off-the-shelf Nafion membrane | Journal of Micromechanics and Microengineering
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Continuous detection of trace level concentration of oil droplets in water using microfluidic AC electroosmosis | RSC Advances
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Continuous-flow droplet-based concentrator using ion concentration polarization | RSC Advances
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Translational thermophoresis and rotational movement of peanut-like colloids under temperature gradient | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Three dimensional features of convective heat transfer in droplet-based microchannel heat sinks | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Superhydrophobic carbon nanotube/polydimethylsiloxane composite coatings | Materials Science and Technology
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Thermal effect on microchannel electroosmotic flow with consideration of thermodiffusion | Journal of Heat Transfer – Transactions of the ASME
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Induced-charge electrokinetics in a conducting nanochannel with broken geometric symmetry-towards a flexible control of ionic transport | Physics of Fluids
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Microfluidic concentration of sample solutes using Joule heating effects under a combined AC and DC electric field | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Rapid concentration of Deoxyribonucleic Acid via Joule Heating Induced Temperature Gradient Focusing in Poly-dimethylsiloxane Microfluidic Channel | Analytica Chimica Acta
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Continuous droplet-based liquid-liquid extraction of phenol from oil | Separation Science and Technology
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Mixing enhancement by the vortex in a microfluidic mixer with actuation. | Experimental Thermal and Fluid Science
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Enhancement of electrophoretic mobility of microparticles near a solid wall – Experimental verification | Electrophoresis
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Ion transport and selection through DCGC based electroosmosis in a conducting nanofluidic channel. | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Design of variable-speed dish-Stirling solar-thermal power plant for maximum energy harness. | IEEE Transactions on Energy Conversion
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Deposition of colloidal particles in a microchannel at elevated temperatures. | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Vortex generation in a microfluidic chamber with actuations. | Experiments in Fluids
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Saturated pool boiling from carbon nanotube coated surfaces at different orientations. | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Asymmetric heat transfer in liquid-liquid segmented flow in microchannels. | International Journal of Heat and Mass Transfer
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Energy conversion from salinity gradients by forward osmosis-electrokinetics. | Journal of Physical Chemistry C
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Dish-Stirling solar power plants: modeling, analysis and control of receiver temperature. | IEEE Transactions on Sustainable Energy
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Continuous separation of multiple particles by negative and positive dielectrophoresis in a modified H-filter. | Electrophoresis
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Dynamic contact angle of water based titanium oxide nanofluid. | Nanoscale Research Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Flow boiling heat transfer enhancement from carbon nanotube-enhanced surfaces. | Defect and Diffusion Forum
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Engineering microfluidic concentration gradient generators for biological applications. | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electrokinetics of non-Newtonian fluids: a review. | Advanced in Colloid and Interface Science
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Visco-elastic traffic flow model. | Journal of Advanced Transportation
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electroosmotic flows of non-Newtonian power-law fluids in a cylindrical microchannel. | Electrophoresis
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Collective effect on thermophoresis of colloids: a microfluidic study within framework of DLVO theory. | Soft Matter
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A method of producing electrokinetic power through forward osmosis. | Applied Physics Letters
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Advances in electrokinetics and their applications in micro/nano fluidics. | Microfluidics and Nanofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Fabrication and experimental characterization of nanochannels. | Journal of Heat Transfer – Transactions of the ASME
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Microfluidic bubble generation by acoustic field for mixing enhancement. | Journal of Heat Transfer – Transactions of the ASME
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electroosmotic flows in a microchannel with patterned hydrodynamic slip walls | Electrophoresis
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. AC-dielectrophoretic characterization and separation of submicron and micron particles using sidewall AgPDMS electrodes. | Biomicrofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Preface to Special Topic: Selected Papers from the Second Conference on Advances in Microfluidics and Nanofluidics and Asia-Pacific International Symposium on Lab on Chip. | Biomicrofluidics
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electrokinetically-driven concentration of particles and cells by dielectrophoresis with DC-offset AC electric field | Microfluidics and Nanofluidics, Vol. 12
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Joule heating induced heat transfer for electroosmotic flow of power-law fluids in a microcapillary | International Journal of Heat and Mass Transfer, Vol. 55
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Capillary filling in nanochannels – modeling, fabrication and experiments | Heat Transfer Engineering, Vol. 32
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Microfluidic characterization and continuous separation of cells and particles using conducting Poly(dimethyl silosxane) electrode induced alternating current-dielectrophoresis | Analytical Chemistry, Vol. 83
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. An exact solution for electroosmosis of non-Newtonian fluids in microchannels | Journal of Non-Newtonian Fluid Mechanics, Vol. 166
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. On the competition between streaming potential effect and hydrodynamic slip effect in pressure-driven microchannel flows | Colloids and Surfaces A: Physicochemical and Engineering Aspects, Vol. 386
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. AC electrokinetic phenomena over semiconductive surfaces: Effective electric boundary conditions and their applications | Physical Review E, Vol. 83, 066304
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Adsorption kinetics of methane on a template-synthesized carbon powder and its pellet | Asia-Pacific Journal of Chemical Engineering, Vol. 6
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electroosmotic mobility of non-Newtonian fluids | Biomicrofluidics, Vol. 5
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. AC field induced-charge electroosmosis over leaky dielectric blocks embedded in a microchannel | Electrophoresis, Vol. 32
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Methane storage in carbon pellets prepared via a binderless method | Energy Conversion and Management, Vol. 52
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Towards high concentration enhancement of microfluidic temperature gradient focusing of sample solutes using combined AC and DC field induced Joule heating | Lab on a Chip, Vol. 11
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Mixing enhancement for high viscous fluids in a microfluidic chamber | Lab on a Chip, Vol. 11
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Droplet microfluidic preparation of Au nanoparticles-coated Chitosan microbeads for flow-through surface-enhanced Raman scattering detection | Microfluidics and Nanofluidics, Vol. 9
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Capillary filling in closed end nanochannels | Langmuir, Vol. 26
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Continuous sorting and separation of microparticles by size using AC dielectrophoresis in a PDMS microfluidic device with 3D conducting PDMS composite electrodes | Electrophoresis, Vol. 31
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A response to 'Comments on the effect of liquid layering on the thermal conductivity of nanofluids', E. Doroodchi, T.M. Evans & B. Moghtaderi, 2009. J. Nanoparticle Research, Vol. 11(6):1501-1507 | Journal of Nanoparticle Research, Vol. 12
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Capillary filling with the effect of pneumatic pressure of trapped air | Microfluidics and Nanofluidics, Vol. 9
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Concentration enhancement of sample solutes in a sudden expansion microchannel structure with Joule heating | International Journal of Heat and Mass Transfer, Vol. 53
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Valveless micropump with acoustically featured pumping chamber | Microfluidics and Nanofluidics, Vol. 8
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Mixing enhancement in microfluidic channel with a constriction under periodic electroosmotic flow | Biomicrofluidics Vol. 4
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Nonlinear Smoluchowski velocity for electroosmosis of Power-law fluids over a surface with arbitrary zeta potentials | Electrophoresis, Vol. 31
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. On-demand droplet release for droplet-based microfluidic system | Lab on a Chip, Vol. 10
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Influence of particle effects on the material removal rate utilizing electrokinetic phenomenon | Advanced Materials Research, Vol. 76 – 78
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A benchmark study on the thermal conductivity of nanofluids | Journal of Applied Physics, Vol. 106, 094312
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A study of capillary flow from a pendant droplet | Microfluidics and Nanofluidics, Vol.7
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Analysis of capillary filling in nanochannels with electroviscous effects | Microfluidics and Nanofluidics, Vol. 7
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Analysis of induced charge electroosmotic flow in a microchannel embedded with polarizable dielectric blocks | Physical Review E, Vol. 80, 046312
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Enhancement of electrokinetically driven microfluidic T-mixer using frequency modulated electric field and channel geometry effects | Electrophoresis, Vol. 30
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A combined model for the effective thermal conductivity of nanofluids | Applied Thermal Engineering, Vol. 29
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Acoustically induced bubbles in a microfluidic channel for mixing enhancement | Microfluidics and Nanofluidics, Vol. 6
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Analysis of power-law fluid flow in a microchannel with electrokinetic effects | International Journal of Emerging Multidisciplinary Fluid Sciences, Vol. 1
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Efficient on-demand compound droplet formation: from microfluidics to microdroplets as miniaturized laboratories | Small, Vol. 5
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Exact solutions for electro-osmotic flow of viscoelastic fluids in rectangular micro-channels | Applied Mathematics and Computation, Vol. 211
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Investigation of H-2 storage in a templated carbon derived from zeolite Y and PFA | Separation and Purification Technology, Vol. 66
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Colloidal particle deposition from electrokinetic flow in a microfluidic channel | Electrophoresis, Vol. 30
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Characterization of a zeolite-templated carbon for H2 storage application | Microporous and Mesoporous Materials, Vol. 118
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. DC-biased AC-electroosmotic and AC-electrothermal flow mixing in microchannels | Lab on a Chip, Vol. 9
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. On-demand microfluidic droplet trapping and fusion for on-chip static droplet assays | Lab on a Chip, Vol. 9
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Characterization of electrokinetic properties of nanofluids | Journal of Nanoscience and Nanotechnology, Vol. 8
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Convective heat transfer characteristics of aqueous TiO2 nanofluid under laminar flow conditions | International Journal of Nanoscience, Vol. 7(6)
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Thermophysical and electrokinetic properties of nanofluids- a critical review | Applied Thermal Engineering, Vol. 28
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Analysis of electroosmotic flow of power-law fluids in a slit microchannel | Journal of Colloid and Interface Science, Vol. 326
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Sorption Properties of a Single Wall Carbon Nanotube | Journal of Chemical and Engineering Data, Vol. 53
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Modeling of dielectrophoretic force for moving dielectrophoresis electrodes | Journal of Electrostatics, Vol. 66
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Cell motion model for moving dielectrophoresis | Analytical Chemistry, Vol. 80
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Dielectrophoretic manipulation of particles in a modified microfluidic H-filter with multi-insulating blocks | Biomicrofluidics, Vol. 2, 034105
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Contact line mobility in liquid droplet spreading on rough solid surface | Journal of Colloid and Interface Science, Vol. 323
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Fabrication of 3-D curved microstructures by constrained gas expansion and photopolymerization | Langmuir, Vol. 24
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Investigations of thermal conductivity and viscosity of nanofluids | International Journal of Thermal Sciences, Vol. 47
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. The residual pattern of double thin-film over-etching for the fabrication of continuous patterns with dimensions varying from 50 nm to millimeters over a large area | Nanotechnology, Vol. 19
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Numerical modeling of Joule heating induced temperature gradient focusing in microfluidic channels | Electrophoresis, Vol. 29
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Kinetics of colloidal particle deposition onto a solid surface from pressure-driven microchannel flow | Canadian Journal of Chemical Engineering, Vol. 85
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Dynamic cell fractionation and transportation using moving dielectrophoresis | Analytical Chemistry, Vol. 79
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Joule heating and its effects on electrokinetic transport of solutes in rectangular microchannels | Sensors and Actuators A-Physical, Vol 139
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Simulation of droplet formation and coalescence using Lattice Boltzmann based single-phase model | Journal of Colloid and Interface Science, Vol 311
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Characterization of electroosmotic flow in rectangular microchannels | International Journal of Heat and Mass Transfer Vol. 50
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Effect of finite reservoir size on electroosmotic flow in microchannels | Microfluidics and Nanofluidics, Vol. 3
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Interfacial tension measurement with an optofluidic sensor | IEEE Sensors Journal, Vol. 7
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. A Lattice Boltzmann based single-phase method for modeling surface tension and wetting | Computational Materials Science, Vol. 39
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Investigation of active interface control of pressure driven two-phase flow in microchannels | Sensors and Actuators A-Physical, Vol. 133
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electrokinetic pumping using packed microcapillary | Sensors and Actuators A -Physical, Vol. 133
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Analysis of electrokinetic transport of a spherical particle in a microchannel | Electrophoresis, Vol. 28
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Electro-osmotic control of the interface position of two-liquid flow through a microchannel | Journal of Micromechanics and Microengineering, Vol. 17
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Efficient mixing of viscoelastic fluids in a microchannel at low Reynolds number | Microfluidics and Nanofluidics, Vol. 3
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Lattice Boltzmann based single-phase method for free surface tracking of droplet motions | International Journal for Numerical Methods in Fluids, Vol. 53
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
+1. Diagnosis of transient electrokinetic flow in microfluidic channels | Physics of Fluids, Vol. 19, 017114
+
+    게시 페이지: <https://personal.ntu.edu.sg/mcyang/publications.html>
+
 ## Nanyang Technological University — Yang Jianfei
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Multimodal AI and Robotic Systems (MARS) Lab · 논문·원고 13건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 13건을 옮김(화면 문구 기준, 사람 검수 전). NTU RRC 페이지로 Yang Jianfei 교수의 MARS Lab(marslab.tech)을 확인했으나 공식 사이트에 목록이 없어, 같은 연구실 사이트의 github.io 개발판(교수를 PI로 명시) 'research' 페이지의 대표 논문 13건(2023–2025)을 복사함. 개발용 사본이라 신뢰도는 다소 낮음.
+
+출처: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp01917>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. HoloLLM: Multisensory Foundation Model for Language-Grounded Human Sensing and Reasoning | NeurIPS 2025
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. REI-Bench: Can Embodied Agents Understand Vague Human Instructions in Task Planning? | arXiv 2025
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. Latte++: Spatial-Temporal Voxel-based Test-Time Adaptation for Multi-Modal Segmentation | European Conference on Computer Vision (ECCV), 2024
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. X-Fi: A Modality-Invariant Foundation Model for Multimodal Human Sensing | ICLR 2025
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. Video Unsupervised Domain Adaptation with Deep Learning: A Comprehensive Survey | ACM Computing Surveys
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. MoPA: Multi-Modal Prior Aided Domain Adaptation for 3D Semantic Segmentation | 2024 IEEE International Conference on Robotics and Automation (ICRA)
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. Can We Evaluate Domain Adaptation Models Without Target-Domain Labels? | ICLR 2024
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. Going Deeper into Recognizing Actions in Dark Environments: A Comprehensive Benchmark Study | International Journal of Computer Vision
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. Multi-Modal Continual Test-Time Adaptation for 3D Semantic Segmentation | 2023 IEEE/CVF International Conference on Computer Vision (ICCV)
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. MetaFi++: WiFi-Enabled Transformer-Based Human Pose Estimation for Metaverse Avatar Simulation | IEEE Internet of Things Journal (IoT-J)
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. MM-Fi: Multi-Modal Non-Intrusive 4D Human Dataset for Versatile Wireless Sensing | NeurIPS 2023 Datasets and Benchmarks Track
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. SenseFi: A library and benchmark on deep-learning-empowered WiFi human sensing | Patterns, Cell Press
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
+1. Divide to Adapt: Mitigating Confirmation Bias for Domain Adaptation of Black-Box Predictors | ICLR 2023
+
+    게시 페이지: <https://chuhaozhou99.github.io/marslab.github.io.dev/research>
+
 ## Nanyang Technological University — Yap Fook Fah
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 29건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). NTU 개인 홈페이지(www3.ntu.edu.sg/home/mffyap, Assoc Prof Yap Fook Fah)의 Publications 페이지 29건(학술지 27·저서 2, 1996–2009)을 모두 복사함. 2009년 이후는 갱신 안 됨; 저자명은 도구 제한으로 빠짐.
+
+출처: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00941>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Design and Analysis of Shock and Random Vibration Isolation of Operating Hard Disk Drive in Harsh Environment | Shock and Vibration, 16(2), 143-154.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. MR-fluid yield surface determination in disk-type MR rotary brakes | Journal of Smart Materials and Structures, 17(035021), 8.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Mathematical Model of Drum-Type Mr-Brakes Using Herschel-Bulkley Shear Model | Journal of Intelligent Material Systems and Structures (United States). 19(5), 565-572.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. A Model for a Hard Disk Drive for Vibration and Shock Analysis | IEEE Transactions on Magnetics, 44(12), 4764-4768.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Dimple-Flexure Contact Stiffness Effect on Operational Hard Disk Drive Shock Tolerance | Microsystem Technologies-Micro-And Nanosystems-Information Storage And Processing Systems, 14(8), 1157-1163.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Shock analysis of a head actuator assembly subjected to half-sine acceleration pulses | International Journal of Impact Engineering (United States), Vol. 34, No. 2, pp 253 - 263.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Modeling of Hard Disk Drives for Shock and Vibration Analysis – Consideration of Non-linearities and Discontinuities | Nonlinear Dynamics (United Kingdom). (Accepted for publication.)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Shock Response Analysis of Hard Disk Drives Using Flexible Multibody Dynamics Formulation | Microsystem Technologies-Micro and Nanosystems-Information Storage and Processing Systems (United States). (Accepted for publication.)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. A More Efficient Approach for Investigation of Effect of Various Hard Disk Drive Components on The Shock Tolerance | Microsystem Technologies-Micro and Nanosystems-Information Storage and Processing Systems (United States). (Accepted for publication.)
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. The pulse width effect of single half-sine acceleration pulse on the peak response of an actuator arm of hard disk drive | Materials Science & Engineering A (Switzerland), Vol. 423, No. 1-2, pp 199 - 203.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Design and Analysis of Vibration Isolation Systems for Hard Disk Drives | Journal of Magnetism and Magnetic Materials (Netherlands), Vol. 303, No. 2, pp 52 - 56.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Shock Analysis of Non-Operating Hard Disk Drives Based On A Multibody Dynamic Formulation | Microsystem Technologies (Germany), Vol. 12, No. 3, pp 247 - 257.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Numerical model of spindle/disks assembly-shaft-housing system for vibro-acoustic analysis of HDD in idle mode | Mechanical Systems and Signal Processing (United Kingdom), Vol. 20, No. 2, pp 438 - 462.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Study on Idle Noise Characteristics of Hard Disk Drives Based on a Multibody Dynamic Formulation | Mechanics Based Design of Structures and Machines (United States), Vol. 33, No. 2, pp 215 - 241.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Modeling of Hard Disk Drives for Vibration Analysis Using a Flexible Multibody Dynamics Formulation | IEEE Transactions on Magnetics (United States), Vol. 41, No. 2, pp 744 - 749.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Mechanical Vibrations SI Version | SI Adaptation by Yap Fook Fah
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Feedback control of rotating disk flutter in an enclosure | Journal of Fluids and Structures (United Kingdom), Vol. 19, No. 7, pp 917 - 932.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Vibro-Acoustic Interaction of Components in Hard Disk Drive Under Seek Process | Microsystem Technologies (Germany), Vol. 9, No. 6-7, pp 496 - 500.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Active Noise Control Using Piezoelectric Actuator in Hard Disk Drive | Mechanics Based Design of Structures and Machines (United States), Vol. 31, No. 4, pp 475 - 490.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Identification of spring-force factors of suspension systems using progressive neural network on a validated computer model | Inverse Problems in Engineering (United States), Vol. 11, No. 1, pp 55 - 74.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. An Introduction to Planar Dynamics | Published by Thomson
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. On Determination of the Material Constants of Laminated Cylindrical Shells Based on an Inverse Optimal Approach | Inverse Problems in Engineering (United States), Vol. 10, No. 4, pp 309 - 322.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. MR Damper and its Applications for Semi-active Control of Vehicle Suspension System | Mechatronics: The Science of Intelligent Machines. An International Journal. (United Kingdom), Vol. 12, pp 963 - 973.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Reliability of PBGA Assemblies under Out-of-plane Vibration Excitations | IEEE Transactions on Components and Packaging Technologies (United States), Vol. 25, No. 2, pp 293 - 300.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Feature-Based Component Models for Virtual Prototyping of Hydraulic Systems | International Journal of Advanced Manufacturing Technology (United Kingdom), Vol. 18, No. 9, pp 665 - 672.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Testing and steady state modeling of a linear MR damper under sinusoidal loading | Smart Materials and Structures (United Kingdom), Vol. 9, pp 95 - 102.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Vibration Reliability Characterization of PBGA Assemblies | Microelectronics Reliability, Vol. 40, No. 7, pp 1097 - 1107.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. ER Multi-Layer Squeeze Film Damper And Its Application To Vibration Control of Rotor System | Journal of Vibration and Acoustics (United States), No. 122, pp 7 - 11.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
+1. Investigation of Damping Effects on Statistical Energy Analysis of Coupled Structures | Journal of Sound & Vibration (United Kingdom), Vol. 197, No. 1.
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/mffyap/web/publications.htm>
+
 ## Nanyang Technological University — Yeo Song Huat
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 1건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 1건을 옮김(화면 문구 기준, 사람 검수 전). 공식 개인·연구실 논문 목록은 찾지 못하고, NTU 로봇연구센터(RRC) Publications 페이지의 저서 1건(저자 'Yeo SH', 2014, 집필 중으로 표기)만 기록함. 사실상 목록 미확보에 가까움.
+
+출처: <https://www.ntu.edu.sg/rrc/publications>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00793>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Human Motion Learning and Training: Through Wearable Sensors and Multi-Modal Feedback | Springer-Verlag, UK (In-preparation)
+
+    게시 페이지: <https://www.ntu.edu.sg/rrc/publications>
+
 ## Nanyang Technological University — Yeong Wai Yee
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 35건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 35건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU SC3DP 연도별 학술지 논문 페이지(2021–2025)에서 저자에 'Yeong'(WY Yeong)이 포함된 35건의 제목을 추림. 센터 소속 논문만 포함되고 일부 제목은 '…'로 잘림.
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+출처: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00184>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Exploring PLA/TPU blends in pellet-based printing for multifunctional applications: Blending and interfacial properties
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Physically crosslinked gelatin bio-inks with enhanced printability, degradation and mechanical robustness for multi-modal bioprinting
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. A perspective on transformative bioprinting
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Dual-hydrogel thermoresponsive system with bioinspired pore control for drug delivery
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. A facile method to fabricate cell-laden hydrogel microparticles of tunable sizes using thermal inkjet bioprinting
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Enhancing interlaminar adhesion in multi-material 3D printing: A study of conductive PLA and TPU…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Predicting the number of printed cells during inkjet-based bioprinting process based on droplet…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Decision matrix for integrating 3D printing technologies for biomanufacturing of alternative testing model
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Anomaly Detection in Fused Filament Fabrication Using Machine Learning
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Polyvinylpyrrolidone-based bioink: influence of bioink properties on printing performance and cell proliferation…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Predicting the number of printed cells during inkjet-based bioprinting process based on droplet velocity profile…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Machine Learning for Bioelectronics on Wearable and Implantable Devices: Challenges and Potential
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Controlling Droplet Impact Velocity and Droplet Volume: Key Factors to Achieving High Cell Viability…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Quasi-static indentation and sound-absorbing properties of 3D printed sandwich core panels
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. 3D Printing of Robotic Soft Grippers: Toward Smart Actuation and Sensing
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Process-structure-property of additively manufactured continuous carbon fiber reinforced thermoplastic…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Use of Fumed Silica Nanostructured Additives in Selective Laser Melting and Fabrication of Steel…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Fabrication of design-optimized multifunctional safety cage with conformal circuits for drone using…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Fracture behavior of laser powder bed fusion fabricated Ti41Nb via in-situ alloying
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. The role of block-type support structure design on the thermal field and deformation in components…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Investigating the effectiveness of three-dimensionally printed anatomical models compared with plastinated…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Preliminary Investigation on the Geometric Accuracy of 3D Printed Dental Implant Using a Monkey Maxilla Incisor Model
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Students' learning experiences of three-dimensional printed models and plastinated specimens: a qualitative analysis
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Recent Progress in Research of Additive Manufacturing for Polymers
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. A review on machine learning in 3D printing: applications, potential, and challenges
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Emerging metallic systems for additive manufacturing: In-situ alloying and multi-metal processing in laser powder bed fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. 3D Printing of Multilayered and Multimaterial Electronics: A Review
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Additively manufactured continuous carbon fiber-reinforced thermoplastic for topology optimized unmanned aerial vehicle structures
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Bioprinting of Collagen: Considerations, Potentials, and Applications
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Resolving the porosity-unmelted inclusion dilemma during in-situ alloying of Ti34Nb via laser powder bed fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Machine learning for 3D printed multi-materials tissue-mimicking anatomical models
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Fabrication and Characterization of 3D Bioprinted Triple-layered Human Alveolar Lung Models
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Potential of Printed Electrodes for Electrochemical Impedance Spectroscopy (EIS): Toward Membrane Fouling Detection
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. High-Resolution Novel Indirect Bioprinting of Low-Viscosity Cell-Laden Hydrogels via Model-Support Bioink Interaction
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Quasi-static indentation analysis on three-dimensional printed continuous-fiber sandwich composites
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
 ## Nanyang Technological University — Zhou Kun
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 81건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 81건을 옮김(화면 문구 기준, 사람 검수 전). 개인·연구실 공식 목록은 찾지 못해, NTU 싱가포르 3D프린팅센터(SC3DP) 연도별 학술지 논문 페이지(2021–2025)에서 저자에 'Zhou K'가 포함된 81건의 제목을 추림. 센터 소속 논문만 포함되며(전체 실적의 일부), 125자 넘는 제목은 '…'로 잘렸고 저자·저널은 기록하지 못함.
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+출처: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+출처: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
 
 출처: <https://dr.ntu.edu.sg/cris/rp/rp00922>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
 
+1. Ultraflexible Sensor Development via 4D Printing: Enhanced Sensitivity to Strain, Temperature, and Magnetic Fields
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. MOF-derived Carbon-Based Materials for Energy-Related Applications
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Biocompatible piezoelectric lattice materials with ultrasound-regulated multimodal responses
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Capillarity-Assisted 3D Patterning of Liquid Metal
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Electrosorption-coupled flow-electrode capacitive deionization process for simultaneous fractionation, desalination, and resources removal/recovery from dye/salt mixture
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Direct 4D printing of hydrogels driven by structural topology
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Generative adversarial network–enabled microstructural mapping from surface profiles for laser powder bed fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Additively manufactured liquid metal–based piezoresistive device with dual functions of force sensing and mechanical energy absorption
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Modeling and spatio-temporal optimization of grayscale digital light processing 3D-printed structures with photobleaching resins
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. 4D printing of multiscale filler–reinforced thermoplastic polyurethane nanocomposites with electro-activated shape memory properties
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2025>
+
+1. Effect of NiO nanoparticles on duplex stainless steel processed via DED-LB and PBF-LB
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Self-Healable and 4D Printable Hydrogel for Stretchable Electronics
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Programmable heterogeneous lamellar lattice architecture for dual mechanical protection
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Additive manufacturing of metallic metamaterials with enhanced mechanical properties enabled by…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Enhanced Plastic Stability: Achieving High Performance in a Al6xxx Alloy Fabricated by Additive Manufacturing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. 3D printing of bio-inspired porous polymeric solar steam generators for efficient and sustainable desalination
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Bioinspired porous magnetoresponsive soft actuators with programmable 3D curved shapes
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Pulsed-wave laser additive manufacturing of CrCoNi medium-entropy alloys with high strength and ductility
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. 4D Printing of Reprogrammable Liquid Crystal Elastomers with Synergistic Photochromism and Photoactuation
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Voxel Design of Grayscale DLP 3D-Printed Soft Robots
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Programmable nonreciprocal Poynting effect enabled by lattice metamaterials
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Machine learning-enabled forward prediction and inverse design of 4D-printed active plates
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. In-situ alloying of maraging steel with enhanced mechanical properties and corrosion resistance…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Effect of process parameters on microstructure and mechanical properties of a nickel-aluminum-bronze alloy…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Machine learning and sequential subdomain optimization for ultrafast inverse design of 4D-printed active composite structures
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Robotic Conformal Material Extrusion 3D Printing for Appending Structures on Unstructured Surfaces
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. A finite volume–based thermo-fluid-mechanical model of the LPBF process
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. A powder-scale multiphysics framework for powder bed fusion of fiber-reinforced polymer composites
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Perspective: Machine Learning in Design for 3D/4D Printing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Bioinspired Capillary Transistors
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Advancing 4D printing through designing interlocking blocks: enhancing deformation uniformity in active composite structures
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Laser-based directed energy deposition of Monel K-500 and Stellite 6 multi-materials
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Strength-ductility synergy of an additively manufactured metastable high-entropy alloy achieved by…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2024>
+
+1. Recent Advances in 4D Printing of Liquid Crystal Elastomers
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Surface modification of oriented glass fibers for improving the mechanical properties and flame retardancy of polyamide 12…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Unstructured Direct Ink Write 3D Printing of Functional Structures with Ambient Temperature Curing Dual-Network Thermoset Ink
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Additively Manufactured Dual-Faced Structured Fabric for Shape-Adaptive Protection
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Preparation of iron oxide-coated aramid fibres for improving the mechanical performance…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Recent progress in gradient-structured metals and alloys
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Investigation of the mechanical properties of polyimide fiber/polyamide 12 composites printed by Multi Jet Fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. 4D Printing of Butterfly Scale-Inspired Structures for Wide-Angle Directional Liquid Transport
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Long-term ageing effect on mechanical properties of polyamide 12 printed by Multi-Jet-Fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Microstructural heterogeneity induced by thermal accumulation in a nickel-aluminum-bronze alloy…
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. 3D Printable Organohydrogel with Long-Lasting Moisture and Extreme-Temperature Tolerance for Flexible Electronics
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. 3D Printed Conformal Strain and Humidity Sensors for Human Motion Prediction and Health Monitoring via Machine Learning
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Untethered kirigami soft robots with programmable locomotion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Electric Power Generated from Magnetic Nanofluid Droplets Sliding upon Superslippery Surfaces
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. Multi Jet Fusion of surface-modified ZnO nanorod-reinforced PA12 nanocomposites
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2023>
+
+1. 3D-Printed Anisotropic Polymer Materials for Functional Applications
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Oxygen-Rich Cobalt-Nitrogen-Carbon Porous Nanosheets for Bifunctional Oxygen Electrocatalysis
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Recent Advances in Stimuli-Responsive Shape-Morphing Hydrogels
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. A review on qualification and certification for metal additive manufacturing
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Machine Learning-Evolutionary Algorithm Enabled Design for 4D-Printed Active Composite Structures
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. 4D Printing of Freestanding Liquid Crystal Elastomers via Hybrid Additive Manufacturing
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Interface formation and deformation behaviors of an additively manufactured nickel-aluminum-bronze…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Recent Advances on High-Performance Polyaryletherketone Materials for Additive Manufacturing
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Effect of the fibre length on the mechanical anisotropy of glass fibre-reinforced polymer composites…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. 4D Printed Multifunctional Composites with Cooling-Rate Mediated Tunable Shape Morphing
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Selective laser sintering of carbon nanotube-coated thermoplastic polyurethane…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Effects of build positions on the thermal history, crystallization, and mechanical properties…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Influence of trapezoidal groove geometry on the microstructure and mechanical properties of stainless…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Simultaneous Fractionation, Desalination, and Dye Removal of Dye/Salt Mixtures by Carbon Cloth-Modified…
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Microstructure and mechanical properties of a Monel K-500 alloy fabricated by directed energy deposition
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Multi-Jet Fusion 3D Voxel Printing of Conductive Elastomers
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Investigation of polyamide 12 isothermal crystallization through the application of phase field model
+
+    게시 페이지: <https://ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2022>
+
+1. Comparative study on 3D printing of polyamide 12 by selective laser sintering and multi jet fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. A novel crack-free Ti-modified Al-Cu-Mg alloy designed for selective laser melting
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Development of an Ultrastretchable Double-Network Hydrogel for Flexible Strain Sensors
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Laser-Assisted Printing of Electrodes Using Metal-Organic Frameworks for Micro-Supercapacitors
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Nanotwins-containing microstructure and superior mechanical strength of a Cu-9A1-5Fe-5Ni alloy additively manufactured by laser metal deposition
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Selective Laser Sintering-Based 4D Printing of Magnetism-Responsive Grippers
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. 3D printing of a titanium-tantalum Gyroid scaffold with superb elastic admissible strain, bioactivity and in-situ bone regeneration capability
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Laser-Induced Annealing of Metal-Organic Frameworks on Conductive Substrates for Electrochemical Water Splitting
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Enhancing the mechanical strength of Multi Jet Fusion-printed polyamide 12 and its glass fiber-reinforced composite via high-temperature annealing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Comparative study on the selective laser sintering of polypropylene homopolymer and copolymer: processability, crystallization kinetics, crystal phases and mechanical properties
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Laser powder bed fusion of Mo2C/Ti-6Al-4V composites with alternately laminated alpha '/beta phases for enhanced mechanical properties
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. A Comprehensive Investigation on 3D Printing of Polyamide 11 and Thermoplastic Polyurethane via Multi Jet Fusion
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. 3D Printing and Chemical Dealloying of a Hierarchically Micro- and Nanoporous Catalyst for Wastewater Purification
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Submerged and non-submerged 3D bioprinting approaches for the fabrication of complex structures with the hydrogel pair GelMA and alginate/methylcellulose
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Effects of sub-atmospheric pressure on keyhole dynamics and porosity in products fabricated by selective laser melting
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
+1. Editorial: Four-Dimensional (4D) Printing
+
+    게시 페이지: <https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals/journal-papers-2021>
+
 ## Nanyang Technological University — Chen I-Ming
 
- · 논문·원고 0건 · 기타 성과 4건 · 상태: partial
+Robotics Research Centre (centre directed by PI); personal homepage www3.ntu.edu.sg/home/michen · 논문·원고 79건 · 기타 성과 4건 · 상태: partial
 
-확인일: 2026-11-12T13:54:36.702Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위:  / Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported. / Actual RRC Publications navigation inspected. Lists four Chen books (including two in preparation), no journal/conference section or publication pagination available. Project collaterals excluded. Full PI history remains unresolved. / 
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 79건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 개인 홈페이지(www3.ntu.edu.sg/home/michen)에 링크된 'Complete list of publications'(2012년 1월 갱신 PDF)에서 저널 79편을 모두 복사함(학회 166편은 생략, truncated). 2012년 이후 논문은 공식 목록에 없음.
+
+출처: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
 
 출처: <https://www.ntu.edu.sg/rrc/publications>
 
+1. Chen, I.-M., Burdick, J.W., Finding Antipodal Point Grasps on Irregularly Shaped Objects, IEEE Journal of Robotics and Automation, Vol. 9, No. 4, pp507-512, Aug. 1993
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yang, Guilin, Kinematic Calibration of Modular Reconfigurable Robots Using Product-of-Exponential Formula, Journal of Robotics Systems, Vol. 14, No. 11, pp807-821, 1997
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Phee, L., Ng, W. S., Chen, I.-M., Seow, F. C., Locomotion and Steering Aspects in Automation of Colonoscopy: A Literature Review, IEEE Journal of Engineering in Medicine and Biology, Vol. 16, No. 6, pp85-96, 1997
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Phee, L., Ng, W. S., Chen, I.-M., Seow, F. C., Automation of Colonoscopy Part II: Visual Control Aspects, IEEE Journal of Engineering in Medicine and Biology, Vol. 17, No. 3, pp81-88, 1998
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Burdick, J.W., Enumerating Non-Isomorphic Assembly Configurations of a Modular Robotic System, International Journal of Robotics Research, Vol. 17, No. 7, pp702-719, 1998
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yang Guilin, Automatic Model Generation for Modular Reconfigurable Robot Dynamics, ASME Journal of Dynamic Systems, Measurement, and Control, Vol 120, No. 3, pp346-352, 1998
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yeo, S. H., Chen, G., Yang Guilin, Kernel for Modular Robot Applications - Automatic Modeling Techniques, International Journal of Robotics Research, Vol 18, No. 2, pp225-242, 1999
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yang Guilin, Numerical Inverse Kinematics for Modular Reconfigurable Robots, Journal of Robotics Systems, Vol. 16, No. 4, pp213-225, 1999
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang Guilin, Chen I-M., Task-Based Optimization of Modular Robot Configurations - MDOF Approach, Mechanism and Machine Theory, Vol. 35, No. 4, pp517-540, 2000
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, X. G., Lam, J., Li, H. S., Chen, I. M., Decentralized Control of Nonlinear Large-Scale Systems Using Dynamic Output Feedback, Journal of Optimization Theory and Applications, Vol. 104, No. 2, pp459-475, 2000
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yu, Q., Chen, I.-M., A Direct Violation Correction Method in Numerical Simulation of Constrained Multibody Systems, Computational Mechanics, Vol.26, No.1, pp 52-57, 2000
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Realization of a Rapidly Reconfigurable Robotic Workcell, Journal of Japan Society for Precision Engineering, Vol.66, No.7, pp1024-1030, 2000
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, X., Chen, I.-M., Learning Control for Nonlinear System and Its Application in Robots, Control Theory and Applications, Vol. 17, No. 4, pp573-575, August, 2000
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang, G., Chen, I.-M., Lim, W. K., Yeo, S. H., Kinematic Design of Modular Reconfigurable In-Parallel Robots, Autonomous Robots, Vol. 10, No. 1, pp83-89, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang, G., Chen, I.-M., Lim W. K., Yeo S. H., Self-Calibration of Three-Legged Modular Reconfigurable Parallel Robots Using Leg-End Distance Errors, Robotica, Vol. 19, No. 2, pp187-198, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Rapid Response Manufacturing Through Reconfigurable Robotic Workcells, Journal of Robotics and Computer Integrated Manufacturing, Vol. 17, No. 3, pp199-213, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, X.G., Chen, I.-M., Lam, J., D-Type Learning Control for Nonlinear Time-Varying Systems with Unknown Initial States and Inputs, Transactions of the Institute of Measurement and Control, Vol. 23, No. 2, pp69-82, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yeo, S. H., Gao, Y., Locomotive Gait Generation for Inchworm-Like Robots Using Finite State Approach, Robotica, Vol. 19, No.5, pp535-542, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang, G., Chen, I.-M., Lin, W., Angeles, J., Singularity Analysis of Three-Legged Parallel Robots Based on Passive-Joint Velocities, IEEE Transactions Robotics and Automation, Vol. 17, No. 4, pp413-422, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Tan, C. T., Yang, Guilin, Yeo, S. H., A Local POE Model for Robot kinematic Calibration, Mechanism and Machine Theory, 36(11), pp1215-1239, 2001
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, X. G., Chen, I.-M., Nonlinear Modeling and Control Analysis for a New Kind of Underwater Vehicles – RoboGlider, International Journal of Nonlinear Sciences and Numerical Simulation, Vol. 3, No. 1, pp55-64, 2002
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, X. G., Chen, I.-M., Li, H.-S., Robust Tracking Control for a Class of Modified Duffing Equations, Transactions of the Institute of Measurement and Control, Vol. 24, No. 4, pp263-275, 2002
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang, G. L., Chen, I.-M., Yeo, S. H., Lim, W. K., Simultaneous Base and Tool Calibration for Self-Calibrated Parallel Robots, Robotica, Vol. 20, No. 4, pp367-374, 2002
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yang, G. L., Lim, W. K., Yeo, S. H., Self-Calibration of Three-Legged Modular Reconfigurable Parallel Robots Based on Measurements Residues, Electronic Journal of Computational Kinematics, (http://www-sop.inria.fr/coprin/EJCK/Vol1-1/index.html), Vol. 1, No. 1, Feb. 2002
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yu, Q., Chen I.-M., A General Approach to the Dynamics of Nonholonomic Mobile Manipulator Systems, ASME J Dynamic Systems, Measurement, and Control, Vol.124, pp512-521, Dec., 2002
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Angeles, J., Yang, G., Chen, I.-M., Singularity Analysis of Three-Legged, Six-DOF Platform Manipulators with RRRS Legs, IEEE/ASME Transactions on Mechatronics, Vol. 8, No. 4, December, 2003
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Yeo, S. H., Locomotion of a 2D Walking-Climbing Robot Using Closed-Loop Mechanism: From Gait Generation to Navigation, International Journal of Robotics Research, Vol. 22, No., 1, pp21-40, 2003
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Li, H.-S., A. Cathala, Mechatronic Design and Locomotion of Amoebot – A Metamorphic Underwater Vehicle, Journal of Robotics Systems, Vol. 20, No. 6, pp307-314, 2003
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Dash, A. K., Chen, I.-M., Yeo, S.H., Yang, G., Instantaneous Kinematics and Singularity Analysis of Three-Legged Parallel Manipulators, Robotica, Vol. 22, No. 2, pp189-203, 2004
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Pham, H. H., Chen, I.-M., Evaluation of resolution of flexure parallel mechanisms for ultra-precision manipulation, Review of Scientific Instruments, Vol. 75, No. 9, pp3016-3024, 2004
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang, G. L., Chen, I.-M., Chen, W. H., Lin W., Kinematic Design of a Six-DOF Parallel-Kinematics Machine with Decoupled-Motion Architecture, IEEE Transaction Robotics, Vol. 20, No. 5, pp876-884, October 2004
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen, I.-M., Tay, R., Xing, S., Yeo, S. H., Marionette: From Traditional Manipulation to Robotic Manipulation, IEEE Robotics and Automation Magazine, Vol. 12, No. 1, pp59-74, 2005
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Dash, A. K., Chen, I.-M., Yeo, S.H., Yang, G., Workspace Generation and Planning Singularity-free Path for Parallel Manipulators, Mechanism and Machine Theory, Vol. 40, pp776-805, 2005
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Pham, H. H., Chen, I.-M., Stiffness Modeling of Flexure Parallel Mechanism, Precision Engineering, Vol. 29, No. 4, pp467-478, 2005
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Pham, H. H., Chen, I.-M., Yeh, H.-C., Selective-Actuation XYZ Flexure Parallel Mechanism: Design and Modeling, J. Micromechatronics, Vol. 3, No. 1, pp51-73, 2005
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Dash, A. K., Chen, I.-M., Yeo S. H., Yang, G. L., Task-Oriented Configuration Design for Reconfigurable Parallel Manipulators, International Journal of Computer Integrated Manufacturing, Vol. 18, No. 7, pp615-634, 2005
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Pham, C. B, Yeo, S. H., Yang, G. L., Kurbanhusen, M. S., Chen, I.-M., Force-Closed Workspace Analysis of Cable-Driven Parallel Mechanisms, Mechanism and Machine Theory, Vol. 41, pp53-69, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Pham, H. H., Chen, I.-M., Yeh, H.-C., Micro-Manipulation System Design Based On Selective-Actuation Mechanisms, International Journal of Robotics Research, Vol. 25, No. 2, pp171-186, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Jin, Y., Chen, I.-M., Effects of Constraint Errors on Parallel Manipulators with Decoupled Motion, Mechanism and Machine Theory, Vol. 41, pp912-928, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Jin, Y., Chen, I.-M., Yang, G. L., Kinematic Design of a 6-DOF Parallel Manipulator with Decoupled Translation and Rotation, IEEE Transactions on Robotics, Vol. 22, No. 3, pp545-551, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yang, G. L., Chen, I.-M., Equi-volumatric Partition of Solid Spheres with Applications to Orientation Workspace Analysis of Robot Manipulators, IEEE Transactions on Robotics, Vol. 22, No. 5, pp869- 879, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, L., Chen, I.-M., Yang, G., Lee, K.-M., Analytical and Experimental Investigation on the Magnetic Field and Torque of a Permanent Magnet Spherical Actuator, IEEE Trans. Mechatronics, Vol. 11, No. 4, pp409-419, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Tang, X., Chen, I.-M., Li, Q., Design and Nonlinear Modeling of a Large-Displacement XYZ Flexure Parallel Mechanism with Decoupled Kinematics Structure, Review of Scientific Instruments, Vol. 77, 2006
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Theingi, Chen, I.-M., Angeles, J., Li, C., Management of Parallel-Manipulator Singularities Using Joint-Coupling, Advanced Robotics, Vol. 21, No. 5-6, pp583-600, 2007
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Teo, T. J., Chen, I.-M., Yang, G., Lin, W., Magnetic Field Modeling of a Dual-magnet Configuration, J. Applied Physics, V.102, 074924, 2007
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Bi, Z.M., Zhang, W.J., Chen, I.-M., Lang, S.Y.T., Automated Generation of the D-H Parameters for Configuration Design of Modular Manipulators, Journal of Robotics and Computer Integrated Manufacturing, Vol. 23, No. 5, pp553-562, 2007
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Kurbanhusen, M. S., Yang G., Yeo S. H., Lin W., Chen, I.-M., Self-Calibration of a Biologically-Inspired 7-DOFCable-Driven Robotic Arm, IEEE Trans. Mechatronics, Vol. 13, No. 1, pp66-75, 2008
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan, L., Chen, I.-M., Lim, C. K., Yang, G., Lin, W., Lee, K. M., Design and Analysis of a Permanent Magnet Spherical Actuator, IEEE Trans. Mechatronics, Vol. 13, No. 2, pp239-248, 2008
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yeh, H.-C., Goh, C. F., Kong, T. F., Chen, I-M., Fiber-optic vibration measurement for low-reflective media using wavefront-splitting interferometry, Int. J. Optomechanics, Vol. 2, pp32-41, 2008
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Nguyen, K. D., Ng, T. C., Chen, I-M., On Algorithms for Planning S-Curve Motion Profiles, International Journal Advanced Robotic Systems, Vol. 5, No. 1, pp99-106, 2008
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Teo, T. J., Chen, I-M., Yang, G., Lin, W., A Flexure-Based Electromagnetic Linear Actuator, Nanotechnology, Vol., 19, pp315501-315510, 2008
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Li MH, Lu YL, Chen I-M, Chen HH, High Resolution Direction-of-Arrival Estimation and Location Determination in Wireless Networks, International Journal of Computer Research, vol. 16, no. 4, pp341-370, Dec. 2008
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Tang, X., Chen, I-M., Robust Control of XYZ Flexure Based Micromanipulator with Large Motion, Frontiers of Mechanical Engineering, Springer-Verlag, Vol. 4, No. 1, pp25-34, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Jin, Y., Chen, I-M., Yang, G., Kinematic Design of a Family of 6-DOF Partially Decoupled Parallel Manipulators, Mechanism and Machine Theory, Vol. 44, No. 5, pp912-922, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Lim C K, Chen I-M, Yan L, Yang G L, Lin W, Lee K-M, Electromechanical Modeling of a Permanent Magnet Spherical Actuator based on Magnetic Dipole Moment Principle, IEEE Transactions on Industrial Electronics, Vol. 56, No. 5, pp 1640-1648, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Tang, X., Chen, I-M., Synthesis and Stiffness Modeling of XYZ Flexure Parallel Mechanisms with Large-Motion and Decoupled Kinematic Structure, Frontiers of Mechanical Engineering, Springer-Verlag, Vol. 4, No. 2, pp160-172, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen C Y, Chen I-M, Cheng C C, Integrated design of a Legged Mechatronic System, Frontiers of Mechanical Engineering, Springer-Verlag, Vol. 4, No. 3, pp264-275, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Pham C B, Yeo S H, Yang G, Chen I-M, Workspace analysis of fully restrained cable-driven manipulators, Robotics and Autonomous Systems, Vol. 57, pp901-912, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Luo Z Q, Duh B L, Chen I-M, Luo W S, Spatial Navigation in a Virtual Multilevel Building: The Role of Exocentric View in Acquiring Survey Knowledge, Proc. Virtual And Mixed Reality, Ed. R. Shumaker, Lecture Notes in Computer Science, Vol. 5622, pp60-69, Springer-Verlag, 2009
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan L, Chen I-M, Lim C K, Yang G L, Lin W, Analysis of Pole Configurations of Permanent Magnet Spherical Actuators, IEEE/ASME Transactions on Mechatronics, Vol. 15, No. 6, pp985-989, 2010
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Teo TJ, Yang G, Chen I-M, Lin W, Generic Approximation Solution for Nonlinear Deflection Analyses of Beam-Based Flexure Joints, Precision Engineering, Vol. 34, No. 3, pp607-618, July 2010
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan L, Chen I-M, Yeo S H, Chen Y, Yang G, A High-Dexterity Low-Degree-of-Freedom Hybrid Manipulator Structure for Robotic Lion Dance, Journal of Zhejiang University SCIENCE A: Applied Physics & Engineering, Vol. 11, No. 4, pp240-249, 2010
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Nguyen K D, Chen I-M, Luo Z Q, Yeo S H, Duh B L, A Wearable Sensing System for Tracking and Monitoring of Functional Arm Movement, IEEE/ASME Trans. Mechatronics, Vol. 16, No. 2, pp213-220, April 2010
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Lim CK, Luo ZQ, Chen IM, Yeo SH, Wearable wireless sensing system for capturing human arm motion, Sensors and Actuators A: Physical, Vol. 166, No. 1, pp125-132, March 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan L, Chen IM, Guo ZW, Lang Y, Li YH, A Three-degree-of-freedom Non-contact Orientation Measurement Methodology with Laser Detection, IEEE Transactions Automation Science Engineering, Vol. 8, No. 2, pp319-326, April 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Li K, Chen I-M, Yeo SH, Lim CK, Development of a Finger Motion Monitoring Device Based on Optical Linear Encoder, Journal of Rehabilitation Research & Development, Vol. 48, No. 1, pp69-82, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen IM, Phee SJ, Luo ZQ, Lim CK, Personalized biomedical devices & systems for healthcare applications, Frontiers of Mechanical Engineering, Springer, Vol. 6, No. 1, pp3-12, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Lim CK, Chen IM, Luo ZQ, Yeo SH, A low cost wearable optical-based goniometer for human joint monitoring, Frontiers of Mechanical Engineering, Springer, Vol. 6, No. 1, pp13-22, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Luo ZQ, Lim CK, Chen IM, Yeo SH, A Virtual Reality System for Arm and Hand Rehabilitation, Frontiers of Mechanical Engineering, Springer, Vol. 6, No. 1, pp23-32, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan L, Chen IM, Lim CK, Yang GL, Lin W, Lee KM, Hybrid torque modeling of spherical actuators with cylindrical-shaped magnet poles, Mechatronics (Elsevier Science), Vol. 21, pp85-91, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Jin Y, Chen IM, Yang GL, Workspace Evaluation of Parallel Manipulators through Finite-Partition of SE(3), Robotics and Computer Integrated Manufacturing, Vol. 27. No. 4, pp850-859, August 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Chen IM, Benbouzid M, Ding H, Kim WJ, Menq JH, Introduction to the Focused Section on Electromagnetic Devices for Precision Engineering, IEEE/ASME Trans Mechatronics, Vol. 16, No. 3, pp401-410, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Luo, ZQ., Lin, CC, Chen, IM, Li, TY, Yeo, SH, Lim, CK, Puppet playing: An interactive character animation system with hand motion control, Transactions on Computational Science XII, LNCS 6670, Ed. A Sourin, O Sourin, Springer, pp19-35, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Ding ZQ, Luo ZQ, Causo A, Chen IM, Yue KX, Yeo SH, Ling KV, Inertia Sensor-based Guidance System for Upper limb Posture Correction, Medical Engineering and Physics, (http://dx.doi.org/10.1016/j.medengphy.2011.09.002), online 5 Oct 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Zhao LP, Guo WJ, Li X, Chen IM, Reference-free Shack–Hartmann Wavefront Sensor, Optics Letters, Vol. 36, No. 15, pp2752-2754, Aug 1, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Yan L, Chen IM, Lim CK, Yang GL, Lee KM, Modeling and Iron-Effect Analysis on Magnetic Field and Torque Output of Electromagnetic Spherical Actuators with Iron Stator, IEEE/ASME Trans Mechatronics, (http://dx.doi.org/10.1109/TMECH.2011.2159238), online 7 July 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Guo WJ, Zhao LP, Chen IM, Simulation of the Sensing Performance of a Shack Hartmann Wavefront Related to the Lenslet array and CCD, Physics Procedia, Vol. 19, pp.188-191, 2011
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Guo WJ, Zhao LP, Li X, Chen IM, Optimization of Scanning Strategy of Digital Shack-Hartmann Wavefront Sensing, Applied Optics, Vol. 51, No. 1, pp.121-125, 2012
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
+1. Lan H, Yan L, Xiao DG, Jiao ZX, Chen IM, Surface-to-surface calibration of acoustic emission sensors, Sensors and Actuators, A: Physical, Vol. 174, pp16-23, Feb 2012
+
+    게시 페이지: <https://www3.ntu.edu.sg/home/michen/CV-2012-pub.pdf>
+
 ## Nanyang Technological University — Zeynep Tekler
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 29건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). Zeynep Duygu Tekler 교수(NTU 조교수 명시)의 개인 홈페이지 Publications 하위 페이지에서 29건(2019–2026, 특허·데이터셋 별도 항목 제외)을 모두 복사함. 이전 시도는 홈페이지 첫 화면만 본 것으로 보임; 저자명은 도구 제한으로 빠짐.
+
+출처: <https://zeynepduygutekler.github.io/publications>
 
 출처: <https://dr.ntu.edu.sg/entities/person/Zeynep-Duygu-Tekler>
 
 출처: <https://zeynepduygutekler.github.io/>
 
 출처: <https://dr.ntu.edu.sg/explore/researchoutputs>
+
+1. COAST: Congestion-Aware Start-Time Recommendations for Carbon-Aware HPC Jobs | Preprint arXiv:2609.05443
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Can LLMs Replace In-domain Training Data? Cold-Start Thermal Comfort Prediction Across Unseen Building Contexts | Conference ACM BuildSys Sustainability Week 2026
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Comparative Assessment of Machine Learning Approaches to Predict Building Annual Cooling Load Intensity in Urban Environments | Journal Advances in Building Energy Research
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Multi-Horizon Forecasting of Thermal and Ventilation Risks in Naturally Ventilated Hospitals Using Multi-Output Transformers | Conference The 46th AIVC Conference in Innovations in Smart Ventilation and IEQ for Resilient and Adaptive Buildings
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Deep Learning Based Predictive Early Warning System for Heat and Ventilation Risks in Naturally Ventilated Hospital Wards | Conference 19th International Conference of the International Society of Indoor Air Quality (Indoor Air 2026)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Optimising Sensor Deployment in Open-Plan Offices Using Ordinary Kriging for Spatial Indoor Temperature Mapping | Conference 19th International Conference of the International Society of Indoor Air Quality (Indoor Air 2026)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Occupancy Monitoring Approaches: Learnings from Literature and Current Research | Conference CIBSE Technical Symposium 2025, London, UK
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Clustering Household Electricity and Gas Load Profiles in the UK Using Smart Meter and Survey Data | Conference 4th uSim Conference of IBPSA-Scotland
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Data-Efficient Comfort Modeling: Active Transfer Learning for Personal Thermal Comfort Predictions under Limited Data | Journal Energy and Buildings 319
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Evaluating the Sensitivity and Robustness of Occupancy Models for Building Energy Simulation during Design | Journal Building and Environment 261
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Evaluating Different Levels of Information on the Calibration of Building Energy Simulation Models | Journal Building Simulation 17(4)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Experimental Evaluation of Thermal Adaptation and Transient Thermal Comfort in a Tropical Mixed-Mode Ventilation Context | Journal Building and Environment 248
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Enhancing Personalised Thermal Comfort Models with Active Learning for Improved HVAC Controls | Conference Journal of Physics: Conference Series 2600(13) · CISBAT
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. A Hybrid Active Learning Framework for Personal Thermal Comfort Models | Journal Building and Environment 234
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Data-Driven Predictive Control for Smart Facility Operations in IoT-Integrated Buildings with Time-Series Forecasting and Reinforcement Learning | Journal Applied Energy 338
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. ROBOD, Room-Level Occupancy and Building Operation Dataset | Journal Building Simulation 15(12)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Occupancy Prediction Using Deep Learning Approaches across Multiple Space Types: A Minimum Sensing Strategy | Journal Building and Environment 226
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Hybrid System Controls of Natural Ventilation and HVAC in Mixed-Mode Buildings: A Comprehensive Review | Journal Energy and Buildings 276
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Plug-Mate: An IoT-based Occupancy-Driven Plug Load Management System in Smart Buildings | Journal Building and Environment 223 · Special Issue: AI and IoT in Smart Buildings
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. User Perceptions on the Adoption of Smart Energy Management Systems in the Workplace: Design and Policy Implications | Journal Energy Research & Social Science 88
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Evaluating the Effectiveness of an Augmented Reality Game Promoting Environmental Action | Journal Sustainability 13(24)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. An End-to-End Point of Interest (POI) Conflation Framework | Journal ISPRS International Journal of Geo-Information 10(11)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. User Perceptions and Adoption of Plug Load Management Systems in the Workplace | Conference ACM CHI Conference on Human Factors in Computing Systems 2021
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Near-Real-Time Plug Load Identification using Low-Frequency Power Data in Office Spaces: Experiments and Applications | Journal Applied Energy 275
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Predicting Commercial Vehicle Parking Duration using Generative Adversarial Multiple Imputation Networks | Journal Transportation Research Record 2674(9)
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. A Scalable Bluetooth Low Energy Approach to Identify Occupancy Patterns and Profiles in Office Spaces | Journal Building and Environment 171
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. An Alternative Approach to Monitor Occupancy using Bluetooth Low Energy Technology in an Office Environment | Conference CISBAT International Scientific Conference, Lausanne, Switzerland
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. Using Smart Technologies to Identify Occupancy and Plug-in Appliance Interaction Patterns in an Office Environment | Conference IAQVEC Conference, Bari, Italy
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
+
+1. A Waste Management Behavioural Framework of Singapore's Food Manufacturing Industry using Factor Analysis | Conference 26th CIRP Conference on Life Cycle Engineering, Purdue University, USA
+
+    게시 페이지: <https://zeynepduygutekler.github.io/publications>
 
 ## Nanyang Technological University — Domenico Campolo
 

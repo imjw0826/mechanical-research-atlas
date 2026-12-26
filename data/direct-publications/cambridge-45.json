@@ -2,18 +2,40 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Thomas Bohne",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/tmb35",
+  "lab_name": "Cyber-Human Lab (Head), Institute for Manufacturing",
+  "lab_url": "https://www.ifm.eng.cam.ac.uk/people/tmb35/",
   "publication_urls": [
     "https://www.eng.cam.ac.uk/profiles/tmb35"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. IfM 프로필(Cyber-Human Lab 연구실장)에는 논문 목록과 연구실 사이트 링크가 없고, 연구실 자체 사이트도 찾지 못함. 공학과 논문 DB에 'Publications by Dr Thomas Bohne' 페이지(research_db/tmb35)가 있으나 이 환경에서 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+  "status": "blocked",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "blocked",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.ifm.eng.cam.ac.uk/people/tmb35/",
+        "result": "no list; no lab site or ORCID link"
+      },
+      {
+        "url": "http://www3.eng.cam.ac.uk/research_db/publications/tmb35",
+        "result": "not fetched; research_db host returned client_error for every PI tried in this batch"
+      },
+      {
+        "url": "http://publications.eng.cam.ac.uk/",
+        "result": "robots.txt unreachable (CUED Publications database)"
+      },
+      {
+        "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+        "result": "browser: 403 Forbidden (same server for all research_db pages)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

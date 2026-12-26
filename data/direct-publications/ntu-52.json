@@ -11,18 +11,25 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00717",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Seah-Leong-Keey",
-      "identity_evidence": "Assoc Prof Seah Leong Keey",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. DR-NTU는 불러오지 못했고 NTU 교수 디렉터리는 내용이 비어 있으며, 검색으로도 개인·연구실 홈페이지나 공식 논문 목록을 찾지 못함(비공식 집계 사이트만 존재).",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00717",
+        "result": "client_error"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/research/faculty-directory/detail/rp00717",
+        "result": "no content (NTU faculty directory page renders without profile/publications; JS-only)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

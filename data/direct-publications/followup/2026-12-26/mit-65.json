@@ -1,0 +1,634 @@
+{
+ "id": "mit-65",
+ "pi": "Wojciech Matusik",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "Computational Design and Fabrication Group (CDFG), MIT CSAIL",
+ "lab_url": "https://cdfg.mit.edu/",
+ "sources": [
+  {
+   "url": "https://cdfg.mit.edu/publications/",
+   "kind": "lab_site",
+   "total_on_page": null,
+   "copied": 100,
+   "truncated": true
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://meche.mit.edu/people/faculty/wojciech@mit.edu",
+   "result": "no list"
+  },
+  {
+   "url": "https://cfg.mit.edu/",
+   "result": "redirects to cdfg.mit.edu"
+  },
+  {
+   "url": "https://cdfg.mit.edu/",
+   "result": "lab home (Matusik heads the group, joint appointment in MechE)"
+  }
+ ],
+ "note": "Matusik 교수가 이끄는 CSAIL CDFG 연구실 Publications 페이지에서 최신 100건(2026~2024) 수집; 페이지가 길어 전체 건수는 확인 못함(truncated). 학위논문·arXiv 포함, 6명 초과 저자는 'et al.'로 줄임.",
+ "papers": [
+  {
+   "citation_raw": "A. Lo, C. W. Coley, W. Matusik; \"A Genetic Algorithm for Navigating Synthesizable Molecular Spaces\"; ICLR; 2026",
+   "title": "A Genetic Algorithm for Navigating Synthesizable Molecular Spaces",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "K. T. Wijaya, B. Hu, H. Seidel, W. Matusik, V. Babaei; \"Bayesian Post Training Enhancement of Regression Models with Calibrated Rankings\"; ICLR; 2026",
+   "title": "Bayesian Post Training Enhancement of Regression Models with Calibrated Rankings",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "A. Lo, L. Mucko, A. H. Cheng et al.; \"Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching\"; arXiv:2606.03199; 2026",
+   "title": "Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Yifei Li; \"From Visual Computing to Physical AI: Simulation, Optimization, and Learning for Physical World\"; MIT PhD thesis; 2026",
+   "title": "From Visual Computing to Physical AI: Simulation, Optimization, and Learning for Physical World",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Liu, M. Guo, Y. Yang et al.; \"Generative AI Meets Computer Graphics\"; SIGGRAPH Technical Workshops; 2026",
+   "title": "Generative AI Meets Computer Graphics",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "H. Wu, M. Guo, Z. Li et al.; \"GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training\"; arXiv:2602.20399; 2026",
+   "title": "GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Guo, M. K. Lukovic, Q. Huang et al.; \"Graphics4Science 2026: Graphics for Cross-Scale Reliable Scientific Instruments\"; SIGGRAPH Technical Workshops; 2026",
+   "title": "Graphics4Science 2026: Graphics for Cross-Scale Reliable Scientific Instruments",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "E. Katary, K. Sekuła, D. Krok et al.; \"Heat treatment design for additively manufactured nickel superalloy via Bayesian optimization of ultimate tensile strength and energy consumption\"; Virtual and Physical Prototyping; 2026",
+   "title": "Heat treatment design for additively manufactured nickel superalloy via Bayesian optimization of ultimate tensile strength and energy consumption",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "C. Osborne, M. Guo, C. E. Owens, W. Matusik; \"Hierarchical Transformer Preconditioning for Interactive Physics Simulation\"; arXiv:2605.13343; 2026",
+   "title": "Hierarchical Transformer Preconditioning for Interactive Physics Simulation",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. Ma, J. Bi, Y. Deng et al.; \"HumanScale: Egocentric Human Video Can Outperform Real-Robot Data for Embodied Pretraining\"; arXiv:2606.20521; 2026",
+   "title": "HumanScale: Egocentric Human Video Can Outperform Real-Robot Data for Embodied Pretraining",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Guo, V. B. Zordan, S. Andrews, W. Matusik, M. Agrawala, H. D. Liu; \"Kinematic Kitbashing\"; SIGGRAPH; 2026",
+   "title": "Kinematic Kitbashing",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "S. Shan, C. Zhou, R. Wang et al.; \"Learning Physical Interaction: A Survey of Tactile-and Force-aware Robot Learning\"; arXiv preprint; 2026",
+   "title": "Learning Physical Interaction: A Survey of Tactile-and Force-aware Robot Learning",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Z. He, D. Guo, M. Guo et al.; \"M-ABD: Scalable, Efficient, and Robust Multi-Affine-Body Dynamics\"; ACM Trans. Graph.; 2026",
+   "title": "M-ABD: Scalable, Efficient, and Robust Multi-Affine-Body Dynamics",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "D. Xu, Y. Xie, M. Guo, H. Wu, W. Matusik; \"Neural Statistical Functions\"; arXiv:2605.11327; 2026",
+   "title": "Neural Statistical Functions",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Z. Dou, J. U. Onyemelukwe, H. Zhang et al.; \"NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception\"; RSS; 2026",
+   "title": "NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Wang, H. Yang, M. Guo et al.; \"PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement\"; arXiv:2602.14968; 2026",
+   "title": "PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "S. Chen, M. Guo, C. Wang et al.; \"Physically Valid Biomolecular Interaction Modeling with Gauss-Seidel Projection\"; ICLR; 2026",
+   "title": "Physically Valid Biomolecular Interaction Modeling with Gauss-Seidel Projection",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Sun, W. Yuan, G. Liu, W. Matusik, M. Zitnik; \"Protein Structure Tokenization via Geometric Byte Pair Encoding\"; ICLR; 2026",
+   "title": "Protein Structure Tokenization via Geometric Byte Pair Encoding",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "A. Irger, E. Hugie, M. Guo et al.; \"Raiven: LLM-Based Visualization Authoring via Domain-Specific Language Mediation\"; arXiv:2604.10008; 2026",
+   "title": "Raiven: LLM-Based Visualization Authoring via Domain-Specific Language Mediation",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Z. Dou, M. Guo, H. Wu, D. Roble, T. Stuyck, W. Matusik; \"RigidFormer: Learning Rigid Dynamics using Transformers\"; arXiv:2605.09196; 2026",
+   "title": "RigidFormer: Learning Rigid Dynamics using Transformers",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. J. Hinricher, K. P. Sokol, P. Simons et al.; \"Roadmap for High-Throughput Ceramic Materials Synthesis and Discovery for Batteries\"; Advanced Energy Materials; 2026",
+   "title": "Roadmap for High-Throughput Ceramic Materials Synthesis and Discovery for Batteries",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "T. Chen, Y. Chen, Z. Li et al.; \"RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies\"; arXiv:2607.04434; 2026",
+   "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Iinbor, Z. Dou, W. Matusik; \"Soft Anisotropic Diagrams for Differentiable Image Representation\"; ACM Trans. Graph.; 2026",
+   "title": "Soft Anisotropic Diagrams for Differentiable Image Representation",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "X. Cong, Z. Li, Z. Dou et al.; \"UMO: Unified In-Context Learning Unlocks Motion Foundation Model Priors\"; arXiv:2603.15975; 2026",
+   "title": "UMO: Unified In-Context Learning Unlocks Motion Foundation Model Priors",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Liane Makatura; \"Unified Representation, Design, and Exploration of High-Performance Metamaterials\"; MIT PhD thesis; 2026",
+   "title": "Unified Representation, Design, and Exploration of High-Performance Metamaterials",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "D. Murphy, J. Zhu, A. Gadre et al.; \"WiReSens Toolkit: An Open-source Platform towards Accessible Wireless Tactile Sensing\"; TEI; 2026",
+   "title": "WiReSens Toolkit: An Open-source Platform towards Accessible Wireless Tactile Sensing",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "C. Wang, M. Guo, S. Chen et al.; \"WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer\"; arXiv:2605.15305; 2026",
+   "title": "WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer",
+   "year": 2026,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Rao, A. Meka, X. Zhou et al.; \"3DPR: Single Image 3D Portrait Relighting with Generative Priors\"; SIGGRAPH Asia; 2025",
+   "title": "3DPR: Single Image 3D Portrait Relighting with Generative Priors",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "B. T. Jones, Z. Zhang, F. Hähnlein et al.; \"A Solver-Aided Hierarchical Language for LLM-Driven CAD Design\"; Comput. Graph. Forum; 2025",
+   "title": "A Solver-Aided Hierarchical Language for LLM-Driven CAD Design",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Choi, S. Hwang, J. Moon et al.; \"Adaptive Walker: User Intention and Terrain Aware Intelligent Walker with High-Resolution Tactile and IMU Sensor\"; ICRA; 2025",
+   "title": "Adaptive Walker: User Intention and Terrain Aware Intelligent Walker with High-Resolution Tactile and IMU Sensor",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Devin Murphy; \"Advancing Ubiquitous Tactile Sensing through Comprehensive Tooling for Resistive Matrix-Based Sensors\"; MIT MS thesis; 2025",
+   "title": "Advancing Ubiquitous Tactile Sensing through Comprehensive Tooling for Resistive Matrix-Based Sensors",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Y. Chen, P. Ma, N. Hagemann et al.; \"AI-Enhanced Automatic Design of Efficient Underwater Gliders\"; ICRA; 2025",
+   "title": "AI-Enhanced Automatic Design of Efficient Underwater Gliders",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Z. Lin, C. Tang, Y. Kong et al.; \"AI-Guided Biomarker Panel Discovery and µChromaDot Array in a Handheld Multiplex Diagnostics\"; medRxiv; 2025",
+   "title": "AI-Guided Biomarker Panel Discovery and µChromaDot Array in a Handheld Multiplex Diagnostics",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Pingchuan Ma; \"Building World Models with Neural Physics\"; MIT PhD thesis; 2025",
+   "title": "Building World Models with Neural Physics",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Sun, O. Foo, G. Liu, W. Matusik, J. Chen; \"Directed Graph Grammars for Sequence-based Learning\"; ICML; 2025",
+   "title": "Directed Graph Grammars for Sequence-based Learning",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "A. Pawlak, Y. Tian, W. Matusik; \"Effective Data-Driven Multi-Criteria Optimization of Black-Box Processes: A Case Study of Pbf-Lb/M of a Magnesium Alloy\"; SSRN preprint; 2025",
+   "title": "Effective Data-Driven Multi-Criteria Optimization of Black-Box Processes: A Case Study of Pbf-Lb/M of a Magnesium Alloy",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "X. Yang, B. Wang, V. R. Naranjo et al.; \"Electronic-Free Particle Robots Communicate through Architected Tentacles\"; Adv. Intell. Syst.; 2025",
+   "title": "Electronic-Free Particle Robots Communicate through Architected Tentacles",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Young Lee; \"Enhancing Robotic Manipulation of Liquid Using a Digitally Fabricated Intelligent Wearable Device\"; MIT MS thesis; 2025",
+   "title": "Enhancing Robotic Manipulation of Liquid Using a Digitally Fabricated Intelligent Wearable Device",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Tian, J. Jacob, Y. Huang et al.; \"Fabrica: Dual-Arm Assembly of General Multi-Part Objects via Integrated Planning and Learning\"; CoRL; 2025",
+   "title": "Fabrica: Dual-Arm Assembly of General Multi-Part Objects via Integrated Planning and Learning",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "D. Murphy, Y. Li, C. E. Owens et al.; \"Fits like a Flex-Glove: Automatic Design of Personalized FPCB-Based Tactile Sensing Gloves\"; CHI Extended Abstracts; 2025",
+   "title": "Fits like a Flex-Glove: Automatic Design of Personalized FPCB-Based Tactile Sensing Gloves",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "H. Wu, M. Guo, Y. Ma et al.; \"FlashBias: Fast Computation of Attention with Bias\"; NeurIPS; 2025",
+   "title": "FlashBias: Fast Computation of Attention with Bias",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Sun, W. Yuan, G. Liu, W. Matusik, J. Chen; \"Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Graph Languages\"; ICML; 2025",
+   "title": "Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Graph Languages",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Y. Chen, M. Guo, H. Pfister et al.; \"Graphics4Science: Computer Graphics for Scientific Impacts\"; ACM SIGGRAPH Course; 2025",
+   "title": "Graphics4Science: Computer Graphics for Scientific Impacts",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Z. Liu, M. Tegmark, P. Ma, W. Matusik, Y. Wang; \"Kolmogorov-Arnold Networks Meet Science\"; Physical Review X; 2025",
+   "title": "Kolmogorov-Arnold Networks Meet Science",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Y. Chen, C. Liu, P. Ma et al.; \"Learning Object Properties Using Robot Proprioception via Differentiable Robot-Object Interaction\"; ICRA; 2025",
+   "title": "Learning Object Properties Using Robot Proprioception via Differentiable Robot-Object Interaction",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Makatura, B. T. Jones, S. Bian, W. Matusik; \"MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation\"; arXiv:2508.17568; 2025",
+   "title": "MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Cai, H. Xu, Y. Wang et al.; \"Modular Self-Reconfigurable Continuum Robot for General Purpose Loco-Manipulation\"; IEEE Robotics Autom. Lett.; 2025",
+   "title": "Modular Self-Reconfigurable Continuum Robot for General Purpose Loco-Manipulation",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "G. Liu, M. Sun, W. Matusik, M. Jiang, J. Chen; \"Multimodal Large Language Models for Inverse Molecular Design with Retrosynthetic Planning\"; ICLR; 2025",
+   "title": "Multimodal Large Language Models for Inverse Molecular Design with Retrosynthetic Planning",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Li, H. Wu, Z. Xu, T. Stuyck, W. Matusik; \"Neural Modular Physics for Elastic Simulation\"; arXiv:2512.15083; 2025",
+   "title": "Neural Modular Physics for Elastic Simulation",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Ma, B. T. Jones, T. Wang et al.; \"Newton to Einstein: Axiom-Based Discovery via Game Design\"; arXiv:2509.05448; 2025",
+   "title": "Newton to Einstein: Axiom-Based Discovery via Game Design",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. R. Song, J. Li, R. Fu et al.; \"OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction\"; arXiv:2512.16842; 2025",
+   "title": "OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "K. T. Wijaya, M. Sun, M. Guo, H. Seidel, W. Matusik, V. Babaei; \"Post Hoc Regression Refinement via Pairwise Rankings\"; NeurIPS; 2025",
+   "title": "Post Hoc Regression Refinement via Pairwise Rankings",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Sun, A. Lo, M. Guo, J. Chen, C. W. Coley, W. Matusik; \"Procedural Synthesis of Synthesizable Molecules\"; ICLR; 2025",
+   "title": "Procedural Synthesis of Synthesizable Molecules",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Beichen Li; \"Quality-Centric Single-Image Procedural Material Generation\"; MIT PhD thesis; 2025",
+   "title": "Quality-Centric Single-Image Procedural Material Generation",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Yunsheng Tian; \"Scalable Assembly of General Objects\"; MIT PhD thesis; 2025",
+   "title": "Scalable Assembly of General Objects",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "C. Hartquist, S. Wang, Q. Cui, W. Matusik, B. Deng, X. Zhao; \"Scaling Law for Intrinsic Fracture Energy of Diverse Stretchable Networks\"; Physical Review X; 2025",
+   "title": "Scaling Law for Intrinsic Fracture Energy of Diverse Stretchable Networks",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. Meindl, Y. Tian, T. Cui et al.; \"SemanticOpt: Towards LLM-Based Semantic Black-Box Optimization\"; arXiv:2510.25404; 2025",
+   "title": "SemanticOpt: Towards LLM-Based Semantic Black-Box Optimization",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "S. Hwang, S. Kang, J. Oh et al.; \"TelePulse: Enhancing the Teleoperation Experience through Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality\"; CHI; 2025",
+   "title": "TelePulse: Enhancing the Teleoperation Experience through Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Guo, B. Wang, K. He, W. Matusik; \"TetSphere Splatting: Representing High-Quality Geometry with Lagrangian Volumetric Meshes\"; ICLR; 2025",
+   "title": "TetSphere Splatting: Representing High-Quality Geometry with Lagrangian Volumetric Meshes",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Jamison Meindl; \"Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization\"; MIT MS thesis; 2025",
+   "title": "Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "K. T. Wijaya, M. Guo, M. Sun, H. Seidel, W. Matusik, V. Babaei; \"Two-Stage Pretraining for Molecular Property Prediction in the Wild\"; GenBio Workshop, ICML; 2025",
+   "title": "Two-Stage Pretraining for Molecular Property Prediction in the Wild",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "B. Li, R. Wu, A. Solar-Lezama et al.; \"VLMaterial: Procedural Material Generation with Large Vision-Language Models\"; ICLR; 2025",
+   "title": "VLMaterial: Procedural Material Generation with Large Vision-Language Models",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. Meindl, Y. Tian, T. Cui et al.; \"ZeroShotOpt: Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization\"; arXiv:2510.03051; 2025",
+   "title": "ZeroShotOpt: Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization",
+   "year": 2025,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Rao, M. B. R., G. Fox et al.; \"A Deeper Analysis of Volumetric Relightable Faces\"; Int. J. Comput. Vis.; 2024",
+   "title": "A Deeper Analysis of Volumetric Relightable Faces",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "A. Elsharkawy, A. Ataya, D. Yeo et al.; \"Adaptive In-Vehicle Virtual Reality for Reducing Motion Sickness: Manipulating Passenger Posture During Driving Events\"; UbiComp Companion; 2024",
+   "title": "Adaptive In-Vehicle Virtual Reality for Reducing Motion Sickness: Manipulating Passenger Posture During Driving Events",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Luo, C. Liu, Y. J. Lee et al.; \"Adaptive tactile interaction transfer via digitally embroidered smart gloves\"; Nature Communications; 2024",
+   "title": "Adaptive tactile interaction transfer via digitally embroidered smart gloves",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Tian, K. D. D. Willis, B. A. Omari et al.; \"ASAP: Automated Sequence Planning for Complex Robotic Assembly with Physical Feasibility\"; ICRA; 2024",
+   "title": "ASAP: Automated Sequence Planning for Complex Robotic Assembly with Physical Feasibility",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Tian, A. Zuniga, X. Zhang et al.; \"Boundary Exploration for Bayesian Optimization With Unknown Physical Constraints\"; ICML; 2024",
+   "title": "Boundary Exploration for Bayesian Optimization With Unknown Physical Constraints",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Li, K. Mo, Y. Duan et al.; \"Category-Level Multi-Part Multi-Joint 3D Shape Assembly\"; CVPR; 2024",
+   "title": "Category-Level Multi-Part Multi-Joint 3D Shape Assembly",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "A. Subramanian, W. Gao, R. Barzilay et al.; \"Closing the Execution Gap in Generative AI for Chemicals and Materials: Freeways or Safeguards\"; An MIT Exploration of Generative AI; 2024",
+   "title": "Closing the Execution Gap in Generative AI for Chemicals and Materials: Freeways or Safeguards",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "B. Li, B. Deng, W. Shou et al.; \"Computational discovery of microstructured composites with optimal stiffness-toughness trade-offs\"; Science Advances; 2024",
+   "title": "Computational discovery of microstructured composites with optimal stiffness-toughness trade-offs",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Zhan, L. Shi, W. Matusik, Q. Sun, K. Aksit; \"Configurable Holography: Towards Display and Scene Adaptation\"; arXiv:2405.01558; 2024",
+   "title": "Configurable Holography: Towards Display and Scene Adaptation",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Li, H. Chen, E. Larionov, N. Sarafianos, W. Matusik, T. Stuyck; \"DiffAvatar: Simulation-Ready Garment Optimization with Differentiable Simulation\"; CVPR; 2024",
+   "title": "DiffAvatar: Simulation-Ready Garment Optimization with Differentiable Simulation",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. H. Koo, Y. J. Lee, H. J. Kim, W. Matusik, D. Kim, H. Jeong; \"Electronic Skin: Opportunities and Challenges in Convergence with Machine Learning\"; Annual Review of Biomedical Engineering; 2024",
+   "title": "Electronic Skin: Opportunities and Challenges in Convergence with Machine Learning",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "K. Kavaklı, L. Shi, H. Urey, W. Matusik, K. Akşit; \"Enhancing Brightness with Multi-Color Holography\"; SID Symposium Digest; 2024",
+   "title": "Enhancing Brightness with Multi-Color Holography",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Shi, D. Ryu, W. Matusik; \"Ergonomic-Centric Holography: Optimizing Realism, Immersion, and Comfort for Holographic Display\"; Laser & Photonics Reviews; 2024",
+   "title": "Ergonomic-Centric Holography: Optimizing Realism, Immersion, and Comfort for Holographic Display",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "W. Kim, M. Seong, J. DelPreto, W. Matusik, D. Rus, S. Kim; \"Exploring Potential Application Areas of Artificial Intelligence-Infused System for Engagement Recognition: Insights from Special Education Experts\"; UbiComp Companion; 2024",
+   "title": "Exploring Potential Application Areas of Artificial Intelligence-Infused System for Engagement Recognition: Insights from Special Education Experts",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Makatura, M. Foshey, B. Wang et al.; \"How Can Large Language Models Help Humans in Design and Manufacturing? Part 1: Elements of the LLM-Enabled Computational Design and Manufacturing Pipeline\"; Harvard Data Science Review; 2024",
+   "title": "How Can Large Language Models Help Humans in Design and Manufacturing? Part 1: Elements of the LLM-Enabled Computational Design and Manufacturing Pipeline",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Makatura, M. Foshey, B. Wang et al.; \"How Can Large Language Models Help Humans in Design and Manufacturing? Part 2: Synthesizing an End-to-End LLM-Enabled Design and Manufacturing Workflow\"; Harvard Data Science Review; 2024",
+   "title": "How Can Large Language Models Help Humans in Design and Manufacturing? Part 2: Synthesizing an End-to-End LLM-Enabled Design and Manufacturing Workflow",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Seong, G. Kim, J. Lee et al.; \"Intelligent Seat: Tactile Signal-Based 3D Sitting Pose Inference\"; UbiComp Companion; 2024",
+   "title": "Intelligent Seat: Tactile Signal-Based 3D Sitting Pose Inference",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Yiyue Luo; \"Intelligent Textiles for Physical Interactions\"; MIT PhD thesis; 2024",
+   "title": "Intelligent Textiles for Physical Interactions",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "L. Makatura, M. Foshey, B. Wang et al.; \"Large Language Models for Design and Manufacturing\"; An MIT Exploration of Generative AI; 2024",
+   "title": "Large Language Models for Design and Manufacturing",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Li, Y. Du, C. Liu et al.; \"Learning to Jointly Understand Visual and Tactile Signals\"; ICLR; 2024",
+   "title": "Learning to Jointly Understand Visual and Tactile Signals",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. Um, E. Jeon, Y. Kang et al.; \"LegSense: Inducing Walking Sensation in Seated VR by Providing Movement Illusion via Electrical Muscle Stimulation\"; UbiComp Companion; 2024",
+   "title": "LegSense: Inducing Walking Sensation in Seated VR by Providing Movement Illusion via Electrical Muscle Stimulation",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "J. Zhu, Y. J. Lee, Y. Luo et al.; \"Liquids Identification and Manipulation via Digitally Fabricated Impedance Sensors\"; ICRA; 2024",
+   "title": "Liquids Identification and Manipulation via Digitally Fabricated Impedance Sensors",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Rao, G. Fox, A. Meka et al.; \"Lite2Relight: 3D-aware Single Image Portrait Relighting\"; SIGGRAPH; 2024",
+   "title": "Lite2Relight: 3D-aware Single Image Portrait Relighting",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "P. Ma, T. Wang, M. Guo et al.; \"LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery\"; ICML; 2024",
+   "title": "LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Guo, B. Wang, W. Matusik; \"Medial Skeletal Diagram: A Generalized Medial Axis Approach for Compact 3D Shape Representation\"; ACM Trans. Graph.; 2024",
+   "title": "Medial Skeletal Diagram: A Generalized Medial Axis Approach for Compact 3D Shape Representation",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Tjandrasuwita, J. Xu, A. Solar-Lezama, W. Matusik; \"MeMo: Meaningful, Modular Controllers via Noise Injection\"; NeurIPS; 2024",
+   "title": "MeMo: Meaningful, Modular Controllers via Noise Injection",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Megan Tjandrasuwita; \"MeMo: Meaningful, Modular Controllers via Noise Injection\"; MIT MS thesis; 2024",
+   "title": "MeMo: Meaningful, Modular Controllers via Noise Injection",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Seong, G. Kim, D. Yeo et al.; \"MultiSenseBadminton: Wearable Sensor--Based Biomechanical Dataset for Evaluation of Badminton Performance\"; Scientific Data; 2024",
+   "title": "MultiSenseBadminton: Wearable Sensor--Based Biomechanical Dataset for Evaluation of Badminton Performance",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Y. Li, Y. Sun, P. Ma et al.; \"NeuralFluid: Nueral Fluidic System Design and Control with Differentiable Simulation\"; NeurIPS; 2024",
+   "title": "NeuralFluid: Nueral Fluidic System Design and Control with Differentiable Simulation",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Guo, B. Wang, P. Ma et al.; \"Physically Compatible 3D Object Modeling from a Single Image\"; NeurIPS; 2024",
+   "title": "Physically Compatible 3D Object Modeling from a Single Image",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "B. Li, Y. Hu, P. Guerrero et al.; \"Procedural Material Generation with Reinforcement Learning\"; ACM Trans. Graph.; 2024",
+   "title": "Procedural Material Generation with Reinforcement Learning",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "S. Hwang, S. Kang, J. Oh et al.; \"Proposal of a Framework for Enhancing Teleoperation Experience with Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality\"; UbiComp Companion; 2024",
+   "title": "Proposal of a Framework for Enhancing Teleoperation Experience with Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "John Eastman; \"Recovery of Herschel-Bulkley Fluid Parameters from Video via Differentiable Simulations\"; MIT MS thesis; 2024",
+   "title": "Recovery of Herschel-Bulkley Fluid Parameters from Video via Differentiable Simulations",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "T. J. K. Buchner, S. Weirich, A. M. Kübler, W. Matusik, R. K. Katzschmann; \"Replicating Human Anatomy with Vision Controlled Jetting - A Pneumatic Musculoskeletal Hand and Forearm\"; RoboSoft; 2024",
+   "title": "Replicating Human Anatomy with Vision Controlled Jetting - A Pneumatic Musculoskeletal Hand and Forearm",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "M. Sun, M. Guo, W. Yuan et al.; \"Representing Molecules as Random Walks Over Interpretable Grammars\"; ICML; 2024",
+   "title": "Representing Molecules as Random Walks Over Interpretable Grammars",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "Allan Zhao; \"Robot Graph Grammars: Towards Custom Robots for Every Task\"; MIT PhD thesis; 2024",
+   "title": "Robot Graph Grammars: Towards Custom Robots for Every Task",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  },
+  {
+   "citation_raw": "W. Chen, J. Cheng, L. Wang, W. Zhao, W. Matusik; \"Sensor2Text: Enabling Natural Language Interactions for Daily Activity Tracking Using Wearable Sensors\"; Proc. ACM IMWUT; 2024",
+   "title": "Sensor2Text: Enabling Natural Language Interactions for Daily Activity Tracking Using Wearable Sensors",
+   "year": 2024,
+   "source_url": "https://cdfg.mit.edu/publications/"
+  }
+ ]
+}

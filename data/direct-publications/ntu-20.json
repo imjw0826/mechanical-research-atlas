@@ -3,30 +3,36 @@
   "university_key": "ntu",
   "pi": "Huang Weimin",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00167",
+  "lab_url": "https://personal.ntu.edu.sg/mwmhuang/",
   "publication_urls": [
     "https://dr.ntu.edu.sg/cris/rp/rp00167",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00167",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Huang-Weimin",
-      "identity_evidence": "Assoc Prof Huang Weimin",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "http://www3.ntu.edu.sg/home/mwmhuang/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. NTU 개인 홈페이지(personal.ntu.edu.sg/mwmhuang)에는 약력·연구관심사·학생 프로젝트 목록만 있고 논문 목록은 없음. 다른 공식 목록도 검색으로 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://personal.ntu.edu.sg/mwmhuang/",
+        "result": "no list (bio/research interests only)"
+      },
+      {
+        "url": "https://personal.ntu.edu.sg/mwmhuang/Listunder.htm",
+        "result": "no list (student project list)"
+      },
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00167",
+        "result": "profile only (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

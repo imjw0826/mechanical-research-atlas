@@ -2,26 +2,159 @@
   "university": "Nanyang Technological University",
   "university_key": "ntu",
   "pi": "Phee Soo Jay, Louis",
-  "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00081",
+  "lab_name": "Prof. Louis Phee's Lab (Pheelab)",
+  "lab_url": "https://pheelab.github.io",
   "publication_urls": [
+    "https://pheelab.github.io/research",
     "https://dr.ntu.edu.sg/cris/rp/rp00081",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00081",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Phee-Soo-Jay-Louis",
-      "identity_evidence": "Prof Phee Soo Jay, Louis",
-      "affiliation_evidence": "Professorship in Mechanical Engineering",
-      "website_links": []
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). NTU Louis Phee 교수 연구실 사이트(pheelab.github.io)의 연구/논문 페이지에서 20건(2018–2024, 일부 특허 포함)을 복사함. 페이지에 저자·게재지 정보가 없어 제목과 연도만 있음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://pheelab.github.io/research",
+        "kind": "lab_site",
+        "total_on_page": 20,
+        "truncated": false,
+        "copied": 20
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00081",
+        "result": "profile only (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A Detachable FBG-Based Contact Force Sensor for Capturing Gripper-Vegetable Interactions",
+      "year": 2024,
+      "citation_raw": "A Detachable FBG-Based Contact Force Sensor for Capturing Gripper-Vegetable Interactions (2024)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Smart Grow-and-Twine Gripper for Vegetable Harvesting in Vertical Farms",
+      "year": 2024,
+      "citation_raw": "Smart Grow-and-Twine Gripper for Vegetable Harvesting in Vertical Farms (2024)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Device And Method For Providing A Volume In A Lumen",
+      "year": 2024,
+      "citation_raw": "Device And Method For Providing A Volume In A Lumen (2024)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "low-cost magnet tracking device in confirming nasogastric tube placement",
+      "year": 2024,
+      "citation_raw": "low-cost magnet tracking device in confirming nasogastric tube placement (2024)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Force sensor for tendon-actuated mechanisms",
+      "year": 2024,
+      "citation_raw": "Force sensor for tendon-actuated mechanisms (2024)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Magnetic field based tracking methods and systems",
+      "year": 2023,
+      "citation_raw": "Magnetic field based tracking methods and systems (2023)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Trimanipulation：Evaluation of human performance in a 3-handed coordination task",
+      "year": 2022,
+      "citation_raw": "Trimanipulation：Evaluation of human performance in a 3-handed coordination task (2022)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Friction Modeling of Flexible Surgical Tools",
+      "year": 2021,
+      "citation_raw": "Friction Modeling of Flexible Surgical Tools (2021)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "A Low-Cost, Point-of-Care Test for Confirmation of Nasogastric Tube Placement via Magnetic Field Tracking",
+      "year": 2021,
+      "citation_raw": "A Low-Cost, Point-of-Care Test for Confirmation of Nasogastric Tube Placement via Magnetic Field Tracking (2021)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Flexible and Deployable Colon Support Structure for Endoluminal Interventions",
+      "year": 2021,
+      "citation_raw": "Flexible and Deployable Colon Support Structure for Endoluminal Interventions (2021)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Robotic flexible endoscopic grasper with a three-axis force sensor",
+      "year": 2021,
+      "citation_raw": "Robotic flexible endoscopic grasper with a three-axis force sensor (2021)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Two Magnetic Sensor Based Real-Time Tracking of Magnetically Inflated Swallowable Intragastric Balloon",
+      "year": 2021,
+      "citation_raw": "Two Magnetic Sensor Based Real-Time Tracking of Magnetically Inflated Swallowable Intragastric Balloon (2021)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Sewing up the Wounds： A Robotic Suturing System for Flexible Endoscopy",
+      "year": 2020,
+      "citation_raw": "Sewing up the Wounds： A Robotic Suturing System for Flexible Endoscopy (2020)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "A Subject-Specific Four-Degree-of-Freedom Foot Interface to Control a Surgical Robot",
+      "year": 2020,
+      "citation_raw": "A Subject-Specific Four-Degree-of-Freedom Foot Interface to Control a Surgical Robot (2020)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Magnet-actuated capsule for Weight Management",
+      "year": 2020,
+      "citation_raw": "Magnet-actuated capsule for Weight Management (2020)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Force Sensing With 1 mm Fiber Bragg Gratings for Flexible Endoscopic Surgical Robots",
+      "year": 2019,
+      "citation_raw": "Force Sensing With 1 mm Fiber Bragg Gratings for Flexible Endoscopic Surgical Robots (2019)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "An Integrated Sensor-Model Approach for Haptic Feedback of Flexible Endoscopic Robots",
+      "year": 2019,
+      "citation_raw": "An Integrated Sensor-Model Approach for Haptic Feedback of Flexible Endoscopic Robots (2019)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Foot-controlled Human-Machine Interface for Robotic Surgery",
+      "year": 2019,
+      "citation_raw": "Foot-controlled Human-Machine Interface for Robotic Surgery (2019)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Deep learning for haptic force estimation",
+      "year": 2018,
+      "citation_raw": "Deep learning for haptic force estimation (2018)",
+      "source_url": "https://pheelab.github.io/research"
+    },
+    {
+      "title": "Variable Stiffness Manipulator for Surgical Robotic Application",
+      "year": 2018,
+      "citation_raw": "Variable Stiffness Manipulator for Surgical Robotic Application (2018)",
+      "source_url": "https://pheelab.github.io/research"
+    }
+  ]
 }

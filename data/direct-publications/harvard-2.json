@@ -2,7 +2,7 @@
   "university": "Harvard University",
   "university_key": "harvard",
   "pi": "Boris Kozinsky",
-  "lab_name": null,
+  "lab_name": "Materials Intelligence Research (MIR) group",
   "lab_url": "https://mir.g.harvard.edu/",
   "publication_urls": [
     "https://mir.g.harvard.edu/",
@@ -18,12 +18,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official identity/affiliation visible text preserved; roster identity not auto-corrected.",
-    "Official MIR laboratory homepage Publications link opens Google Scholar. Research menu inspected; no official-site full publication list exposed. Scholar excluded as aggregate source."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Kozinsky 교수의 MIR 그룹 사이트와 SEAS 프로필 모두 자체 논문 목록이 없고 Google Scholar로만 연결되어 있어(허용되지 않는 출처) 찾지 못함으로 처리.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://mir.g.harvard.edu/",
+        "result": "no list (Publications links to Google Scholar only)"
+      },
+      {
+        "url": "https://mir.g.harvard.edu/people/boris-kozinsky",
+        "result": "no list"
+      },
+      {
+        "url": "https://www.seas.harvard.edu/person/boris-kozinsky",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

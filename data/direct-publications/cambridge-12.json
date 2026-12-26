@@ -5,18 +5,110 @@
   "lab_name": null,
   "lab_url": "https://www.eng.cam.ac.uk/profiles/em257",
   "publication_urls": [
+    "https://orcid.org/0000-0001-8245-5188",
     "https://www.eng.cam.ac.uk/profiles/em257"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Discovered Personal website: https://orcid.org/0000-0001-8245-5188",
-    "Discovered Publications: https://orcid.org/0000-0001-8245-5188"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_browser_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 프로필이 연결한 ORCID 기록에서 논문 9건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Cambridge 공학과 프로필이 논문 목록으로 가리키는 ORCID 기록(자바스크립트, 279건)을 브라우저로 열어 맨 앞 9건(2026~2027년)만 옮김. 일부 수집.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0001-8245-5188",
+        "kind": "orcid_linked_from_official_profile",
+        "total_on_page": 279,
+        "copied": 9,
+        "truncated": true,
+        "via": "browser"
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/em257",
+        "result": "no list; 'Publications' and 'Personal website' both link to https://orcid.org/0000-0001-8245-5188"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-8245-5188",
+        "result": "js_only (ORCID record; designated publications list on dept profile)"
+      },
+      {
+        "url": "http://www.eng.cam.ac.uk/~em257",
+        "result": "old personal page; 'Publications' heading but no entries"
+      },
+      {
+        "url": "https://www.energy.cam.ac.uk/people/professor-epaminondas-mastorakos",
+        "result": "no list"
+      },
+      {
+        "url": "https://fitz.cam.ac.uk/node/130",
+        "result": "no list"
+      },
+      {
+        "url": "https://www.eng.cam.ac.uk/node/7843",
+        "result": "news article, no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A stochastic techno-economic framework for hydrogen-based maritime decarbonisation under market and policy uncertainty",
+      "year": 2027,
+      "citation_raw": "Li Chin Law; Osman Gungen; Selim Gungen; John Cooper; Epaminondas Mastorakos. A stochastic techno-economic framework for hydrogen-based maritime decarbonisation under market and policy uncertainty. Applied Energy, 2027-01, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Capturing NOx emissions from a hydrogen RQL burner using the incompletely stirred reactor network approach",
+      "year": 2026,
+      "citation_raw": "Hazem S.A.M. Awad; Epaminondas Mastorakos. Capturing NOx emissions from a hydrogen RQL burner using the incompletely stirred reactor network approach. Proceedings of the Combustion Institute, 2026, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Modelling emissions from ammonia combustors with the Incompletely Stirred Reactor Network method",
+      "year": 2026,
+      "citation_raw": "B. Harikrishnan; Epaminondas Mastorakos. Modelling emissions from ammonia combustors with the Incompletely Stirred Reactor Network method. Proceedings of the Combustion Institute, 2026, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Data-driven decarbonisation strategies for ships, part 1: Technical feasibility and emissions modelling",
+      "year": 2026,
+      "citation_raw": "Li Chin Law; Nikolaos Tsoulakos; Evita Meristoudi; Panos Theodossopoulos; Epaminondas Mastorakos. Data-driven decarbonisation strategies for ships, part 1: Technical feasibility and emissions modelling. Energy Reports, 2026-12, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Data-driven decarbonisation strategies for ships, Part 2: Financial projections",
+      "year": 2026,
+      "citation_raw": "Li Chin Law; Nikolaos Tsoulakos; Evita Meristoudi; Panos Theodossopoulos; Epaminondas Mastorakos. Data-driven decarbonisation strategies for ships, Part 2: Financial projections. Energy Reports, 2026-12, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Modelling hydrogen combustion in a spark-ignition engine using the imperfectly stirred reactor model",
+      "year": 2026,
+      "citation_raw": "Xinbei Dou; Savvas Gkantonas; MohammadReza Yosri; Mohsen Talei; Epaminondas Mastorakos. Modelling hydrogen combustion in a spark-ignition engine using the imperfectly stirred reactor model. Fuel, 2026-10, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Voyage-based optimisation of biofuel bunkering strategies using real ship data",
+      "year": 2026,
+      "citation_raw": "Li Chin Law; Tan Wen Lin; Nikolaos Tsoulakos; Frank Paleokrassas; Panos Theodossopoulos; Epaminondas Mastorakos. Voyage-based optimisation of biofuel bunkering strategies using real ship data. Journal of Cleaner Production, 2026-10, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "Predicting the Extinction Condition for Gas Turbine Combustors",
+      "year": 2026,
+      "citation_raw": "Baijun Luo; Hazem S. A. M. Awad; Savvas Gkantonas; Jean-Rémy Lascoutx; Ruud Eggels; Epaminondas Mastorakos. Predicting the Extinction Condition for Gas Turbine Combustors. Journal of Engineering for Gas Turbines and Power, 2026-09-04, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    },
+    {
+      "title": "The Effects of Nonpremixed Hydrogen on Soot Formation in an Ethylene-Fueled Laboratory-Scale Rich–Quench–Lean Combustor",
+      "year": 2026,
+      "citation_raw": "Yong Ren Tan; Tong Su; B. Harikrishnan; Markus Kraft; Epaminondas Mastorakos. The Effects of Nonpremixed Hydrogen on Soot Formation in an Ethylene-Fueled Laboratory-Scale Rich–Quench–Lean Combustor. Journal of Engineering for Gas Turbines and Power, 2026-09-04, Journal article",
+      "source_url": "https://orcid.org/0000-0001-8245-5188"
+    }
+  ]
 }

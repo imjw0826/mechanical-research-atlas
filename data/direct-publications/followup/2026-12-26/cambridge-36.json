@@ -1,0 +1,41 @@
+{
+ "id": "cambridge-36",
+ "pi": "Robin Langley",
+ "status": "blocked",
+ "identity_ok": true,
+ "lab_name": "Dynamics and Vibration Research Group (emeritus)",
+ "lab_url": "https://www.eng.cam.ac.uk/profiles/rsl21",
+ "tried": [
+  {
+   "url": "https://www.eng.cam.ac.uk/profiles/rsl21",
+   "result": "no list (previous pass)"
+  },
+  {
+   "url": "https://dvrg.eng.cam.ac.uk/People",
+   "result": "people list empty"
+  },
+  {
+   "url": "https://dvrg.eng.cam.ac.uk/node/36",
+   "result": "research themes, no publications"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/rsl21",
+   "result": "client_error (official 'Publications by ...' page in the Engineering Department publications database, found via search; research_db pages would not load from this environment)"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/groups/dC-D",
+   "result": "client_error (Applied Mechanics group publications)"
+  },
+  {
+   "url": "http://publications.eng.cam.ac.uk/",
+   "result": "robots.txt unreachable (CUED Publications database)"
+  },
+  {
+   "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+   "result": "browser: 403 Forbidden (same server for all research_db pages)"
+  }
+ ],
+ "note": "명예교수 프로필과 동역학·진동 연구그룹 사이트에는 논문 목록이 없음. 공학과 논문 DB의 'Publications by Prof. Robin Langley' 페이지(research_db/rsl21)가 공식 목록이지만 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+ "papers": [],
+ "sources": []
+}

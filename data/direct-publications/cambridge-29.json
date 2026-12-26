@@ -2,18 +2,102 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Shaun Fitzgerald",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/sdf10",
+  "lab_name": "Centre for Climate Repair (Director)",
+  "lab_url": "https://www.climaterepair.cam.ac.uk/people/shaun-fitzgerald",
   "publication_urls": [
+    "https://www.climaterepair.cam.ac.uk/publications",
     "https://www.eng.cam.ac.uk/profiles/sdf10"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). Fitzgerald 교수가 센터장인 케임브리지 기후복원센터(Centre for Climate Repair) 논문 페이지(24건)에서 Fitzgerald가 저자인 10편(2023~2026)을 옮김. 페이지의 인용 줄에는 제목이 빠진 것이 많아 제목은 같은 페이지의 항목 제목에서 따로 가져왔고, 'Global Sustainability' 논문은 제목이 잘려 null.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.climaterepair.cam.ac.uk/publications",
+        "kind": "lab_site",
+        "total_on_page": 24,
+        "copied": 10,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/sdf10",
+        "result": "no list"
+      },
+      {
+        "url": "https://www.climaterepair.cam.ac.uk/people/shaun-fitzgerald",
+        "result": "profile; only 8 popular articles/podcasts, links to centre publications page"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Evaluating the Scale of Natural and Mechanical Airflows for Surface-Based Atmospheric Pollutant Removal",
+      "year": 2026,
+      "citation_raw": "Samuel D. Tomlinson, Aliki M. Tsopelakou, Tzia M. Onn, Steven R. H. Barrett, Adam M. Boies, Shaun D. Fitzgerald. Environ. Sci. Technol. 2026; https://doi.org/10.1021/acs.est.5c16697",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Modelling laminar flow in V-shaped filters integrated with catalyst technologies for atmospheric pollutant removal",
+      "year": 2026,
+      "citation_raw": "Samuel D. Tomlinson, Aliki M. Tsopelakou, Tzia Ming Onn, Steven R.H. Barrett, Adam M. Boies, Shaun Fitzgerald, International Journal of Heat and Mass Transfer, Volume 257, 2026, 128206, ISSN 0017-9310, https://doi.org/10.1016/j.ijheatmasstransfer.2025.128206.",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Could lessons from medical research ethics inform better conversations and governance for climate engineering research",
+      "year": 2026,
+      "citation_raw": "Fitzgerald, S.D., Van Wijngaarden, A., Debnath, R. et al. Could lessons from medical research ethics inform better conversations and governance for climate engineering research. npj Clim. Action 5, 10 (2026). https://doi.org/10.1038/s44168-025-00333-3",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "New insights into superheated atomisation offer potential improvement in submicron particle size distribution for marine cloud brightening",
+      "year": 2026,
+      "citation_raw": "Edmund Reardon, Adam Boies, Jake Chapman, Daniel Harrison, Dante McGrath, Hugh Hunt, Shaun Fitzgerald, New insights into superheated atomisation offer potential improvement in submicron particle size distribution for marine cloud brightening, Atmospheric Research, 2026, 109110, ISSN 0169-8095",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Artificial Flooding Leads to Thicker and Brighter Arctic Sea Ice",
+      "year": 2026,
+      "citation_raw": "Edward Blanchard-Wrigglesworth, Andrea Ceccolini, Andrew Smith, Andrew Woods, Cían Sherwin, Konrad Borowski, Pascal Martin-Daguet, Simon Woods, Tom Clipston, Tommaso Di Gioacchino, Molly Wieringa, Jacob Pantling, Kate Oglethorpe, Shaun Fitzgerald, Steven Desch, Hilairy Hartnett, Brendan Kelly, Alison Tan, Bernard Steffin, Isaac Eskind, Brandon Langan, Brent Nakashook, Brian Kavanna, Brodie Larocque, David Kavanna, Roland Emingak, Cecilia M. Bitz, First published: 22 May 2026, https://doi.org/10.1029/2025EF007894",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Evaluating the potential of thermal catalysis for environmental methane mitigation",
+      "year": 2026,
+      "citation_raw": "Aliki Marina Tsopelakou, Samuel D Tomlinson, Shaun Fitzgerald, Tzia Ming Onn and Adam M Boies, Published 21 April 2026, © 2026 The Author(s). Published by IOP Publishing Ltd, Sustainability Science and Technology, Volume 3, Number 2, Citation Aliki Marina Tsopelakou et al 2026 Sustain. Sci. Technol. 3 024002, DOI 10.1088/2977-3504/ae5aa1",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": null,
+      "year": 2025,
+      "citation_raw": "Global Sustainability. 2025; 8:e20. McGrath D, Hunt H, Taylor JR, Fitzgerald S. doi:10.1017/sus.2025.22",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Modelling the response of an ice disc to radial water flow in the context of sea ice thickening",
+      "year": 2025,
+      "citation_raw": "Jacob Pantling, M. Grae Worster, Shaun D. Fitzgerald, Experiments in Fluids, Volume 66(2), January 2025, doi:10.1007/s00348-025-03961-x.",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Modelling the response of an ice surface to a water flow in the context of ice thickening",
+      "year": 2024,
+      "citation_raw": "Jacob Pantling, Katherine Cartlidge, M. Grae Worster, Shaun D. Fitzgerald, International Journal of Thermal Sciences, Volume 204, October 2024",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    },
+    {
+      "title": "Conspiracy spillovers and geoengineering",
+      "year": 2023,
+      "citation_raw": "Debnath, R., Reiner, D. M., Sovacool, B. K., Müller-Hansen, F., Repke, T., Alvarez, R. M., & Fitzgerald, S. D. (2023). iScience, Cell Press, 106166. https://doi.org/10.1016/j.isci.2023.106166",
+      "source_url": "https://www.climaterepair.cam.ac.uk/publications"
+    }
+  ]
 }

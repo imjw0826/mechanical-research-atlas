@@ -6,11 +6,11 @@
 
 ## ETH Zurich — Reza S. Abhari
 
-404 Page not found · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Laboratory for Energy Conversion (LEC) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T13:56:03.225Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official lab homepage returns ETH 404 Page not found. Alternate official site identity not yet resolved.
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 연구실 홈페이지(lec.ethz.ch)는 404이고, 검색으로 ETH 공식 프로필이나 Research Collection 인물 페이지를 찾지 못함.
 
 출처: <https://lec.ethz.ch/>
 
@@ -1247,11 +1247,13 @@ George Haller's Group for Nonlinear Dynamical Systems · 논문·원고 207건 �
 
 ## ETH Zurich — Inge Hermann
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 8건 · 기타 성과 2건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 10건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. ETH Research Collection의 Inge Herrmann 인물 페이지(자바스크립트로 표시, 54건)를 브라우저로 열어 첫 화면 10건을 옮김(특허 2건 포함). 나머지 44건은 다음 쪽에 있음(일부 수집).
+
+출처: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
 
 출처: <https://rsl.ethz.ch/#xd_co_f=MjdhNmMxNTFhNTU5ZDVhMjY4OTE1NjMzNDExOTk2Nzg=~>
 
@@ -1259,13 +1261,47 @@ George Haller's Group for Nonlinear Dynamical Systems · 논문·원고 207건 �
 
 출처: <https://rsl.ethz.ch/publications-sources/publications.html>
 
+1. Gerken, Lukas R. H.; Schaller, Laurin G. S.; Dok, Rüveyda; et al. (2026). Nanoparticle Metal Mass Uptake Correlates with Radiosensitizing Efficacy across 2D, 3D, and In Vivo Models. ACS Applied Bio Materials
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Pais, Michael-Alexander; Papanikolaou, Athanasios; Hoyos, Isabel Arenas; et al. (2024). Bioglass/ceria nanoparticle hybrids for the treatment of seroma: a comparative long-term study in rats. Frontiers in Bioengineering and Biotechnology
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Remlova, Eva; Jessernig, Alexander; Bammel, Marcus; et al. (2026). Deep tissue optoacoustic monitoring of photothermal treatments in the NIR-II assisted with silica-coated gold nanorods. npj Imaging
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Herrmann, Inge; Daw, Ros (2023). Industry–academia interface: exploring technology innovation and commercialization with Inge Herrmann. Communications Engineering
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Gerken, Lukas R.H.; Gogos, Alexander; Starsich, Fabian H.L.; et al. (2022). Catalytic activity imperative for nanoparticle dose enhancement in photon and proton therapy. Nature Communications
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Habermann, Sebastian; Gerken, Lukas; Kociak, Mathieu; et al. (2024). Cathodoluminescent and Characteristic X-Ray-Emissive Rare-Earth-Doped Core/Shell Protein Labels for Spectromicroscopic Analysis of Cell Surface Receptors. Small
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Moor, Lorena; Scheibler, Subas; Gerken, Lukas; et al. (2022). Particle interactions and their effect on magnetic particle spectroscopy and imaging. Nanoscale
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
+1. Nissler, Robert; Dennebouy, Lena; Gogos, Alexander; et al. (2024). Protein Aggregation on Metal Oxides Governs Catalytic Activity and Cellular Uptake. Small
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/170b26cd-9d3f-4db5-ad50-4900074114bc>
+
 ## ETH Zurich — Christofer Hierold
 
-Homepage · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Micro- and Nanosystems · 논문·원고 15건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 15건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). Micro- and Nanosystems 연구실 저널 논문 페이지(자바스크립트로 표시, 2004~2026)를 브라우저로 열어 2026~2023년 앞부분 15건만 옮김. 페이지가 매우 길어 나머지는 아직 옮기지 않음(일부 수집).
+
+출처: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
 
 출처: <https://micro.mavt.ethz.ch/>
 
@@ -1276,6 +1312,66 @@ Homepage · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 출처: <http://mohr.ethz.ch/>
 
 출처: <https://micro.mavt.ethz.ch/publications-and-awards.html>
+
+1. Pengcheng Zhang, Miroslav Haluska, Cosmin Roman and Christofer Hierold. Gate-Programmable Linearization of Atomically Thin Nanoelectromechanical Resonators via Duffing Nonlinearity Cancellation. Advanced Functional Materials, vol. 36: no. 64, pp. e76989, Wiley-VCH, 2026.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Pengcheng Zhang, Morten Vollmann, Ines Kraiem, Miroslav Haluska, Cristina Gentili, Cosmin Roman and Christofer Hierold. Strain Dilution in Thermoelastic Damping in Two-Dimensional MoS₂ Resonators. Nano Letters, vol. 26: no. 9, pp. 3141-3148, American Chemical Society, 2026.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Cristina Gentili, Christofer Hierold and Cosmin I. Roman. Physics-informed autoencoder for feature extraction from multidimensional sensor measurement data. Applied Intelligence, vol. 55: no. 16, pp. 1063, Springer, 2025.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Nicolas Monnerat, Ines Kraiem, Cosmin Ioan Roman, Christofer Hierold and Miroslav Haluška. Raman spectroscopy-based detection of as-grown suspended carbon nanotubes for integration into sensors. Journal of Sensors and Sensor Systems, vol. 14: no. 1, pp. 67-73, Copernicus, 2025.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Marta Fochesato, Christian Peter, Lisa Morandi and John Lygeros. Peak shaving with hydrogen energy storage: From stochastic control to experiments on a 4 MWh facility. Applied Energy, vol. 376, pp. 123965, Elsevier, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Johannes Weichart, Pragash Sivananthaguru, Fergal Brian Coulter, Thomas Burger and Christofer Hierold. Artificial Fingertip with Embedded Fiber-Shaped Sensing Arrays for High Resolution Tactile Sensing. Soft Robotics, vol. 11: no. 4, pp. 573-584, Mary Ann Liebert, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Kishan Thodkar, Milivoj Plodinec, Fabian Gramm and Karsten Kunze. ISCOPEM2D V1.0: An In Situ Method to Characterize and Compare Chemical Vapor Deposition Graphene Films Using Quality Matrix Approaches. Physica Status Solidi. Rapid Research Letters, vol. 18: no. 6, pp. 2300391, Wiley-VCH, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Signe L.K. Vehusheia, Cosmin Roman, Olivier Braissant, Markus Arnoldini and Christofer Hierold. Correction: Enabling direct microcalorimetric measurement of metabolic activity and exothermic reactions onto microfluidic platforms via heat flux sensor integration. Microsystems & Nanoengineering, vol. 10: no. 1, pp. 71, Nature, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Kishan Thodkar, Milivoj Plodinec, Fabian Gramm and Karsten Kunze. Probing the Intrinsic Strain in Suspended Graphene Films Using Electron and Optical Microscopy. Advanced Science, vol. 11: no. 5, pp. 2305366, Wiley-VCH, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Lucrezia Maini, Vicente Genovés, Roman Furrer, Nikola Cesarovic, Christofer Hierold and Cosmin Roman. An in vitro demonstration of a passive, acoustic metamaterial as a temperature sensor with mK resolution for implantable applications. Microsystems & Nanoengineering, vol. 10: no. 1, pp. 8, Nature, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Seoho Jung, Cosmin Roman and Christofer Hierold. Fast Nitrogen Dioxide Sensing with Ultralow‐Power Nanotube Gas Sensors. Advanced Sensor Research, vol. 3: no. 1, pp. 2300081, Wiley-VCH, 2024.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Katrina Klösel, Cosmin Roman and Christofer Hierold. Thermoelectric and Thermoresistive Effect in Bi2Se3: A Novel Dual-Mode Temperature and Heat Flux Sensor. Journal of Microelectromechanical Systems, vol. 32: no. 5, pp. 445-453, IEEE, 2023.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Kishan Thodkar, Miroslav Haluska and Christofer Hierold. Additive Influence of Top Metal Contact and Alumina Deposition on the Threshold Voltage of Suspended Carbon Nanotube Field-Effect Transistors. ACS Omega, vol. 8: no. 30, pp. 27697-27702, American Chemical Society, 2023.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Kishan Thodkar and Fabian Gramm. Enhanced Mobility in Suspended Chemical Vapor-Deposited Graphene Field-Effect Devices in Ambient Conditions. ACS Applied Materials & Interfaces, vol. 15: no. 31, pp. 37756-37763, American Chemical Society, 2023.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
+
+1. Vicente Genovés, Lucrezia Maini, C. Roman, Christofer Hierold and Nikola Cesarovic. Variation in the viscoelastic properties of polydimethylsiloxane (PDMS) with the temperature at ultrasonic frequencies. Polymer Testing, vol. 124, pp. 108067, Elsevier, 2023.
+
+    게시 페이지: <https://micro.mavt.ethz.ch/publications-and-awards/journal-articles.html>
 
 ## ETH Zurich — Marco Hutter
 
@@ -17288,6 +17384,56 @@ Homepage · 논문·원고 433건 · 기타 성과 17건 · 상태: complete
 
     게시 페이지: <https://light.ethz.ch/publications-and-awards.html>
 
+## ETH Zurich — Philipp Rehner
+
+ · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
+
+확인일: 2026-12-26T00:00:00+00:00
+
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. ETH Research Collection 인물 페이지(소속 단위: Bardow 그룹)에서 전체 58건 중 첫 페이지 10건만 복사함(나머지 5페이지는 읽기 도구로 넘길 수 없음). 명단의 roster_url(asl.ethz.ch)은 다른 연구실임.
+
+출처: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Adsorption Process Modeling for Hydrocarbon Separation integrating Classical Density Functional Theory | Other Conference Item | Fundamentals of Adsorption 15. Book of Abstracts; Granderath, Marcel; Dufour-Décieux, Vincent; Rehner, Philipp; et al. (2025)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. PCP-SAFT Parameters of Pure Substances Using Large Experimental Databases | Journal Article | Industrial & Engineering Chemistry Research; Esper, Timm; Bauer, Gernot; Rehner, Philipp; et al. (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Predicting PC-SAFT parameters of dipolar molecules: A Group-Contribution method | Conference Poster | Hemprich, Carl; Rehner, Philipp; Roskosch, Dennis; et al. (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Surfactant Modeling Using Classical Density Functional Theory and a Group Contribution PC-SAFT Approach | Journal Article | Industrial & Engineering Chemistry Research; Rehner, Philipp; Bursik, Benjamin; Gross, Joachim (2021)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Molecule design beyond group counts - Integrated design of processes and molecule superstructures | Other Conference Item | 33rd European Symposium on Computer Aided Process Engineering (ESCAPE33). Extended Abstracts; Rehner, Philipp; Schilling, Johannes; Bardow, André (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. It's a match: Systematische Suche nach Ko-Lösungsmitteln für die chemische Absorption | Conference Poster | Rueben, Lisa; Schricker, Hendrik; Rehner, Philipp; et al. (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Co-solvent selection for chemical absorption based on electrolyte PC-SAFT | Conference Poster | Rueben, Lisa; Schricker, Hendrik; Rehner, Philipp; et al. (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Finding the best MOF for carbon capture: adsorbent design for pressure swing adsorption based on density functional theory | Other Conference Item | 5th European Conference on Metal Organic Frameworks and Porous Polymers (EuroMOF 2023). Abstracts Book; Mayer, Fabian; Rehner, Philipp; Schilling, Johannes; et al. (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Nachhaltige Abscheidung von CO2 durch ganzheitliches Multiskalen-Screening von Adsorbentien | Other Conference Item | Schilling, Johannes; Dufour-Décieux, Vincent; Rehner, Philipp; et al. (2023)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
+1. Wenn Maschinen Thermodynamik sprechen: Präzise Stoffdatenvorhersage für effiziente Prozessentwicklung | Other Conference Item | Book of Abstracts Thermodynamik-Kolloquium 2024; Schilling, Johannes; Rehner, Philipp; Bauer, Gernot; et al. (2024)
+
+    게시 페이지: <https://www.research-collection.ethz.ch/entities/person/9750f15d-6d0a-4e71-bf7c-cbd0a26e992c>
+
 ## ETH Zurich — Giovanni Sansavini
 
  · 논문·원고 143건 · 기타 성과 0건 · 상태: partial
@@ -22030,19 +22176,59 @@ Homepage · 논문·원고 433건 · 기타 성과 17건 · 상태: complete
 
 ## ETH Zurich — Anthony Straub
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Membrane and Interfacial Science Laboratory (추정) · 논문·원고 10건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 10건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. MISL 연구실 논문 페이지(자바스크립트로 표시, 46건)를 브라우저로 열어 첫 화면 10건을 옮김. 10건 모두 Anthony P. Straub가 저자여서 Straub 연구실로 판단. 나머지 36건은 다음 쪽에 있음(일부 수집).
+
+출처: <https://misl.ethz.ch/publications.html>
 
 출처: <https://ghe.ethz.ch/>
 
 출처: <https://misl.ethz.ch/>
 
-출처: <https://misl.ethz.ch/publications.html>
-
 출처: <https://ghe.ethz.ch/publications.html>
+
+1. Kian P. Lopez, Hannah T. Cairney, Trisha R. Nickerson, Jacqueline Hall, Lewis C. Salveson, Elizabeth A. Hjelvik and Anthony P. Straub. Organic Fouling Behavior and Mitigation Strategies in Pressure-Driven Distillation. ACS ES&T Engineering, vol. 6: no. 10, pp. 2961-2969, American Chemical Society, 2026.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Max Saffer-Meng, Kian P. Lopez and Anthony P. Straub. Evaluating the fundamental limits of carbon dioxide separation membranes. Nature Chemical Engineering, vol. 3: no. 9, pp. 498-508, Nature, 2026.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Trisha R. Nickerson, Joshua N. Sherritt, Emma M. Payne, Akash P. Bhat, Sasha R. Neefe, Keith P. White, Michael F. Toney, Daniel L. Mccurry, Karl G. Linden and Anthony P. Straub. 222 nm UV Pretreatment to Mitigate Organic Fouling of Reverse Osmosis Membranes in Wastewater Reuse. ACS ES&T Engineering, vol. 6: no. 2, pp. 920-930, American Chemical Society, 2026.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Anthony P. Straub. Ion transport against the gradient. Nature Chemical Engineering, vol. 2: no. 12, pp. 728-729, Nature, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Nathanael S. Schwindt, Razi Epsztein, Anthony P. Straub, Shuwen Yue and Michael R. Shirts. Molecular details of ion de-coordination at elevated salinity and pressure and consequences for membrane separations. Journal of Membrane Science, vol. 734, pp. 124358, Elsevier, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Arianna Q. Tariqi, Luis Cruzado, Anthony P. Straub, Kerri L. Hickenbottom and Vasiliki Karanikola. Synergistic solutions: reverse osmosis and nanofiltration configurations for efficient brackish water desalination. npj Clean Water, vol. 8, pp. 83, Nature, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Max Saffer-Meng, Anthony P. Straub and Kian P. Lopez. Liquid Water Membranes for Carbon Dioxide Removal and Humidity Condensation in Spaceflight Systems. 54th International Conference on Environmental Systems (ICES 2025), Prague, Czech Republic, pp.391 s.l.: International Conference on Environmental Systems, July 13-17, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Mohammad Allouzi, Mor Avidar, Liat Birnhack, Razi Epsztein and Anthony P. Straub. Reliable methods to determine experimental energy barriers for transport in salt-rejecting membranes. Journal of Membrane Science Letters, vol. 5: no. 1, pp. 100090, Elsevier, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Sangsuk Lee, Omar A. Laris, Elizabeth A. Hjelvik, Eric M.V. Hoek and Anthony P. Straub. High Pressure Resistance in Omniphobic Distillation Membranes with Re-entrant Nanostructures. Nano Letters, vol. 25: no. 17, pp. 7170-7177, American Chemical Society, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
+
+1. Kian P. Lopez, Martin Nguyen, Dylan P. McNally, Sasha R. Neefe, Chunmei Ban and Anthony P. Straub. Pore Wetting and Compaction in Pressure-Driven Distillation: Insights from Impedance Spectroscopy. ACS ES&T Engineering, vol. 5: no. 3, pp. 714-723, American Chemical Society, 2025.
+
+    게시 페이지: <https://misl.ethz.ch/publications.html>
 
 ## ETH Zurich — Outi Supponen
 
@@ -23248,11 +23434,11 @@ Homepage · 논문·원고 25건 · 기타 성과 0건 · 상태: partial
 
 ## ETH Zurich — Melanie Zeilinger
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Intelligent Control Systems (IDSC) · 논문·원고 15건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 15건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. IDSC Zeilinger 그룹 논문 페이지의 'Preprints' 15건(arXiv, 2020–2024)만 복사함. 본 학술지·학회 논문 목록은 JavaScript로만 떠서 브라우저로 따로 확인해야 함.
 
 출처: <https://idsc.ethz.ch/research-zeilinger/publications.html>
 
@@ -23263,6 +23449,66 @@ Homepage · 논문·원고 25건 · 기타 성과 0건 · 상태: partial
 출처: <https://ics.mavt.ethz.ch/>
 
 출처: <https://ics.mavt.ethz.ch/publications.html>
+
+1. J. Trisovic, A. Didier, S. Muntwiler, M. N. Zeilinger: Moving horizon estimation for simultaneous localization and mapping with robust estimation error bounds. e-Print arXiv:2411.13310, 2024
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. A. Didier, M. N. Zeilinger: Approximate predictive control barrier function for discrete-time systems. e-Print arXiv:2411.11610, 2024
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. S. Muntwiler, J. Köhler, M. N. Zeilinger: MHE under parametric uncertainty - Robust state estimation without informative data. e-Print arXiv:2312.14049, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. R.Rickenbach, A.Scampicchio, M.N. Zeilinger: Inverse optimal control as an errors-in-variables problem. e-Print arXiv:2312.03532, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. D.Saccani, G. Ferrari-Trecate, M.N. Zeilinger, J. Köhler,: Homothetic tube model predictive control with multi-step predictors. e-Print arXiv:2309.06591, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. J. Köhler, F. Geuss, M.N. Zeilinger,: On stochastic MPC formulations with closed-loop guarantees: Analysis and a unifying framework. e-Print arXiv:2304.00069, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. R.Rickenbach, J. Köhler, A. Scampicchio, M.N. Zeilinger, Andrea Carron: Active Learning-based Model Predictive Coverage Control. e-Print arXiv:2303.09910, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. J.I. Alora, L. A. Pabon, ,J.Köhler, M. Cenedese, E.Schmerling, M.N. Zeilinger, G. Haller G., M. Pavone: Robust Nonlinear Reduced-Order Model Predictive Control. e-Print arXiv:2309.05746, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. H. Hose, J. Köhler, M.N. Zeilinger, S. Trimpe: Approximate non-linear model predictive control with safety-augmented neural networks. e-Print arXiv:2304.09575
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. A.P Leeman, J. Köhler, A. Zanelli, S. Bennani, M.N. Zeilinger: Robust nonlinear optimal control via system level synthesis. e-Print arXiv:2301.04943
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. J. Frey, Y. Gao, F. Messerer, A. Lahr, M. N. Zeilinger, M. Diehl: Efficient Zero-Order Robust Optimization for Real-Time Model Predictive Control with acados. e-Print arXiv:2311.04557, 2023
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. J. Köhler, M. N. Zeilinger: Globally stable and locally optimal model predictive control using a softened initial state constraint. e-Print arXiv:2207.10216, 2021
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. E. Arcari*, M. V. Minniti*, A. Scampicchio, A. Carron, F. Farshidian, M. Hutter, M. N. Zeilinger: Bayesian Multi-Task Learning MPC for Robotic Mobile Manipulation (*equal contribution) e-Print arXiv:2211.10270, 2022
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. E. Arcari, A. Iannelli, A. Carron, M. N. Zeilinger: Stochastic MPC with robustness to bounded parametric uncertainty e-Print arXiv:2205.10275, 2022
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
+
+1. K. P. Wabersich and M. N. Zeilinger: Performance and safety of Bayesian model predictive control: Scalable model-based RL with guarantees.e-Print arXiv:2006.03483, 2020
+
+    게시 페이지: <https://idsc.ethz.ch/research-zeilinger/publications.html>
 
 ## ETH Zurich — Jan Carmeliet
 
@@ -27364,11 +27610,11 @@ Computational Mechanics Group · 논문·원고 192건 · 기타 성과 0건 · 
 
 ## ETH Zurich — Emilio Frazzoli
 
-Research Frazzoli · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Frazzoli Group (IDSC) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. IDSC 그룹 홈과 그룹 위키에 논문 목록이 없고, 검색으로 ETH Research Collection 본인 인물 페이지도 찾지 못함(검색 결과는 DBLP 등 비공식 출처뿐).
 
 출처: <https://idsc.ethz.ch/research-frazzoli.html#xd_co_f=MjdhNmMxNTFhNTU5ZDVhMjY4OTE1NjMzNDExOTk2Nzg=~>
 

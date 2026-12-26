@@ -1,0 +1,29 @@
+{
+ "id": "ntu-16",
+ "pi": "Hong Li",
+ "status": "not_found",
+ "identity_ok": true,
+ "lab_name": null,
+ "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00952",
+ "sources": [],
+ "papers": [],
+ "tried": [
+  {
+   "url": "https://dr.ntu.edu.sg/cris/rp/rp00952",
+   "result": "profile only (bio, projects, courses; no publications)"
+  },
+  {
+   "url": "https://dr.ntu.edu.sg/entities/person/Hong-Li/selectedpublications",
+   "result": "fetch failed (client_error)"
+  },
+  {
+   "url": "https://www.ntu.edu.sg/research/faculty-directory/detail/rp00952",
+   "result": "js_only (no publications in fetched content)"
+  },
+  {
+   "url": "https://ntu.edu.sg/erian/about-us/our-people/cluster-directors/li-hong",
+   "result": "ERI@N profile; no list"
+  }
+ ],
+ "note": "DR-NTU·ERI@N 프로필(Prof Li Hong/Colin, MAE·EEE)에는 논문 목록이 없고, DR-NTU의 selected publications 탭은 이 도구로 열리지 않음(client_error). 연구실 사이트도 찾지 못함."
+}

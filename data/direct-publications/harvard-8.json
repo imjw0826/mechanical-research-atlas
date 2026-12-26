@@ -2,9 +2,10 @@
   "university": "Harvard University",
   "university_key": "harvard",
   "pi": "Fiamma Straneo",
-  "lab_name": null,
-  "lab_url": "https://seas.harvard.edu/person/fiamma-straneo",
+  "lab_name": "Straneo Research Group",
+  "lab_url": "https://straneolab.seas.harvard.edu/",
   "publication_urls": [
+    "https://straneolab.seas.harvard.edu/publications/",
     "https://seas.harvard.edu/person/fiamma-straneo"
   ],
   "visible_txt_path": "/Users/garden/Documents/formyresearch/data/direct-publications/harvard-8.visible.txt",
@@ -16,14 +17,335 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "No Websites link found in official profile snapshot; full lab discovery pending.",
-    "Official identity/affiliation visible text preserved; roster identity not auto-corrected.",
-    "Official profile has no lab or website link. Lab discovery unresolved; not full-site attempted."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 50건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Straneo Research Group 공식 사이트 Publications 페이지(124건)에서 최신순 50건(2025~2019)을 복사함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://straneolab.seas.harvard.edu/publications/",
+        "kind": "lab_site",
+        "total_on_page": 124,
+        "copied": 50,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://seas.harvard.edu/person/fiamma-straneo",
+        "result": "no list"
+      },
+      {
+        "url": "https://eps.harvard.edu/research-group/straneo-group/",
+        "result": "no list (links to lab site)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "High-frequency broadband active acoustic systems as a tool for high-latitude glacial fjord research",
+      "year": 2025,
+      "citation_raw": "Weidner, E., Deane, G., Le Boyer, A., Alford, M. H., Vishnu, H., Chitre, M., Stokes, M. D., Glowacki, O., Johnson, H., and Straneo, F. | High-frequency broadband active acoustic systems as a tool for high-latitude glacial fjord research | The Cryosphere, 19, 4715–4740 | 2025",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "A dataset for multidisciplinary applications: thirteen years of ocean observations in Sermilik Fjord, Southeast Greenland",
+      "year": 2025,
+      "citation_raw": "Roth, A., Straneo, F., Holte, J., Lindeman, M., and Mazloff, M. | A dataset for multidisciplinary applications: thirteen years of ocean observations in Sermilik Fjord, Southeast Greenland | Earth Syst. Sci. Data, 17, 6025–6048 | 2025",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "The Seasonality of Greenland Iceberg Melt and Its Influences on Fjord Properties and Dynamics",
+      "year": 2025,
+      "citation_raw": "Kinne, K., Sanchez, R., Siegelman, L., Straneo, F., & Hughes, K. | The Seasonality of Greenland Iceberg Melt and Its Influences on Fjord Properties and Dynamics | Journal of Geophysical Research: Oceans, 130(8), e2025JC022587 | 2025",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Observations of Water Mass Modification and Cross‐Shelf Exchange at Narsaq Trough, Greenland",
+      "year": 2025,
+      "citation_raw": "Nelson, M., Straneo, F., Purkey, S. G., Waterhouse, A. F., Fogaren, K. E., & Torres, D. J. | Observations of Water Mass Modification and Cross‐Shelf Exchange at Narsaq Trough, Greenland | Journal of Geophysical Research: Oceans, 130(5), e2024JC022246 | 2025",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Characterizing the interannual variability of North Atlantic subpolar overturning",
+      "year": 2025,
+      "citation_raw": "Fu, Y., Lozier, M. S., Bower, A., Burmeister, K., Carrilho Biló, T., Cyr, F., et al. | Characterizing the interannual variability of North Atlantic subpolar overturning | Geophysical Research Letters, 52, e2025GL114672 | 2025",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "On the Relation between Thermohaline Anomalies and Water Mass Transformation in the Eastern Subpolar North Atlantic",
+      "year": 2024,
+      "citation_raw": "Passos, L., Langehaug, H. R., Årthun, M., & Straneo, F. | On the Relation between Thermohaline Anomalies and Water Mass Transformation in the Eastern Subpolar North Atlantic | Journal of Climate, 37(18), 4821–4834 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "The International Bathymetric Chart of the Arctic Ocean Version 5.0",
+      "year": 2024,
+      "citation_raw": "Jakobsson, M., Mohammad, R., Karlsson, M., Salas-Romero, S., Vacek, F., Heinze, F., Bringensparr, C., Castro, C. F., Johnson, P., Kinney, J., Cardigos, S., Bogonko, M., Accettella, D., Amblas, D., An, L., Bohan, A., Brandt, A., Bünz, S., Canals, M., … Mayer, L. | The International Bathymetric Chart of the Arctic Ocean Version 5.0 | Scientific Data, 11(1), 1420 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Recent Freshening of the Subpolar North Atlantic Increased the Transport of Lighter Waters of the Irminger Current From 2014 to 2022",
+      "year": 2024,
+      "citation_raw": "Fried, N., Biló, T. C., Johns, W. E., Katsman, C. A., Fogaren, K. E., Yoder, M., Palevsky, H. I., Straneo, F., & De Jong, M. F. | Recent Freshening of the Subpolar North Atlantic Increased the Transport of Lighter Waters of the Irminger Current From 2014 to 2022 | Journal of Geophysical Research: Oceans, 129(11), e2024JC021184 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Delayed Recovery of the Irminger Interior From Cooling in 2015 Due To Widespread Buoyancy Loss and Suppressed Restratification",
+      "year": 2024,
+      "citation_raw": "Nelson, M., Straneo, F., Purkey, S. G., & De Jong, M. F. | Delayed Recovery of the Irminger Interior From Cooling in 2015 Due To Widespread Buoyancy Loss and Suppressed Restratification | Geophysical Research Letters, 51(2), e2023GL106501 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Sediment discharge from Greenland's marine-terminating glaciers is linked with surface melt",
+      "year": 2024,
+      "citation_raw": "Andresen, C. S., Karlsson, N. B., Straneo, F., Schmidt, S., Andersen, T. J., Eidam, E. F., Bjørk, A. A., Dartiguemalle, N., Dyke, L. M., Vermassen, F., & Gundel, I. E. | Sediment discharge from Greenland's marine-terminating glaciers is linked with surface melt | Nature Communications, 15(1), 1332 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Low mercury concentrations in a Greenland glacial fjord attributed to oceanic sources",
+      "year": 2024,
+      "citation_raw": "Lindeman, M. R., Straneo, F., Adams, H. M., Nelson, M. J. S., & Schartup, A. T. | Low mercury concentrations in a Greenland glacial fjord attributed to oceanic sources | Communications Earth & Environment, 5(1), 320 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Relative Roles of Plume and Coastal Forcing on Exchange Flow Variability of a Glacial Fjord",
+      "year": 2024,
+      "citation_raw": "Sanchez, R., Straneo, F., Hughes, K., Barbour, P., & Shroyer, E. | Relative Roles of Plume and Coastal Forcing on Exchange Flow Variability of a Glacial Fjord | Journal of Geophysical Research: Oceans, 129(6), e2023JC020492 | 2024",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Icebergs Melting",
+      "year": 2023,
+      "citation_raw": "Cenedese, C., & Straneo, F. | Icebergs Melting | Annual Review of Fluid Mechanics, 55(1), 377–402 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Impact of icebergs on the seasonal submarine melt of Sermeq Kujalleq",
+      "year": 2023,
+      "citation_raw": "Kajanto, K., Straneo, F., & Nisancioglu, K. | Impact of icebergs on the seasonal submarine melt of Sermeq Kujalleq | The Cryosphere, 17(1), 371–390 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Heat stored in the Earth system 1960–2020: where does the energy go?",
+      "year": 2023,
+      "citation_raw": "Von Schuckmann, K., Minière, A., Gues, F., Cuesta-Valero, F. J., Kirchengast, G., Adusumilli, S., Straneo, F., Ablain, M., Allan, R. P., Barker, P. M., Beltrami, H., Blazquez, A., Boyer, T., Cheng, L., Church, J., Desbruyeres, D., Dolman, H., Domingues, C. M., García-García, A., … Zemp, M. | Heat stored in the Earth system 1960–2020: where does the energy go? | Earth System Science Data, 15(4), 1675–1709 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic",
+      "year": 2023,
+      "citation_raw": "Fu, Y., Lozier, M. S., Biló, T. C., Bower, A. S., Cunningham, S. A., Cyr, F., De Jong, M. F., deYoung, B., Drysdale, L., Fraser, N., Fried, N., Furey, H. H., Han, G., Handmann, P., Holliday, N. P., Holte, J., Inall, M. E., Johns, W. E., Jones, S., … Yashayaev, I. | Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic | Communications Earth & Environment, 4(1), 181 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Insights into the vulnerability of Antarctic glaciers from the ISMIP6 ice sheet model ensemble and associated uncertainty",
+      "year": 2023,
+      "citation_raw": "Seroussi, H., Verjans, V., Nowicki, S., Payne, A. J., Goelzer, H., Lipscomb, W. H., Abe-Ouchi, A., Agosta, C., Albrecht, T., Asay-Davis, X., Barthel, A., Calov, R., Cullather, R., Dumas, C., Galton-Fenzi, B. K., Gladstone, R., Golledge, N. R., Gregory, J. M., Greve, R., … Zwinger, T. | Insights into the vulnerability of Antarctic glaciers from the ISMIP6 ice sheet model ensemble and associated uncertainty | The Cryosphere, 17(12), 5197–5217 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Glacial Meltwater in the Current System of Southern Greenland",
+      "year": 2023,
+      "citation_raw": "Beaird, N. L., Straneo, F., Le Bras, I., Pickart, R., & Jenkins, W. J. | Glacial Meltwater in the Current System of Southern Greenland | Journal of Geophysical Research: Oceans, 128(12), e2023JC019658 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Delayed Freshwater Export from a Greenland Tidewater Glacial Fjord",
+      "year": 2023,
+      "citation_raw": "Sanchez, R., Slater, D., & Straneo, F. | Delayed Freshwater Export from a Greenland Tidewater Glacial Fjord | Journal of Physical Oceanography, 53(5), 1291–1309 | 2023",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Nordic seas heat loss, Atlantic inflow, and Arctic sea ice cover over the last century",
+      "year": 2022,
+      "citation_raw": "Smedsrud, L. H., Muilwijk, M., Brakstad, A., Madonna, E., Lauvset, S. K., Spensberger, C., Born, A., Eldevik, T., Drange, H., Jeansson, E., Li, C., Olsen, A., Skagseth, O., Slater, D. A., Straneo, F., Vage, K., & Arthun, M. | Nordic seas heat loss, Atlantic inflow, and Arctic sea ice cover over the last century | Reviews of Geophysics, 60(1), 36 | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Characteristic Depths, Fluxes, and Timescales for Greenland's Tidewater Glacier Fjords From Subglacial Discharge-Driven Upwelling During Summer",
+      "year": 2022,
+      "citation_raw": "Slater, D. A., Carroll, D., Oliver, H., Hopwood, M. J., Straneo, F., Wood, M., Willis, J. K., & Morlighem, M. | Characteristic Depths, Fluxes, and Timescales for Greenland's Tidewater Glacier Fjords From Subglacial Discharge-Driven Upwelling During Summer | Geophysical Research Letters, 49(10) | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Arrival of New Great Salinity Anomaly Weakens Convection in the Irminger Sea",
+      "year": 2022,
+      "citation_raw": "Biló, T. C., Straneo, F., Holte, J., & Le Bras, I. A. ‐A. | Arrival of New Great Salinity Anomaly Weakens Convection in the Irminger Sea | Geophysical Research Letters, 49(11) | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Slantwise Convection in the Irminger Sea",
+      "year": 2022,
+      "citation_raw": "Le Bras, I. A. A., Callies, J., Straneo, F., Bilo, T. C., Holte, J., & Johnson, H. L. | Slantwise Convection in the Irminger Sea | Journal of Geophysical Research-Oceans, 127(10), 15 | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Export of Ice Sheet Meltwater from Upernavik Fjord, West Greenland",
+      "year": 2022,
+      "citation_raw": "Muilwijk, M., Straneo, F., Slater, D. A., Smedsrud, L. H., Holte, J., Wood, M., Andresen, C. S., & Harden, B. | Export of Ice Sheet Meltwater from Upernavik Fjord, West Greenland | Journal of Physical Oceanography, 52(3), 363–382 | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Submarine melting of glaciers in Greenland amplified by atmospheric warming",
+      "year": 2022,
+      "citation_raw": "Slater, D. A., & Straneo, F. | Submarine melting of glaciers in Greenland amplified by atmospheric warming | Nature Geoscience, 18 | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "An Interdisciplinary Perspective on Greenland's Changing Coastal Margins",
+      "year": 2022,
+      "citation_raw": "Straneo, F., Slater, D., Bouchard, C., Cape, M., Carey, M., Ciannelli, L., Holte, J., Matrai, P., Laidre, K., Little, C., Meire, L., Seroussi, H., & Vernet, M. | An Interdisciplinary Perspective on Greenland's Changing Coastal Margins | Oceanography | 2022",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "How much Arctic fresh water participates in the subpolar overturning circulation?",
+      "year": 2021,
+      "citation_raw": "Le Bras, I., Straneo, F., Muilwijk, M., Smedsrud, L. H., Li, F. L., Lozier, M. S., & Holliday, N. P. | How much Arctic fresh water participates in the subpolar overturning circulation? | Journal of Physical Oceanography, 51(3), 955–973 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "More than skin deep: Sea surface temperature as a means of inferring Atlantic Water Variability on the Southeast Greenland continental shelf near Helheim Glacier",
+      "year": 2021,
+      "citation_raw": "Snow, T., Straneo, F., Holte, J., Grigsby, S., Abdalati, W., & Scambos, T. | More than skin deep: Sea surface temperature as a means of inferring Atlantic Water Variability on the Southeast Greenland continental shelf near Helheim Glacier | Journal of Geophysical Research-Oceans, 126(4) | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Projected land ice contributions to twenty-first-century sea level rise",
+      "year": 2021,
+      "citation_raw": "Edwards, T. L., Nowicki, S., Marzeion, B., Hock, R., Goelzer, H., Seroussi, H., Jourdain, N. C., Slater, D. A., Turner, F. E., Smith, C. J., McKenna, C. M., Simon, E., Abe-Ouchi, A., Gregory, J. M., Larour, E., Lipscomb, W. H., Payne, A. J., Shepherd, A., Agosta, C., … Zwinger, T. | Projected land ice contributions to twenty-first-century sea level rise | Nature, 593(7857), 74-+ | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Subpolar North Atlantic western boundary density anomalies and the Meridional Overturning Circulation",
+      "year": 2021,
+      "citation_raw": "Li, F., Lozier, M. S., Bacon, S., Bower, A. S., Cunningham, S. A., de Jong, M. F., DeYoung, B., Fraser, N., Fried, N., Han, G., Holliday, N. P., Holte, J., Houpert, L., Inall, M. E., Johns, W. E., Jones, S., Johnson, C., Karstensen, J., Le Bras, I. A., … Zhou, C. | Subpolar North Atlantic western boundary density anomalies and the Meridional Overturning Circulation | Nature Communications, 12(1), 9 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Cyclonic eddies in the West Greenland boundary current system",
+      "year": 2021,
+      "citation_raw": "Pacini, A., Pickart, R. S., Le Bras, I. A., Straneo, F., Holliday, N. P., & Spall, M. A. | Cyclonic eddies in the West Greenland boundary current system | Journal of Physical Oceanography, 51(7), 2087–2102 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Future Sea Level Change Under Coupled Model Intercomparison Project Phase 5 and Phase 6 Scenarios From the Greenland and Antarctic Ice Sheets",
+      "year": 2021,
+      "citation_raw": "Payne, A. J., Nowicki, S., Abe-Ouchi, A., Agosta, C., Alexander, P., Albrecht, T., Asay-Davis, X., Aschwanden, A., Barthel, A., Bracegirdle, T. J., Calov, R., Chambers, C., Choi, Y., Cullather, R., Cuzzone, J., Dumas, C., Edwards, T. L., Felikson, D., Fettweis, X., … Zwinger, T. | Future Sea Level Change Under Coupled Model Intercomparison Project Phase 5 and Phase 6 Scenarios From the Greenland and Antarctic Ice Sheets | Geophysical Research Letters, 48(16), 8 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Hudson Strait inflow: Structure and variability",
+      "year": 2021,
+      "citation_raw": "Ridenour, N. A., Straneo, F., Holte, J., Gratton, Y., Myers, P. G., & Barber, D. G. | Hudson Strait inflow: Structure and variability | Journal of Geophysical Research-Oceans, 126(9), 19 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Using acoustic travel time to monitor the heat variability of glacial fjords",
+      "year": 2021,
+      "citation_raw": "Sanchez, R., Straneo, F., & Andres, M. | Using acoustic travel time to monitor the heat variability of glacial fjords | Journal of Atmospheric and Oceanic Technology, 38(9), 1535–1550 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Sea ice dynamics in Hudson Strait and its impact on winter shipping operations",
+      "year": 2021,
+      "citation_raw": "Babb, D. G., Kirillov, S., Galley, R. J., Straneo, F., Ehn, J. K., Howell, S. E. L., Brady, M., Ridenour, N. A., & Barber, D. G. | Sea ice dynamics in Hudson Strait and its impact on winter shipping operations | Journal of Geophysical Research-Oceans, 126(12), 23 | 2021",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Rapid export of waters formed by convection near the Irminger Sea's western boundary",
+      "year": 2020,
+      "citation_raw": "Le Bras, I. A. A., Straneo, F., Holte, J., de Jong, M. F., & Holliday, N. P. | Rapid export of waters formed by convection near the Irminger Sea's western boundary | Geophysical Research Letters, 47(3) | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "CMIP5 model selection for ISMIP6 ice sheet model forcing: Greenland and Antarctica",
+      "year": 2020,
+      "citation_raw": "Barthel, A., Agosta, C., Little, C. M., Hattermann, T., Jourdain, N. C., Goelzer, H., Nowicki, S., Seroussi, H., Straneo, F., & Bracegirdle, T. J. | CMIP5 model selection for ISMIP6 ice sheet model forcing: Greenland and Antarctica | Cryosphere, 14(3), 855–879 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Twenty-first century ocean forcing of the Greenland ice sheet for modelling of sea level contribution",
+      "year": 2020,
+      "citation_raw": "Slater, D. A., Felikson, D., Straneo, F., Goelzer, H., Little, C. M., Morlighem, M., Fettweis, X., & Nowicki, S. | Twenty-first century ocean forcing of the Greenland ice sheet for modelling of sea level contribution | Cryosphere, 14(3), 985–1008 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Multi-sensor mapping for low contrast, quasi-dynamic, large objects",
+      "year": 2020,
+      "citation_raw": "Shah, V., Schild, K., Lindeman, M., Duncan, D., Sutherland, D., Cenedese, C., Straneo, F., & Singh, H. | Multi-sensor mapping for low contrast, quasi-dynamic, large objects | Ieee Robotics and Automation Letters, 5(2), 470–476 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Surface emergence of glacial plumes determined by fjord stratification",
+      "year": 2020,
+      "citation_raw": "De Andres, E., Slater, D. A., Otero, J., Das, S., Navarro, F., & Straneo, F. | Surface emergence of glacial plumes determined by fjord stratification | Cryosphere, 14(6), 1951–1969 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Experimental protocol for sea level projections from ISMIP6 stand-alone ice sheet models",
+      "year": 2020,
+      "citation_raw": "Nowicki, S., Goelzer, H., Seroussi, H., Payne, A. J., Lipscomb, W. H., Abe-Ouchi, A., Agosta, C., Alexander, P., Asay-Davis, X. S., Barthel, A., Bracegirdle, T. J., Cullather, R., Felikson, D., Fettweis, X., Gregory, J. M., Hattermann, T., Jourdain, N. C., Munneke, P. K., Larour, E., … van de Wal, R. | Experimental protocol for sea level projections from ISMIP6 stand-alone ice sheet models | Cryosphere, 14(7), 2331–2368 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "The future sea-level contribution of the Greenland ice sheet: a multi-model ensemble study of ISMIP6",
+      "year": 2020,
+      "citation_raw": "Goelzer, H., Nowicki, S., Payne, A., Larour, E., Seroussi, H., Lipscomb, W. H., Gregory, J., Abe-Ouchi, A., Shepherd, A., Simon, E., Agosta, C., Alexander, P., Aschwanden, A., Barthel, A., Calov, R., Chambers, C., Choi, Y., Cuzzone, J., Dumas, C., … van den Broeke, M. | The future sea-level contribution of the Greenland ice sheet: a multi-model ensemble study of ISMIP6 | Cryosphere, 14(9), 3071–3096 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "A protocol for calculating basal melt rates in the ISMIP6 Antarctic ice sheet projections",
+      "year": 2020,
+      "citation_raw": "Jourdain, N. C., Asay-Davis, X., Hattermann, T., Straneo, F., Seroussi, H., Little, C. M., & Nowicki, S. | A protocol for calculating basal melt rates in the ISMIP6 Antarctic ice sheet projections | Cryosphere, 14(9), 3111–3134 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "ISMIP6 Antarctica: a multi-model ensemble of the Antarctic ice sheet evolution over the 21st century",
+      "year": 2020,
+      "citation_raw": "Seroussi, H., Nowicki, S., Payne, A. J., Goelzer, H., Lipscomb, W. H., Abe-Ouchi, A., Agosta, C., Albrecht, T., Asay-Davis, X., Barthel, A., Calov, R., Cullather, R., Dumas, C., Galton-Fenzi, B. K., Gladstone, R., Golledge, N. R., Gregory, J. M., Greve, R., Hattermann, T., … Zwinger, T. | ISMIP6 Antarctica: a multi-model ensemble of the Antarctic ice sheet evolution over the 21st century | Cryosphere, 14(9), 3033–3070 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Heat stored in the Earth system: where does the energy go?",
+      "year": 2020,
+      "citation_raw": "von Schuckmann, K., Cheng, L. J., Palmer, M. D., Hansen, J., Tassone, C., Aich, V., Adusumilli, S., Beltrami, H., Boyer, T., Cuesta-Valero, F. J., Desbruyeres, D., Domingues, C., Garcia-Garcia, A., Gentine, P., Gilson, J., Gorfer, M., Haimberger, L., Ishii, M., Johnson, G. C., … Wijffels, S. E. | Heat stored in the Earth system: where does the energy go? | Earth System Science Data, 12(3), 2013–2041 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Mean conditions and seasonality of the West Greenland boundary current system near Cape Farewell",
+      "year": 2020,
+      "citation_raw": "Pacini, A., Pickart, R. S., Bahr, F., Torres, D. J., Ramsey, A. L., Holte, J., Karstensen, J., Oltmanns, M., Straneo, F., Le Bras, I. A., Moore, G. W. K., & de Jong, M. F. | Mean conditions and seasonality of the West Greenland boundary current system near Cape Farewell | Journal of Physical Oceanography, 50(10), 2849–2871 | 2020",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Nutrient release to oceans from buoyancy-driven upwelling at Greenland tidewater glaciers",
+      "year": 2019,
+      "citation_raw": "Cape, M. R., Straneo, F., Beaird, N., Bundy, R. M., & Charette, M. A. | Nutrient release to oceans from buoyancy-driven upwelling at Greenland tidewater glaciers | Nature Geoscience, 12(1), 34-+ | 2019",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "A sea change in our view of overturning in the subpolar North Atlantic",
+      "year": 2019,
+      "citation_raw": "Lozier, M. S., Li, F., Bacon, S., Bahr, F., Bower, A. S., Cunningham, S. A., de Jong, M. F., de Steur, L., Deyoung, B., Fischer, J., Gary, S. F., Greenan, B. J. W., Holliday, N. P., Houk, A., Houpert, L., Inall, M. E., Johns, W. E., Johnson, H. L., Johnson, C., … Zhao, J. | A sea change in our view of overturning in the subpolar North Atlantic | Science, 363(6426), 516-+ | 2019",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "Increased Greenland melt triggered by large-scale, year-round cyclonic moisture intrusions",
+      "year": 2019,
+      "citation_raw": "Oltmanns, M., Straneo, F., & Tedesco, M. | Increased Greenland melt triggered by large-scale, year-round cyclonic moisture intrusions | Cryosphere, 13(3), 815–825 | 2019",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    },
+    {
+      "title": "The case for a sustained Greenland Ice Sheet-Ocean Observing System (GrIOOS)",
+      "year": 2019,
+      "citation_raw": "Straneo, F., Sutherland, D. A., Stearns, L., Catania, G., Heimbach, P., Moons, T., Capes, M. R., Laidre, K. L., Barber, D., Rysgaard, S., Mottram, R., Olsen, S., Hopwood, M. J., & Meire, L. | The case for a sustained Greenland Ice Sheet-Ocean Observing System (GrIOOS) | Frontiers in Marine Science, 6 | 2019",
+      "source_url": "https://straneolab.seas.harvard.edu/publications/"
+    }
+  ]
 }

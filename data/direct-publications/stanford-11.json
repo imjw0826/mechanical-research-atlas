@@ -3,8 +3,9 @@
   "university_key": "stanford",
   "pi": "John Eaton",
   "lab_name": "Eaton Lab",
-  "lab_url": "http://ddl.stanford.edu/",
+  "lab_url": "https://profiles.stanford.edu/john-eaton",
   "publication_urls": [
+    "https://profiles.stanford.edu/john-eaton?tab=publications",
     "http://ddl.stanford.edu/",
     "https://ddl.stanford.edu/publications",
     "https://ddl.stanford.edu/publications/recent-publications/driver-assistance-and-augmentation-systems",
@@ -19,15 +20,395 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official department lab directory lists John Eaton under Eaton Lab, not Dynamic Design Lab. Evidence: https://me.stanford.edu/research-impact/labs",
-    "Verified lab website not identified on official profile; lab discovery pending.",
-    "PARTIAL: visited official profile and available lab/publication page; raw visible text preserved. Structured paper extraction and subordinate year/category/pagination pages remain pending.",
-    "Roster associates Eaton with Gerdes Dynamic Design Lab; PI identity mismatch. No papers assigned, publication investigation incomplete."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 60건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 로스터의 ddl.stanford.edu는 Gerdes 교수의 Dynamic Design Lab이라 다른 사람. Stanford Profiles(John K. Eaton, ME 명예교수) 논문 탭에서 최신순 60건(2024~2014)만 복사했고 전체 목록은 1990년대까지 더 있음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://profiles.stanford.edu/john-eaton?tab=publications",
+        "kind": "institutional_repository",
+        "total_on_page": null,
+        "copied": 60,
+        "truncated": true
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://ddl.stanford.edu/",
+        "result": "wrong person (Dynamic Design Lab, J. Christian Gerdes)"
+      },
+      {
+        "url": "https://ddl.stanford.edu/publications",
+        "result": "wrong person"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Assessing the Impact of Cardiac Output and Valve Orientation on Bioprosthetic Pulmonary Valve Hemodynamics Using In Vitro 4D-Flow MRI and High-Speed Imaging",
+      "year": 2024,
+      "citation_raw": "Assessing the Impact of Cardiac Output and Valve Orientation on Bioprosthetic Pulmonary Valve Hemodynamics Using In Vitro 4D-Flow MRI and High-Speed Imaging Cardiovascular engineering and technology Schiavone, N. K., Nair, P. J., Elkins, C. J., McElhinney, D. B., Ennis, D. B., Eaton, J. K., Marsden, A. L. 2024",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Comparison of Immersed Boundary Simulations of Heart Valve Hemodynamics Against In Vitro 4D Flow MRI Data",
+      "year": 2023,
+      "citation_raw": "Comparison of Immersed Boundary Simulations of Heart Valve Hemodynamics Against In Vitro 4D Flow MRI Data Annals of biomedical engineering Kaiser, A. D., Schiavone, N. K., Elkins, C. J., McElhinney, D. B., Eaton, J. K., Marsden, A. L. 2023",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "A coupled framework for symbolic turbulence models from deep-learning",
+      "year": 2023,
+      "citation_raw": "A coupled framework for symbolic turbulence models from deep-learning INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Lav, C., Banko, A. J., Waschkowski, F., Zhao, Y., Elkins, C. J., Eaton, J. K., Sandberg, R. D. 2023; 101",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Experimental investigation of particle aggregation in a humid and turbulent environment",
+      "year": 2023,
+      "citation_raw": "Experimental investigation of particle aggregation in a humid and turbulent environment INTERNATIONAL JOURNAL OF MULTIPHASE FLOW Hoffman, D. W., Eaton, J. K. 2023; 163",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "MRV challenge 2: phase locked turbulent measurements in a roughness array",
+      "year": 2023,
+      "citation_raw": "MRV challenge 2: phase locked turbulent measurements in a roughness array EXPERIMENTS IN FLUIDS Benson, M. J., Banko, A. J., Elkins, C. J., An, D., Song, S., Bruschewski, M., Grundmann, S., Bandopadhyay, T., Roca, L., Sutton, B., Han, K., Hwang, W., Eaton, J. K. 2023; 64 (1)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Magnetic Resonance Imaging measurements of scalar dispersion for a scaled urban transient release",
+      "year": 2021,
+      "citation_raw": "Magnetic Resonance Imaging measurements of scalar dispersion for a scaled urban transient release BUILDING AND ENVIRONMENT Homan, T. A., Benson, M. J., Banko, A. J., Elkins, C. J., Chung, D. H., Rhee, J., Mooradian, L. D., Eaton, J. K. 2021; 205",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "On the generality of tensor basis neural networks for turbulent scalar flux modeling",
+      "year": 2021,
+      "citation_raw": "On the generality of tensor basis neural networks for turbulent scalar flux modeling INTERNATIONAL COMMUNICATIONS IN HEAT AND MASS TRANSFER Milani, P. M., Ling, J., Eaton, J. K. 2021; 128",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Isotropic turbulence apparatus with a large vertical extent",
+      "year": 2021,
+      "citation_raw": "Isotropic turbulence apparatus with a large vertical extent EXPERIMENTS IN FLUIDS Hoffman, D. W., Eaton, J. K. 2021; 62 (10)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Velocity and concentration field measurements and large eddy simulation of a shaped film cooling hole",
+      "year": 2021,
+      "citation_raw": "Velocity and concentration field measurements and large eddy simulation of a shaped film cooling hole INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Gunady, I. E., Milani, P. M., Banko, A. J., Elkins, C. J., Eaton, J. K. 2021; 90",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Conjugate Heat Transfer Analysis Using the Discrete Green's Function",
+      "year": 2021,
+      "citation_raw": "Conjugate Heat Transfer Analysis Using the Discrete Green's Function JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Hoffman, D. W., Eaton, J. K. 2021; 143 (3)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "In Vitro Assessment of Right Ventricular Outflow Tract Anatomy and Valve Orientation Effects on Bioprosthetic Pulmonary Valve Hemodynamics",
+      "year": 2021,
+      "citation_raw": "In Vitro Assessment of Right Ventricular Outflow Tract Anatomy and Valve Orientation Effects on Bioprosthetic Pulmonary Valve Hemodynamics Cardiovascular engineering and technology Schiavone, N. K., Elkins, C. J., McElhinney, D. B., Eaton, J. K., Marsden, A. L. 2021",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Turbulent scalar flux in inclined jets in crossflow: counter gradient transport and deep learning modelling",
+      "year": 2020,
+      "citation_raw": "Turbulent scalar flux in inclined jets in crossflow: counter gradient transport and deep learning modelling JOURNAL OF FLUID MECHANICS Milani, P. M., Ling, J., Eaton, J. K. 2020; 906",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "The Discrete Green's Function for Convective Heat Transfer-Part 1: Definition and Physical Understanding",
+      "year": 2020,
+      "citation_raw": "The Discrete Green's Function for Convective Heat Transfer-Part 1: Definition and Physical Understanding JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Eaton, J. K. 2020; 142 (10)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Experimental Analysis of a Particle Separator Design With Full-Field Three-Dimensional Measurements",
+      "year": 2020,
+      "citation_raw": "Experimental Analysis of a Particle Separator Design With Full-Field Three-Dimensional Measurements JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Borup, D. D., Elkins, C. J., Eaton, J. K. 2020; 142 (10)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "The Discrete Green's Function for Convective Heat Transfer-Part 2: Semi-Analytical Estimates of Boundary Layer Discrete Green's Function",
+      "year": 2020,
+      "citation_raw": "The Discrete Green's Function for Convective Heat Transfer-Part 2: Semi-Analytical Estimates of Boundary Layer Discrete Green's Function JOURNAL OF HEAT TRANSFER-TRANSACTIONS OF THE ASME Eaton, J. K., Milani, P. M. 2020; 142 (10)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Temperature statistics in a radiatively heated particle-laden turbulent square duct flow",
+      "year": 2020,
+      "citation_raw": "Temperature statistics in a radiatively heated particle-laden turbulent square duct flow ELSEVIER SCIENCE INC. Banko, A. J., Villafane, L., Kim, J., Eaton, J. K. 2020",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "The 2019 MRV challenge: turbulent flow through a U-bend",
+      "year": 2020,
+      "citation_raw": "The 2019 MRV challenge: turbulent flow through a U-bend EXPERIMENTS IN FLUIDS Benson, M. J., Banko, A. J., Elkins, C. J., An, D., Song, S., Bruschewski, M., Grundmann, S., Borup, D. D., Eaton, J. K. 2020; 61 (6)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Experimental Study of Flow Inside a Centrifugal Fan Using Magnetic Resonance Velocimetry",
+      "year": 2020,
+      "citation_raw": "Experimental Study of Flow Inside a Centrifugal Fan Using Magnetic Resonance Velocimetry JOURNAL OF ENGINEERING FOR GAS TURBINES AND POWER-TRANSACTIONS OF THE ASME Hoffman, D. W., Villafane, L., Elkins, C. J., Eaton, J. K. 2020; 142 (4)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Large-eddy simulation study of unsteady wake dynamics and geometric sensitivity on a skewed bump",
+      "year": 2020,
+      "citation_raw": "Large-eddy simulation study of unsteady wake dynamics and geometric sensitivity on a skewed bump JOURNAL OF FLUID MECHANICS Ching, D. S., Eaton, J. K. 2020; 885",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Shear layer of inclined jets in crossflow studied with spectral proper orthogonal decomposition and spectral transfer entropy",
+      "year": 2020,
+      "citation_raw": "Shear layer of inclined jets in crossflow studied with spectral proper orthogonal decomposition and spectral transfer entropy INTERNATIONAL JOURNAL OF HEAT AND MASS TRANSFER Milani, P. M., Ching, D. S., Banko, A. J., Eaton, J. K. 2020; 147",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "An improved three-dimensional concentration measurement technique using magnetic resonance imaging",
+      "year": 2020,
+      "citation_raw": "An improved three-dimensional concentration measurement technique using magnetic resonance imaging EXPERIMENTS IN FLUIDS Banko, A. J., Benson, M. J., Gunady, I. E., Elkins, C. J., Eaton, J. K. 2020; 61 (2)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Transport and dispersion of particle-Laden streaks in a standardized human nasal geometry",
+      "year": 2020,
+      "citation_raw": "Transport and dispersion of particle-Laden streaks in a standardized human nasal geometry EXPERIMENTS IN FLUIDS Borup, D. D., Engel, L. E., Elkins, C. J., Eaton, J. K. 2020; 61 (2)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Generalization of Machine-Learned Turbulent Heat Flux Models Applied to Film Cooling Flows",
+      "year": 2020,
+      "citation_raw": "Generalization of Machine-Learned Turbulent Heat Flux Models Applied to Film Cooling Flows JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Milani, P. M., Ling, J., Eaton, J. K. 2020; 142 (1)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Enriching MRI mean flow data of inclined jets in crossflow with Large Eddy Simulations",
+      "year": 2019,
+      "citation_raw": "Enriching MRI mean flow data of inclined jets in crossflow with Large Eddy Simulations INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Milani, P. M., Gunady, I. E., Ching, D. S., Banko, A. J., Elkins, C. J., Eaton, J. K. 2019; 80",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "3D MRI measurements of the effects of wind direction on flow characteristics and contaminant dispersion in a model urban canopy",
+      "year": 2019,
+      "citation_raw": "3D MRI measurements of the effects of wind direction on flow characteristics and contaminant dispersion in a model urban canopy ENVIRONMENTAL FLUID MECHANICS Shim, G., Prasad, D., Elkins, C. J., Eaton, J. K., Benson, M. J. 2019; 19 (4): 851–78",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Effects of motion on MRI signal decay from micron-scale particles.",
+      "year": 2019,
+      "citation_raw": "Effects of motion on MRI signal decay from micron-scale particles. Journal of magnetic resonance (San Diego, Calif. : 1997) Borup, D. D., Elkins, C. J., Eaton, J. K. 2019; 305: 152–61",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Experimental Study of Periodic Free Stream Unsteadiness Effects on Discrete Hole Film Cooling in Two Geometries",
+      "year": 2019,
+      "citation_raw": "Experimental Study of Periodic Free Stream Unsteadiness Effects on Discrete Hole Film Cooling in Two Geometries JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Borup, D. D., Fan, D., Elkins, C. J., Eaton, J. K. 2019; 141 (6)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Stochastic modeling of direct radiation transmission in particle-laden turbulent flow",
+      "year": 2019,
+      "citation_raw": "Stochastic modeling of direct radiation transmission in particle-laden turbulent flow JOURNAL OF QUANTITATIVE SPECTROSCOPY & RADIATIVE TRANSFER Banko, A. J., Villafane, L., Kim, J., Esmaily, M., Eaton, J. K. 2019; 226: 1–18",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "GENERALIZATION OF MACHINE-LEARNED TURBULENT HEAT FLUX MODELS APPLIED TO FILM COOLING FLOWS",
+      "year": 2019,
+      "citation_raw": "GENERALIZATION OF MACHINE-LEARNED TURBULENT HEAT FLUX MODELS APPLIED TO FILM COOLING FLOWS ASME AMER SOC MECHANICAL ENGINEERS Milani, P. M., Ling, J., Eaton, J. K. 2019",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "COMPOUND ANGLE EFFECTS ON SHAPED HOLE FILM COOLING",
+      "year": 2019,
+      "citation_raw": "COMPOUND ANGLE EFFECTS ON SHAPED HOLE FILM COOLING ASME AMER SOC MECHANICAL ENGINEERS Gunady, I. E., Borup, D. D., Banko, A. J., Elkins, C. J., Eaton, J. K. 2019",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Physical Interpretation of Machine Learning Models Applied to Film Cooling Flows",
+      "year": 2019,
+      "citation_raw": "Physical Interpretation of Machine Learning Models Applied to Film Cooling Flows JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Milani, P. M., Ling, J., Eaton, J. K. 2019; 141 (1)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "EXPERIMENTAL STUDY OF FLOW INSIDE A CENTRIFUGAL FAN USING MAGNETIC RESONANCE VELOCIMETRY",
+      "year": 2019,
+      "citation_raw": "EXPERIMENTAL STUDY OF FLOW INSIDE A CENTRIFUGAL FAN USING MAGNETIC RESONANCE VELOCIMETRY ASME AMER SOC MECHANICAL ENGINEERS Hoffman, D. W., Villafane, L., Elkins, C. J., Eaton, J. K. 2019",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "EXPERIMENTAL ANALYSIS OF A PARTICLE SEPARATOR DESIGN WITH FULL-FIELD 3D MEASUREMENTS",
+      "year": 2019,
+      "citation_raw": "EXPERIMENTAL ANALYSIS OF A PARTICLE SEPARATOR DESIGN WITH FULL-FIELD 3D MEASUREMENTS ASME AMER SOC MECHANICAL ENGINEERS Borup, D. D., Elkins, C. J., Eaton, J. K. 2019",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Unsteady vortex structures in the wake of nonaxisymmetric bumps using spiral MRV",
+      "year": 2018,
+      "citation_raw": "Unsteady vortex structures in the wake of nonaxisymmetric bumps using spiral MRV EXPERIMENTS IN FLUIDS Ching, D. S., Elkins, C. J., Alley, M. T., Eaton, J. K. 2018; 59 (10)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Investigation of geometric sensitivity of a non-axisymmetric bump: 3D mean velocity measurements",
+      "year": 2018,
+      "citation_raw": "Investigation of geometric sensitivity of a non-axisymmetric bump: 3D mean velocity measurements EXPERIMENTS IN FLUIDS Ching, D. S., Elkins, C. J., Eaton, J. K. 2018; 59 (9)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Development and validation of an MRI-based method for 3D particle concentration measurement",
+      "year": 2018,
+      "citation_raw": "Development and validation of an MRI-based method for 3D particle concentration measurement ELSEVIER SCIENCE INC. Borup, D. D., Elkins, C. J., Eaton, J. K. 2018: 275–87",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "3D Measurements of coupled freestream turbulence and secondary flow effects on film cooling",
+      "year": 2018,
+      "citation_raw": "3D Measurements of coupled freestream turbulence and secondary flow effects on film cooling EXPERIMENTS IN FLUIDS Ching, D. S., Xu, H. H. A., Elkins, C. J., Eaton, J. K. 2018; 59 (6)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Measurements in discrete hole film cooling behavior with periodic freestream unsteadiness",
+      "year": 2018,
+      "citation_raw": "Measurements in discrete hole film cooling behavior with periodic freestream unsteadiness EXPERIMENTS IN FLUIDS Fan, D., Borup, D. D., Elkins, C. J., Eaton, J. K. 2018; 59 (3)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "A Machine Learning Approach for Determining the Turbulent Diffusivity in Film Cooling Flows",
+      "year": 2018,
+      "citation_raw": "A Machine Learning Approach for Determining the Turbulent Diffusivity in Film Cooling Flows JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Milani, P. M., Ling, J., Saez-Mischlich, G., Bodart, J., Eaton, J. K. 2018; 140 (2)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "EXPERIMENTAL STUDY OF PERIODIC FREE STREAM UNSTEADINESS EFFECTS ON DISCRETE HOLE FILM COOLING IN TWO GEOMETRIES",
+      "year": 2018,
+      "citation_raw": "EXPERIMENTAL STUDY OF PERIODIC FREE STREAM UNSTEADINESS EFFECTS ON DISCRETE HOLE FILM COOLING IN TWO GEOMETRIES ASME AMER SOC MECHANICAL ENGINEERS Borup, D. D., Fan, D., Elkins, C. J., Eaton, J. K. 2018: 327–41",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "PHYSICAL INTERPRETATION OF MACHINE LEARNING MODELS APPLIED TO FILM COOLING FLOWS",
+      "year": 2018,
+      "citation_raw": "PHYSICAL INTERPRETATION OF MACHINE LEARNING MODELS APPLIED TO FILM COOLING FLOWS ASME AMER SOC MECHANICAL ENGINEERS Milani, P. M., Ling, J., Eaton, J. K. 2018",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Turbulent Scalar Mixing in a Skewed Jet in Crossflow: Experiments and Modeling",
+      "year": 2017,
+      "citation_raw": "Turbulent Scalar Mixing in a Skewed Jet in Crossflow: Experiments and Modeling FLOW TURBULENCE AND COMBUSTION Ryan, K. J., Bodart, J., Folkersma, M., Elkins, C. J., Eaton, J. K. 2017; 98 (3): 781-801",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "TRANSPORT OF MICROPARTICLES IN A TURBULATED SERPENTINE PASSAGE",
+      "year": 2017,
+      "citation_raw": "TRANSPORT OF MICROPARTICLES IN A TURBULATED SERPENTINE PASSAGE ASME AMER SOC MECHANICAL ENGINEERS Borup, D. D., Elkins, C. J., Eaton, J. K. 2017",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "MAGNETIC RESONANCE THERMOMETRY EXPERIMENTAL SETUP: A PORTABLE HEAT TRANSFER EXPERIMENT",
+      "year": 2017,
+      "citation_raw": "MAGNETIC RESONANCE THERMOMETRY EXPERIMENTAL SETUP: A PORTABLE HEAT TRANSFER EXPERIMENT ASME AMER SOC MECHANICAL ENGINEERS Williams, E. T., Spirnak, J. R., Samland, M. C., Tremont, B. G., McQuirter, A. L., VerHulst, C. M., Van Poppel, B. P., Benson, M. J., Elkins, C. J., Burton, L. S., Eaton, J. K. 2017",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "A MACHINE LEARNING APPROACH FOR DETERMINING THE TURBULENT DIFFUSIVITY IN FILM COOLING FLOWS",
+      "year": 2017,
+      "citation_raw": "A MACHINE LEARNING APPROACH FOR DETERMINING THE TURBULENT DIFFUSIVITY IN FILM COOLING FLOWS ASME AMER SOC MECHANICAL ENGINEERS Milani, P. M., Ling, J., Saez-Mischlich, G., Bodart, J., Eaton, J. K. 2017",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Validation of magnetic resonance concentration measurements with adiabatic wall temperature measurements",
+      "year": 2016,
+      "citation_raw": "Validation of magnetic resonance concentration measurements with adiabatic wall temperature measurements EXPERIMENTS IN FLUIDS Sayles, E. L., Eaton, J. K. 2016; 57 (12)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Oscillatory flow in the human airways from the mouth through several bronchial generations",
+      "year": 2016,
+      "citation_raw": "Oscillatory flow in the human airways from the mouth through several bronchial generations INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Banko, A. J., Coletti, F., Elkins, C. J., Eaton, J. K. 2016; 61: 45-57",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Film Cooling Effectiveness Improvements Using a Nondiffusing Oval Hole",
+      "year": 2016,
+      "citation_raw": "Film Cooling Effectiveness Improvements Using a Nondiffusing Oval Hole JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Issakhanian, E., Elkins, C. J., Eaton, J. K. 2016; 138 (4)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Three-dimensional flow field around and downstream of a subscale model rotating vertical axis wind turbine",
+      "year": 2016,
+      "citation_raw": "Three-dimensional flow field around and downstream of a subscale model rotating vertical axis wind turbine EXPERIMENTS IN FLUIDS Ryan, K. J., Coletti, F., Elkins, C. J., Dabiri, J. O., Eaton, J. K. 2016; 57 (3)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Analysis of Turbulent Scalar Flux Models for a Discrete Hole Film Cooling Flow",
+      "year": 2016,
+      "citation_raw": "Analysis of Turbulent Scalar Flux Models for a Discrete Hole Film Cooling Flow JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Ling, J., Ryan, K. J., Bodart, J., Eaton, J. K. 2016; 138 (1)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "The Effect of Land Taper Angle on Trailing Edge Slot Film Cooling",
+      "year": 2015,
+      "citation_raw": "The Effect of Land Taper Angle on Trailing Edge Slot Film Cooling JOURNAL OF TURBOMACHINERY-TRANSACTIONS OF THE ASME Ling, J., Elkins, C. J., Eaton, J. K. 2015; 137 (7)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Optimal Turbulent Schmidt Number for RANS Modeling of Trailing Edge Slot Film Cooling",
+      "year": 2015,
+      "citation_raw": "Optimal Turbulent Schmidt Number for RANS Modeling of Trailing Edge Slot Film Cooling JOURNAL OF ENGINEERING FOR GAS TURBINES AND POWER-TRANSACTIONS OF THE ASME Ling, J., Elkins, C. J., Eaton, J. K. 2015; 137 (7)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Three-dimensional inspiratory flow in the upper and central human airways",
+      "year": 2015,
+      "citation_raw": "Three-dimensional inspiratory flow in the upper and central human airways EXPERIMENTS IN FLUIDS Banko, A. J., Coletti, F., Schiavazzi, D., Elkins, C. J., Eaton, J. K. 2015; 56 (6)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Near Wall Modeling for Trailing Edge Slot Film Cooling",
+      "year": 2015,
+      "citation_raw": "Near Wall Modeling for Trailing Edge Slot Film Cooling JOURNAL OF FLUIDS ENGINEERING-TRANSACTIONS OF THE ASME Ling, J., Rossi, R., Eaton, J. K. 2015; 137 (2)",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Shock boundary layer interactions in a low aspect ratio duct",
+      "year": 2015,
+      "citation_raw": "Shock boundary layer interactions in a low aspect ratio duct INTERNATIONAL JOURNAL OF HEAT AND FLUID FLOW Campo, L. M., Eaton, J. K. 2015; 51: 353-371",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "BUILDING BLOCK EXPERIMENTS IN DISCRETE HOLE FILM COOLING",
+      "year": 2015,
+      "citation_raw": "BUILDING BLOCK EXPERIMENTS IN DISCRETE HOLE FILM COOLING ASME AMER SOC MECHANICAL ENGINEERS Ryan, K. J., Coletti, F., Elkins, C. J., Eaton, J. K. 2015",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "ANALYSIS OF TURBULENT SCALAR FLUX MODELS FOR A DISCRETE HOLE FILM COOLING FLOW",
+      "year": 2015,
+      "citation_raw": "ANALYSIS OF TURBULENT SCALAR FLUX MODELS FOR A DISCRETE HOLE FILM COOLING FLOW ASME AMER SOC MECHANICAL ENGINEERS Ling, J., Ryan, K. J., Bodart, J., Eaton, J. K. 2015",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "FILM COOLING EFFECTIVENESS IMPROVEMENTS USING A NON-DIFFUSING OVAL HOLE",
+      "year": 2015,
+      "citation_raw": "FILM COOLING EFFECTIVENESS IMPROVEMENTS USING A NON-DIFFUSING OVAL HOLE ASME AMER SOC MECHANICAL ENGINEERS Issakhanian, E., Elkins, C. J., Eaton, J. K. 2015",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "QUANTITATIVE MRI MEASUREMENTS OF HOT STREAK DEVELOPMENT IN A TURBINE VANE CASCADE",
+      "year": 2015,
+      "citation_raw": "QUANTITATIVE MRI MEASUREMENTS OF HOT STREAK DEVELOPMENT IN A TURBINE VANE CASCADE ASME AMER SOC MECHANICAL ENGINEERS Yapa, S. D., Elkins, C. J., Eaton, J. K. 2015",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    },
+    {
+      "title": "Confinement effects in shock wave/turbulent boundary layer interactions through wall-modelled large-eddy simulations",
+      "year": 2014,
+      "citation_raw": "Confinement effects in shock wave/turbulent boundary layer interactions through wall-modelled large-eddy simulations JOURNAL OF FLUID MECHANICS Bermejo-Moreno, I., Campo, L., Larsson, J., Bodart, J., Helmer, D., Eaton, J. K. 2014; 758: 5-62",
+      "source_url": "https://profiles.stanford.edu/john-eaton?tab=publications"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Douglas Hart",
-  "lab_name": null,
+  "lab_name": "Hatsopoulos Microfluids Laboratory (PI, per ILP)",
   "lab_url": "https://meche.mit.edu/people/faculty/dphart@mit.edu",
   "publication_urls": [
     "https://meche.mit.edu/people/faculty/dphart@mit.edu"
@@ -36,11 +36,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·ILP 프로필에 논문 목록이 없고, 검색에 나온 mechanosynthesis.mit.edu는 다른 교수(A. John Hart)의 연구실이라 제외함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/dphart@mit.edu",
+        "result": "no list"
+      },
+      {
+        "url": "https://ilp.mit.edu/node/12692",
+        "result": "MIT ILP profile, project only, no list"
+      },
+      {
+        "url": "https://mechanosynthesis.mit.edu/publications",
+        "result": "wrong person (A. John Hart's Mechanosynthesis Group)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

@@ -3,10 +3,32 @@
   "university_key": "ntu",
   "pi": "Du Hejun",
   "lab_name": null,
-  "lab_url": null,
+  "lab_url": "https://www3.ntu.edu.sg/home/mhdu",
   "publication_urls": [],
-  "accessed_at": "2026-11-12T13:54:12.303Z",
-  "coverage_notes": [
+  "investigation_stage": "full_site_attempted",
+  "blocker": "Official profile-linked faculty URL www3.ntu.edu.sg/home/mhdu/ returns removed/renamed/unavailable resource message.",
+  "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-10.visible.txt",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. NTU 개인 홈페이지(www3.ntu.edu.sg/home/mhdu, Du Hejun)는 열리지만 'Publication List' 항목이 'To be edited'로 비어 있음. 다른 공식 논문 목록은 찾지 못함.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www3.ntu.edu.sg/home/mhdu",
+        "result": "no list (Publication List section says 'To be edited')"
+      },
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00810",
+        "result": "profile only (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [],
+  "previous_coverage_notes": [
     {
       "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00810",
       "resolved_url": "https://dr.ntu.edu.sg/entities/person/Du-Hejun",
@@ -30,10 +52,5 @@
       ],
       "visible_txt": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-10.visible.txt"
     }
-  ],
-  "status": "blocked",
-  "papers": [],
-  "investigation_stage": "full_site_attempted",
-  "blocker": "Official profile-linked faculty URL www3.ntu.edu.sg/home/mhdu/ returns removed/renamed/unavailable resource message.",
-  "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-10.visible.txt"
+  ]
 }

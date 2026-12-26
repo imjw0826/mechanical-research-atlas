@@ -22273,13 +22273,175 @@ Acoustics and Vibration Laboratory (음향 및 진동 연구실) · 논문·원�
 
 ## Seoul National University — 이호원
 
-첨단생산기술 및 스마트소재 연구실 · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+첨단생산기술 및 스마트소재 연구실 · 논문·원고 40건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-12T14:25:28.765068+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 연구실 사이트 인증서 오류(NET::ERR_CERT_AUTHORITY_INVALID)로 브라우저 접속 불가
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 40건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 이전에 인증서 오류였던 이호원(Howon Lee) 교수 연구실 사이트가 이번엔 읽혀서, International Journal 게시판 첫 쪽의 40건(번호 50~11, 2026~2016)을 복사함. 나머지 10건은 다음 쪽에 있음.
+
+출처: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
 
 출처: <https://3dprinting.snu.ac.kr/>
+
+1. Park, Geon Tae; Cho, Won Bin; Lee, Kang-Hyun; Lee, Howon; Kim, YunHo* | Process–defect–property relationships in LPBF-fabricated AlSi10Mg thin-walled honeycomb structures under compression | Journal of Materials Research and Technology (In press, Journal Pre-proof) | 2026
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Junkyu; Song, Juhyeon; Kim, Hyunggyu; Hwang, Daihyun; Lee, Howon*; Ahn, Dowon*; Kwon, Min Sang* | Visible light-driven photopolymerization for 3D and 4D printing: mechanisms, materials, and programmable manufacturing | Chemical Society Reviews (55) | 2026
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Lee, Gisoo; Lee, Jeongun; Lee, Jaehee; An, Jongwon; Lee, Howon; Cho, Hansohl* | Tunable viscoelasticity in phase-separated soft materials | International Journal of Solids and Structures (339, 114177) | 2026
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Woosuk; Choi, Yoonseob; Kim, Sangwook; Park, Kyunghwan; Yang, Jinkyu*; Lee, Howon* | Mechanical metamaterials with penetrating struts for tunable low-frequency bandgaps | npj Metamaterials (2, Article number 23) | 2026
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Hong, Hyelee; Ko, Seunggyu; Choi, Yoonseob; Eom, Tae-Hui; Lee, Eunho; Lee, Hyun-Young; Lee, Jiseok; Hong, Seungwook; Goh, Yuna; Eun, Jong Hyun; Lee, Younghoon; Lee, Eun; Sattabongkot, Jetsumon; Roobsoong, Wanlapa; Park, Hyun; Im, Jae-Hyoung; Lee, Howon*; Yeo, Seon-Ju* | Development of IgM-based rapid serological diagnostic system for the early detection of malaria using ATP-binding cassette transporter | Sensors and Actuators B: Chemical (461, 139965) | 2026
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Lee, Chanyang; Han, Seokgyu; Lee, Seulgi; Lee, Jaehyun; Kim, Sein; Ko, Seunggyu; Lee, Howon; Park, Sungsu* | ECM-integrated hanging drop platform for spatially controlled assessment of immune cell regulated tumour invasion | Lab on a Chip (25, 5617-5627) | 2025
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Cho, Jiyeon; Lee, Minhee; Park, Taejun; Wang, Yang; Lee, Howon; Cai, Shengqiang*; Park, Yong-Lae* | Bio-Inspired Artificial Muscle-Tendon Complex of Liquid Crystal Elastomer for Bidirectional Afferent-Efferent Signaling | Advanced Materials (2025)
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Kijung; Kim, Hyunji; Hwang, Wonjae; Choi, Yoonseo; Ahn, Jooeun*; Kim, Keewon*; Lee, Howon* | A multidisciplinary review on footwear 3D printing: from biomechanics to therapeutics | International Journal of Bioprinting (11(5), 98–121) | 2025
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Yang, Chen; Wang, Yueping; Kim, Hyunggyu; Wang, Paul; Han, Daehoon*; Lee, Howon* | Shape Memory Polymer-Based Hook-and-Loop Fastener for Robust Bonding and on-Demand Easy Separation | Advanced Engineering Materials (Volume 27, Issue 13) | 2025
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kwak, Sungyeol; Hong, Seongjun; Seo, Bonggyo; Cho, Yonghoon; Lee, Howon; Kim, Beomjoon; Ha, Sungjae*; Kim, Sung Jae* | Nanopore Fabrication Using Conventional 3D Printer | BioChip Journal (2025)
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Lee, Jaehee; Lee, Jeongun; Yun, Seounghee; Kim, Sanha; Lee, Howon; Chester, Shawn A.; Cho, Hansohl* | Size-dependent fracture in elastomers: Experiments and continuum modeling | Physical Review Materials (8, 115602) | 2024
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Geon Woong; Lee, Seonghyun; Kim, Guksung; Lee, Howon*; Lee, Kyu Tae*; Kim, So Youn* | Additive-Free Gelation of Graphene Oxide Dispersions via Mild Thermal Annealing: Implications for 3D Printing and Supercapacitor Applications | Advanced Materials (Volume 36, Issue 46) | 2024
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Son, Jin-ho; Kim, Hongseok; Choi, Yoonseob; Lee, Howon* | 3D printed energy devices: generation, conversion, and storage | Microsystems & Nanoengineering (10, 93) | 2024
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Ahn, Sang-Joon; Lee, Howon*; Cho, Kyu-Jin* | 3D printing with a 3D printed digital material filament for programming functional gradients | Nature Communications (15, 3605) | 2024
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Tobia, Jay; Yang, Chen; Kim, Jason; Han, Daehoon*; Lee, Howon* | Material-Efficient Multimaterial Projection Micro-stereolithography Using Droplet-Based Resin Supply | International Journal of Precision Engineering and Manufacturing-Green Technology (11, 1071-1079) | 2024
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Owens, Charles Abdol-Hamid; Wang, Yueping; Farzinazar, Shiva; Yang, Chen; Lee, Howon*; Lee, Jaeho* | Tunable thermal transport in 4D printed mechanical metamaterials | Materials & Design (231, 111992) | 2023
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Hang-Gyeom; Hajra, Sugato; Lee, Howon; Kim, Namjung*; Kim, Hoe Joon* | Additively Manufactured Mechanical Metamaterial-Based Pressure Sensor with Tunable Sensing Properties for Stance and Motion Analysis | Advanced Engineering Materials (25, 2201499) | 2023
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Wang, Yueping; An, Jongwon; Lee, Howon* | Recent Advances in Molecular Programming of Liquid Crystal Elastomers with Additive Manufacturing for 4D Printing | Molecular Systems Design & Engineering (7, 1588-1601) | 2022
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Farzinazar, Shiva; Wang, Yueping; Owens, Charles Abdol-Hamid; Yang, Chen; Lee, Howon*; Lee, Jaeho* | Thermal transport in 3D printed shape memory polymer metamaterials | APL Materials (10, 081105) | 2022
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Alkhoury, Keven; Bosnjak, Nikola; Wang, Yueping; Lee, Howon; Nadimpalli, Siva; Chester, Shawn A.* | Experiments and modeling of the thermo-mechanically coupled behavior of VHB | International Journal of Solids and Structures (242, 111523) | 2022
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Sphabmixay, Pierre; Raredon, Micha Sam Brickman; Wang, Alex J-S; Lee, Howon; Hammond, Paula T; Fang, Nicholas X; Griffith, Linda G* | High resolution stereolithography fabrication of perfusable scaffolds to enable long-term meso-scale hepatic culture for disease modeling | Biofabrication (13, 045024) | 2021
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Han, Daehoon†; Wang, Yueping†; Yang, Chen; Lee, Howon* | Multimaterial Printing for Cephalopod-Inspired Light-Responsive Artificial Chromatophores | ACS Applied Materials & Interfaces (13, 12735) | 2021
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Yang, Chen; Luo, Jeffrey; Polunas, Marianne; Bosnjak, Nikola; Chuen, Sy-Tsong Dean; Chadwick, Michelle; Sabaawy, Hatem E.; Chester, Shawn A.; Lee, Ki-Bum*; Lee, Howon* | 4D‐Printed Transformable Tube Array for High‐Throughput 3D Cell Culture and Histology | Advanced Materials (7, 2004285) | 2020
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Chadwick, Michelle†; Yang, Chen†; Liu, Liqiong; Moya Gamboa, Christian; Jara, Kelly; Lee, Howon*; Sabaawy, Hatem E.* | Rapid Processing and Drug Evaluation in Glioblastoma Patient-Derived Organoid Models with 4D Bioprinted Arrays | iScience (23(8), 101365) | 2020
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Han, Daehoon; Lee, Howon* | Recent Advances in Multi-Material Additive Manufacturing: Methods and Applications | Current Opinion in Chemical Engineering (28, 158-166) | 2020
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kovacevich, Dylan†; Lei, Lin†; Han, Daehoon; Kuznetsova, Christianna; Kooi, Steven E.; Lee, Howon; Singer, Jonathan P.* | Self-Limiting Electrospray Deposition for the Surface Modification of Additively Manufactured Parts | ACS Applied Materials & Interfaces (12(18), 20901) | 2020
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Yoon, Taeyoung; Baek, Inchul; Lee, Seonwoo; Choi, Hyunsung; Yoon, Seongho; Lee, Howon; Kim, Sunwoong; Na, Sungso | Immobilization of Laccase on a Graphene Interface: Direct Electron Transfer and Molecular Dynamics Study | Applied Surface Science (521, 146378) | 2020
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Han, Daehoon†; Morde, Riddish S.†; Mariani, Stefano†; La Mattina, Antonino A.; Vignali, Emanuele; Yang, Chen; Barillaro, Giuseppe*; Lee, Howon* | 4D Printing of a Bioinspired Microneedle Array with Backward-Facing Barbs for Enhanced Tissue Adhesiona | Advanced Functional Materials (3, 1909197) | 2020
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Han, Daehoon; Yang, Chen; Fang, Nicholas X.; Lee, Howon* | Rapid Multi-Material 3D Printing with Projection Micro-Stereolithography Using Dynamic Fluidic Control | Additive Manufacturing (27, 606) | 2019
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Yang, Chen; Boorugu, Manish; Dopp, Andrew; Ren, Jie; Martin, Raymond; Han, Daehoon; Choi, Wonjoon; Lee, Howon* | 4D Printing Reconfigurable, Deployable and Mechanically Tunable Metamaterials | Materials Horizons (6, 1244) | 2019
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Namjung*; Yang, Chen; Lee, Howon*; Aluru, Narayana R. | Spatial Uncertainty Modeling for Surface Roughness of Additively Manufactured Microstructures via Image Segmentation | Applied Sciences (9, 1093) | 2019
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Bosnjak, Nikola; Wang, Shuolun; Han, Daehoon; Lee, Howon; Chester, Shawn A.* | Modeling of fiber-reinforced polymeric gels | Mechanics Research Communications (96, 7) | 2019
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kang, Sunggu; Cha, Jonghwan; Seo, Kyeongbeom; Kim, Sejun; Cha, Youngsun; Lee, Howon; Park, Jingsung; Choi, Wonjoon* | Temperature-Responsive Thermal Metamaterials Enabled by Modular Design of Thermally Tunable Unit Cells | International Journal of Mass and Heat Transfer (130, 469) | 2019
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Kim, Namjung†; Bhalerao, Ishan†; Han, Daehoon; Yang, Chen; Lee, Howon* | Improving Surface Roughness of Additively Manufactured Parts Using a Photopolymerization Model and Multi-objective Particle Swarm Optimization | Applied Sciences (9, 151) | 2019
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Han, Daehoon; Farino, Cindy; Yang, Chen; Scott, Tracy; Browe, Daniel; Choi, Wonjoon; Freeman, Joseph W.; Lee, Howon* | Soft Robotic Manipulation and Locomotion with a 3D Printed Electroactive Hydrogel | ACS Applied Materials & Interfaces (10, 17512) | 2018
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Han, Daehoon; Lu, Zhaocheng; Chester, Shawn A.; Lee, Howon* | Micro 3D Printing of a Temperature-Responsive Hydrogel Using Projection Micro-Stereolithography | Scientific Reports (8, 1963) | 2018
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Hwang, Hyun-jun; Devaraj, Harish; Yang, Chen; Gao, Jongwei; Chang, Chih-hung; Lee, Howon; Malhotra, Rajiv* | Rapid Pulsed Light Sintering of Silver Nanowires on Woven Polyester for Personal Thermal Management with Enhanced Performance, Durability, and Cost-Effectiveness | Scientific Reports (8, 17159) | 2018
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Lee, Seunghyeon; Lee, Jaemin; Hwang, Hayoung; Yeo, Taehan; Lee, Howon; Choi, Wonjoon* | Layer-by-Layer Assembled Carbon Nanotube Polyethyleneimine Coating Inside Copper-Sintered Heat Pipes for Enhanced Thermal Performance | Carbon (140, 521) | 2018
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Park, Gwanwoo; Kang, Sunggu; Lee, Howon; Choi, Wonjoon* | Tunable Multifunctional Thermal Metamaterials: Manipulation of Local Heat Flux via Assembly of Unit-Cell Thermal Shifters | Scientific Reports (7, 41000) | 2017
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
+
+1. Jang, Kuewhan; Park, Chanho; You, Juneseok; Choi, Jaeyeong; Park, Hyunjun; Park, Jinsung; Lee, Howon; Choi, Chang-Hwan; Na, Sungsoo* | Highly Sensitive, Direct Real-Time Detection of Silver Nanowires by Using a Quartz Crystal Microbalance | Nanotechnology (27, 475506) | 2016
+
+    게시 페이지: <https://3dprinting.snu.ac.kr/bbs/board.php?bo_table=sub3_1>
 
 ## Seoul National University — 임종우
 

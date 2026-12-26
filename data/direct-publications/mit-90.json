@@ -2,8 +2,8 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Tian Tian",
-  "lab_name": null,
-  "lab_url": "https://meche.mit.edu/people/faculty/TIANTIAN@mit.edu",
+  "lab_name": "Sloan Automotive Laboratory – Consortium on Lubrication in IC Engines (lead)",
+  "lab_url": "https://sloan-auto-lab.mit.edu/people",
   "publication_urls": [
     "https://meche.mit.edu/people/faculty/TIANTIAN@mit.edu"
   ],
@@ -11,12 +11,29 @@
   "discovered_links": [],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official MechE profile inspected; laboratory publications traversal and extraction pending. No claim of complete coverage.",
-    "Official faculty profile uses alternate Meet the People layout, not Faculty Details. Profile reachable; publication retrieval remains pending, not an access block."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Tian Tian(수석 연구엔지니어, Sloan 자동차연구소 윤활 컨소시엄 책임)의 MIT 프로필·CCSE 프로필·연구소 사이트 어디에도 논문 목록이 없음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/TIANTIAN@mit.edu",
+        "result": "no list"
+      },
+      {
+        "url": "https://sloan-auto-lab.mit.edu/people",
+        "result": "lists Tian Tian (senior/principal research engineer, leads lubrication consortium); no publications page"
+      },
+      {
+        "url": "https://cse.mit.edu/?p=892",
+        "result": "MIT CCSE profile, no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

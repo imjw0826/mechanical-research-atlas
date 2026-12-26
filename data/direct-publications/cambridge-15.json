@@ -2,22 +2,244 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Graham Pullan",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/gp10006",
+  "lab_name": "Whittle Laboratory",
+  "lab_url": "https://whittle.eng.cam.ac.uk/",
   "publication_urls": [
+    "https://whittle.eng.cam.ac.uk/lab/publications/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/2/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/3/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/4/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/5/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/6/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/8/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/9/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/10/",
     "https://www.eng.cam.ac.uk/profiles/gp10006",
     "https://whittle.eng.cam.ac.uk/lab/team/graham-pullan/",
     "https://bennettinnovationlab.com/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Discovered Personal website: https://whittle.eng.cam.ac.uk/lab/team/graham-pullan/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽, 약 88건)을 모두 읽고 Pullan이 저자인 항목만 골라 복사함(중복 제거). 연구소 목록 자체가 일부만 올라와 있어 전체 업적은 아님.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 2,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 7,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 5,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/4/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 2,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/5/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/6/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 2,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/8/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/9/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/10/",
+        "kind": "lab_site",
+        "total_on_page": 7,
+        "copied": 1,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/gp10006",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/team/graham-pullan/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://bennettinnovationlab.com/",
+        "result": "no list (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "An Experimental and Computational Study of the Formation of a Streamwise Shed Vortex in a Turbine St",
+      "year": 2003,
+      "citation_raw": "An Experimental and Computational Study of the Formation of a Streamwise Shed Vortex in a Turbine St — Graham Pullan; John Denton; Michael Dunkley — DOI: 10.1115/1.1545766 — 2003",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/"
+    },
+    {
+      "title": "Secondary Flows and Loss Caused by Blade Row Interaction in a Turbine Stage",
+      "year": 2004,
+      "citation_raw": "Secondary Flows and Loss Caused by Blade Row Interaction in a Turbine Stage — Graham Pullan; Neil W. Harvey — DOI: 10.1115/1.2182001 — 2004",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/"
+    },
+    {
+      "title": "Improving the Performance of a Turbine With Low Aspect Ratio Stators by Aft-Loading",
+      "year": 2004,
+      "citation_raw": "Improving the Performance of a Turbine With Low Aspect Ratio Stators by Aft-Loading — Graham Pullan; John Denton; Eric Curtis — DOI: 10.1115/1.2182000 — 2004",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "The Interaction of Turbine Inter-Platform Leakage Flow With the Mainstream Flow",
+      "year": 2005,
+      "citation_raw": "The Interaction of Turbine Inter-Platform Leakage Flow With the Mainstream Flow — Kevin Reid; John Denton; Graham Pullan; Eric Curtis; John Longley — DOI: 10.1115/1.2162592 — 2005",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "The Importance of Shroud Leakage Modeling in Multistage Turbine Flow Calculations",
+      "year": 2005,
+      "citation_raw": "The Importance of Shroud Leakage Modeling in Multistage Turbine Flow Calculations — Budimir Rosic; John D. Denton; Graham Pullan — DOI: 10.1115/1.2181999 — 2005",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "Acceleration of a two-dimensional Euler flow solver using commodity graphics hardware",
+      "year": 2007,
+      "citation_raw": "Acceleration of a two-dimensional Euler flow solver using commodity graphics hardware — Tobias Brandvik; Graham Pullan — DOI: 10.1243/09544062JMES813FT — 2007",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "The Influence of Sweep on Axial Flow Turbine Aerodynamics in the Endwall Region",
+      "year": 2008,
+      "citation_raw": "The Influence of Sweep on Axial Flow Turbine Aerodynamics in the Endwall Region — Graham Pullan; Neil W. Harvey — DOI: 10.1115/1.2812337 — 2008",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "Acceleration of a 3D Euler Solver Using Commodity Graphics Hardware",
+      "year": 2008,
+      "citation_raw": "Acceleration of a 3D Euler Solver Using Commodity Graphics Hardware — Tobias Brandvik; Graham Pullan — DOI: 10.2514/6.2008-607",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "SBLOCK: A Framework for Efficient Stencil-Based PDE Solvers on Multi-core Platforms",
+      "year": 2010,
+      "citation_raw": "SBLOCK: A Framework for Efficient Stencil-Based PDE Solvers on Multi-core Platforms — Tobias Brandvik; Graham Pullan — DOI: 10.1109/CIT.2010.214 — 2010",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/2/"
+    },
+    {
+      "title": "An Accelerated 3D Navier–Stokes Solver for Flows in Turbomachines",
+      "year": 2010,
+      "citation_raw": "An Accelerated 3D Navier–Stokes Solver for Flows in Turbomachines — Tobias Brandvik; Graham Pullan — DOI: 10.1115/1.4001192 — 2010",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/"
+    },
+    {
+      "title": "Estimating the Loss Associated With Film Cooling for a Turbine Stage",
+      "year": 2011,
+      "citation_raw": "Estimating the Loss Associated With Film Cooling for a Turbine Stage — Chia Hui Lim; Graham Pullan; John Northall — DOI: 10.1115/1.4003255 — 2011",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/"
+    },
+    {
+      "title": "Stall Warning by Blade Pressure Signature Analysis",
+      "year": 2012,
+      "citation_raw": "Stall Warning by Blade Pressure Signature Analysis — Anna Young; Ivor Day; Graham Pullan — DOI: 10.1115/1.4006426 — 2012",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/"
+    },
+    {
+      "title": "Improving Intermediate Pressure Turbine Performance by Using a Nonorthogonal Stator",
+      "year": 2013,
+      "citation_raw": "Improving Intermediate Pressure Turbine Performance by Using a Nonorthogonal Stator — Sungho Yoon; John Denton; Eric Curtis; John Longley; Graham Pullan — DOI: 10.1115/1.4023941 — 2013",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/"
+    },
+    {
+      "title": "Influence of Film Cooling Hole Angles and Geometries on Aerodynamic Loss and Net Heat Flux Reduction",
+      "year": 2013,
+      "citation_raw": "Influence of Film Cooling Hole Angles and Geometries on Aerodynamic Loss and Net Heat Flux Reduction — Chia Hui Lim; Graham Pullan; Peter Ireland — DOI: 10.1115/1.4023088 — 2013",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/3/"
+    },
+    {
+      "title": "Aerodynamic Design of High End Wall Angle Turbine Stages—Part II: Experimental Verification",
+      "year": 2013,
+      "citation_raw": "Aerodynamic Design of High End Wall Angle Turbine Stages—Part II: Experimental Verification — A. W. Cranstone; G. Pullan; E. M. Curtis; S. Bather — DOI: 10.1115/1.4023906 — 2013",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/4/"
+    },
+    {
+      "title": "Aerodynamic Design of High End Wall Angle Turbine Stages—Part I: Methodology Development",
+      "year": 2013,
+      "citation_raw": "Aerodynamic Design of High End Wall Angle Turbine Stages—Part I: Methodology Development — A. W. Cranstone; G. Pullan; E. M. Curtis; S. Bather — DOI: 10.1115/1.4023905 — 2013",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/4/"
+    },
+    {
+      "title": "Origins and Structure of Spike-Type Rotating Stall",
+      "year": 2015,
+      "citation_raw": "Origins and Structure of Spike-Type Rotating Stall — Pullan, G., Young, A.M., Day, I.J., Greitzer, E.M. and Spakovszky, Z.S. — DOI: 10.1115/1.4028494 — 2015",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/5/"
+    },
+    {
+      "title": "Modeling Nonuniform Bleed in Axial Compressors",
+      "year": 2016,
+      "citation_raw": "Modeling Nonuniform Bleed in Axial Compressors — S.D. Grimshaw, G. Pullan, T.P. Hynes — DOI: 10.1115/1.4032845 — 2016",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/6/"
+    },
+    {
+      "title": "Bleed Induced Distortion in Axial Compressors",
+      "year": 2015,
+      "citation_raw": "Bleed Induced Distortion in Axial Compressors — S. D. Grimshaw, G. Pullan, T. Walker — DOI: 10.1115/1.4030809 — 2015",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/6/"
+    },
+    {
+      "title": "Loss in Axial Compressor Bleed Systems",
+      "year": null,
+      "citation_raw": "Loss in Axial Compressor Bleed Systems — S.D. Grimshaw, J. Brind, G. Pullan, R. Seki — DOI: Unknown",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/8/"
+    },
+    {
+      "title": "Effect of Blade Row Interaction on Rotor Film Cooling",
+      "year": 2020,
+      "citation_raw": "Effect of Blade Row Interaction on Rotor Film Cooling — J. Brind, G. Pullan — DOI: 10.1115/1.4047617 — 2020",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/9/"
+    },
+    {
+      "title": "Modelling Turbine Acoustic Impedance",
+      "year": 2021,
+      "citation_raw": "Modelling Turbine Acoustic Impedance — J. Brind, G. Pullan — DOI: 10.3390/ijtpp6020018 — 2021",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/10/"
+    }
+  ]
 }

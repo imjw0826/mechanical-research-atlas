@@ -2,16 +2,32 @@
   "university": "KAIST",
   "university_key": "kaist",
   "pi": "이두용 LEE, Doo Yong",
-  "lab_name": null,
+  "lab_name": "RSLAB",
   "lab_url": "https://sites.google.com/view/rslab-kaist/",
   "publication_urls": [
     "https://sites.google.com/view/rslab-kaist/"
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": "공식 연구실 사이트(Google Sites)에 논문 목록 페이지가 없음. 홈·Researches 페이지만 확인.",
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 이두용 교수 RSLAB 구글 사이트에 Publications 메뉴가 없고 교수 소개 페이지에도 논문 목록이 없어 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://sites.google.com/view/rslab-kaist/",
+        "result": "no Publications page in navigation"
+      },
+      {
+        "url": "https://sites.google.com/view/rslab-kaist/people/members/professor",
+        "result": "no list (professor: Doo Yong Lee)"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

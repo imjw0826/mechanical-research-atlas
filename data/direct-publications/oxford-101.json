@@ -5,28 +5,57 @@
   "lab_name": null,
   "lab_url": "https://eng.ox.ac.uk/people/budimir-rosic",
   "publication_urls": [
+    "https://www.st-annes.ox.ac.uk/?p=789",
     "https://eng.ox.ac.uk/people/budimir-rosic"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). 옥스퍼드 세인트앤스 칼리지 공식 프로필의 논문 3건(2018–2019)만 복사함. 학과 프로필과 열유체연구소 목록에는 본인 논문이 없음.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.st-annes.ox.ac.uk/?p=789",
+        "kind": "department_profile",
+        "total_on_page": 3,
+        "truncated": false,
+        "copied": 3
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/budimir-rosic",
+        "result": "no list"
+      },
+      {
+        "url": "https://oti.eng.ox.ac.uk/publications",
+        "result": "연구소 전체 최근 20건, Rosic 항목 없음 (개인별 필터는 eng.ox.ac.uk/publications?personId=... 방식이나 본인 ID를 찾지 못함)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
     {
-      "discovered_links": []
+      "title": "Prediction of natural convection heat transfer in gas turbines",
+      "year": 2019,
+      "citation_raw": "Pilkington, Andrew & Rosic, Budimir & Tanimoto, Koichi & Horie, Shigenari. (2019). Prediction of natural convection heat transfer in gas turbines. International Journal of Heat and Mass Transfer. DOI: 141. 233-244. 10.1016/j.ijheatmasstransfer.2019.06.074.",
+      "source_url": "https://www.st-annes.ox.ac.uk/?p=789"
     },
     {
-      "identity_evidence": {
-        "url": "https://eng.ox.ac.uk/people/budimir-rosic",
-        "visible_name_line": "Budimir Rosic",
-        "following_lines": [
-          "PROFESSOR",
-          "Associate Professor of Engineering Science"
-        ]
-      }
+      "title": "Methods for Controlling Gas Turbine Casing Flows During Engine Shutdown",
+      "year": 2018,
+      "citation_raw": "Pilkington, Andrew & Rosic, Budimir & Horie, Shigenari. (2018). Methods for Controlling Gas Turbine Casing Flows During Engine Shutdown. International Journal of Turbomachinery, Propulsion and Power. DOI: 3. 17. 10.3390/ijtpp3020017.",
+      "source_url": "https://www.st-annes.ox.ac.uk/?p=789"
+    },
+    {
+      "title": "Effect of the Combustor Wall on the Aerothermal Field of a Nozzle Guide Vane",
+      "year": 2018,
+      "citation_raw": "Aslanidou, Ioanna & Rosic, Budimir. (2018). Effect of the Combustor Wall on the Aerothermal Field of a Nozzle Guide Vane. Journal of Turbomachinery. DOI: 140. 10.1115/1.4038907.",
+      "source_url": "https://www.st-annes.ox.ac.uk/?p=789"
     }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
-  "status": "partial",
-  "papers": []
+  ]
 }

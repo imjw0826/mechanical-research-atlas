@@ -1,0 +1,36 @@
+{
+ "id": "ntu-77",
+ "pi": "Yeo Song Huat",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": null,
+ "lab_url": null,
+ "sources": [
+  {
+   "url": "https://www.ntu.edu.sg/rrc/publications",
+   "kind": "institutional_repository",
+   "total_on_page": 1,
+   "copied": 1,
+   "truncated": false
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://dr.ntu.edu.sg/cris/rp/rp00793",
+   "result": "not retried (DR-NTU fetch fails with client_error)"
+  },
+  {
+   "url": "https://www.ntu.edu.sg/r3i-singapore/publications",
+   "result": "no entries by this PI"
+  }
+ ],
+ "note": "공식 개인·연구실 논문 목록은 찾지 못하고, NTU 로봇연구센터(RRC) Publications 페이지의 저서 1건(저자 'Yeo SH', 2014, 집필 중으로 표기)만 기록함. 사실상 목록 미확보에 가까움.",
+ "papers": [
+  {
+   "citation_raw": "Human Motion Learning and Training: Through Wearable Sensors and Multi-Modal Feedback | Springer-Verlag, UK (In-preparation)",
+   "title": "Human Motion Learning and Training: Through Wearable Sensors and Multi-Modal Feedback",
+   "year": 2014,
+   "source_url": "https://www.ntu.edu.sg/rrc/publications"
+  }
+ ]
+}

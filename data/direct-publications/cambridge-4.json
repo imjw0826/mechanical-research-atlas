@@ -17,13 +17,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Department research-group page inspected beyond profile; no publication list or personal lab navigation exposed. Further official lab discovery remains pending; not full-site attempted."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 케임브리지(2024년 Regius Professor 취임) 쪽 공식 논문 목록은 찾지 못함. 전 소속 MIT LAE 사이트에 논문 목록(19쪽)이 있으나 현재 책임자가 Hansman이고 Barrett은 'Affiliate'로만 표기돼 있어 그의 연구실 목록으로 보지 않음.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/srhb2",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://lae.mit.edu/research-publications/",
+        "result": "list exists (MIT Laboratory for Aviation and the Environment, 19 pages, many Barrett-authored) but lab team page now names R. John Hansman as Faculty Director and Barrett only as 'Affiliate' — not his current lab; not used"
+      },
+      {
+        "url": "https://lae.mit.edu/team/",
+        "result": "Barrett listed as Affiliate, not head"
+      }
+    ],
+    "identity_ok": false
+  },
   "papers": []
 }

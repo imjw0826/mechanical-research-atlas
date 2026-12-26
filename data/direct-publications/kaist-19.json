@@ -2,15 +2,36 @@
   "university": "KAIST",
   "university_key": "kaist",
   "pi": "이필승 LEE, Phill-Seung",
-  "lab_name": null,
-  "lab_url": "http://cmss.kaist.ac.kr/",
+  "lab_name": "CMSS (Computational Mechanics and Structural Systems) Laboratory",
+  "lab_url": "https://cmss.kaist.ac.kr/",
   "publication_urls": [
     "http://cmss.kaist.ac.kr/"
   ],
-  "accessed_at": "2026-11-12T14:25:28.765068+00:00",
-  "coverage_notes": "연구실 사이트 접속 불가(서버 무응답)",
-  "status": "blocked",
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "papers": []
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 논문 페이지 접속 불가. 이필승 교수 CMSS 연구실 사이트에 논문 118건짜리 Publications 페이지가 있으나, 글 가져오기와 브라우저 모두 연결 시간 초과로 열리지 않음(2026-12-26).",
+  "status": "blocked",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "blocked",
+    "sources": [],
+    "tried": [
+      {
+        "url": "http://cmss.kaist.ac.kr/",
+        "result": "loaded from stored copy; PI Phill-Seung Lee; nav shows Publications page with 118 papers"
+      },
+      {
+        "url": "https://cmss.kaist.ac.kr/publications/",
+        "result": "robots.txt unreachable (fetch refused, tried twice)"
+      },
+      {
+        "url": "https://cmss.kaist.ac.kr/publications/",
+        "result": "browser: upstream connection timeout"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [],
+  "previous_coverage_notes": "연구실 사이트 접속 불가(서버 무응답)"
 }

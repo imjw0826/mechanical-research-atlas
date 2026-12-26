@@ -2,21 +2,218 @@
   "university": "Harvard University",
   "university_key": "harvard",
   "pi": "Lene V. Hau",
-  "lab_name": null,
-  "lab_url": "https://www.physics.harvard.edu/people/facpages/hau",
+  "lab_name": "Hau Lab",
+  "lab_url": "https://groups.seas.harvard.edu/haulab/",
   "publication_urls": [
+    "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm",
     "https://www.physics.harvard.edu/people/facpages/hau",
     "https://seas.harvard.edu/person/lene-hau",
     "https://projects.iq.harvard.edu/scmakerspace"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Lab homepage preserved; full publication path not yet resolved.",
-    "Official identity/affiliation visible text preserved; roster identity not auto-corrected."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). Hau Lab 공식 그룹 페이지(groups.seas.harvard.edu/haulab)의 전체 논문 목록 29건(1992~2018)을 페이지 순서대로 모두 복사함.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm",
+        "kind": "lab_site",
+        "total_on_page": 29,
+        "copied": 29,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.physics.harvard.edu/people/facpages/hau",
+        "result": "no list"
+      },
+      {
+        "url": "https://seas.harvard.edu/person/lene-hau",
+        "result": "profile only"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Light speed reduction to 17 metres per second in an ultracold atomic gas",
+      "year": 1999,
+      "citation_raw": "Lene Vestergaard Hau, S. E. Harris, Zachary Dutton, Cyrus H. Behroozi | Light speed reduction to 17 metres per second in an ultracold atomic gas | Nature 397, 594-598 | 1999",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Protein motion and configurations in a form-fitting nanopore: Avidin in ClyA",
+      "year": 2018,
+      "citation_raw": "Bo Lu, Chris Stokes, Monifa Fahie, Min Chen, Jene A. Golovchenko, and Lene Vestergaard Hau | Protein motion and configurations in a form-fitting nanopore: Avidin in ClyA | Biophysical Journal 115, 801-808 | 2018",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Quantum Optics: Slowing single photons",
+      "year": 2011,
+      "citation_raw": "Lene Vestergaard Hau | Quantum Optics: Slowing single photons | Nature Photonics 5, 197 | 2011",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Manipulating Light",
+      "year": null,
+      "citation_raw": "Lene Vestergaard Hau | Manipulating Light | Unit 7 of the Annenberg Foundation's \"Physics for the 21st Century\"",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Field ionization of cold atoms near the wall of a single carbon nanotube",
+      "year": 2010,
+      "citation_raw": "Anne Goodsell, Trygve Ristroph, J.A. Golovchenko, and Lene Vestergaard Hau | Field ionization of cold atoms near the wall of a single carbon nanotube | Physical Review Letters 104, 133002 | 2010",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Creation of long-term coherent optical memory via controlled nonlinear interactions in Bose-Einstein condensates.",
+      "year": 2009,
+      "citation_raw": "Rui Zhang, Sean R. Garner, and Lene Vestergaard Hau | Creation of long-term coherent optical memory via controlled nonlinear interactions in Bose-Einstein condensates. | Physical Review Letters 103, 233602 | 2009",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Electro-optical nanotraps for neutral atoms",
+      "year": 2009,
+      "citation_raw": "Brian Murphy and Lene Vestergaard Hau | Electro-optical nanotraps for neutral atoms | Physical Review Letters 102, 033003 | 2009",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Optical information processing in Bose-Einstein condensates",
+      "year": 2008,
+      "citation_raw": "Lene Vestergaard Hau | Optical information processing in Bose-Einstein condensates | Nature Photonics 2, 451-453 | 2008",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Quantum physics - Tangled memories",
+      "year": 2008,
+      "citation_raw": "Lene Vestergaard Hau | Quantum physics - Tangled memories | Nature 452, 37-38 | 2008",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Coherent control of optical information with matter wave dynamics",
+      "year": 2007,
+      "citation_raw": "Naomi S. Ginsberg, Sean R. Garner, and Lene Vestergaard Hau | Coherent control of optical information with matter wave dynamics | Nature 445, 623 | 2007",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Nonlinear optics: Shocking superfluids",
+      "year": 2007,
+      "citation_raw": "Lene Vestergaard Hau | Nonlinear optics: Shocking superfluids | Nature Physics 3, p.13-14 (January) | 2007",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "A High Flux Source of Cold Rubidium",
+      "year": 2005,
+      "citation_raw": "Christopher Slowe, Laurent Vernac, Lene Vestergaard Hau | A High Flux Source of Cold Rubidium | Rev. Sci. Instrum. 76, 103101 | 2005",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Ultraslow Light & Bose-Einstein Condensates: Two-way Control with Coherent Light & Atom Fields",
+      "year": 2005,
+      "citation_raw": "Christopher Slowe, Naomi S. Ginsberg, Trygve Ristroph, Anne Goodsell, and Lene Vestergaard Hau | Ultraslow Light & Bose-Einstein Condensates: Two-way Control with Coherent Light & Atom Fields | Optics & Photonics News 16, p.30-34 (May) | 2005",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Ultra Low-Power All-Optical Switching",
+      "year": 2005,
+      "citation_raw": "Marin Soljacic, Elefterios Lidorikis, J. D. Joannopoulos, Lene Vestergaard Hau | Ultra Low-Power All-Optical Switching | Applied Physics Letters 86, 171101 | 2005",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Observation of Hybrid Soliton Vortex-Ring Structures in Bose-Einstein Condensates",
+      "year": 2005,
+      "citation_raw": "Naomi S. Ginsberg, Joachim Brand, Lene Vestergaard Hau | Observation of Hybrid Soliton Vortex-Ring Structures in Bose-Einstein Condensates | Phys. Rev. Lett. 94, 040403 | 2005",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Single Neutral Atom Detection and Quantized Conductance Near a Charged Nanotube",
+      "year": 2005,
+      "citation_raw": "Trygve Ristroph, Anne Goodsell, J. A. Golovchenko, and Lene Vestergaard Hau | Single Neutral Atom Detection and Quantized Conductance Near a Charged Nanotube | Phys. Rev. Lett. 94, 066102 | 2005",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Storing and processing optical information with ultra-slow light in Bose-Einstein condensates",
+      "year": 2004,
+      "citation_raw": "Zachary Dutton, Lene Vestergaard Hau | Storing and processing optical information with ultra-slow light in Bose-Einstein condensates | Phys. Rev. A 70, 053831 | 2004",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "The Art of Taming Light: Ultra-slow and Stopped Light",
+      "year": 2004,
+      "citation_raw": "Zachary Dutton, Naomi Ginsberg, Christopher Slowe, and Lene Vestergaard Hau | The Art of Taming Light: Ultra-slow and Stopped Light | Europhysics News 35, 33-39 | 2004",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Frozen Light",
+      "year": 2001,
+      "citation_raw": "Lene Vestergaard Hau | Frozen Light | Scientific American 285, 52-59 (July) | 2001",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Taming Light with Cold Atoms",
+      "year": 2001,
+      "citation_raw": "Lene Vestergaard Hau | Taming Light with Cold Atoms | Physics World 14, 35-40 (September) | 2001",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Observation of quantum shock waves created with ultra-compressed slow light pulses in a Bose-Einstein Condensate",
+      "year": 2001,
+      "citation_raw": "Zachary Dutton, Michael Budde, Christopher Slowe, Lene Vestergaard Hau | Observation of quantum shock waves created with ultra-compressed slow light pulses in a Bose-Einstein Condensate | Science 293, 663-668 | 2001",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Observation of coherent optical information storage in an atomic medium using halted light pulses",
+      "year": 2001,
+      "citation_raw": "Chien Liu, Zachary Dutton, Cyrus H. Behroozi, Lene Vestergaard Hau | Observation of coherent optical information storage in an atomic medium using halted light pulses | Nature 409, 490-493 | 2001",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Observation of interaction dynamics in finite-temperature Bose condensed atom clouds",
+      "year": 2000,
+      "citation_raw": "B. D. Busch, Chien Liu, Z. Dutton, C. H. Behroozi, L. Vestergaard Hau | Observation of interaction dynamics in finite-temperature Bose condensed atom clouds | Europhys. Lett. 51(5), 485-491 | 2000",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Proceedings of the Workshop on Bose-Einstein Condensation and Degenerate Fermi Gases (CTAMOP, JILA, Colorado, February 10-12)",
+      "year": 1999,
+      "citation_raw": "Lene Hau | Proceedings of the Workshop on Bose-Einstein Condensation and Degenerate Fermi Gases (CTAMOP, JILA, Colorado, February 10-12) | Workshop proceedings | 1999",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Near Resonant Spatial Images of Confined Bose-Einstein Condensates in the 4-Dee Magnetic Bottle",
+      "year": 1998,
+      "citation_raw": "Lene Vestergaard Hau, B. D. Busch, Chien Liu, Zachary Dutton, Michael M. Burns, J. A. Golovchenko | Near Resonant Spatial Images of Confined Bose-Einstein Condensates in the 4-Dee Magnetic Bottle | Phys. Rev. A 58, R54-R57 | 1998",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Cold Atoms and Creation of New States of Matter: Bose-Einstein Condensates, Kapitza States, and '2D Magnetic Hydrogen Atoms",
+      "year": 1998,
+      "citation_raw": "Lene Vestergaard Hau, B. D. Busch, Chien Liu, Michael M. Burns, J. A. Golovchenko | Cold Atoms and Creation of New States of Matter: Bose-Einstein Condensates, Kapitza States, and '2D Magnetic Hydrogen Atoms | Photonic, Electronic and Atomic Collisions (World Scientific), pp. 41-50 | 1998",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Supersymmetry and the Binding of a Magnetic Atom to a Filamentary Current",
+      "year": 1995,
+      "citation_raw": "Lene Vestergaard Hau, J. A. Golovchenko, and Michael M. Burns | Supersymmetry and the Binding of a Magnetic Atom to a Filamentary Current | Phys. Rev. Lett. 75, 1426-1429 | 1995",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "A new atomic beam source: The \"candlestick\"",
+      "year": 1994,
+      "citation_raw": "Lene Vestergaard Hau, J. A. Golovchenko, and Michael M. Burns | A new atomic beam source: The \"candlestick\" | Rev. Sci. Instr. 65, 3746-3750 | 1994",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    },
+    {
+      "title": "Bound states of guided matter waves: An atom and a charged wire",
+      "year": 1992,
+      "citation_raw": "Lene Vestergaard Hau, Michael M. Burns, and J. A. Golovchenko | Bound states of guided matter waves: An atom and a charged wire | Phys. Rev. A 45, 6468-6478 | 1992",
+      "source_url": "https://groups.seas.harvard.edu/haulab/publications/HauPublications_All.htm"
+    }
+  ]
 }

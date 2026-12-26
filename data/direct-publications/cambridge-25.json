@@ -10,11 +10,33 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 학과 프로필·Lennard-Jones Centre·Cambridge AI 프로필 모두 논문 목록이 없고, 그룹 자체 사이트도 검색으로 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/gc121",
+        "result": "no list, no publications link"
+      },
+      {
+        "url": "https://www.connectedpapers.com/about",
+        "result": "not relevant (previous pass)"
+      },
+      {
+        "url": "https://ljc.group.cam.ac.uk/directory/gc121%40cam.ac.uk",
+        "result": "Lennard-Jones Centre profile, no list"
+      },
+      {
+        "url": "https://www.ai.cam.ac.uk/people/g%C3%A1bor-cs%C3%A1nyi/",
+        "result": "no list"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

@@ -2,20 +2,73 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Michael De Volder",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/mfld2",
+  "lab_name": "NanoManufacturing group",
+  "lab_url": "https://www.nanomanufacturing.eng.cam.ac.uk/",
   "publication_urls": [
+    "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers",
     "https://www.eng.cam.ac.uk/profiles/mfld2",
     "http://www.ifm.eng.cam.ac.uk/people/mfld2/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://www.ifm.eng.cam.ac.uk/people/mfld2/"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). De Volder 교수의 NanoManufacturing 그룹 사이트는 논문 목록을 Google Scholar로만 연결함. 같은 사이트 'Cover Articles' 페이지에서 본인 논문 3편(2010~2013)만 옮겼고, 나머지 3건은 그룹을 다룬 언론·잡지 기사라 제외. 공학과 논문 DB 페이지(research_db/mfld2)는 존재하지만 이 환경에서 열리지 않음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers",
+        "kind": "lab_site",
+        "total_on_page": 6,
+        "copied": 3,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Scholar",
+        "result": "no list; points to Google Scholar only"
+      },
+      {
+        "url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications",
+        "result": "no list (hub page)"
+      },
+      {
+        "url": "http://www.ifm.eng.cam.ac.uk/people/mfld2/",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "http://www3.eng.cam.ac.uk/research_db/publications/mfld2",
+        "result": "not fetched; same research_db host failed for every other PI in this batch (client_error)"
+      },
+      {
+        "url": "http://publications.eng.cam.ac.uk/",
+        "result": "robots.txt unreachable (CUED Publications database)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Diverse 3D Microarchitectures Made by Capillary Forming of Carbon Nanotubes",
+      "year": 2010,
+      "citation_raw": "Michael De Volder, Sameh H. Tawfick, Sei Jin Park, Davor Copic, Zhouzhou Zhao, Wei Lu, A. John Hart, Diverse 3D Microarchitectures Made by Capillary Forming of Carbon Nanotubes, Advanced Materials, 22 (39), pages 4384–4389, 2010.",
+      "source_url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers"
+    },
+    {
+      "title": "Corrugated Carbon Nanotube Microstructures with Geometrically Tunable Compliance",
+      "year": 2011,
+      "citation_raw": "Michaël F. L. De Volder, Sameh Tawfick, Sei Jin Park, A. John Hart, Corrugated Carbon Nanotube Microstructures with Geometrically Tunable Compliance, ACS Nano, 5 (9), pp 7310–7317, 2011.",
+      "source_url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers"
+    },
+    {
+      "title": "Engineering Hierarchical Nanostructures by Elastocapillary Self-Assembly",
+      "year": 2013,
+      "citation_raw": "Michael De Volder, A. John Hart, Angewandte Chemie, Engineering Hierarchical Nanostructures by Elastocapillary Self-Assembly, 52 (9), p. 2412–2425, 2013.",
+      "source_url": "https://www.nanomanufacturing.eng.cam.ac.uk/Publications/Covers"
+    }
+  ]
 }

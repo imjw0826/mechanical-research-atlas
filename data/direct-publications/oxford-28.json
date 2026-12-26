@@ -2,15 +2,82 @@
   "university": "University of Oxford",
   "university_key": "oxford",
   "pi": "Lucia Corsini",
-  "lab_name": null,
-  "lab_url": null,
+  "lab_name": "Circular Economy and Sustainability Lab",
+  "lab_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/",
   "publication_urls": [
+    "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/",
     "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
     "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/white-paper-digital-enablers-for-remanufacturing-2026",
     "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/white-paper-london-s-electricals-and-electronics-footprint"
   ],
-  "accessed_at": "2026-11-12T13:54:16.538Z",
-  "coverage_notes": [
+  "investigation_stage": "full_site_attempted",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 연구실 페이지의 'Publications and Resources'에 백서 3건만 있음(저널 논문 목록은 공식 사이트에 없음). 항목 끝의 'Link' 버튼 글자는 뺐음.",
+  "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/",
+        "kind": "lab_site",
+        "total_on_page": 3,
+        "truncated": false,
+        "copied": 3
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://eng.ox.ac.uk/people/lucia-corsini",
+        "result": "no list (프로필에 논문 항목 없음)"
+      },
+      {
+        "url": "https://zero.ox.ac.uk/people/lucia-corsini/",
+        "result": "no list"
+      },
+      {
+        "url": "https://eng.ox.ac.uk/publications",
+        "result": "학과 전체 목록, 저자 필터가 JS 방식이라 개인 URL 없음"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Digital Enablers for Remanufacturing 2026",
+      "authors_raw": null,
+      "year": 2026,
+      "venue_raw": null,
+      "doi_or_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/white-paper-digital-enablers-for-remanufacturing-2026",
+      "citation_raw": "White Paper - Digital Enablers for Remanufacturing 2026",
+      "source_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
+      "publication_type": "White paper",
+      "publication_status_raw": null
+    },
+    {
+      "title": "London’s electricals and electronics footprint: An analysis of material flows, greenhouse gas emissions and levers for action in London",
+      "authors_raw": null,
+      "year": null,
+      "venue_raw": null,
+      "doi_or_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/white-paper-london-s-electricals-and-electronics-footprint",
+      "citation_raw": "White Paper - London’s electricals and electronics footprint: An analysis of material flows, greenhouse gas emissions and levers for action in London",
+      "source_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
+      "publication_type": "White paper",
+      "publication_status_raw": null
+    },
+    {
+      "title": "From Energy Efficiency to Resource Efficiency: Advancing the Circular Economy in Lighting",
+      "authors_raw": null,
+      "year": null,
+      "venue_raw": null,
+      "doi_or_url": "https://www.assets.signify.com/is/content/PhilipsLighting/Assets/signify/global/20261023-ace-university-of-oxford-from-energy-efficiency-to-resource-efficiency-2026.pdf",
+      "citation_raw": "White Paper - From Energy Efficiency to Resource Efficiency: Advancing the Circular Economy in Lighting",
+      "source_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
+      "publication_type": "White paper",
+      "publication_status_raw": null
+    }
+  ],
+  "previous_coverage_notes": [
     "Department profile inspected. Only inline Most Recent Publications extracted here, with unavailable fields null. Entire lab publication corpus NOT yet traversed; partial, requires resume.",
     {
       "discovered_links": [
@@ -55,42 +122,5 @@
         }
       ]
     }
-  ],
-  "status": "partial",
-  "papers": [
-    {
-      "title": "Digital Enablers for Remanufacturing 2026",
-      "authors_raw": null,
-      "year": 2026,
-      "venue_raw": null,
-      "doi_or_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/white-paper-digital-enablers-for-remanufacturing-2026",
-      "citation_raw": "White Paper - Digital Enablers for Remanufacturing 2026",
-      "source_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
-      "publication_type": "White paper",
-      "publication_status_raw": null
-    },
-    {
-      "title": "London’s electricals and electronics footprint: An analysis of material flows, greenhouse gas emissions and levers for action in London",
-      "authors_raw": null,
-      "year": null,
-      "venue_raw": null,
-      "doi_or_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab/white-paper-london-s-electricals-and-electronics-footprint",
-      "citation_raw": "White Paper - London’s electricals and electronics footprint: An analysis of material flows, greenhouse gas emissions and levers for action in London",
-      "source_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
-      "publication_type": "White paper",
-      "publication_status_raw": null
-    },
-    {
-      "title": "From Energy Efficiency to Resource Efficiency: Advancing the Circular Economy in Lighting",
-      "authors_raw": null,
-      "year": null,
-      "venue_raw": null,
-      "doi_or_url": "https://www.assets.signify.com/is/content/PhilipsLighting/Assets/signify/global/20261023-ace-university-of-oxford-from-energy-efficiency-to-resource-efficiency-2026.pdf",
-      "citation_raw": "White Paper - From Energy Efficiency to Resource Efficiency: Advancing the Circular Economy in Lighting",
-      "source_url": "https://eng.ox.ac.uk/about/circular-economy-and-sustainability-lab",
-      "publication_type": "White paper",
-      "publication_status_raw": null
-    }
-  ],
-  "investigation_stage": "full_site_attempted"
+  ]
 }

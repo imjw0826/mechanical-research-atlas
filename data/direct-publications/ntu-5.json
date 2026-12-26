@@ -3,10 +3,70 @@
   "university_key": "ntu",
   "pi": "Chai Gin Boay",
   "lab_name": null,
-  "lab_url": "https://www3.ntu.edu.sg/home/mgbchai/",
-  "publication_urls": [],
-  "accessed_at": "2026-11-12T13:52:28.822Z",
-  "coverage_notes": [
+  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00486",
+  "publication_urls": [
+    "https://dr.ntu.edu.sg/cris/rp/rp00486"
+  ],
+  "investigation_stage": "full_site_attempted",
+  "blocker": "Official profile-linked faculty website returns: The resource you are looking for has been removed, had its name changed, or is temporarily unavailable.",
+  "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-5.visible.txt",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). 개인 홈페이지는 삭제됨. DR-NTU 프로필(rp00486, Assoc Prof Chai Gin Boay, MAE) 'Academic Profile' 아래 대표 논문 5건(2013–2014, 저널 3·학회 2)을 복사함 — 전체 목록이 아닌 선별 목록.",
+  "status": "partial",
+  "extraction": "followup_fetch_fields_v1",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00486",
+        "kind": "institutional_repository",
+        "total_on_page": 5,
+        "truncated": false,
+        "copied": 5
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www3.ntu.edu.sg/home/mgbchai/",
+        "result": "removed/unavailable (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Low velocity impact response of fibre-metal laminates - A review.",
+      "year": 2014,
+      "citation_raw": "Chai GB, Manikandan P., Low velocity impact response of fibre-metal laminates - A review., Composite Structures, 107, 363-381. (2014)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp00486"
+    },
+    {
+      "title": "A review of advances in fatigue and life prediction of fiber-reinforced composites.",
+      "year": 2013,
+      "citation_raw": "Satrio Wicaksono and Chai, Gin Boay., A review of advances in fatigue and life prediction of fiber-reinforced composites., Institution of Mechanical Engineers. Proceedings. Part L: Journal of Materials: Design and Applications, , 1-17. (2013)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp00486"
+    },
+    {
+      "title": "Fatigue Life Prediction of Woven CFRP Structure",
+      "year": 2013,
+      "citation_raw": "Satrio Wicaksono, Chai G.B., Fatigue Life Prediction of Woven CFRP Structure, Paper presented at 17 International Conference on Composite Structures, Porto, Protugal. (2013)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp00486"
+    },
+    {
+      "title": "Failure of Laminated Panels with Initial Delamination in Tension",
+      "year": 2013,
+      "citation_raw": "Satrio Wicaksono, Chai G.B., Failure of Laminated Panels with Initial Delamination in Tension, Paper presented at The 5th Regional Conference on Mechanical and Aerospace Technology, Bangkok ,Thailand. (2013)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp00486"
+    },
+    {
+      "title": "Damage and failure mode maps of composite sandwich panel subjected to quasi-static indentation and low velocity impact",
+      "year": 2013,
+      "citation_raw": "Zhu S, Chai GB., Damage and failure mode maps of composite sandwich panel subjected to quasi-static indentation and low velocity impact, Composite Structures, 101, 204-214. (2013)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp00486"
+    }
+  ],
+  "previous_coverage_notes": [
     {
       "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00486",
       "resolved_url": "https://dr.ntu.edu.sg/entities/person/Chai-Gin-Boay",
@@ -30,10 +90,5 @@
       ],
       "visible_txt": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-5.visible.txt"
     }
-  ],
-  "status": "blocked",
-  "papers": [],
-  "investigation_stage": "full_site_attempted",
-  "blocker": "Official profile-linked faculty website returns: The resource you are looking for has been removed, had its name changed, or is temporarily unavailable.",
-  "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-5.visible.txt"
+  ]
 }

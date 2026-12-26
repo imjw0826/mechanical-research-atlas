@@ -5,16 +5,167 @@
   "lab_name": null,
   "lab_url": "http://guppy.mpe.nus.edu.sg/~mpeangh",
   "publication_urls": [
+    "https://guppy.mpe.nus.edu.sg/~mpeangh/publications",
     "http://guppy.mpe.nus.edu.sg/~mpeangh"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 22건을 옮김(화면 문구 기준, 사람 검수 전). 본인 NUS 홈페이지(guppy.mpe.nus.edu.sg/~mpeangh)의 'Selected publications' 22편(1992–2006)을 필드별로 옮겨 합침. 오래된 목록이라 최신 논문은 없음(이력서 PDF는 읽지 않음).",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications",
+        "kind": "personal_site",
+        "total_on_page": 22,
+        "copied": 22,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://guppy.mpe.nus.edu.sg/~mpeangh",
+        "result": "no list (home; links 'Selected publications' page and cv.pdf)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Adaptive friction compensation using a velocity observer",
+      "year": 2006,
+      "citation_raw": "Q H Xia, S Y Lim, M H Ang Jr, and T M Lim, Adaptive friction compensation using a velocity observer, Experimental Robotics IX, STAR 21, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Vision-based localization using a central catadioptric vision system",
+      "year": 2006,
+      "citation_raw": "M. Saedan, C W Lim, and M H Ang Jr, Vision-based localization using a central catadioptric vision system, Proceedings of the 10th International Symposium on Experimental Robotics, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Omnidirectional image matching for vision-based localization",
+      "year": 2006,
+      "citation_raw": "M. Saedan, C W Lim, and M H Ang Jr, Omnidirectional image matching for vision-based localization, Proceedings of the IEEE International Conference on Mechatronics, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Matrix-based supervisory controller for transition-function specified robot controllers",
+      "year": 2006,
+      "citation_raw": "Koh, N W, C Zielinski, M H Jr Ang and S Y Lim, Matrix-based supervisory controller for transition-function specified robot controllers, Romansy 16, Robot Design, Dynamics and Control, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Vehicle dynamics of redundant mobile robots with powered caster wheels",
+      "year": 2006,
+      "citation_raw": "Li, Y P, T Zielinska, M H Jr Ang and W Lin, Vehicle dynamics of redundant mobile robots with powered caster wheels, Romansy 16, Robot Design, Dynamics and Control, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Wheel-ground interaction modelling and torque distribution for a redundant mobile robot",
+      "year": 2006,
+      "citation_raw": "Li Y P, T Zielisnka, M H Jr Ang and W Lin, Wheel-ground interaction modelling and torque distribution for a redundant mobile robot, Proceedings of 2006 International Conference on Robotics and Automation, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "A greedy strategy for tracking a locally predictable target among obstacles",
+      "year": 2006,
+      "citation_raw": "Bandyopadhyay, T., Y.P. Li, M H Jr Ang and D Hsu, A greedy strategy for tracking a locally predictable target among obstacles, Proc. IEEE Int. Conf. on Robotics & Automation, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Autonomic mobile sensor network with self-coordinated task allocation and execution",
+      "year": 2006,
+      "citation_raw": "Low, K H, W K Leow and M H Jr Ang, Autonomic mobile sensor network with self-coordinated task allocation and execution, IEEE Transactions on Systems, Man and Cybernetics Part C, 2006",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "3D Vision-Based Control of an Industrial Robot",
+      "year": 2001,
+      "citation_raw": "M Saedan and M H Ang Jr., 3D Vision-Based Control of an Industrial Robot, Proceedings of the IASTED International Conference on Robotics and Applications, 2001",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Practical Issues in Pixel-Based Autofucusing for Machine Vision",
+      "year": 2001,
+      "citation_raw": "Ng Kuang Chern, Nathaniel, Poo Aun Neow and Marcelo H. Ang Jr., Practical Issues in Pixel-Based Autofucusing for Machine Vision, Proceedings of the 2001 IEEE International Conference on Robotics and Automation, 2001",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "A Flexible Control Architecture for Mobile Robots: An Application for a Walking Robot",
+      "year": 2001,
+      "citation_raw": "R.O. Atienza, and M.H. Ang Jr., A Flexible Control Architecture for Mobile Robots: An Application for a Walking Robot, Journal of Intelligent and Robotic Systems, 2001",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Singularity Handling on Puma in Operational Space Formulation",
+      "year": 2001,
+      "citation_raw": "D. Oetomo, M H Ang Jr., and S Y Lim, Singularity Handling on Puma in Operational Space Formulation, Experimental Robotics VII, 2001",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "A Walk-Through Programmed Robot for Welding in Shipyards",
+      "year": 1999,
+      "citation_raw": "M H Ang Jr., W. Lin, and S.Y. Lim, A Walk-Through Programmed Robot for Welding in Shipyards, Industrial Robot, 1999",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Dynamics Identification and Control of an Industrial Robot",
+      "year": 1999,
+      "citation_raw": "R. Jamisola, M H Ang Jr., T M Lim, O. Khatib, and S Y Lim, Dynamics Identification and Control of an Industrial Robot, Proceedings of the Ninth International Conference on Advanced Robotics (ICAR'99), 1999",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Observations and Guidelines on Interpolation with Radial Basis Function Network for One Dimensional Approximation Problem",
+      "year": 2000,
+      "citation_raw": "Romyaldy and M H Ang Jr., Observations and Guidelines on Interpolation with Radial Basis Function Network for One Dimensional Approximation Problem, Proceedings of the 2000 IEEE International Conference on Industrial Electronics, Control and Instrumentation, 2000",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "NN Controller for Constrained Robot Manipulators",
+      "year": 2000,
+      "citation_raw": "S.H. Hu, M.H. Ang Jr., and H. Krishnan, NN Controller for Constrained Robot Manipulators, Proceedings of the 2000 IEEE International Conference on Robotics and Automation, 2000",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "NN Controller of the Constrained Robot Under Unknown Constraint",
+      "year": 2000,
+      "citation_raw": "S.H. Hu, M.H. Ang Jr., and H. Krishnan, NN Controller of the Constrained Robot Under Unknown Constraint, Proceedings of the 2000 IEEE International Conference on Industrial Electronics, Control and Instrumentation, 2000",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "On-line Neural Network Compensator for Constrained Robot Manipulators",
+      "year": 2000,
+      "citation_raw": "S.H. Hu, M.H. Ang Jr., and H. Krishnan, On-line Neural Network Compensator for Constrained Robot Manipulators, Proceedings of the 3rd Asian Control Conference, 2000",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "An Incremental Approach in Evolving Robot Behavior",
+      "year": 2000,
+      "citation_raw": "D Bajaj, and M H. Ang Jr., An Incremental Approach in Evolving Robot Behavior, Proceedings of the Sixth International Conference on Control, Automation, Robotics and Vision (ICARCV'2000), 2000",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Virtual Obstacle Concept for Local Minimum Recovery in Potential Field Based Navigation",
+      "year": 2000,
+      "citation_raw": "C. Liu, M.H. Ang Jr., H. Krishnan, and S.Y. Lim, Virtual Obstacle Concept for Local Minimum Recovery in Potential Field Based Navigation, Proceedings of the 2000 IEEE International Conference on Robotics and Automation, 2000",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Robot Task Execution with Telepresence Using Virtual Reality Technology",
+      "year": 1998,
+      "citation_raw": "S.Y. Lim, H.Y. Wong, and M.H. Ang Jr., Robot Task Execution with Telepresence Using Virtual Reality Technology, Proceedings of 1998 International Conference on Mechatronic Technology, 1998",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    },
+    {
+      "title": "Performance of a neuro-model-based robot controller: adaptability and noise rejection",
+      "year": 1992,
+      "citation_raw": "A.N. Poo, M.H. Ang Jr., C.L. Teo, and Q Li, Performance of a neuro-model-based robot controller: adaptability and noise rejection, Intelligent Systems Engineering, 1992",
+      "source_url": "https://guppy.mpe.nus.edu.sg/~mpeangh/publications"
+    }
+  ]
 }

@@ -3,30 +3,402 @@
   "university_key": "ntu",
   "pi": "Ng Bing Feng​",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp01026?ST_EMAILID=BINGFENG",
+  "lab_url": "https://blogs.ntu.edu.sg/ngbf/",
   "publication_urls": [
+    "https://blogs.ntu.edu.sg/ngbf/?p=108",
     "https://dr.ntu.edu.sg/cris/rp/rp01026?ST_EMAILID=BINGFENG",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp01026?ST_EMAILID=BINGFENG",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Ng-Bing-Feng",
-      "identity_evidence": "Assoc Prof Ng Bing Feng",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://blogs.ntu.edu.sg/ngbf/"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 60건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. NTU 블로그 사이트(blogs.ntu.edu.sg/ngbf) 논문 페이지(저널 60·책 1·챕터 1·학회 52, 총 114)에서 저널 60편을 모두 복사함(학회 등은 생략, truncated). 페이지가 소유자를 명시하진 않지만 NTU 도메인·'ngbf' 주소·대부분 'Ng, B.F.' 저자라 본인 사이트로 판단함. 2023년까지만 갱신됨.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://blogs.ntu.edu.sg/ngbf/?p=108",
+        "kind": "personal_site",
+        "total_on_page": 114,
+        "truncated": true,
+        "copied": 60
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp01026?ST_EMAILID=BINGFENG",
+        "result": "profile only (previous pass)"
+      },
+      {
+        "url": "https://blogs.ntu.edu.sg/ngbf/?p=1866",
+        "result": "publication/news page; owner not named explicitly"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "On the numerical assessment of engine exhaust plumes with a scaled cowling",
+      "year": 2023,
+      "citation_raw": "Mohamed, M.A., Teo, Z.W., New, T.H. and Ng, B.F., On the numerical assessment of engine exhaust plumes with a scaled cowling, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Investigation of recycled materials for radiative cooling under tropical climate",
+      "year": 2023,
+      "citation_raw": "Han, D., Fei, J., Wan, M. P., Li, H. and Ng, B.F., Investigation of recycled materials for radiative cooling under tropical climate, Nanophotonics (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Effects of roll motion on linear and nonlinear gap resonances in a moonpool excited by various incident-wave heights",
+      "year": 2023,
+      "citation_raw": "Jing, P., He, G., Chen, B., Zhang, C., Ng, B. F., Effects of roll motion on linear and nonlinear gap resonances in a moonpool excited by various incident-wave heights, Physics of Fluid (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Experimental study on the impact of indoor air quality on creativity by Serious Brick Play method",
+      "year": 2023,
+      "citation_raw": "Arikrishnan, S., Roberts, A.C., Lau, W.S., Wan, M.P. and Ng, B.F., Experimental study on the impact of indoor air quality on creativity by Serious Brick Play method, Scientific Reports (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Load-independent multi-objective sensor placement method for localization and reconstruction of external excitations under interval uncertainties",
+      "year": 2023,
+      "citation_raw": "Liu, Y., Wang, L. and Ng, B.F., Load-independent multi-objective sensor placement method for localization and reconstruction of external excitations under interval uncertainties, Computer Methods in Applied Mechanics and Engineering (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Mechanics of Re-Entrant Anti-Trichiral Honeycombs with Nature-Inspired Gradient Distributions",
+      "year": 2023,
+      "citation_raw": "Zhang, E.T., Liu, H. and Ng, B.F., Mechanics of Re-Entrant Anti-Trichiral Honeycombs with Nature-Inspired Gradient Distributions, International Journal of Mechanical Sciences (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Adding a Simple Production Term to Reynolds Averaged Navier-Stokes Turbulence Models for Flows over Two-Dimensional Hills",
+      "year": 2023,
+      "citation_raw": "Mohamed, M.A., Wood, D. and Ng, B.F., Adding a Simple Production Term to Reynolds Averaged Navier-Stokes Turbulence Models for Flows over Two-Dimensional Hills, Physics of Fluid (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Modelling of fire-suppressant injection into engine nacelle for various flight regimes",
+      "year": 2023,
+      "citation_raw": "Mohamed, M.A., New, T.H. and Ng, B.F., Modelling of fire-suppressant injection into engine nacelle for various flight regimes, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Physics-Informed Neural Networks for Low Reynolds Number Flows over Cylinder",
+      "year": 2023,
+      "citation_raw": "Ang, E.H.W., Wang, G. and Ng, B.F., Physics-Informed Neural Networks for Low Reynolds Number Flows over Cylinder, Energies (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Structure and mechanical properties of ladybird elytra as biological sandwich panels",
+      "year": 2023,
+      "citation_raw": "Zhou, J., Ng, B.F., Han, N., Chen, L., Wang, Z., Li, X. and Zou, M., Structure and mechanical properties of ladybird elytra as biological sandwich panels, Journal of the Mechanical Behavior of Biomedical Materials (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Actuator fault detection and isolation on multi-rotor UAV using extreme learning neuro-fuzzy systems",
+      "year": 2023,
+      "citation_raw": "Thanaraj, T., Low, K.H. and Ng, B.F., Actuator fault detection and isolation on multi-rotor UAV using extreme learning neuro-fuzzy systems, ISA Transactions (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Energy harvesting performance of a tandem-hydrofoil based closely-interconnected tidal array",
+      "year": 2023,
+      "citation_raw": "Wang, G. and Ng, B.F., Energy harvesting performance of a tandem-hydrofoil based closely-interconnected tidal array, Energy Conversion and Management (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Crashworthiness and optimization of bionic sandwich cores under out-of-plane compression",
+      "year": 2023,
+      "citation_raw": "Zhou, J., Ng, B.F., Han, N., Xu, S. and Zou, M., Crashworthiness and optimization of bionic sandwich cores under out-of-plane compression, International Journal of Mechanical Sciences (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Flow Structures of Wishbone Vortex Generators and Their Interactions with a Backward-Facing Ramp",
+      "year": 2023,
+      "citation_raw": "Cheawchan, A., Mohamed, M.A., Ng, B.F. and New, T.H., Flow Structures of Wishbone Vortex Generators and Their Interactions with a Backward-Facing Ramp, Journal of Aerospace Engineering (2023)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Energy harnessing of multiple semi-active flapping ellipses in V-shape formation",
+      "year": 2022,
+      "citation_raw": "Gong, L., Zhu, H., Huan, C., Bao, Y., Zhou, D., Han, Z. and Ng, B.F., Energy harnessing of multiple semi-active flapping ellipses in V-shape formation, Physics of Fluids (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "The criteria to achieving sub-ambient radiative cooling and its limits in tropical daytime",
+      "year": 2022,
+      "citation_raw": "Han, D., Fei, J., Li, H. and Ng, B.F., The criteria to achieving sub-ambient radiative cooling and its limits in tropical daytime, Building and Environment (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Switchable Surface Coating for Bifunctional Passive Radiative Cooling and Solar Heating",
+      "year": 2022,
+      "citation_raw": "Fei, J., Han, D., Ge, J., Wang, X., Koh, S. W., Gao, S., Sun, Z., Wan, M.P., Ng, B.F., Cai, L., and Li, H., Switchable Surface Coating for Bifunctional Passive Radiative Cooling and Solar Heating, Advanced Functional Materials (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Sub-ambient radiative cooling under tropical climate using highly reflective polymeric coating",
+      "year": 2022,
+      "citation_raw": "Han, D., Fei, J., Mandal, J., Liu, Z., Raman, A.P. and Ng, B.F., Sub-ambient radiative cooling under tropical climate using highly reflective polymeric coating, Solar Energy Materials and Solar Cells (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "In-plane crushing behavior and energy absorption of a novel graded honeycomb from hierarchical architecture",
+      "year": 2022,
+      "citation_raw": "Liu, H., Zhang, E.T., Wang, G. and Ng, B.F., In-plane crushing behavior and energy absorption of a novel graded honeycomb from hierarchical architecture, International Journal of Mechanical Sciences (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "A numerical investigation on flow past skewed vortex generators ahead of a backward facing ramp",
+      "year": 2022,
+      "citation_raw": "Cheawchan, A., Mohamed, M.A., Ng, B.F. and New, T.H., A numerical investigation on flow past skewed vortex generators ahead of a backward facing ramp, Aerospace Science and Technology (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Infection risk of SARS-CoV-2 in a dining setting: Deposited droplets and aerosols",
+      "year": 2022,
+      "citation_raw": "Ding, S., Lee, J.S., Mohamed, M.A. and Ng, B.F., Infection risk of SARS-CoV-2 in a dining setting: Deposited droplets and aerosols, Building and Environment (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Dynamic response of density-graded foam subjected to soft impact",
+      "year": 2022,
+      "citation_raw": "Liu, H. and Ng, B.F., Dynamic response of density-graded foam subjected to soft impact, Composite Structures (2022)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Novel arc-shaped ligaments to enhance energy absorption capabilities of re-entrant anti-trichiral structures",
+      "year": 2021,
+      "citation_raw": "Zhang, E.T., Liu, H. and Ng, B.F., Novel arc-shaped ligaments to enhance energy absorption capabilities of re-entrant anti-trichiral structures, J Composites Part B: Engineering, vol. 227, pp. 109366 (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Crashworthiness improvements of multi-cell thin-walled tubes through lattice structure enhancements",
+      "year": 2021,
+      "citation_raw": "Liu, H., Chng, Z.X.C., Wang, G. and Ng, B.F., Crashworthiness improvements of multi-cell thin-walled tubes through lattice structure enhancements, International Journal of Mechanical Sciences (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Robust microhoneycomb-like nanofibrous aerogels derived from cellulose and lignin as highly efficient, low-resistant and anti-clogging air filters",
+      "year": 2021,
+      "citation_raw": "Ma, X.Y.D., Zeng, Z., Wang, Z., Xu, L., Zhang, Y., Ang, J.M., Wan, M.P., Ng, B.F. and Lu, X., Robust microhoneycomb-like nanofibrous aerogels derived from cellulose and lignin as highly efficient, low-resistant and anti-clogging air filters, Journal of Membrane Science (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Aerosols from Speaking can Linger in the Air for up to Nine Hours",
+      "year": 2021,
+      "citation_raw": "Ding, S., Teo, Z.W., Wan, M.P. and Ng, B.F., Aerosols from Speaking can Linger in the Air for up to Nine Hours, Building and Environment (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Eddy Viscosity Modelling around Curved Boundaries through Bifurcation Approach and Theory of Rotating Turbulence",
+      "year": 2021,
+      "citation_raw": "Toh, Y.H. and Ng, B.F., Eddy Viscosity Modelling around Curved Boundaries through Bifurcation Approach and Theory of Rotating Turbulence, Physics of Fluid (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Performance augmentation of tandem flapping wings in asymmetric flapping strokes",
+      "year": 2021,
+      "citation_raw": "Wang, G., Ng, B.F., Teo, Z.W., Lua, K.B. and Bao, Y., Performance augmentation of tandem flapping wings in asymmetric flapping strokes, Aerospace Science and Technology (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Particle Emission Levels in the User Operating Environment of Powder, Ink and Filament-based 3D Printers",
+      "year": 2021,
+      "citation_raw": "Ding, S. and Ng, B.F., Particle Emission Levels in the User Operating Environment of Powder, Ink and Filament-based 3D Printers, Rapid Prototyping Journal (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "In-plane dynamic crushing of a novel honeycomb with functionally graded fractal self-similarity",
+      "year": 2021,
+      "citation_raw": "Liu, H., Zhang, E.T. and Ng, B.F., In-plane dynamic crushing of a novel honeycomb with functionally graded fractal self-similarity, Composite Structures (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Model predictive control for integrated control of air-conditioning and mechanical ventilation, lighting and shading systems",
+      "year": 2021,
+      "citation_raw": "Yang, S., Wan, M.P., Ng, B.F., Dubey, S., Henze, G.P., Chen, W. and Baskaran, K., Model predictive control for integrated control of air-conditioning and mechanical ventilation, lighting and shading systems, Applied Energy (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Flow behavior of skewed vortex-generators on a backward-facing ramp",
+      "year": 2021,
+      "citation_raw": "Cheawchan,., Wen, Y., Teo, Z.W., Ng, B.F. and New, T.H., Flow behavior of skewed vortex-generators on a backward-facing ramp, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Experiment study of machine-learning-based approximate model predictive control for energy-efficient building control",
+      "year": 2021,
+      "citation_raw": "Yang, S., Wan, M.P., W. Chen, Ng, B.F. and Dubey, S., Experiment study of machine-learning-based approximate model predictive control for energy-efficient building control, Applied Energy (2021)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Dynamic Analysis of Particle Emissions from FDM 3D Printers through a Comparative Study of Chamber and Flow Tunnel Measurements",
+      "year": 2020,
+      "citation_raw": "Ding, S., Wan, M.P. and Ng, B.F., Dynamic Analysis of Particle Emissions from FDM 3D Printers through a Comparative Study of Chamber and Flow Tunnel Measurements, Environmental Science and Technology (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Characteristics of helicopter engine exhaust through scaled experiments using stereoscopic particle image velocimetry",
+      "year": 2020,
+      "citation_raw": "Teo, Z.W., Wong, W.H., Lee, Z.W., New, T. H. and Ng, B.F., Characteristics of helicopter engine exhaust through scaled experiments using stereoscopic particle image velocimetry, Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Collision probability between intruding drone and commercial aircraft in airport restricted area based on collision-course trajectory planning",
+      "year": 2020,
+      "citation_raw": "Zhang, N., Liu, H., Ng, B.F. and Low, K.H., Collision probability between intruding drone and commercial aircraft in airport restricted area based on collision-course trajectory planning, Transportation Research Part C: Emerging Technologies (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Model predictive control with adaptive machine-learning-based model for building energy efficiency and comfort optimization",
+      "year": 2020,
+      "citation_raw": "Yang, S., Wan, M.P., Chen, W., Ng, B.F. and Dubey, S., Model predictive control with adaptive machine-learning-based model for building energy efficiency and comfort optimization, Applied Energy (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Sensitivity Study of WRF Physical Schemes and Evaluation of Cool Coating Effects in Singapore by WRF-UCM simulations",
+      "year": 2020,
+      "citation_raw": "Zhou, M., Long, Y., Zhang, X., Kiran Kumar, D.E.V.S., Ng, B.F. and Wan, M.P., Sensitivity Study of WRF Physical Schemes and Evaluation of Cool Coating Effects in Singapore by WRF-UCM simulations, Journal of Geophysical Research: Atmospheres (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Investigation of CFD-PBM simulations based on fixed pivot method: Influence of the moment closure",
+      "year": 2020,
+      "citation_raw": "Shang, X., Ng, B.F., Wan, M.P. and Ding, S., Investigation of CFD-PBM simulations based on fixed pivot method: Influence of the moment closure, Chemical Engineering Journal (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "A CFD-sectional algorithm for population balance equation coupled with multi-dimensional flow dynamics",
+      "year": 2020,
+      "citation_raw": "Shang, X., Wan, M.P., Ng, B.F., and Ding, S., A CFD-sectional algorithm for population balance equation coupled with multi-dimensional flow dynamics, Powder Technology (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Experimental study of model predictive control for an air-conditioning system with dedicated outdoor air system",
+      "year": 2020,
+      "citation_raw": "Yang, S., Wan, M.P., Ng, B.F., Dubey, S., Henze, G.P., Chen, W. and Baskaran, K., Experimental study of model predictive control for an air-conditioning system with dedicated outdoor air system, Applied Energy (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Quantification of Viable Bioaerosol Emanation from an ACMV System and its Impact on Indoor Bioaerosol Pollution",
+      "year": 2020,
+      "citation_raw": "Xiong, J.W., Wan, M.P., Ng, B.F. and You, S., Quantification of Viable Bioaerosol Emanation from an ACMV System and its Impact on Indoor Bioaerosol Pollution, Aerosol and Air Quality Research (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Preliminary Study of Passive Radiative Cooling under Singapore's Tropical Climate",
+      "year": 2020,
+      "citation_raw": "Han, D., Ng, B.F. and Wan, M.P., Preliminary Study of Passive Radiative Cooling under Singapore's Tropical Climate, Solar Energy Materials and Solar Cells (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Polymer/MOF-derived multilayer fibrous membranes for moisture-wicking and efficient capturing both fine and ultrafine airborne particles",
+      "year": 2020,
+      "citation_raw": "Wang, Z., Zhang, Y., Ma, X.Y.D., Ang, J.M., Zeng, Z., Ng, B.F., Wan, M.P., Wong, S-C. and Lu, X., Polymer/MOF-derived multilayer fibrous membranes for moisture-wicking and efficient capturing both fine and ultrafine airborne particles, Separation and Purification Technology (2020)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "The characteristics and formation mechanisms of emissions from thermal decomposition of 3D printer polymer filaments",
+      "year": 2019,
+      "citation_raw": "Ding, S., Ng, B.F., Shang, X., Liu, H., Lu, X. and Wan, M.P., The characteristics and formation mechanisms of emissions from thermal decomposition of 3D printer polymer filaments, Science of the Total Environment (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Aeroelastic Load Control of Large and Flexible Wind Turbines through Mechanically Driven Flaps",
+      "year": 2019,
+      "citation_raw": "X. Wei, Ng, B.F. and Zhao, X., Aeroelastic Load Control of Large and Flexible Wind Turbines through Mechanically Driven Flaps, Journal of the Franklin Institute (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Experimental study of a model predictive control system for active chilled beam (ACB) air-conditioning system",
+      "year": 2019,
+      "citation_raw": "Yang, S., Wan, M.P., Ng, B.F., Dubey, S., Henze, G.P., Rai, S. K. and Baskaran, K., Experimental study of a model predictive control system for active chilled beam (ACB) air-conditioning system, Energy and Buildings (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "An adaptive robust model predictive control for indoor climate optimization and uncertainties handling in buildings",
+      "year": 2019,
+      "citation_raw": "Yang, S., Wan, M.P., Chen, W., Ng, B.F. and Zhai, D., An adaptive robust model predictive control for indoor climate optimization and uncertainties handling in buildings, Building and Environment (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Impact response and energy absorption of functionally graded foam under temperature gradient environment",
+      "year": 2019,
+      "citation_raw": "Liu, H., Ding, S. and Ng, B.F., Impact response and energy absorption of functionally graded foam under temperature gradient environment, J Composites Part B: Engineering (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Highly porous polymer nanofibrous aerogels cross-linked via spontaneous inter-fiber stereocomplexation and their potential for capturing ultrafine airborne particles",
+      "year": 2019,
+      "citation_raw": "Ma, X.Y.D., Ang, J.M., Zhang, Y., Zeng, Z., Zhao, C., Chen, F., Ng, B.F., Wan, M.P., Wong, S-C., Li, Z., He, C. and Lu, X., Highly porous polymer nanofibrous aerogels cross-linked via spontaneous inter-fiber stereocomplexation and their potential for capturing ultrafine airborne particles, Polymer (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Robust Lignin-Based Aerogel Filters: High-Efficiency Capture of Ultrafine Airborne Particulates and the Mechanism",
+      "year": 2019,
+      "citation_raw": "Zeng, Z., Ma, X.Y.D., Zhang, Y., Wang, Z., Ng, B.F., Wan, M.P. and Lu, X., Robust Lignin-Based Aerogel Filters: High-Efficiency Capture of Ultrafine Airborne Particulates and the Mechanism, ACS Sustainable Chemistry & Engineering (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Mussel-inspired approach to cross-linked functional 3D nanofibrous aerogels for energy-efficient filtration of ultrafine airborne particles",
+      "year": 2019,
+      "citation_raw": "Zhang, Y., Zeng, Z., Ma, X.Y.D., Zhao, C., Ang, J.M., Ng, B.F., Wan, M.P., Wong, S-C. Wang, Z. and Lu, X., Mussel-inspired approach to cross-linked functional 3D nanofibrous aerogels for energy-efficient filtration of ultrafine airborne particles, Applied Surface Science (2019)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Modification of turbulent wake characteristics by two small control cylinders at a subcritical Reynolds number",
+      "year": 2018,
+      "citation_raw": "Yan, T., Wang, R., Bao, Y., Zhou, D., Zhu, H.B., Ping, H., Han, Z.L. and Ng, B.F., Modification of turbulent wake characteristics by two small control cylinders at a subcritical Reynolds number, Physics of Fluids (2018)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Numerical Investigation of Spatially Nonhomogeneous Acoustic Agglomeration Using Sectional Algorithm",
+      "year": 2018,
+      "citation_raw": "Shang, X., Ng, B.F., Wan, M.P., Xiong, J.W. and Arikrishnan, S., Numerical Investigation of Spatially Nonhomogeneous Acoustic Agglomeration Using Sectional Algorithm, Aerosol Science and Technology (2018)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "A State-Space Thermal Model Incorporating Humidity and Thermal Comfort for Model Predictive Control in Buildings",
+      "year": 2018,
+      "citation_raw": "Yang, S., Wan, M.P., Ng, B.F., Zhang, T., Babu, S., Zhang, Z., Chen, W., and Dubey, S., A State-Space Thermal Model Incorporating Humidity and Thermal Comfort for Model Predictive Control in Buildings, Energy and Buildings (2018)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Application of acoustic agglomeration to enhance air filtration efficiency in air-conditioning and mechanical ventilation (ACMV) systems",
+      "year": 2017,
+      "citation_raw": "Ng, B.F., Xiong, J.W., and Wan, M.P., Application of acoustic agglomeration to enhance air filtration efficiency in air-conditioning and mechanical ventilation (ACMV) systems, PloS one (2017)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Model-based aeroelastic analysis and blade load alleviation of offshore wind turbines",
+      "year": 2017,
+      "citation_raw": "Ng, B.F., Palacios, R., and Graham, J.M.R., Model-based aeroelastic analysis and blade load alleviation of offshore wind turbines, International Journal Control (2017)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Effects of Leading-Edge Tubercles on Wing Flutter Speeds",
+      "year": 2016,
+      "citation_raw": "Ng, B.F., New, T. H. and Palacios, R., Effects of Leading-Edge Tubercles on Wing Flutter Speeds, Bioinspiration & Biomimetics (2016)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Aerodynamic Load Control in Horizontal Axis Wind Turbines with Combined Aeroelastic Tailoring and Trailing-Edge Flaps",
+      "year": 2016,
+      "citation_raw": "Ng, B.F., Palacios, R., Graham, J.M.R., Kerrigan, E.C., and Hesse, H., Aerodynamic Load Control in Horizontal Axis Wind Turbines with Combined Aeroelastic Tailoring and Trailing-Edge Flaps, Wind Energy (2016)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    },
+    {
+      "title": "Aeroservoelastic state-space vortex lattice modeling and load alleviation of wind turbine blades",
+      "year": 2015,
+      "citation_raw": "Ng, B.F., Hesse, H., Palacios, R., Graham, J.M.R., and Kerrigan, E.C., Aeroservoelastic state-space vortex lattice modeling and load alleviation of wind turbine blades, Wind Energy (2015)",
+      "source_url": "https://blogs.ntu.edu.sg/ngbf/?p=108"
+    }
+  ]
 }

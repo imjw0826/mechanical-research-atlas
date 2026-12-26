@@ -1,0 +1,45 @@
+{
+ "id": "cambridge-54",
+ "pi": "Andy Neely",
+ "status": "blocked",
+ "identity_ok": true,
+ "lab_name": "Cambridge Service Alliance (Founding Director)",
+ "lab_url": "https://cambridgeservicealliance.eng.cam.ac.uk/About/directory/AndyNeely",
+ "tried": [
+  {
+   "url": "https://www.ifm.eng.cam.ac.uk/people/adn1000/",
+   "result": "no list"
+  },
+  {
+   "url": "https://cambridgeservicealliance.eng.cam.ac.uk/About/directory/AndyNeely",
+   "result": "no list"
+  },
+  {
+   "url": "https://cambridgeservicealliance.eng.cam.ac.uk/resources/publications",
+   "result": "only 5 recent 2026 items, none by Neely"
+  },
+  {
+   "url": "https://cambridgeservicealliance.eng.cam.ac.uk/subject/papers",
+   "result": "news-style paper announcements, titles only"
+  },
+  {
+   "url": "https://www.ifm.eng.cam.ac.uk/research/csp/publications/pubs11-15/",
+   "result": "no Neely entries"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/adn1000",
+   "result": "not fetched; research_db host returned client_error for every PI tried in this batch"
+  },
+  {
+   "url": "http://publications.eng.cam.ac.uk/",
+   "result": "robots.txt unreachable (CUED Publications database)"
+  },
+  {
+   "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+   "result": "browser: 403 Forbidden (same server for all research_db pages)"
+  }
+ ],
+ "note": "IfM·Cambridge Service Alliance 프로필에는 논문 목록이 없고 센터 논문 페이지에도 Neely 논문이 없음. 공학과 논문 DB에 'Publications by Prof. Andy Neely' 페이지(research_db/adn1000)가 있으나 이 환경에서는 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+ "papers": [],
+ "sources": []
+}

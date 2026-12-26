@@ -2,12 +2,12 @@
   "university": "MIT",
   "university_key": "mit",
   "pi": "Haoning Tang",
-  "lab_name": null,
+  "lab_name": "MIT Reconfigurable Photonics Lab",
   "lab_url": "https://reconfigurablephotonics.mit.edu/",
   "publication_urls": [
+    "https://reconfigurablephotonics.mit.edu/publications.html",
     "https://reconfigurablephotonics.mit.edu/",
     "https://meche.mit.edu/people/faculty/haoning@mit.edu",
-    "https://reconfigurablephotonics.mit.edu/publications.html",
     "https://meche.mit.edu/"
   ],
   "profile_url": "https://meche.mit.edu/people/faculty/haoning@mit.edu",
@@ -45,8 +45,8 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": "게시 목록 후보 페이지에서 인용 형태 항목이 5건 미만이라 논문 목록으로 쓰지 않음(프로필 경력·뉴스 문구 혼입 가능). 원본은 dropped_low_confidence에 보존.",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
   "dropped_low_confidence": [
     {
       "title": "Hong Kong University of Science and Technology",
@@ -55,8 +55,171 @@
       "source_url": "https://meche.mit.edu/people/faculty/haoning@mit.edu"
     }
   ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 23건을 옮김(화면 문구 기준, 사람 검수 전). MIT 기계과 프로필에 연결된 Reconfigurable Photonics Lab 사이트(2026년 여름 개설 예정, Haoning Tang 관련 링크 포함)의 Publications 페이지에서 23건 수집. 페이지 본문에 PI 이름이 직접 적혀 있진 않고, 항목에 저자 없이 제목·학술지·연도만 있음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://reconfigurablephotonics.mit.edu/publications.html",
+        "kind": "lab_site",
+        "total_on_page": 23,
+        "copied": 23,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://meche.mit.edu/people/faculty/haoning@mit.edu",
+        "result": "profile links the lab site"
+      },
+      {
+        "url": "https://reconfigurablephotonics.mit.edu/",
+        "result": "lab home; says lab launches in MIT MechE Summer 2026, links Haoning Tang's Berkeley page; PI not named in text"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Twist-Reconfigurable van der Waals Moiré Photonic Crystals",
+      "year": 2026,
+      "citation_raw": "Twist-Reconfigurable van der Waals Moiré Photonic Crystals. ArXiv. 2026",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Bilayer nonlocal flat optics",
+      "year": 2026,
+      "citation_raw": "Bilayer nonlocal flat optics. eLight. 2026",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Moiré nanophotonics: from fundamental concepts to device engineering",
+      "year": 2026,
+      "citation_raw": "Moiré nanophotonics: from fundamental concepts to device engineering. Optica. 2026",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Forbidden second harmonics in centrosymmetric bilayer crystals",
+      "year": 2026,
+      "citation_raw": "Forbidden second harmonics in centrosymmetric bilayer crystals. ArXiv. 2026",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Dynamic control of intrinsic optical chirality via MEMS-integrated photonic crystals",
+      "year": 2026,
+      "citation_raw": "Dynamic control of intrinsic optical chirality via MEMS-integrated photonic crystals. Optica. 2026",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Moire-enabled optical vortex with tunable topological charge in twisted bilayer photonic crystals",
+      "year": 2025,
+      "citation_raw": "Moire-enabled optical vortex with tunable topological charge in twisted bilayer photonic crystals. ArXiv. 2025",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "A Van der Waals Moire Bilayer Photonic Crystal Cavity",
+      "year": 2025,
+      "citation_raw": "A Van der Waals Moire Bilayer Photonic Crystal Cavity. Nano Letters. 2025",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "An adaptive moire sensor for spectro-polarimetric hyperimaging",
+      "year": 2025,
+      "citation_raw": "An adaptive moire sensor for spectro-polarimetric hyperimaging. Nature Photonics. 2025",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Control of chirality and directionality of nonlinear metasurface light source via twisting",
+      "year": 2025,
+      "citation_raw": "Control of chirality and directionality of nonlinear metasurface light source via twisting. Physical Review Letters. 2025",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Zero-Shot Autonomous Microscopy for Scalable and Intelligent Characterization of 2D Materials",
+      "year": 2025,
+      "citation_raw": "Zero-Shot Autonomous Microscopy for Scalable and Intelligent Characterization of 2D Materials. ACS Nano. 2025",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "On-chip multi-degree-of-freedom control of two-dimensional materials",
+      "year": 2024,
+      "citation_raw": "On-chip multi-degree-of-freedom control of two-dimensional materials. Nature. 2024",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Free-Space Beam Steering with Twisted Bilayer Photonic Crystal Slabs",
+      "year": 2024,
+      "citation_raw": "Free-Space Beam Steering with Twisted Bilayer Photonic Crystal Slabs. ACS Photonics. 2024",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Three-Dimensional Reconfigurable Optical Singularities in Bilayer Photonic Crystals",
+      "year": 2024,
+      "citation_raw": "Three-Dimensional Reconfigurable Optical Singularities in Bilayer Photonic Crystals. Physical Review Letters. 2024",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Experimental probe of twist angle-dependent band structure of on-chip optical bilayer photonic crystal",
+      "year": 2024,
+      "citation_raw": "Experimental probe of twist angle-dependent band structure of on-chip optical bilayer photonic crystal. Science Advances. 2024",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "GaN Magic Angle Laser in a Merged Moire Photonic Crystal",
+      "year": 2023,
+      "citation_raw": "GaN Magic Angle Laser in a Merged Moire Photonic Crystal. ACS Photonics. 2023",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Photonic flatband resonances for free-electron radiation",
+      "year": 2022,
+      "citation_raw": "Photonic flatband resonances for free-electron radiation. Nature. 2022",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "On-chip light trapping in bilayer moire photonic crystal slabs",
+      "year": 2022,
+      "citation_raw": "On-chip light trapping in bilayer moire photonic crystal slabs. Applied Physics Letters. 2022",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Extended many-body superradiance in diamond epsilon near-zero metamaterials",
+      "year": 2022,
+      "citation_raw": "Extended many-body superradiance in diamond epsilon near-zero metamaterials. Applied Physics Letters. 2022",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Modeling the optical properties of twisted bilayer photonic crystals",
+      "year": 2021,
+      "citation_raw": "Modeling the optical properties of twisted bilayer photonic crystals. Light: Science and Applications. 2021",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Design of a Horizontally Aligned Perovskite Nanowire LED With Improved Light Extraction",
+      "year": 2021,
+      "citation_raw": "Design of a Horizontally Aligned Perovskite Nanowire LED With Improved Light Extraction. IEEE Journal of the Electron Device Society. 2021",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Low-Loss Zero-Index Materials",
+      "year": 2020,
+      "citation_raw": "Low-Loss Zero-Index Materials. Nano Letters. 2020",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Ultra-low-loss on-chip zero-index materials",
+      "year": 2020,
+      "citation_raw": "Ultra-low-loss on-chip zero-index materials. Light: Science and Applications. 2020",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    },
+    {
+      "title": "Room-Temperature Phosphorescence and Low-Energy Induced Direct Triplet Excitation of Alq3 Engineered Crystals",
+      "year": 2020,
+      "citation_raw": "Room-Temperature Phosphorescence and Low-Energy Induced Direct Triplet Excitation of Alq3 Engineered Crystals. The Journal of Physical Chemistry Letters. 2020",
+      "source_url": "https://reconfigurablephotonics.mit.edu/publications.html"
+    }
+  ]
 }

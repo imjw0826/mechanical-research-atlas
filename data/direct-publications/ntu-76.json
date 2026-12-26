@@ -3,30 +3,212 @@
   "university_key": "ntu",
   "pi": "Yap Fook Fah",
   "lab_name": null,
-  "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00941",
+  "lab_url": "https://www3.ntu.edu.sg/home/mffyap/web/research.htm",
   "publication_urls": [
+    "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm",
     "https://dr.ntu.edu.sg/cris/rp/rp00941",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00941",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Yap-Fook-Fah",
-      "identity_evidence": "Assoc Prof Yap Fook Fah",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00941"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). NTU 개인 홈페이지(www3.ntu.edu.sg/home/mffyap, Assoc Prof Yap Fook Fah)의 Publications 페이지 29건(학술지 27·저서 2, 1996–2009)을 모두 복사함. 2009년 이후는 갱신 안 됨; 저자명은 도구 제한으로 빠짐.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm",
+        "kind": "personal_site",
+        "total_on_page": 29,
+        "copied": 29,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00941",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Design and Analysis of Shock and Random Vibration Isolation of Operating Hard Disk Drive in Harsh Environment",
+      "year": 2009,
+      "citation_raw": "Design and Analysis of Shock and Random Vibration Isolation of Operating Hard Disk Drive in Harsh Environment | Shock and Vibration, 16(2), 143-154.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "MR-fluid yield surface determination in disk-type MR rotary brakes",
+      "year": 2008,
+      "citation_raw": "MR-fluid yield surface determination in disk-type MR rotary brakes | Journal of Smart Materials and Structures, 17(035021), 8.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Mathematical Model of Drum-Type Mr-Brakes Using Herschel-Bulkley Shear Model",
+      "year": 2008,
+      "citation_raw": "Mathematical Model of Drum-Type Mr-Brakes Using Herschel-Bulkley Shear Model | Journal of Intelligent Material Systems and Structures (United States). 19(5), 565-572.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "A Model for a Hard Disk Drive for Vibration and Shock Analysis",
+      "year": 2008,
+      "citation_raw": "A Model for a Hard Disk Drive for Vibration and Shock Analysis | IEEE Transactions on Magnetics, 44(12), 4764-4768.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Dimple-Flexure Contact Stiffness Effect on Operational Hard Disk Drive Shock Tolerance",
+      "year": 2008,
+      "citation_raw": "Dimple-Flexure Contact Stiffness Effect on Operational Hard Disk Drive Shock Tolerance | Microsystem Technologies-Micro-And Nanosystems-Information Storage And Processing Systems, 14(8), 1157-1163.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Shock analysis of a head actuator assembly subjected to half-sine acceleration pulses",
+      "year": 2007,
+      "citation_raw": "Shock analysis of a head actuator assembly subjected to half-sine acceleration pulses | International Journal of Impact Engineering (United States), Vol. 34, No. 2, pp 253 - 263.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Modeling of Hard Disk Drives for Shock and Vibration Analysis – Consideration of Non-linearities and Discontinuities",
+      "year": 2006,
+      "citation_raw": "Modeling of Hard Disk Drives for Shock and Vibration Analysis – Consideration of Non-linearities and Discontinuities | Nonlinear Dynamics (United Kingdom). (Accepted for publication.)",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Shock Response Analysis of Hard Disk Drives Using Flexible Multibody Dynamics Formulation",
+      "year": 2006,
+      "citation_raw": "Shock Response Analysis of Hard Disk Drives Using Flexible Multibody Dynamics Formulation | Microsystem Technologies-Micro and Nanosystems-Information Storage and Processing Systems (United States). (Accepted for publication.)",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "A More Efficient Approach for Investigation of Effect of Various Hard Disk Drive Components on The Shock Tolerance",
+      "year": 2006,
+      "citation_raw": "A More Efficient Approach for Investigation of Effect of Various Hard Disk Drive Components on The Shock Tolerance | Microsystem Technologies-Micro and Nanosystems-Information Storage and Processing Systems (United States). (Accepted for publication.)",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "The pulse width effect of single half-sine acceleration pulse on the peak response of an actuator arm of hard disk drive",
+      "year": 2006,
+      "citation_raw": "The pulse width effect of single half-sine acceleration pulse on the peak response of an actuator arm of hard disk drive | Materials Science & Engineering A (Switzerland), Vol. 423, No. 1-2, pp 199 - 203.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Design and Analysis of Vibration Isolation Systems for Hard Disk Drives",
+      "year": 2006,
+      "citation_raw": "Design and Analysis of Vibration Isolation Systems for Hard Disk Drives | Journal of Magnetism and Magnetic Materials (Netherlands), Vol. 303, No. 2, pp 52 - 56.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Shock Analysis of Non-Operating Hard Disk Drives Based On A Multibody Dynamic Formulation",
+      "year": 2006,
+      "citation_raw": "Shock Analysis of Non-Operating Hard Disk Drives Based On A Multibody Dynamic Formulation | Microsystem Technologies (Germany), Vol. 12, No. 3, pp 247 - 257.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Numerical model of spindle/disks assembly-shaft-housing system for vibro-acoustic analysis of HDD in idle mode",
+      "year": 2006,
+      "citation_raw": "Numerical model of spindle/disks assembly-shaft-housing system for vibro-acoustic analysis of HDD in idle mode | Mechanical Systems and Signal Processing (United Kingdom), Vol. 20, No. 2, pp 438 - 462.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Study on Idle Noise Characteristics of Hard Disk Drives Based on a Multibody Dynamic Formulation",
+      "year": 2005,
+      "citation_raw": "Study on Idle Noise Characteristics of Hard Disk Drives Based on a Multibody Dynamic Formulation | Mechanics Based Design of Structures and Machines (United States), Vol. 33, No. 2, pp 215 - 241.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Modeling of Hard Disk Drives for Vibration Analysis Using a Flexible Multibody Dynamics Formulation",
+      "year": 2005,
+      "citation_raw": "Modeling of Hard Disk Drives for Vibration Analysis Using a Flexible Multibody Dynamics Formulation | IEEE Transactions on Magnetics (United States), Vol. 41, No. 2, pp 744 - 749.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Mechanical Vibrations SI Version",
+      "year": 2005,
+      "citation_raw": "Mechanical Vibrations SI Version | SI Adaptation by Yap Fook Fah",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Feedback control of rotating disk flutter in an enclosure",
+      "year": 2004,
+      "citation_raw": "Feedback control of rotating disk flutter in an enclosure | Journal of Fluids and Structures (United Kingdom), Vol. 19, No. 7, pp 917 - 932.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Vibro-Acoustic Interaction of Components in Hard Disk Drive Under Seek Process",
+      "year": 2003,
+      "citation_raw": "Vibro-Acoustic Interaction of Components in Hard Disk Drive Under Seek Process | Microsystem Technologies (Germany), Vol. 9, No. 6-7, pp 496 - 500.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Active Noise Control Using Piezoelectric Actuator in Hard Disk Drive",
+      "year": 2003,
+      "citation_raw": "Active Noise Control Using Piezoelectric Actuator in Hard Disk Drive | Mechanics Based Design of Structures and Machines (United States), Vol. 31, No. 4, pp 475 - 490.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Identification of spring-force factors of suspension systems using progressive neural network on a validated computer model",
+      "year": 2003,
+      "citation_raw": "Identification of spring-force factors of suspension systems using progressive neural network on a validated computer model | Inverse Problems in Engineering (United States), Vol. 11, No. 1, pp 55 - 74.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "An Introduction to Planar Dynamics",
+      "year": 2003,
+      "citation_raw": "An Introduction to Planar Dynamics | Published by Thomson",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "On Determination of the Material Constants of Laminated Cylindrical Shells Based on an Inverse Optimal Approach",
+      "year": 2002,
+      "citation_raw": "On Determination of the Material Constants of Laminated Cylindrical Shells Based on an Inverse Optimal Approach | Inverse Problems in Engineering (United States), Vol. 10, No. 4, pp 309 - 322.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "MR Damper and its Applications for Semi-active Control of Vehicle Suspension System",
+      "year": 2002,
+      "citation_raw": "MR Damper and its Applications for Semi-active Control of Vehicle Suspension System | Mechatronics: The Science of Intelligent Machines. An International Journal. (United Kingdom), Vol. 12, pp 963 - 973.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Reliability of PBGA Assemblies under Out-of-plane Vibration Excitations",
+      "year": 2002,
+      "citation_raw": "Reliability of PBGA Assemblies under Out-of-plane Vibration Excitations | IEEE Transactions on Components and Packaging Technologies (United States), Vol. 25, No. 2, pp 293 - 300.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Feature-Based Component Models for Virtual Prototyping of Hydraulic Systems",
+      "year": 2001,
+      "citation_raw": "Feature-Based Component Models for Virtual Prototyping of Hydraulic Systems | International Journal of Advanced Manufacturing Technology (United Kingdom), Vol. 18, No. 9, pp 665 - 672.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Testing and steady state modeling of a linear MR damper under sinusoidal loading",
+      "year": 2000,
+      "citation_raw": "Testing and steady state modeling of a linear MR damper under sinusoidal loading | Smart Materials and Structures (United Kingdom), Vol. 9, pp 95 - 102.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Vibration Reliability Characterization of PBGA Assemblies",
+      "year": 2000,
+      "citation_raw": "Vibration Reliability Characterization of PBGA Assemblies | Microelectronics Reliability, Vol. 40, No. 7, pp 1097 - 1107.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "ER Multi-Layer Squeeze Film Damper And Its Application To Vibration Control of Rotor System",
+      "year": 1999,
+      "citation_raw": "ER Multi-Layer Squeeze Film Damper And Its Application To Vibration Control of Rotor System | Journal of Vibration and Acoustics (United States), No. 122, pp 7 - 11.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    },
+    {
+      "title": "Investigation of Damping Effects on Statistical Energy Analysis of Coupled Structures",
+      "year": 1996,
+      "citation_raw": "Investigation of Damping Effects on Statistical Energy Analysis of Coupled Structures | Journal of Sound & Vibration (United Kingdom), Vol. 197, No. 1.",
+      "source_url": "https://www3.ntu.edu.sg/home/mffyap/web/publications.htm"
+    }
+  ]
 }

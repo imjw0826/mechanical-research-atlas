@@ -5,28 +5,46 @@
   "lab_name": null,
   "lab_url": "https://dr.ntu.edu.sg/cris/rp/rp00793",
   "publication_urls": [
+    "https://www.ntu.edu.sg/rrc/publications",
     "https://dr.ntu.edu.sg/cris/rp/rp00793",
     "https://dr.ntu.edu.sg/explore/researchoutputs"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp00793",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Yeo-Song-Huat",
-      "identity_evidence": "Assoc Prof Yeo Song Huat",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "http://www3.ntu.edu.sg/mae/admin/divisions/md/AcadStaff.asp"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 1건을 옮김(화면 문구 기준, 사람 검수 전). 공식 개인·연구실 논문 목록은 찾지 못하고, NTU 로봇연구센터(RRC) Publications 페이지의 저서 1건(저자 'Yeo SH', 2014, 집필 중으로 표기)만 기록함. 사실상 목록 미확보에 가까움.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/rrc/publications",
+        "kind": "institutional_repository",
+        "total_on_page": 1,
+        "copied": 1,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp00793",
+        "result": "not retried (DR-NTU fetch fails with client_error)"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/r3i-singapore/publications",
+        "result": "no entries by this PI"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Human Motion Learning and Training: Through Wearable Sensors and Multi-Modal Feedback",
+      "year": 2014,
+      "citation_raw": "Human Motion Learning and Training: Through Wearable Sensors and Multi-Modal Feedback | Springer-Verlag, UK (In-preparation)",
+      "source_url": "https://www.ntu.edu.sg/rrc/publications"
+    }
+  ]
 }

@@ -8,14 +8,86 @@
     "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: ZHANG Yunfeng",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 학과·기관 프로필에서 논문 10건을 옮김(화면 문구 기준, 사람 검수 전). 학과 프로필의 'Selected Publications' 10편을 저자·제목·게재지 필드별로 그대로 옮겨 합침(쉼표 구분은 재구성). 마지막 3편은 페이지에 연도 표기가 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/",
+        "kind": "department_profile",
+        "total_on_page": 10,
+        "copied": 10,
+        "truncated": false
+      }
+    ],
+    "tried": [],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "A Hybrid Approach to Energy Consumption Modelling based on Cutting Power: A Milling Case",
+      "year": 2015,
+      "citation_raw": "Liu, N, Y F Zhang and W Lu, A Hybrid Approach to Energy Consumption Modelling based on Cutting Power: A Milling Case, Journal of Cleaner Production, 104 (2015): 264-272",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "A Heuristic Mission Planning Algorithm for Heterogeneous Tasks with Heterogeneous UAVs",
+      "year": 2015,
+      "citation_raw": "Wang, J J, Y F Zhang, L Geng, J Y H Fuh and S H Teo, A Heuristic Mission Planning Algorithm for Heterogeneous Tasks with Heterogeneous UAVs, Unmanned Systems, 3, no. 3 (2015): 205-219",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Generation of Kinematic Smooth Tool paths in Five axis Milling of Sculptured Surfaces",
+      "year": 2015,
+      "citation_raw": "Geng, L and Y F Zhang, Generation of Kinematic Smooth Tool paths in Five axis Milling of Sculptured Surfaces, International Journal of Manufacturing Research, 10, no. 3 (2015): 237-266",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Cooperative Mission Planning with Multiple UAVs in Realistic Environments",
+      "year": 2014,
+      "citation_raw": "Geng, L, Y F Zhang*, J WANG, J Y H Fuh and S H Teo, Cooperative Mission Planning with Multiple UAVs in Realistic Environments, Unmanned Systems, 2, no. 1 (2014): 73-86",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Generating tool path with smooth posture change for 5 axis sculptured surface machining based on cutter's accessibility map",
+      "year": 2012,
+      "citation_raw": "Li, L L, Y F Zhang, H LI and L GENG, Generating tool path with smooth posture change for 5 axis sculptured surface machining based on cutter's accessibility map, International Journal of Advanced Manufacturing Technology, 53, no. 5 8 (2012): 699-709",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Job rescheduling by exploring the solution space of process planning for machine breakdown/arrival problems",
+      "year": 2011,
+      "citation_raw": "Wang, Y, Y F Zhang, and J Y H Fuh, Job rescheduling by exploring the solution space of process planning for machine breakdown/arrival problems, Proceedings of the Institution of Mechanical Engineers Part B Journal of Engineering Manufacture, 225, no. 2 (2011): 282-296",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Reducing tardy jobs by integrating process planning and scheduling functions",
+      "year": 2009,
+      "citation_raw": "Wang, J, Y F Zhang*, A Y C Nee, Y WANG and J Y H Fuh, Reducing tardy jobs by integrating process planning and scheduling functions, International Journal of Production Research, 47, no. 21 (2009): 6069-6084",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Using genetic algorithms in process planning for job shop machining",
+      "year": null,
+      "citation_raw": "Zhang F, Zhang YF, and Nee AYC, Using genetic algorithms in process planning for job shop machining, IEEE Trans on Evolutionary Computation, 1(4): 278-289",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Cloud Data Modelling employing a unified, non-redundant triangular mesh",
+      "year": null,
+      "citation_raw": "Sun W, Bradley C, Zhang YF, and Loh HT, Cloud Data Modelling employing a unified, non-redundant triangular mesh, CAD, 33(2):183-193",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    },
+    {
+      "title": "Tool-path generation for 5-axis machining of free-form surfaces based on accessibility analysis",
+      "year": null,
+      "citation_raw": "Xu XJ, Bradley C., Zhang YF, Loh HT, and Wong YS, Tool-path generation for 5-axis machining of free-form surfaces based on accessibility analysis, Int J. Production Research, 40(14): 3253-3274",
+      "source_url": "https://cde.nus.edu.sg/me/staff/zhang-yunfeng/"
+    }
+  ]
 }

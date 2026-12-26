@@ -1,0 +1,782 @@
+{
+ "id": "mit-82",
+ "pi": "Jean-Jacques E Slotine",
+ "status": "found",
+ "identity_ok": true,
+ "lab_name": "Nonlinear Systems Laboratory (NSL)",
+ "lab_url": "https://web.mit.edu/nsl/www/",
+ "sources": [
+  {
+   "url": "https://web.mit.edu/nsl/www/",
+   "kind": "lab_site",
+   "total_on_page": 142,
+   "copied": 126,
+   "truncated": false
+  }
+ ],
+ "tried": [
+  {
+   "url": "https://meche.mit.edu/people/faculty/JJS@MIT.EDU",
+   "result": "no list"
+  }
+ ],
+ "note": "Slotine 교수의 Nonlinear Systems Laboratory 페이지에서 학술지 논문 118건(1983~2020)·저서 2권·'Recent Results' 학회논문 6건을 수집. 'Other Publications of Interest' 16건은 제외했고, 페이지는 2020년 이후 갱신되지 않음.",
+ "papers": [
+  {
+   "citation_raw": "Boffi, N.M., and Slotine, J.J.E.; \"Implicit Regularization and Higher Order Algorithms for Nonlinearly Parameterized Adaptive Control\"; Neural Computation; 2020",
+   "title": "Implicit Regularization and Higher Order Algorithms for Nonlinearly Parameterized Adaptive Control",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Wensing, P.M. and Slotine, J.J.E.; \"Beyond Convexity -- Contraction and Global Convergence of Gradient Descent\"; PLoS 1, 15(8); 2020",
+   "title": "Beyond Convexity -- Contraction and Global Convergence of Gradient Descent",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Tsukamoto, H., Chung S. J., and Slotine, J.J E.; \"Neural Stochastic Contraction Metrics for Learning-Based Control and Estimation\"; I.E.E.E. Control Systems Letters; 2020",
+   "title": "Neural Stochastic Contraction Metrics for Learning-Based Control and Estimation",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lopez, B.T., Slotine, J.J.E., and How, J.P.; \"Robust Adaptive Control Barrier Functions: An Adaptive and Data-Driven Approach to Safety\"; I.E.E.E. Control Systems Letters, 5(3); 2020",
+   "title": "Robust Adaptive Control Barrier Functions: An Adaptive and Data-Driven Approach to Safety",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Singh, S., Richards, S.M., Sindhwani, V., Slotine, J.J.E., and Pavone, M.; \"Learning Stabilizable Nonlinear Dynamics with Contraction-Based Regularization\"; International Journal of Robotics Research; 2020",
+   "title": "Learning Stabilizable Nonlinear Dynamics with Contraction-Based Regularization",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Shnitzer, T., Talmon, R., and Slotine, J.J.E.; \"Diffusion Maps Kalman Filter for a Class of Systems with Gradient Flows\"; I.E.E.E. Transactions on Signal Processing 68; 2020",
+   "title": "Diffusion Maps Kalman Filter for a Class of Systems with Gradient Flows",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lopez, B.T., and Slotine, J.J.E.; \"Adaptive Nonlinear Control with Contraction Metrics\"; I.E.E.E. Control Systems Letters, 5(1); 2020",
+   "title": "Adaptive Nonlinear Control with Contraction Metrics",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Boffi, N.M., and Slotine, J.J.E.; \"A Continuous-Time Analysis of Distributed Stochastic Gradient\"; Neural Computation, 32(1); 2020",
+   "title": "A Continuous-Time Analysis of Distributed Stochastic Gradient",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Nguyen, H.D., Vu, T.L., Slotine, J.J.E., and Turitsyn, K.; \"Contraction Analysis of Nonlinear DAE Systems\"; I.E.E.E. Transactions on Automatic Control; 2020",
+   "title": "Contraction Analysis of Nonlinear DAE Systems",
+   "year": 2020,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Kozachkov, L., Lundqvist, M., Slotine, J.J.E, and Miller, E.K.; \"How Neural Circuits Achieve and Use Stable Dynamics\"; NEURON, D; 2019",
+   "title": "How Neural Circuits Achieve and Use Stable Dynamics",
+   "year": 2019,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Huber, L., Billard, A., and Slotine, J.J.E.; \"Avoidance of Convex and Concave Obstacles with Convergence Ensured Through Contraction\"; Robotics and Automation Letters, 4(2); 2019",
+   "title": "Avoidance of Convex and Concave Obstacles with Convergence Ensured Through Contraction",
+   "year": 2019,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Haji Hosseinloo, A., Slotine, J.J.E., and Turitsyn, K.; \"Robust Adaptive Control of Coexisting Attractors in Nonlinear Vibratory Energy Harvesters\"; Journal of Vibration and Control, 24(12); 2018",
+   "title": "Robust Adaptive Control of Coexisting Attractors in Nonlinear Vibratory Energy Harvesters",
+   "year": 2018,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Nguyen, H.D., Vu, T.L., Turitsyn, K., and Slotine, J.J.E; \"Contraction and Robustness of Continuous Time Primal-Dual Dynamics\"; I.E.E.E. Control Systems Letters, 2(4); 2018",
+   "title": "Contraction and Robustness of Continuous Time Primal-Dual Dynamics",
+   "year": 2018,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Manchester, I.R., and Slotine, J.J.E.; \"Robust Control Contraction Metrics: A Convex Approach to Nonlinear State-Feedback Control\"; I.E.E.E. Control Systems Letters, 2(3); 2018",
+   "title": "Robust Control Contraction Metrics: A Convex Approach to Nonlinear State-Feedback Control",
+   "year": 2018,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Bousquet, G.D., Triantafyllou, M.S., and Slotine, J.J.E.; \"Optimal Dynamic Soaring Consists of Successive Shallow Arcs\"; Journal of The Royal Society Interface, 14(135); 2017",
+   "title": "Optimal Dynamic Soaring Consists of Successive Shallow Arcs",
+   "year": 2017,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Rutishauser, U., Slotine, J.J.E., and Douglas, R.; \"Solving Large Constraint-Satisfaction Problems with Distributed Neocortical-Like Networks\"; Neural Computation; 2017",
+   "title": "Solving Large Constraint-Satisfaction Problems with Distributed Neocortical-Like Networks",
+   "year": 2017,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Wensing, P., and Slotine, J.J.E.; \"Linear Matrix Inequalities for Physically Consistent System Identification\"; I.E.E.E. Robotics and Automation Letters, 3(1); 2017",
+   "title": "Linear Matrix Inequalities for Physically Consistent System Identification",
+   "year": 2017,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Tan, F., Lohmiller, W., and Slotine, J.J.E.; \"Analytical SLAM Without Linearization\"; International Journal of Robotics Research; 2017",
+   "title": "Analytical SLAM Without Linearization",
+   "year": 2017,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Manchester, I.R., and Slotine, J.J.E.; \"Control Contraction Metrics: Convex and Intrinsic Criteria for Nonlinear Feedback Design\"; I.E.E.E. Transactions on Automatic Control, 62(6); 2017",
+   "title": "Control Contraction Metrics: Convex and Intrinsic Criteria for Nonlinear Feedback Design",
+   "year": 2017,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Dewolf, T., Stewart, T., Slotine, J.J.E., and Eliasmith, C.; \"A Spiking Neural Model of Adaptive Arm Control\"; Proceedings of the Royal Society B, 283; 2016",
+   "title": "A Spiking Neural Model of Adaptive Arm Control",
+   "year": 2016,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Shnitzer, T., Talmon, R., and Slotine, J.J.E.; \"Manifold Learning with Contracting Observers for Data-Driven Time Series\"; I.E.E.E. Transactions on Signal Processing, 23; 2016",
+   "title": "Manifold Learning with Contracting Observers for Data-Driven Time Series",
+   "year": 2016,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Angulo, M.T., and Slotine, J.J.E.; \"Qualitative Stability of Nonlinear Networked Systems\"; I.E.E.E. Transactions on Automatic Control, 61(12); 2016",
+   "title": "Qualitative Stability of Nonlinear Networked Systems",
+   "year": 2016,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Angulo, M.T., Liu, Y.Y., and Slotine, J.J.E.; \"Network Motifs Emerge from Interconnections that Favor Stability\"; Nature Physics, 11(10); 2015",
+   "title": "Network Motifs Emerge from Interconnections that Favor Stability",
+   "year": 2015,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Rutishauser, U., Slotine, J.J.E., and Douglas, R.; \"Computation in Dynamically Bounded Asymmetric Systems\"; PLoS Computational Biology, 11(1); 2015",
+   "title": "Computation in Dynamically Bounded Asymmetric Systems",
+   "year": 2015,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yan, G., Tsekenis, G., Barzel, B., Slotine, J.J.E., Liu, Y.Y., and Barabasi, A.L.; \"Spectrum of Controlling and Observing Complex Networks\"; Nature Physics, 11(9); 2015",
+   "title": "Spectrum of Controlling and Observing Complex Networks",
+   "year": 2015,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Bonnabel, S., and Slotine, J.J.E.; \"A Contraction Theory-Based Analysis of the Stability of the Deterministic Extended Kalman Filter\"; I.E.E.E. Transactions on Automatic Control, 60(2); 2015",
+   "title": "A Contraction Theory-Based Analysis of the Stability of the Deterministic Extended Kalman Filter",
+   "year": 2015,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Zhao, C., Wang, W.X., Liu, Y.Y., and Slotine, J.J.E.; \"Intrinsic Dynamics Induce Global Symmetry in Network Controllability\"; Scientific Reports, 5; 2015",
+   "title": "Intrinsic Dynamics Induce Global Symmetry in Network Controllability",
+   "year": 2015,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Manchester, I.R., and Slotine, J.J.E.; \"Transverse Contraction Criteria for Existence, Stability, and Robustness of a Limit Cycle\"; Systems & Control Letters, 63; 2014",
+   "title": "Transverse Contraction Criteria for Existence, Stability, and Robustness of a Limit Cycle",
+   "year": 2014,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Dydek, Z.T., Annaswamy, A., Slotine, J.J.E., Lavretsky, E.; \"Composite Adaptive Posicast Control\"; Automatica, 49(6); 2014",
+   "title": "Composite Adaptive Posicast Control",
+   "year": 2014,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Liu, Y.Y., Slotine, J.J.E., and Barabasi, A.L.; \"Observability of Complex Systems\"; Proceedings of the National Academy of Sciences, 110(2460); 2013",
+   "title": "Observability of Complex Systems",
+   "year": 2013,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Mukovskiy, A., Slotine, J.J.E., and Giese, M.A.; \"Dynamically Stable Control of Articulated Crowds\"; Journal of Computational Science, 4(4); 2013",
+   "title": "Dynamically Stable Control of Articulated Crowds",
+   "year": 2013,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Jia, T., Liu, Y.Y., Csoka, E., Posfai, M., Slotine, J.J.E., and Barabasi, A.L.; \"Emergence of Bimodality in Controlling Complex Networks\"; Nature Communications 4:2002, 1-6; 2013",
+   "title": "Emergence of Bimodality in Controlling Complex Networks",
+   "year": 2013,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Perie, L, Aru, J., Kourilsky, P., and Slotine, J.J.E.; \"Does a Quorum Sensing Mechanism Direct the Behavior of Immune Cells\"; C.R. Biologies; 2013",
+   "title": "Does a Quorum Sensing Mechanism Direct the Behavior of Immune Cells",
+   "year": 2013,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Del Vecchio, D., and Slotine, J.J.E.; \"A Contraction Theory Approach to Singularly Perturbed Systems\"; I.E.E.E. Transactions on Automatic Control, 58(3); 2013",
+   "title": "A Contraction Theory Approach to Singularly Perturbed Systems",
+   "year": 2013,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Liu, Y.Y., Slotine, J.J.E., and Barabasi, A.L.; \"Control Centrality and Hierarchical Structure in Complex Networks\"; PLoS One 7(10); 2012",
+   "title": "Control Centrality and Hierarchical Structure in Complex Networks",
+   "year": 2012,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Landsman, A.S., and Slotine, J.J.E.; \"Control of Traveling-Wave Oscillations and Bifurcation Behavior in Central Pattern Generators\"; Physical Review E 86(4); 2012",
+   "title": "Control of Traveling-Wave Oscillations and Bifurcation Behavior in Central Pattern Generators",
+   "year": 2012,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Laflamme, S., Slotine, J.J.E., and Connor, J.J.; \"Self-Organizing Input Space for Control of Structures\"; Smart Materials and Structures, 11; 2012",
+   "title": "Self-Organizing Input Space for Control of Structures",
+   "year": 2012,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Rutishauser, U., Slotine, J.J.E., and Douglas, R.J.; \"Competition through Selective Inhibitory Synchrony\"; Neural Computation, 24(8); 2012",
+   "title": "Competition through Selective Inhibitory Synchrony",
+   "year": 2012,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Liu, Y.Y.; \"Complex networks: The Missing Link\"; Nature Physics, 8(7); 2012",
+   "title": "Complex networks: The Missing Link",
+   "year": 2012,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Liu, Y.Y., Slotine, J.J.E., and Barabasi, A.L.; \"Controllability of Complex Networks\"; Nature, 473(7346); 2011",
+   "title": "Controllability of Complex Networks",
+   "year": 2011,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Bouvrie, J., and Slotine, J.J.E.; \"Synchronization and Redundancy: Implications for Robustness of Neural Learning and Decision Making\"; Neural Computation, 23(10); 2011",
+   "title": "Synchronization and Redundancy: Implications for Robustness of Neural Learning and Decision Making",
+   "year": 2011,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Russo, G., and Slotine, J.J.E.; \"Symmetries, Stability, and Control in Nonlinear Systems and Networks\"; Physical Review E 84(4); 2011",
+   "title": "Symmetries, Stability, and Control in Nonlinear Systems and Networks",
+   "year": 2011,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Laflamme, S., Slotine, J.J.E., and Connor, J.J.; \"Wavelet Network for Semi-Active Control\"; A.S.C.E. Journal of Mechanics, 137(7); 2011",
+   "title": "Wavelet Network for Semi-Active Control",
+   "year": 2011,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Russo, G., and Slotine J.J.E.; \"Global Convergence of Quorum Sensing Networks\"; Physical Review E 82(4); 2010",
+   "title": "Global Convergence of Quorum Sensing Networks",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Cheah, C.C., Hou, S.P., Zhao, Y., and Slotine, J.J.E.; \"Adaptive Vision and Force Tracking Control for Robots with Constraint Uncertainty\"; I.E.E.E. Transactions on Mechatronics, 15(3); 2010",
+   "title": "Adaptive Vision and Force Tracking Control for Robots with Constraint Uncertainty",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Rutishauser, U., Douglas, R.J., and Slotine, J.J.E.; \"Collective Stability of Networks of Winner-take-all Circuits\"; Neural Computation, 22(12); 2010",
+   "title": "Collective Stability of Networks of Winner-take-all Circuits",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Schwager, M., Rus, D., and Slotine, J.J.E.; \"Unifying Geometric, Probabilistic, and Potential Field Approaches to Multi-Robot Deployment\"; International Journal of Robotics Research, 29(11); 2010",
+   "title": "Unifying Geometric, Probabilistic, and Potential Field Approaches to Multi-Robot Deployment",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Russo, G., di Bernardo, M., and Slotine, J.J.E.; \"A Graphical Approach to Prove Contraction of Nonlinear Circuits and Systems\"; I.E.E.E. Transactions on Circuits and Systems II, 57(11); 2010",
+   "title": "A Graphical Approach to Prove Contraction of Nonlinear Circuits and Systems",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Tabareau, N., Slotine, J.J.E., and Pham, Q.C.; \"How Synchronization Protects from Noise\"; PLoS Computational Biology 6(1); 2010",
+   "title": "How Synchronization Protects from Noise",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Seo, K., Chung, S.J., and Slotine, J.J.E.; \"CPG-Based Control of a Turtle-like Underwater Vehicle\"; Autonomous Robots, 28(3); 2010",
+   "title": "CPG-Based Control of a Turtle-like Underwater Vehicle",
+   "year": 2010,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yu, G., and Slotine, J.J.E.; \"Visual Grouping by Oscillator Networks\"; I.E.E.E. Transactions on Neural Networks, 20(12); 2009",
+   "title": "Visual Grouping by Oscillator Networks",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Pham, Q.C., Tabareau, N., and Slotine, J.J.E.; \"A Contraction Theory Approach to Stochastic Incremental Stability\"; I.E.E.E. Transactions on Automatic Control, 54(4); 2009",
+   "title": "A Contraction Theory Approach to Stochastic Incremental Stability",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Cheah, C.C., Hou, S.P., and Slotine, J.J.E.; \"Region-based Shape Control of Robotic Swarms\"; Automatica, 45(9); 2009",
+   "title": "Region-based Shape Control of Robotic Swarms",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Chung, S.J., and Slotine, J.J.E.; \"Cooperative Robot Control and Concurrent Synchronization of Lagrangian Systems\"; I.E.E.E. Transactions on Robotics, 25(3); 2009",
+   "title": "Cooperative Robot Control and Concurrent Synchronization of Lagrangian Systems",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Schwager, M., Rus, D., and Slotine, J.J.E.; \"Adaptation and Consensus Learning for Decentralized Coverage Control of Networked Robots\"; International Journal of Robotics Research, 28(2); 2009",
+   "title": "Adaptation and Consensus Learning for Decentralized Coverage Control of Networked Robots",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Chung, S.J., Ahsun, U., and Slotine, J.J.E.; \"Synchronization of Formation Flying Spacecraft\"; A.I.A.A. Journal of Guidance, Control and Dynamics, 32(2); 2009",
+   "title": "Synchronization of Formation Flying Spacecraft",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Faugeras, O., Grimbert, F., and Slotine, J.J.E.; \"Stability and Synchronization in a Class of Neural Fields Models\"; S.I.A.M. Journal on Applied Mathematics, 69(1); 2008",
+   "title": "Stability and Synchronization in a Class of Neural Fields Models",
+   "year": 2008,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Chung, S.J., Slotine, J.J.E., and Miller, D.W.; \"Propellant-Free Tethered Formation Flight: Nonlinear Underactuated Control\"; A.I.A.A. Journal of Guidance, Control, and Dynamics, 31(5); 2008",
+   "title": "Propellant-Free Tethered Formation Flight: Nonlinear Underactuated Control",
+   "year": 2008,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Aylward, E., Parrilo, P., and Slotine, J.J.E.; \"Robustness Analysis of Nonlinear Systems via Contraction Metrics and SOS Programming\"; Automatica, 44(8); 2008",
+   "title": "Robustness Analysis of Nonlinear Systems via Contraction Metrics and SOS Programming",
+   "year": 2008,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Girard, B., Tabareau, N., Pham, Q.C., Berthoz, A., and Slotine, J.J.E.; \"A Contracting Basal Ganglia Model for Action Selection\"; Neural Networks, 21(5); 2008",
+   "title": "A Contracting Basal Ganglia Model for Action Selection",
+   "year": 2008,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Liu, C., Cheah, C.C., and Slotine, J.J.E.; \"Adaptive Task-Space Regulation of Flexible-Joint Robots with Uncertain Kinematics\"; Automatica, 43; 2007",
+   "title": "Adaptive Task-Space Regulation of Flexible-Joint Robots with Uncertain Kinematics",
+   "year": 2007,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Tabareau, N., Bennequin, D., Berthoz A., Slotine J.J.E., and Girard, B.; \"Geometry of the Superior Colliculus Mapping and Efficient Oculomotor Computation\"; Biological Cybernetics, 97(4); 2007",
+   "title": "Geometry of the Superior Colliculus Mapping and Efficient Oculomotor Computation",
+   "year": 2007,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "McIntyre, J.A., and Slotine, J.J.E.; \"Does the Brain Use Wave Variables to Improve Stability?\"; Brain Research Bulletin, 68; 2007",
+   "title": "Does the Brain Use Wave Variables to Improve Stability?",
+   "year": 2007,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Pham, Q.C., and Slotine, J.J.E.; \"Stable Concurrent Synchronization in Dynamic System Networks\"; Neural Networks, 20(1); 2007",
+   "title": "Stable Concurrent Synchronization in Dynamic System Networks",
+   "year": 2007,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Chung, S.J., Slotine, J.J.E., and Miller, D.W.; \"Nonlinear Model Reduction and Decentralized Control of Tethered Formation Flight\"; A.I.A.A. Journal of Guidance, Control and Dynamics, 30(2); 2007",
+   "title": "Nonlinear Model Reduction and Decentralized Control of Tethered Formation Flight",
+   "year": 2007,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "El Rifai, K., and Slotine, J.J.E.; \"Compositional Contraction Analysis of Hybrid Nonlinear Systems\"; I.E.E.E. Transactions on Automatic Control, 51(9); 2006",
+   "title": "Compositional Contraction Analysis of Hybrid Nonlinear Systems",
+   "year": 2006,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Wang, W., and Slotine, J.J.E.; \"A Theoretical Study of Different Leader Roles in Networks\"; I.E.E.E. Transactions on Automatic Control, 51(7); 2006",
+   "title": "A Theoretical Study of Different Leader Roles in Networks",
+   "year": 2006,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Cheah, C.C., Liu, C., and Slotine, J.J.E.; \"Adaptive Tracking Control for Robots with Uncertainties in Kinematic, Dynamic and Actuator Models\"; I.E.E.E. Transactions on Automatic Control, 51(6); 2006",
+   "title": "Adaptive Tracking Control for Robots with Uncertainties in Kinematic, Dynamic and Actuator Models",
+   "year": 2006,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Wang, W., and Slotine, J.J.E.; \"Contraction Analysis of Time-Delayed Communications and Group Cooperation\"; I.E.E.E. Transactions on Automatic Control, 51(4); 2006",
+   "title": "Contraction Analysis of Time-Delayed Communications and Group Cooperation",
+   "year": 2006,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Cheah, C.C., Liu, C., and Slotine, J.J.E.; \"Adaptive Tracking Control for Robots with Unknown Kinematic and Dynamic Properties\"; International Journal of Robotics Research, 25(3); 2006",
+   "title": "Adaptive Tracking Control for Robots with Unknown Kinematic and Dynamic Properties",
+   "year": 2006,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lohmiller, W., and Slotine, J.J.E.; \"Contraction Analysis of Nonlinear Distributed Systems\"; International Journal of Control, 78(9); 2005",
+   "title": "Contraction Analysis of Nonlinear Distributed Systems",
+   "year": 2005,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Zhao, Y., and Slotine, J.J.E.; \"Discrete Nonlinear Observers for Inertial Navigation\"; Systems and Control Letters, 54(6); 2005",
+   "title": "Discrete Nonlinear Observers for Inertial Navigation",
+   "year": 2005,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Wang, W., and Slotine, J.J.E.; \"Fast Computation with Neural Oscillators\"; Neurocomputing, 63; 2005",
+   "title": "Fast Computation with Neural Oscillators",
+   "year": 2005,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Richardson, A., Slotine, J.J.E., Bizzi, E., and Tresch, M.; \"Intrinsic Musculoskeletal Properties Stabilize Wiping Movements in the Spinalized Frog\"; Journal of Neuroscience, 25(12); 2005",
+   "title": "Intrinsic Musculoskeletal Properties Stabilize Wiping Movements in the Spinalized Frog",
+   "year": 2005,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Zuo, L., Slotine, J.J.E., and Nayfeh, S.; \"Model Reaching Adaptive Control for Vibration Isolation\"; I.E.E.E. Transactions on Control Systems Technology; 2005",
+   "title": "Model Reaching Adaptive Control for Vibration Isolation",
+   "year": 2005,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Wang, W., and Slotine, J.J.E.; \"On Partial Contraction Analysis for Coupled Nonlinear Oscillators\"; Biological Cybernetics, 92(1); 2005",
+   "title": "On Partial Contraction Analysis for Coupled Nonlinear Oscillators",
+   "year": 2005,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Niemeyer, G., and Slotine J.J.E.; \"Telemanipulation with Time Delays\"; International Journal of Robotics Research, 23(9); 2004",
+   "title": "Telemanipulation with Time Delays",
+   "year": 2004,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lloyd, S., Landahl, A., and Slotine J.J.E.; \"Universal Quantum Interfaces\"; Physical Review A, 69; 2004",
+   "title": "Universal Quantum Interfaces",
+   "year": 2004,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Zuo, L., and Slotine, J.J.E.; \"Robust Vibration Isolation via Frequency-Shaped Sliding Control and Modal Decomposition\"; Journal of Sound and Vibration; 2004",
+   "title": "Robust Vibration Isolation via Frequency-Shaped Sliding Control and Modal Decomposition",
+   "year": 2004,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E.; \"Modular Stability Tools for Distributed Computation and Control\"; Int. J. Adaptive Control and Signal Processing, 17(6); 2003",
+   "title": "Modular Stability Tools for Distributed Computation and Control",
+   "year": 2003,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Hahnloser, R.H., Seung, H.S., and Slotine, J.J.E.; \"Permitted and Forbidden Sets in Symmetric Threshold-Linear Networks\"; Neural Computation, 15; 2003",
+   "title": "Permitted and Forbidden Sets in Symmetric Threshold-Linear Networks",
+   "year": 2003,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E.; \"La Robotique à l'Heure des Neurosciences\"; La Recherche, 350; 2002",
+   "title": "La Robotique à l'Heure des Neurosciences",
+   "year": 2002,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Lohmiller, W.; \"Modularity, Evolution, and the Binding Problem: A View from Stability Theory\"; Neural Networks, 14(2); 2001",
+   "title": "Modularity, Evolution, and the Binding Problem: A View from Stability Theory",
+   "year": 2001,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lloyd, S., and Slotine, J.J.E.; \"Feedback Control of Quantum Systems Using Ensemble Measurements\"; Physical Review A; 2000",
+   "title": "Feedback Control of Quantum Systems Using Ensemble Measurements",
+   "year": 2000,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lohmiller, W., and Slotine, J.J.E.; \"Nonlinear Process Control Using Contraction Theory\"; A.I.Ch.E. Journal; 2000",
+   "title": "Nonlinear Process Control Using Contraction Theory",
+   "year": 2000,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lohmiller, W., and Slotine, J.J.E.; \"Control System Design for Mechanical Systems Using Contraction Theory\"; I.E.E.E. Transactions on Automatic Control, 45(5); 2000",
+   "title": "Control System Design for Mechanical Systems Using Contraction Theory",
+   "year": 2000,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lloyd, S., and Slotine, J.J.E.; \"Analog Quantum Error Correction\"; Physical Review Letters, 80(18); 1998",
+   "title": "Analog Quantum Error Correction",
+   "year": 1998,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lohmiller, W., and Slotine, J.J.E.; \"On Contraction Analysis for Nonlinear Systems\"; Automatica, 34(6); 1998",
+   "title": "On Contraction Analysis for Nonlinear Systems",
+   "year": 1998,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Hanneton, S., Berthoz, A., Droulez, D., and Slotine J.J.E.; \"Does the brain use sliding variables for the control of movements\"; Biological Cybernetics, 77(6); 1998",
+   "title": "Does the brain use sliding variables for the control of movements",
+   "year": 1998,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Massaquoi, S., and Slotine, J.J.E.; \"The Intermediate Cerebellum may function as a Wave Variable Processor\"; Neuroscience Letters, 215; 1996",
+   "title": "The Intermediate Cerebellum may function as a Wave Variable Processor",
+   "year": 1996,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Lloyd, S., and Slotine, J.J.E.; \"Information Theoretic Tools for Stable Adaptation and Learning\"; Int. J. Adaptive Systems, 5(5); 1996",
+   "title": "Information Theoretic Tools for Stable Adaptation and Learning",
+   "year": 1996,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Cannon, M., and Slotine, J.J.E.; \"Space-Frequency Localized Basis Function Networks for Nonlinear Estimation and Control\"; Neurocomputing, 9(3); 1995",
+   "title": "Space-Frequency Localized Basis Function Networks for Nonlinear Estimation and Control",
+   "year": 1995,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Sanner, R., and Slotine, J.J.E.; \"Stable Robotic Learning using 'Neural' Networks\"; Neural Computation, 7(4); 1995",
+   "title": "Stable Robotic Learning using 'Neural' Networks",
+   "year": 1995,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yang, H.S., and Slotine, J.J.E.; \"Fast Algorithms for Near-Minimum-Time Robot Motion\"; Int. J. Robotics Research, 13(6); 1994",
+   "title": "Fast Algorithms for Near-Minimum-Time Robot Motion",
+   "year": 1994,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Hedrick, J.K.; \"Robust Input-Output Feedback Linearization\"; Int. J. Control, 57(5); 1993",
+   "title": "Robust Input-Output Feedback Linearization",
+   "year": 1993,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Sanner, R., and Slotine, J.J.E.; \"Gaussian Networks for Direct Adaptive Control\"; I.E.E.E. Transactions on Neural Networks, 3(6); 1992",
+   "title": "Gaussian Networks for Direct Adaptive Control",
+   "year": 1992,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Niemeyer, G., and Slotine, J.J.E.; \"Stable Adaptive Teleoperation,\"; I.E.E.E. J. of Oceanic Engineering, 16(1); 1991",
+   "title": "Stable Adaptive Teleoperation",
+   "year": 1991,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Canudas, C., and Slotine, J.J.E.; \"Nonlinear Observers for Robot Manipulators\"; Automatica, 27(5); 1991",
+   "title": "Nonlinear Observers for Robot Manipulators",
+   "year": 1991,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Niemeyer, G., and Slotine, J.J.E.; \"Performance in Adaptive Manipulator Control\"; Int. J. Robotics Research, 10(2); 1991",
+   "title": "Performance in Adaptive Manipulator Control",
+   "year": 1991,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yoerger, D.R., Cooke, J.G., and Slotine, J.J.E.; \"The Influence of Nonlinear Thruster Dynamics on Underwater Vehicle Behavior\"; I.E.E.E. J. of Oceanic Engineering, 15(3); 1990",
+   "title": "The Influence of Nonlinear Thruster Dynamics on Underwater Vehicle Behavior",
+   "year": 1990,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and di Benedetto, M.D.; \"Hamiltonian Adaptive Control of Spacecraft\"; I.E.E.E. Transactions on Automatic Control, 35(7); 1990",
+   "title": "Hamiltonian Adaptive Control of Spacecraft",
+   "year": 1990,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Li, W.; \"Composite Adaptive Control of Robot Manipulators\"; Automatica, 25(4); 1989",
+   "title": "Composite Adaptive Control of Robot Manipulators",
+   "year": 1989,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Yang, H.S.; \"Improving the Efficiency of Time-Optimal Path-Following Algorithms\"; I.E.E.E. J. Robotics and Automation, 5(1); 1989",
+   "title": "Improving the Efficiency of Time-Optimal Path-Following Algorithms",
+   "year": 1989,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Li, W., and J.J.E. Slotine; \"An Indirect Adaptive Robot Controller\"; Systems and Control Letters, 12(3); 1989",
+   "title": "An Indirect Adaptive Robot Controller",
+   "year": 1989,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Li, W.; \"Adaptive Manipulator Control: A Case Study\"; I.E.E.E. Transactions on Automatic Control, 11(3); 1988",
+   "title": "Adaptive Manipulator Control: A Case Study",
+   "year": 1988,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E.; \"Putting Physics in Control\"; I.E.E.E. Control Systems Magazine, 8(6); 1988",
+   "title": "Putting Physics in Control",
+   "year": 1988,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Khatib, O.; \"Robust Control in Operational Space for Goal-Positioned Manipulator Tasks\"; Int. J. Robotics and Automation, 3(1); 1988",
+   "title": "Robust Control in Operational Space for Goal-Positioned Manipulator Tasks",
+   "year": 1988,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yoerger, D.R., and Slotine, J.J.E.; \"Task-Resolved Motion Control of Vehicle-Manipulator Systems\"; Int. J. Robotics and Automation, 2(3); 1987",
+   "title": "Task-Resolved Motion Control of Vehicle-Manipulator Systems",
+   "year": 1987,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., Hedrick, J.K., and Misawa, E.; \"On Sliding Observers for Nonlinear Systems\"; A.S.M.E. J. Dynamic Systems, Measurement, and Control, 109(3); 1987",
+   "title": "On Sliding Observers for Nonlinear Systems",
+   "year": 1987,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Li, W.; \"On The Adaptive Control of Robot Manipulators\"; Int. J. Robotics Research, 6(3); 1987",
+   "title": "On The Adaptive Control of Robot Manipulators",
+   "year": 1987,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Yoerger, D.R.; \"A General Inverse Kinematics Algorithm for Redundant Manipulators\"; Int. J. Robotics and Automation, 2(2); 1987",
+   "title": "A General Inverse Kinematics Algorithm for Redundant Manipulators",
+   "year": 1987,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yoerger, D.R., Newman, J.B., and Slotine, J.J.E.; \"Supervisory Control System for the Jason ROV\"; I.E.E.E. J. Oceanic Eng., 11(6); 1986",
+   "title": "Supervisory Control System for the Jason ROV",
+   "year": 1986,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Coetsee, J.A.; \"Adaptive Sliding Controller Synthesis for Nonlinear Systems\"; Int. J. Control, 43(4); 1986",
+   "title": "Adaptive Sliding Controller Synthesis for Nonlinear Systems",
+   "year": 1986,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Spong, M.S.; \"Robust Feedback Control of Robot Manipulators with Bounded Input Torques\"; Int. J. Robotics Systems, 2(3); 1985",
+   "title": "Robust Feedback Control of Robot Manipulators with Bounded Input Torques",
+   "year": 1985,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yoerger, D.R., and Slotine, J.J.E.; \"Robust Trajectory Control of Underwater Vehicles\"; I.E.E.E. J. Oceanic Eng., 10(4); 1985",
+   "title": "Robust Trajectory Control of Underwater Vehicles",
+   "year": 1985,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E.; \"The Robust Control of Robot Manipulators\"; Int. J. Robotics Res., 4(2); 1985",
+   "title": "The Robust Control of Robot Manipulators",
+   "year": 1985,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E.; \"Sliding Controller Design for Nonlinear Systems\"; Int. J. Control, 40(2); 1984",
+   "title": "Sliding Controller Design for Nonlinear Systems",
+   "year": 1984,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Sastry, S.S.; \"Tracking Control of Nonlinear Systems using Sliding Surfaces with Application to Robot Manipulators\"; Int. J. Control, 38(2); 1983",
+   "title": "Tracking Control of Nonlinear Systems using Sliding Surfaces with Application to Robot Manipulators",
+   "year": 1983,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Slotine, J.J.E., and Li, W.; \"Applied Nonlinear Control\"; Prentice-Hall; 1991",
+   "title": "Applied Nonlinear Control",
+   "year": 1991,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Asada, H., and Slotine, J.J.E.; \"Robot Analysis and Control\"; John Wiley & Sons, New York; 1986",
+   "title": "Robot Analysis and Control",
+   "year": 1986,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Schwager, M., Slotine J.J.E., and Rus, D.; \"Unifying Geometric, Probabilistic, and Potential Field Approaches to Multi-Robot Coverage Control\"; ISRR 2009, Lucerne, Switzerland; 2009",
+   "title": "Unifying Geometric, Probabilistic, and Potential Field Approaches to Multi-Robot Coverage Control",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yu, G., and Slotine, J.J.E.; \"Audio Classification from Time-Frequency Texture\"; IEEE ICASSP 2009, Taipei, Taiwan; 2009",
+   "title": "Audio Classification from Time-Frequency Texture",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yu, G., and Slotine, J.J.E.; \"Visual Grouping by Neural Oscillators\"; IEEE ICASSP 2009, Taipei, Taiwan; 2009",
+   "title": "Visual Grouping by Neural Oscillators",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Omlor, L., and Slotine, J.J.E.; \"Continuous Non-Negative Matrix Factorization for Time-Dependent Data\"; EUSIPCO 2009, Glasgow, Scotland; 2009",
+   "title": "Continuous Non-Negative Matrix Factorization for Time-Dependent Data",
+   "year": 2009,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Yu, G., and Slotine, J.J.E.; \"Fast Wavelet-Based Visual Classification\"; IEEE ICPR 2008, Tampa, Florida; 2008",
+   "title": "Fast Wavelet-Based Visual Classification",
+   "year": 2008,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  },
+  {
+   "citation_raw": "Neftci, E., Chicca, E., Indiveri, G., Slotine, J.J.E., and Douglas, R. J.; \"Contraction Properties of VLSI Cooperative Competitive Neural Networks of Spiking Neurons\"; NIPS 2008, Vancouver, Canada; 2008",
+   "title": "Contraction Properties of VLSI Cooperative Competitive Neural Networks of Spiking Neurons",
+   "year": 2008,
+   "source_url": "https://web.mit.edu/nsl/www/"
+  }
+ ]
+}

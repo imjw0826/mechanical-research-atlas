@@ -8,9 +8,9 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 기계공학과 프로필의 Publications 항목이 비어 있고, 개인 페이지(web.mit.edu/abeyaratne)는 강의노트만 있어 공식 논문 목록을 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/rohan@mit.edu>
 
@@ -284,21 +284,423 @@
 
 ## MIT — Brian Wardle
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+necstlab · 논문·원고 100건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 100건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Wardle 교수 연구실(necstlab) Publications 페이지 총 129건 중 최신 100건(2024~2011) 수집(truncated). 긴 제목은 읽기 도구가 '…'로 줄였고 6명 초과 저자는 'et al.'로 줄임.
+
+출처: <https://necstlab.mit.edu/publications>
 
 출처: <https://meche.mit.edu/people/faculty/wardle@mit.edu>
+
+1. R. Kopp, X. Ni, P. Nordin, P. Hallander, L.Selegård, B. L. Wardle. "Hygrothermal progressive damage in open-hole compression of composite laminates with aligned carbon nanotube interlaminar…" Composites Part B: Engineering, 2024.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. C.X. Li, T. J. Hank, E. Kalfon-Cohen, et al. "Manufacturing Autoclave-Grade Thermoset Carbon Fiber-Reinforced Polymer Aerospace Composites without an Autoclave…" ACS Applied Materials & Interfaces, 2024.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. C. Furtado, R. Kopp, X. Ni, et al. "J-Integral Experimental Reduction Reveals Fracture Toughness Improvements in Thin-Ply Carbon Fiber Laminates with Aligned…" ACS Applied Materials & Interfaces, 2024.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. J. Schneider, S. Basak, Y. Hou, et al. "3D-Printed Polyetheretherketone Smart Polymer Nanocomposite Scaffolds: Mechanical, Self-Sensing, and Biological Attributes" Advanced Engineering Materials, 2024.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. S. Y. Park, S. Y. On, J. Kim, et al. "Reducing Bonding Temperature and Energy Consumption in Electronic Packaging Using Flash Electro-Thermal Carbon Fiber…" ACS Applied Materials & Interfaces, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. M. Lilli, L. Acauan, C. Scheffler, et al. "Low temperature direct growth of carbon nanostructures on basalt fibers" Composites Part B: Engineering, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. X. Li, F. Daso, J. Lee, et al. "Consolidation of aerospace-grade high-temperature thermoplastic carbon fiber composites via nano-engineered…" Composites Part B: Engineering, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. S. Kumar, M.A. Khan, B. L. Wardle, J.N. Reddy. "Pullout characteristics of functionally graded and degraded adhesive anchors" European Journal of Mechanics – A/Solids, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Hilal Goktas, Noa Lachman, Estelle Kalfon-Cohen, et al. "Facile growth of high-yield and -crystallinity vertically aligned carbon nanotubes via a sublimated ferric chloride catalyst…" Nano Futures, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. L. Kaiser, A. R. Vanderhout, L. H. Acauan, J. C. Nwenyi, I. Y. Stein, B. L. Wardle. "Extreme hardness via nanoscale confinement effects in ultra-low density carbon matrix nanocomposites" Carbon, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. L. Kaiser, L. H. Acauan, A. R. Vanderhout, et al. "Selectively Tuning the Substrate Adhesion Strength of Aligned Carbon Nanotube Arrays via Thermal Postgrowth Processing" ACS Applied Materials & Interfaces, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. S. Y. Park, S. Y. On, J. Kim, et al. "Electronic Packaging Enhancement Engineered by Reducing the Bonding Temperature via Modified Cure Cycles" ACS Applied Materials & Interfaces, 2023.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. L. H. Acauan, H. Wang, Y. Zheng, et al. "Micro- and Macrostructures of Aligned Boron Nitride Nanotube Arrays" ACS Nano, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. K. Ball, Y. Lee, C. Furtado, et al. "Gaining mechanistic insight into key factors contributing to crack path transition in particle toughened carbon fibre…" Energy Reports, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. M. A. Khan, B. L. Wardle, S. Kumar. "Elastic solutions for stresses in compliance-tailored adhesive anchors" International Journal of Adhesion and Adhesives, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. L. Kaiser, C. A. Chazot, L. H. Acauan, et al. "High-Volume-Fraction Textured Carbon Nanotube–Bis(maleimide) and −Epoxy Matrix Polymer Nanocomposites: Implications…" ACS Applied Nano Materials, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. J. Ubaid, J. Schneider, V. S. Deshpande, B. L. Wardle, S. Kumar. "Multifunctionality of nanoengineered self‐sensing lattices enabled by additive manufacturing" Advanced Engineering Materials, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. R. Kopp, J. Joseph, X. Ni, N. Roy, B. L. Wardle. "Deep Learning Unlocks X‐ray Microtomography Segmentation of Multiclass Microdamage in Heterogeneous Materials" Advanced Materials, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. P. Verma, J. Ubaid, K. M. Varadarajan, B. L. Wardle, S. Kumar. "Synthesis and Characterization of Carbon Nanotube-Doped Thermoplastic Nanocomposites for the Additive…" ACS Applied Materials & Interfaces, 2022.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. J. Staal, B. Caglar, T. Hank, et al. "In-series sample methodology for permeability characterization demonstrated on carbon nanotube-grafted alumina textiles" Composites Part A: Applied Science and Manufacturing, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. X. Ni, R. Kopp, E. Kalfon-Cohen, et al. "In situ synchrotron computed tomography study of nanoscale interlaminar reinforcement and thin-ply effects on damage…" Composites Part B: Engineering, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. S. Wang, Z. Huang, W. Shi, et al. "Unzipping Carbon Nanotube Bundles through NH−π Stacking for Enhanced Electrical and Thermal Transport" ACS Applied Materials & Interfaces, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. J. Cha, K. Hasegawa, J. Lee, et al. "Thermal properties of single-walled carbon nanotube forests with various volume fractions" International Journal of Heat and Mass Transfer, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. L. H. Acauan, A. L. Kaiser, B. L. Wardle. "Direct synthesis of carbon nanomaterials via surface activation of bulk copper" Carbon, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. H. Wang, Z. Yao, L. Acauan, J. Kong, B. L. Wardle. "Toward MXene interconnects" Matter, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. L. Kaiser, D. L. Lidston, S. C. Peterson, et al. "Substrate adhesion evolves non-monotonically with processing time in millimeter-scale aligned carbon nanotube arrays" Nanoscale, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. C. Furtado, R. P. Tavares, A. Arteiro, et al. "Effects of ply thickness and architecture on the strength of composite sub-structures" Composite Structures, 2021.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. F. Alam, K. M. Varadarajan, J. H. Koo, B. L. Wardle, S. Kumar. "Additively Manufactured Polyetheretherketone (PEEK) with Carbon Nanostructure Reinforcement for Biomedical Structural…" Advanced Engineering Materials, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Ni, X., Acauan, L., and Wardle, B.L. "Coherent nanofiber array buckling-enabled synthesis of hierarchical layered composites with enhanced strength" Extreme Mechanics Letters, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. C.van Grootel, A., Chang, J.C., Wardle, B.L., Olivetti, E. "Manufacturing variability drives significant environmental and economic impact: the case of carbon fiber reinforced polymer…" Journal of Cleaner Production, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Ubaid, J., Wardle, B.L., and Kumar, S. "Bioinspired Compliance Grading Motif of Mortar in Nacreous Materials" ACS Applied Materials & Interfaces, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. N. K. Fritz, R. Kopp, A. K. Nason, et al. "New interlaminar features and void distributions in advanced aerospace-grade composites revealed via automated algorithms…" Composites Science and Technology, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Lee, J., Kessler, S.S., Wardle, B.L. "Void‐Free Layered Polymeric Architectures via Capillary‐Action of Nanoporous Films" Advanced Materials Interfaces, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Furtado, C., Arteiro, A., Linde, P, Wardle, B.L., Camanho, P.P. "Is there a ply thickness effect on the mode I intralaminar fracture toughness of composite laminates?" Theoretical and Applied Fracture Mechanics, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Hassan, A.M., Islam, M.K., On, S., et al. "Modeling the Electromagnetic Scattering Characteristics of Carbon Nanotube Composites Characterized by 3-D Tomographic…" IEEE Open Journal of Antennas and Propagation, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Ni, X., Furtado, C., Fritz, N., Kopp, R., Camanho, P., Wardle, B.L. "Interlaminar to intralaminar mode I and II crack bifurcation due to aligned carbon nanotube reinforcement of…" Composites Science and Technology, 2020.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Cui, K., Wardle, B.L. "Breakdown of native oxide enables multifunctional, free-form carbon nanotube–metal hierarchical architectures" ACS Applied Materials & Interfaces, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Furtado, C., Catalanotti, G., Arteiro, A., Gray, P.J., Wardle, B.L., Camanho, P.P. "Simulation of failure in laminated polymer composites: building-block validation" Composite Structures, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Acauan, L., Zhou, Y., Kalfon-Cohen, E., Fritz, N., & Wardle, B. "Multifunctional nanocomposite structural separators for energy storage" Nanoscale, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Ni, X., Fritz, N., & Wardle, B. "In Situ Testing Using Synchrotron Radiation Computed Tomography in Materials Research" MRS Advances, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Natarajan, B, Stein, I.Y., Lachman, N., et al. "Aligned carbon nanotube morphogenesis predicts physical properties of their polymer nanocomposites" Nanoscale, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Li, R., Antunes, E.F., Kalfon-Cohen, E., et al. "Low-Temperature Growth of Carbon Nanotubes Catalyzed by Sodium-based Ingredients" Angewandte Chemie International Edition, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Zhou, Y., Wang, X., Acauan, L., et al. "Ultrahigh-Areal-Capacitance Flexible Supercapacitor Electrodes Enabled by Conformal P3MT on Horizontally Aligned…" Advanced Materials, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. X. Ni, C. Furtado, E. Kalfon-Cohen, et al. "Static and fatigue interlaminar shear reinforcement in aligned carbon nanotube-reinforced hierarchical advanced composites" Composites Part A: Applied Science and Manufacturing, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. L. Kaiser, I. Y. Stein, K. Cui, B. L. Wardle. "Morphology control of aligned carbon nanotube pins formed via patterned capillary densification" Nano Futures, 2019.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. L. Kaiser*, I. Y. Stein*, K. Cui, and B. L. Wardle. "Process-morphology scaling relations quantify self-organization in capillary densified nanofiber arrays" Physical Chemistry Chemical Physics, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. E. Dugbenoo, M. F. Arif, B. L. Wardle, S. Kumar. "Enhanced Bonding via Additive Manufacturing-Enabled Surface Tailoring of 3D Printed Continuous-Fiber Composites" Advanced Engineering Materials, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. H. K. Mutha, H. J. Cho, M. Hashempour, et al. "Salt rejection in flow-between capacitive deionization devices" Desalination, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. J. L. Gair, R. H. Lambeth, D. P. Cole, et al. "Strong process-structure interaction in stoveable poly(urethane-urea) aligned carbon nanotube nanocomposites" Composites Science and Technology, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. J. Lee, X. Ni, F. Daso, et al. "Advanced carbon fiber composite out-of-autoclave laminate manufacture via nanostructured out-of-oven conductive curing" Composites Science and Technology, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. E. Kalfon-Cohen, R. Kopp, C. Furtado, et al. "Synergetic effects of thin plies and aligned carbon nanotube interlaminar reinforcement in composite laminates" Composites Science and Technology, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. Kudo, S. M. Jung, M. S. Strano, J. Kong, B. L. Wardle. "Catalytic synthesis of few-layer graphene on titania nanowires" Nanoscale, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. S. Kumar, B. L. Wardle, M. F. Arif, J. Ubaid. "Stress Reduction of 3D Printed Compliance-Tailored Multilayers" Advanced Engineering Materials, 2018.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Itai Y. Stein, Ashley L. Kaiser, Alexander J. Constable, Luiz Acauan, Brian L. Wardle. "Mesoscale evolution of non-graphitizing pyrolytic carbon in aligned carbon nanotube carbon matrix nanocomposites" Journal of Materials Science, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. N. Lachman*, I. Y. Stein*, A. Ugur*, D. L. Lidston, K. K. Gleason, and B. L. Wardle. "Synthesis of polymer bead nano-necklaces on aligned carbon nanotube scaffolds" Nanotechnology, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. I. Y. Stein, A. J. Constable, N. Morales-Medina, et al. "Structure-mechanical property relations of non-graphitizing pyrolytic carbon synthesized at low temperatures" Carbon, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. H. K. Mutha, Y. Lu, I. Y. Stein, et al. "Porosimetry and packing morphology of vertically-aligned carbon nanotube arrays via impedance spectroscopy" Nanotechnology, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. Krishnamurthy, D. L. Hunston, A. L. Forster, et al. "Enhanced durability of carbon nanotube grafted hierarchical ceramic microfiber-reinforced epoxy composites" Carbon, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. C. Furtado, A. Arteiro, M. A. Bessa, B. L. Wardle, P. P. Camanho. "Prediction of size effects in open-hole laminates using only the Young's modulus, the strength, and the R -curve…" Composites Part A: Applied Science and Manufacturing, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. Kudo, S. A. Steiner, B. C. Bayer, et al. "Mechanisms of titania nanoparticle mediated growth of turbostratic carbon nanotubes and nanofibers" Journal of Applied Physics, 2017.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. S. Kumar, B. L. Wardle, M. F. Arif. "Strength and Performance Enhancement of Bonded Joints by Spatial Tailoring of Adhesive Compliance via 3D Printing" ACS Applied Materials & Interfaces, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Pingwei Liu, Zhong Jin, Georgios Katsukis, et al. "Layered and scrolled nanocomposites with aligned semi-infinite graphene inclusions at the platelet limit" Science, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. R. Guzman de Villoria, P. Hallander, L. Ydrefors, P. Nordin, B.L. Wardle. "In-plane strength enhancement of laminated composites via aligned carbon nanotube interlaminar reinforcement" Composites Science and Technology, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Larissa Gorbatikh, Brian L. Wardle, and Stepan V. Lomov. "Hierarchical Lightweight Materials for Structural Applications" MRS Bulletin, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. M. Ali Aravand, Oksana Shishkina, Ilya Straumit, et al. "Internal geometry of woven composite laminates with 'fuzzy' carbon nanotube grafted fibers" Composites Part A: Applied Science and Manufacturing, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. C. A. Amade, I. Y. Stein, G. J. Silverberg, B. L. Wardle, and C. D. Vecitis. "Fabrication and morphology tuning of graphene oxide nanoscrolls" Nanoscale, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. I. Y. Stein, and B. L. Wardle. "Packing morphology of wavy nanofiber arrays" Physical Chemistry Chemical Physics, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Wang, X., Ugur, A., Goktas, et al. "Room Temperature Resistive Volatile Organic Compound Sensing Materials Based on a Hybrid Structure of Vertically Aligned…" ACS Sensors, 2016.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Li, R., Lachman, N., Wagner, H.D., Wardle, B.L. "Hierarchical Carbon Nanotube Carbon Fiber Unidirectional Composites with Preserved Tensile and Interfacial Properties" Composites Science and Technology, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Paulo C. Lozano, Brian L. Wardle, Padraig Moloney, and Suraj Rawal. "Nanoengineered thrusters for the next giant leap in space exploration" MRS Bulletin, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Stein, I.Y., Lewis, D.J., and B.L. Wardle. "Aligned carbon nanotube array stiffness from stochastic three-dimensional morphology" Nanoscale, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Yost, A.L., Shahsavari, S., Bradwell, et al. "Layer-by-layer functionalized nanotube arrays: A versatile microfluidic platform for biodetection" Microsystems & Nanoengineering, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Yoonjin Won, Yuan Gao, Roberto Guzman de Villoria, et al. "Nonhomogeneous morphology and the elastic modulus of aligned carbon nanotube films" Journal of Micromechanics and Microengineering, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Bharath Natarajan, Noa Lachman, Thomas Lam, et al. "The Evolution of Carbon Nanotube Network Structure in Unidirectional Nanocomposites Resolved by Quantitative Electron…" ACS Applied Materials & Interfaces, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Wardle, Brian, Kim, Miso, Dugundji, John. "Efficiency of piezoelectric mechanical vibration energy harvesting" Smart Materials and Structures, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Jeonyoon Lee, Itai Y. Stein, Seth Kessler and Brian L. Wardle. "Aligned Carbon Nanotube Film Enables Thermally Induced State Transformations in Layered Polymeric Materials" ACS Applied Materials & Interfaces, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Kim, Miso, Dugundji, John, Wardle, Brian. "Effect of electrode configurations on piezoelectric vibration energy harvesting performance" Smart Materials and Structures, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Jeonyoon Lee, Itai Y. Stein, Mackenzie E. Devoe, et al. "Impact of carbon nanotube length on electron transport in aligned carbon nanotube networks" Applied Physics Letters, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Oliveira, C.C., Sepúlveda, A.T., Almeida, N., Wardle, B.L., Machado da Silva, J., and Rocha, L.A. "Implantable Flexible Pressure Measurement System Based on Inductive Coupling" IEEE Transactions on Biomedical Engineering, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Canonica, M.D., Wardle, B.L., Lozano, P.C. "Micro-patterning of porous alumina layers with aligned nanopores" Journal of Micromechanics and Microengineering, 2015.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Sunny S. Wicks, Wennie Wang, Marcel R. Williams, Brian L. Wardle. "Multi-scale interlaminar fracture mechanisms in woven composite laminates reinforced with aligned carbon nanotubes" Composites Science and Technology, 2014.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Itai Y. Stein, Noa Lachman, Mackenzie E. Devoe, and Brian L. Wardle. "Exohedral Physisorption of Ambient Moisture Scales Non-monotonically with Fiber Proximity in Aligned Carbon Nanotube Arrays" ACS Nano, 2014.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Hülya Cebeci, Itai Y. Stein, and Brian L. Wardle. "Effect of nanofiber proximity on the mechanical behavior of high volume fraction aligned carbon nanotube arrays" Applied Physics Letters, 2014.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Stephen A. Steiner, III, Richard Li, and Brian L. Wardle. "Circumventing the Mechanochemical Origins of Strength Loss in the Synthesis of Hierarchical Carbon Fibers" ACS Applied Materials & Interfaces, 2013.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Daniel Handlin, Itai Y. Stein, Roberto Guzman de Villoria, et al. "Three-dimensional elastic constitutive relations of aligned carbon nanotube architectures" Journal of Applied Physics, 2013.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Mehdi Ghaffaria, Suppanat Kosolwattana, Yue Zhoub, et al. "Hybrid supercapacitor materials frompoly(3,4-ethylenedioxythiophene) conformally coated aligned Carbon nanotubes" Electrochimica Acta, 2013.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A. T. Sepúlveda, R. Guzman de Villoria, J. C. Viana, A. J. Pontes, B. L. Wardle and L. A. Rocha. "Full elastic constitutive relation of non-isotropic aligned-CNT/PDMS flexible nanocomposites" Nanoscale, 2013.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Itai Y. Stein and Brian L. Wardle. "Coordination number model to quantify packing morphology of aligned nanowire arrays" Physical Chemistry Chemical Physics, 2013.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Robert R. Mitchell, Namiko Yamamoto, Hülya Cebeci, Brian L. Wardle, Carl V. Thompson. "A technique for spatially-resolved contact resistance-free electrical conductivity measurements of aligned-carbon…" Composites Science and Technology, 2013.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. A.T. Sepúlveda, R. Guzmán de Villoria, J.C. Vianaa, A.J. Pontesa, B.L. Wardle and L.A. Rocha. "Flexible Pressure Sensors: Modeling and Experimental Characterization" Procedia Engineering, 2012.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Fachin, F., Nikles, S.A., and B.L. Wardle. "Mechanics of Out-of-Plane MEMS via Postbuckling: Model-Experiment Demonstration Using CMOS" Journal of Microelectromechanical Systems, 2012.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Chen, G.D., Fachin, F., Colombini, E., Wardle, B.L., and M. Toner. "Nanoporous Micro-element Arrays for Particle Interception in Microfluidic Cell Separation" Lab on a Chip, 2012.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Lachman, N., Wiesel, E., Guzmán de Villoria, R., Wardle, B.L., and H. D. Wagner. "Interfacial Load Transfer in Carbon Nanotube/Ceramic Microfiber Hybrid Composites" Composites Science and Technology, 2012.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Liu, Y., Zhao, R., Ghaffari, et al. "Equivalent Circuit Modeling of Ionomer and Ionic Polymer Conductive Network Composite Actuators Containing Ionic Liquids" Sensors and Actuators A, 2012.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Kim, M., Hong, S., Miller, D.J., Dugundji, J., and B.L. Wardle. "Size Effect of Flexible Proof Mass on the Mechanical Behavior of Micron-scale Cantilevers for Energy Harvesting Applications" Applied Physics Letters, 2011.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Fachin, F., Chen, G.D., M. Toner, and B.L. Wardle. "Integration of Bulk Nanoporous Elements in Microfluidic Devices with Application to Biomedical Diagnostics" Journal of Microelectromechanical Systems, 2011.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Roberto Guzmán de Villoria, A. John Hart, and Brian L. Wardle. "Continuous High-Yield Production of Vertically Aligned Carbon Nanotubes on 2D and 3D Substrates" ACS Nano, 2011.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Fachin, F., Nikles, S.A., Dugundji, J., and B.L. Wardle. "Analytical Extraction of Residual Stresses and Gradients in MEMS Structures with Application to CMOS Layered Materials" Journal of Micromechanics and Microengineering, 2011.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Amy M. Marconnet, Namiko Yamamoto, Matthew A. Panzer, Brian L.Wardle, Kenneth E. Goodson. "Thermal Conduction in Aligned Carbon Nanotube Polymer Nanocomposites with High Packing Density" ACS Nano, 2011.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
+
+1. Grace D. Chen, Fabio Fachin, Marta Fernandez-Suarez, Brian L. Wardle, Mehmet Toner. "Nanoporous Elements in Microfluidics for Multiscale Manipulation of Bioparticles" Small, 2011.
+
+    게시 페이지: <https://necstlab.mit.edu/publications>
 
 ## MIT — Christopher Wiernicki
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 실무 교수(Professor of the Practice)로 MIT 프로필에 논문·연구실·CV 링크가 없고, 검색으로도 공식 논문 목록을 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/profcjw@mit.edu>
 
@@ -2380,9 +2782,9 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·ILP 프로필·Olin College 소개 페이지 모두 논문 목록이 없고 연구실 사이트도 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/xbarrett@mit.edu>
 
@@ -2698,25 +3100,537 @@
 
 ## MIT — Kaitlyn Becker
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Fabrication-Integrated Design Lab (FIDL) · 논문·원고 18건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 18건을 옮김(화면 문구 기준, 사람 검수 전). Becker 교수 본인 사이트(MIT MechE, FIDL 운영 명시)의 Publications 페이지에서 18건 수집. 읽기 도구 제한으로 저자는 '제1저자 et al.' 형태로 줄여 기록했고, 제목·학술지·연도는 페이지 표기 그대로임(2022년 이후 목록은 갱신 안 됨, Google Scholar 링크만 있음).
+
+출처: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
 
 출처: <https://meche.mit.edu/people/faculty/kait@mit.edu>
 
+1. Becker KP et al., "Active entanglement enables stochastic, topological grasping," PNAS, 2022
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Dudte LH et al., "An additive framework for kirigami design," arXiv, 2022
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Poccard-Saudart J et al., "Controlling Soft Fluidic Actuators Using Soft DEA-Based Valves," IEEE RA-L, 2022
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Bell MA et al., "Injection molding for soft robots," Advanced Materials Technologies, 2022
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Xu S et al., "A dynamic electrically-driven soft valve for control of soft hydraulic actuators," PNAS, 2021
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Becker KP et al., "Soft actuator arrays: mechanically programmable dip molding of high aspect ratio soft actuator arrays," Advanced Functional Materials, 2020
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Bartlett NW et al., "A fluidic demultiplexer for controlling large arrays of soft actuators," Soft Matter, 2020
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Phillips BT et al., "The RAD sampler: rotary-actuated folding polyhedrons for midwater investigation of delicate marine organisms," Ocean Sciences Meeting, 2020
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Galloway KC et al., "Soft robotic actuators and grippers," US Patent 10,780,591, 2020
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Phillips BT et al., "A Dexterous, Glove-Based Teleoperable Low-Power Soft Robotic Arm for Delicate Deep-Sea Biological Exploration," Scientific Reports, 2018
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Teeple CB et al., "Soft curvature and contact force sensors for deep-sea grasping via soft optical waveguides," IROS, 2018
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Vogt DM et al., "Shipboard design and fabrication of custom 3D-printed soft robotic manipulators for the investigation of delicate deep-sea organisms," PLoS One, 2018
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Kurumaya S et al., "A Modular Soft Robotic Wrist for Underwater Manipulation," Soft Robotics Journal, 2018
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Ern Teoh Z et al., "Rotary-actuated folding polyhedrons for midwater investigation of delicate marine organisms," Science Robotics, 2018
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Shneidman AV et al., "All-polymer integrated optical resonators by roll-to-roll nanoimprint lithography," ACS Photonics, 2018
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Becker KP et al., "Tunable Friction through Constrained Inflation of an Elastomeric Membrane," ICRA, 2017
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Galloway KC et al., "Soft Robotic Grippers for Biological Sampling on Deep Reefs," Soft Robotics Journal, 2016
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
+1. Felton SM et al., "Self-Folding with Shape Memory Composites at the Millimeter Scale," J. Micromechanics and Microengineering, 2015
+
+    게시 페이지: <https://kaitlyn-becker-ta3g.squarespace.com/new-page>
+
 ## MIT — Michael Richard Benjamin
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Marine Autonomy Lab (Pavlab) · 논문·원고 109건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 109건을 옮김(화면 문구 기준, 사람 검수 전). Benjamin 본인 페이지에 Marine Autonomy Lab(Pavlab) 책임자로 명시되어 있고, 그 연구실 Publications 페이지에서 111건(학위논문·기술보고서 포함) 수집. 읽기 도구 제한으로 일부 긴 제목은 '...'로 잘렸고 학술지명은 약어로 기록됨.
+
+출처: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
 
 출처: <http://oceanai.mit.edu/mikerb/>
 
 출처: <https://meche.mit.edu/people/faculty/mikerb@mit.edu>
+
+1. Filip Traasdahl Stromstad, Michael R. Benjamin; "Decentralized Declustering of Multiple Underactuated Autonomous Surface Vehicles: Managing Robot Swarms in the Field"; IEEE/RSJ IROS; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Filip Traasdahl Stromstad; "Decentralized Declustering of Multiple Underactuated Autonomous Surface Vehicles"; MIT thesis; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Steve Carter Feujo Nomeny; "Deploying Fixed-Wing Unmanned Aerial Vehicles for Rapid Detection and Management of Wildfires Implemented with..."; NTNU/MIT thesis; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Tyler Paine; "Census-based Population Autonomy for Marine Robots: Theory and Experiments"; MIT thesis; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Ching-Tang Hung, Michael J. Sacarny, Adrian Jordaan, Michael R. Benjamin, Michael Triantafyllou, Chi-Fang Chen; "Detection efficiency of fish tracking by autonomous sailboat while underway"; Animal Biotelemetry; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Raymond Turrisi, Daniel A. Duecker, John Morrison, Fabian Steinmetz, Michael Benjamin; "ASV-Aided AUV Navigation: A Field Study on Nonlinear Estimation for Localization of Low-Cost, Scalable Systems"; IEEE/RSJ IROS; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Haojing Huang, Raymond Turrisi, Ryan Leonard, Michael Benjamin; "Characterizing Mathematically Parameterized Toroidal Propellers for AUV Applications"; IEEE/OES OCEANS; 2025
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Raymond Turrisi, Haojing Huang, Filip Stromstad, John Morrison, Alan Papalia, John Leonard, Michael Benjamin; "The Spurdog AUV: A Field Configurable and Optionally A-Sized Low-Cost AUV"; IEEE/OES AUV Symposium; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Tyler Paine, Michael Benjamin; "A Model for Multi-Agent Autonomy That Uses Opinion Dynamics and Multi-Objective Behavior Optimization"; ICRA; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas Rober, Karan Mahesh, Tyler M. Paine, Max L. Greene, Steven Lee, Sildomar T. Monteiro, Michael R, Benjamin, Jonathan P. How; "Online Data-Driven Safety Certification for Systems Subject to Unknown Disturbances"; ICRA; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Jordan Beason, Michael Novitzky, John Kliem, Tyler Errico, Zachary Serlin, Kevin Becker, Tyler Paine, Michael Benjamin, Prithviraj Dasgupta, Peter Crowley, Charles O'Donnell, John James; "Evaluating Collaborative Autonomy in Opposed Environments using Maritime Capture-the-Flag Competitions"; Not listed; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Tyler M. Paine, Anastasia Bizyaeva, Michael R. Benjamin; "Adaptive bias for dissensus in nonlinear opinion dynamics with application to evolutionary division of labor games"; IEEE CDC; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Karan Mahesh, Tyler M. Paine, Max L. Greene, Nicholas Rober, Steven Lee, Sildomar T. Monteiro, Anuradha Annaswamy, Michael R. Benjamin, Jonathan P. How; "Safe Autonomy for Uncrewed Surface Vehicles Using Adaptive Control and Reachability Analysis"; IEEE Trans. Control Systems Technology; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Jason Webb; "Using Multiple Objective Optimization for Autonomous Sailing Vessels"; MIT thesis; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kevin Becker; "Development of a Distributed Simulation Cluster for MOOS-IvP"; MIT thesis; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Filip Traasdahl Stromstad, Michael R. Benjamin; "An Adaptive Observer for an Underactuated Unmanned Surface Vessel"; OCEANS 2024 Halifax; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Blake Ian Barry Cole; "Wingsail Design Methodology and Performance Evaluation Metrics for Autonomous Sailing"; MIT thesis; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Tyler Paine, EeShan Bhatt; "Geometric Stochastic Ray Propagation Using the Special Euclidean Group"; JASA Express Letters; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Raymond Turrisi, Michael Benjamin; "Decentralized Linear Convoying for Underactuated Surface Craft with Partial State Coupling"; IEEE/RSJ IROS; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Raymond Turrisi, Michael R. Benjamin; "A Feature-Rich and Modular Aft Section for Autonomous Underwater Vehicles: The Trident Series of Tailcones"; OCEANS 2024; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Mikala Molina; "Methods for Testing COLREGS Compliance in AutonomousSurface Vehicles"; MIT thesis; 2024
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nikolai Gershfeld, Tyler Paine, Michael Benjamin; "Adaptive and Collaborative Bathymetric Channel-Finding Approach for Multiple Autonomous Marine Vehicles"; IEEE RA-L; 2023
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Shailesh Nirgudkar, Michael DeFilippo, Michael Sacarny, Michael Benjamin, Paul Robinette; "MassMIND: Massachusetts Maritime INfrared Dataset"; IJRR; 2023
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Supun Randeni, Michael Sacarny, Michael Benjamin, Michael Triantafyllou; "Perseus AUV: Towards Linear Convoying of Agile A-Sized AUVs Through Acoustic Track-and-Trail"; IEEE/RSJ IROS; 2023
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Tyler Paine, Michael Benjamin; "An Ensemble of Online Estimation Methods for One Degree-of-freedom models of Unmanned Surface Vehicles; Applied Theory and..."; IROS; 2023
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Emily M. Mellin, Michael Sacarny, Skyler Cheung, Michael Benjamin, Michael Triantafyllou; "Bioinspired morphing fins to provide optimal maneuverability, stability, and response to turbulence in rigid hull AUVs"; Bioinspiration & Biomimetics; 2022
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nikolai Gershfeld; "Adaptive Collaborative Channel Finding Approaches for Autonomous Marine Vehicles"; MIT thesis; 2022
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas Craig Evans; "A Practical Search with Voronoi Distributed Autonomous Marine Swarms"; MIT thesis; 2022
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Toby Schneider, EeShan Bhatt, Oscar A. Víquez, Henrik Schmidt; "A high-resolution AUV navigation framework with integrated communication and tracking for under-ice deployments"; J. Field Robotics; 2022
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Michael Sacarny, Michael Benjamin, Michael Triantafyllou; "Morpheus: An A-sized AUV with morphing fins and algorithms for agile maneuvering"; Not listed; 2022
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kristen Railey Kita, Supun Randeni, Dino DiBiaso, Henrik Schmidt; "Passive acoustic tracking of an unmanned underwater vehicle using bearing-Doppler-speed measurements"; JASA; 2022
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Toby Schneider, Supun Randeni, Henrik Schmidt; "Fast, Cheap and Good: Development of a high performance communications and navigation system for High Latitude AUV deployments..."; Antarctic and Southern Ocean Forum; 2021
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Blake Cole, Michael Benjamin, Supun Randeni; "AIS-Based Collision Avoidance in MOOS-IvP using a Geodetic Unscented Kalman Filter"; OCEANS 2021; 2021
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Conlan Cesar, Benjamin Whetton, Michael DeFilippo, Michael Benjamin, Michael Sacarny, Scott Reed, Andrea Munafo; "Coordinating Multiple Autonomies to Improve Mission Performance"; OCEANS 2021; 2021
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael DeFilippo, Michael Sacarny, Paul Robinette; "RoboWhaler: A Robotic Vessel for Marine Autonomy and Dataset Collection"; OCEANS 2021; 2021
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Benjamin, Tyler Paine, Supun Randeni; "Autonomy Algorithms for Stable Dynamic Linear Convoying of Autonomous Marine Vehicles"; OCEANS 2021; 2021
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Emily Mellin, Michael Sacarny, Skyler Cheung, Michael Benjamin, Michael Triantafyllou; "Bioinspired Dorsal Fins to Provide Optimal Maneuverability, Stability, and Response to Turbulence in Rigid Hull AUVs"; Submitted and under review; 2021
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Toby Schneider, Henrik Schmidt; "Construction of a high-resolution under-ice AUV navigation framework using a multidisciplinary virtual environment"; IEEE/OES AUV Symposium; 2020
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Toby Schneider, Henrik Schmidt, Supun Randeni; "Self-Adapting Under-Ice Integrated Communications and Navigation Network"; UComms; 2020
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Erin Fischell, Henrik Schmidt; "An AUV dynamic model, based on the conservation of energy, for underwater navigation aiding"; IEEE JOE (under review); 2020
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Caileigh Fitzgerald, Paul Robinette, Michael R. Benjamin, Henrik Schmidt; "Updated: Virtual Reality for Immersive Simulated Experiments of Human-Robot Interactions in the Marine Environment"; ACM/IEEE HRI workshop; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle Woerner, Michael R. Benjamin, Michael Novitzky, John J. Leonard; "Quantifying Protocol Evaluation for Autonomous Collision Avoidance"; Autonomous Robots; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael DeFilippo, Paul Robinette, Michael Sacarny, Michael R Benjamin; "The Remote Explorer IV: An Autonomous Vessel for Oceanographic Research"; OCEANS 2019; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Sacarny, Michael DeFilippo, Michael Novitzky, Michael R. Benjamin; "Marine Perception Datasets: a Work in Progress"; ICRA workshop; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Novitzky, Michael R. Benjamin, Caileigh Fitzgerald, Henrik Schmidt; "Exploring Human-Robot Trust During Teaming in a Real-World Testbed"; ACM/IEEE HRI Companion; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Paul Robinette, Caileigh Fitzgerald, Hugh R. R Dougherty, Michael Benjamin, Henrik Schmidt; "Issues and Mitigation Strategies for Deploying Human-Robot Experiments on the Water for Competitive Games..."; ACM/IEEE HRI workshop; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Sacarny, Michael DeFilippo, Michael Novitzky, Michael R. Benjamin; "Dealing With the Novelty of Robots: observations of Interactions with an Autonomous Surface Vessel on a..."; ACM/IEEE HRI workshop; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Paul Robinette, Michael R. Benjamin, Caileigh Fitzgerald, Henrik Schmidt; "Aquaticus: Publicly Available Datasets from a Marine Human-Robot Teaming Testbed"; ACM/IEEE HRI Companion; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Sacarny, Michael Novitzky, Michael R. Benjamin, Michael DeFilippo; "Robot Vessels Versus Centuries of Maritime Tradition: How Should Robots React to Authorities and Emergencies on the Water?"; ACM/IEEE HRI workshop; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin, Michael Defilippo, Paul Robinette, Michael Novitzky; "Obstacle Avoidance Using Multi-Objective Optimization and a Dynamic Obstacle Manager"; IEEE JOE; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Sacarny, Michael DeFilippo, Michael Novitzky, Michael R. Benjamin; "Sensor Evaluation for Autonomous Surface Vehicles in Inland Waterways"; OCEANS 2019; 2019
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Adam Michael Campbell; "Enabling Tactical Autonomy for Unmanned Surface Vehicles in Defensive Swarm Engagements"; MIT thesis; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Paul Robinette, Michael R. Benjamin, Danielle K. Gleason, Caileigh Fitzgerald, Henrik Schmidt; "Late Breaking Report: Preliminary Interactions of Human-Robot Trust, Cognitive Load, and Robot Intellig ence Levels..."; HRI; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Arjun Gupta, Michael Novitzky, Michael R. Benjamin; "Learning Autonomous Marine Behaviors in MOOS-IvP"; OCEANS 2018; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Randeni P, Supun A. T, Rypkema, Nicholas R, Fischell, Erin M, Forrest, Alexander L, Benjamin, Michael R, Schmidt, Henrik; "Implementation of a Hydrodynamic Model-Based Navigation System for a Low-Cost AUV Fleet"; IEEE/OES AUV Workshop; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Supun Randeni, Nicholas R. Rypkema, Erin M. Fischell, Alexander L. Forrest, Michael R. Benjamin, Henrik Schmidt; "Implementation of a Hydrodynamic Model-Based Navigation System for a Low-Cost AUV Fleet"; IEEE OES AUV Symposium; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Erin Fischell, Henrik Schmidt; "Relative Navigation for Command and Control of Multiple Low-Cost Autonomous Underwater Vehicles"; JASA; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle L. Woerner, Michael R. Benjamin; "Real-time Automated Evaluation of COLREGS-Constrained Interactions Between Autonomous Surface Vessels and Human Operated..."; OCEANS 2018; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; "Closed-Loop Single-Beacon Passive Acoustic Navigation for Low-Cost Autonomous Underwater Vehicles"; IEEE/RSJ IROS; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Michael R. Benjamin, Paul Robinette, Hugh R. Dougherty, Caileigh Fitzgerald, Henrik Schmidt; "Virtual Reality for Immersive Simulated Experiments of Human-Robot Interactions in the Marine Environment"; HRI 2018 workshop; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Novitzky, Michael R. Benjamin; "Longitudinal Interactions Between Human and Robot Teammates in a Marine Environment"; HRI 2018 workshop; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Paul Robinette, Michael R. Benjamin, Danielle K. Gleason, Caileigh Fitzgerald, Henrik Schmidt; "Preliminary Interactions of Human-Robot Trust, Cognitive Load, and Robot Intelligence Levels in a Competitive Game"; HRI Companion; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin; "Capturing Velocity Function Plateaus for Efficient Marine Vehicle Collision Avoidance Calculations"; OCEANS 2018; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Henrik Schmidt; "Formation Control of a Drifting Group of Marine Robotic Vehicles"; Springer; 2018
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Paul Robinette, Michael Novitzky, Michael R. Benjamin; "Trusting a Robot as a User Versus as a Teammate"; RSS 2017 workshop; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Paul Robinette, Danielle Gleason, Michael R. Benjamin; "A Platform for Studying Human-Machine Teaming on the Water with Physiological Sensors"; RSS 2017 workshop; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin; "{Fast-CPA}: A Layered Caching Algorithm for Rapid Closest Point of Approach Calculations in Marine Collision Avoidance"; OCEANS 2017; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle L. Woerner, Michael R. Benjamin, Henrik Schmidt; "Collaborative Autonomous Multi-vessel Detection, Bounding, and Containment for Maritime Environmental Disasters"; OCEANS 2017; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin; "The Interval Programming Model Solution Algorithm Experimentation Tools and Results"; MIT CSAIL TR-2017-013; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin; "Autonomous COLREGS Modes and Velocity Functions"; MIT CSAIL TR-2017-009; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle L. Woerner, Michael Novitzky, Michael R. Benjamin, John J. Leonard; "Legibility and Predictability of Protocol-Constrained Motion: Evaluating Human-Robot Ship Interactions Under..."; RSS 2017 workshop; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Joseph W. Leavitt; "Intent-Aware Collision Avoidance for Autonomous Marine Vehicles"; MIT thesis; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; "One-Way Travel-Time Inverted Ultra-Short Baseline Localization for Low-Cost Autonomous Underwater Vehicles"; ICRA; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; "Autonomous Underwater Vehicle Self-Localization Using a Tetrahedral Array and Passive Acoustics"; JASA; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Oscar A. Viquez; "Deployment of a passive acoustic detection for reactive collision avoidance in autonomous underwater vehicles"; MIT thesis; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Paul Robinette, Danielle K. Gleason, Michael R. Benjamin; "A Platform for Studying Human-Machine Teaming on the Water with Physiological Sensors"; RSS 2017 workshop; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Erin M. Fischell, Henrik Schmidt; "Supervised Machine Learning for Estimation of Target Aspect Angle From Bistatic Acoustic Scattering"; IEEE JOE; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Mary Beth O'Leary; "Unlocking Marine Mysteries with Artificial Intelligence"; MIT Mechanical Engineering News; 2017
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle L. Woerner; "Multi-Contact Protocol-Constrained Collision Avoidance for Autonomous Marine Vehicles"; MIT thesis; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Erin M. Fischell, Henrik Schmidt; "AUV Behaviors for Collection of Bistatic and Multistatic Acoustic Scattering Data from Seabed Targets"; ICRA; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Arthur Anderson, Erin Fischell, Thom Howe, Tom Miller, Arturo Parrales-Salinas, Nick Rypkema, David Barrett, Michael Benjamin, Alex Brennen, Michael DeFillipo, John J. Leonard, Liam Paull, Henrik Schmidt, Nick Wang, Alon Yaari; "An Overview of MIT-Olin's Approach in the AUVSI RobotX Competition"; Springer; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Henrik Schmidt, Michael R. Benjamin, Stephanie M. Petillo, Raymond Lum; "Nested Autonomy for Distributed Ocean Sensing"; Springer Handbook of Ocean Engineering; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Novitzky, Hugh Dougherty, Michael Benjamin; "A Human-Robot Speech Interface for an Autonomous Marine Teammate"; Springer; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Erin M. Fischell, Henrik Schmidt; "Relative Acoustic Navigation for Sensing with Low-Cost AUVs"; ICRA Workshop; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas R. Rypkema, Henrik Schmidt; "Formation Control of a Drifting Group of Marine Robotic Vehicles"; DARS; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Oscar A. Viquez, Erin M. Fischell, Nicholas R. Rypkema, Henrik Schmidt; "Design of a General Autonomy Payload for Low-Cost AUV"; IEEE/OES AUV; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Erin M. Fischell, Nicholas R. Rypkema, Henrik Schmidt; "Relative Acoustic Navigation for Sensing with Low-Cost AUVs"; ICRA Workshop; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Henrik Schmidt, Toby Schneider; "Acoustic Communication and Navigation in the New Arctic - A Model Case for Environmental Adaptation"; UComms; 2016
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle L. Woerner, Michael R. Benjamin; "Autonomous Collision Avoidance Tradespace Analysis for High-Speed Vessels"; Fast Sea Transportation Conference; 2015
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Erin M. Fischell, Henrik Schmidt; "Classification of Underwater Targets from Autonomous Underwater Vehicle Sampled Bistatic Acoustic Scattered Fields"; JASA; 2015
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Erin Marie Fischell; "Characterization of underwater target geometry from autonomous underwater vehicle sampling of bistatic acoustic scattered fields"; MIT thesis; 2015
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Nicholas Rahardiyan Rypkema; "Distributed Autonomy and Formation Control of a Drifting Swarm of Autonomous Underwater Vehicles"; MIT/WHOI thesis; 2015
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Jacob Gerlach; "Autonomous Data Collection Techniques for Approximating Marine Vehicle Kinematics"; MIT thesis; 2015
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Erin M. Fischell, Henrik Schmidt; "Autonomous Assessment of Seabed Ripple Geometry from Bistatic Acoustic Scattering Data"; SAS Conference; 2015
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle Woerner, Michael Benjamin; "Safety and Efficiency Analysis of Autonomous Collision Avoidance Using Multi-objective Optimization with Interval Programming"; Naval Engineers Journal; 2014
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Kyle Woerner; "COLREGS-Compliant Autonomous Collision Avoidance Using Multi-Objective Optimization with Interval Programming"; MIT thesis; 2014
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Andrew J. Privette; "Autonomous Adaptation and Collaboration of Unmanned Vehicles for Tracking Submerged Contacts"; MIT thesis; 2012
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin, Henrik Schmidt, Paul M. Newman, John J. Leonard; "Unmanned Marine Vehicle Autonomy with MOOS-IvP"; Springer; 2012
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael R. Benjamin, Henrik Schmidt, Paul M. Newman, John J. Leonard; "Nested Autonomy for Unmanned Marine Vehicles with MOOS-IvP"; J. Field Robotics; 2010
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Andrew J. Poulsen, Donald P. Eickstedt, Henrik Schmidt; "Stabilized target bearing estimation and tracking for AUVs with towed hydrophone arrays"; US Navy J. Underwater Acoustics; 2009
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Andrew Shafer, Michael Benjamin, John Leonard; "Autonomous Cooperation of Heterogeneous Platforms for Sea-Based Search Tasks"; OCEANS 2008; 2008
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Benjamin, David Battle, Don Eickstedt, Henrik Schmidt, Arjuna Balasuriya; "Autonomous Control of an Autonomous Underwater Vehicle Towing a Vector Sensor Array"; ICRA; 2007
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Don Eickstedt, Michael Benjamin, Ding Wang, Henrik Schmidt, Joseph Curcio; "Behavior Based Adaptive Control for Autonomous Oceanographic Sampling"; ICRA; 2007
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Benjamin, Joe Curcio, John Leonard, Paul Newman; "Navigation of Unmanned Marine Vehicles in Accordance with the Rules of the Road"; ICRA; 2006
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Donald P. Eickstedt, Michael R. Benjamin; "Cooperative Target Tracking in a Distributed Autonomous Sensor Network"; OCEANS 2006; 2006
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Donald P. Eickstedt, Michael R. Benjamin, Jack P. Iannello, Henrik Schmidt, John J. Leonard; "Adaptive Tracking of Underwater Targets with Autonomous Sensor Networks"; J. Underwater Acoustics; 2006
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Donald P. Eickstedt, Michael R. Benjamin, Henrik Schmidt, John J. Leonard; "Adaptive Control of Heterogeneous Marine Sensor Platforms in an Autonomous Sensor Network"; IEEE/RSJ IROS; 2006
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Benjamin, Mathew Grund, Paul Newman; "Multi-objective Optimization of Sensor Quality with Efficient Marine Vehicle Task Execution"; ICRA; 2006
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
+
+1. Michael Benjamin, John Leonard, Joe Curcio, Paul Newman; "A Method for Protocol-Based Collision Avoidance between Autonomous Marine Vehicles"; J. Field Robotics; 2006
+
+    게시 페이지: <https://oceanai.mit.edu/pavlab/pmwiki/pmwiki.php?n=Papers.Pavlab>
 
 ## MIT — Irmgard Bischofberger
 
@@ -3012,9 +3926,9 @@
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 기계과·ILP·PSFC·HyTEC 프로필 모두 논문 항목이 비어 있거나 없어 공식 논문 목록을 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/BRISSON@MIT.EDU>
 
@@ -4089,23 +5003,49 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Tonio Buonassisi
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Accelerated Materials Lab for Sustainability (AMLS) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·학과 게시 CV·ILP 프로필 모두 논문 목록이 없고(CV는 Google Scholar만 안내), 연구실(AMLS) 사이트 링크도 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/buonassi@mit.edu>
 
 ## MIT — Jacopo Buongiorno
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Center for Advanced Nuclear Energy Systems (CANES) (director) · 논문·원고 6건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 6건을 옮김(화면 문구 기준, 사람 검수 전). MIT 원자력공학과(NSE) 프로필에 수상 논문 7건만 실려 있어 그중 제목·저자가 있는 6건을 기록(1건은 학회명만 있음). 전체 목록(110편 이상)은 공식 사이트에 없음; 저자는 성만 표기된 형태로 읽힘.
+
+출처: <https://nse.mit.edu/?p=2164>
 
 출처: <https://meche.mit.edu/people/faculty/jacopo@mit.edu>
+
+1. Germonpré, Buongiorno, Shirvan, Lee, Macdonald; "An economic analysis of the use of nuclear microreactors in hydrogen production"; ICAPP 2023 (Best Paper); 2023
+
+    게시 페이지: <https://nse.mit.edu/?p=2164>
+
+1. Gateau, Todreas, Buongiorno; "Consequence-based security for microreactors"; ICAPP 2023 (Best Paper); 2023
+
+    게시 페이지: <https://nse.mit.edu/?p=2164>
+
+1. Fakhry, Buongiorno, Rhyne, Cross, Roege, Landrey; "A Central Facility Concept for Nuclear Microreactor Maintenance and Fuel Cycle Management"; ICAPP 2023 (Best Paper); 2023
+
+    게시 페이지: <https://nse.mit.edu/?p=2164>
+
+1. Rahman, Wang, Saccone, Bucci, Buongiorno; "Mechanistic prediction of wickability and CHF enhancement in micro- and nano-engineered surface"; NURETH-17 (Best Paper); 2017
+
+    게시 페이지: <https://nse.mit.edu/?p=2164>
+
+1. DeWitt, McKrell, Buongiorno, Hu, Park; "Experimental Study of Critical Heat Flux with Alumina-water Nanofluids in Downward-Facing Channels for In-Vessel Retention Applications"; NUTHOS-9 (Best Paper); 2012
+
+    게시 페이지: <https://nse.mit.edu/?p=2164>
+
+1. Buongiorno, Todreas, Kazimi; "Void Fraction Prediction for the Pb-Bi/Water Direct Contact Nuclear Reactor"; ICONE-8 (Best Technical Paper); 2000
+
+    게시 페이지: <https://nse.mit.edu/?p=2164>
 
 ## MIT — Gang Chen
 
@@ -4501,13 +5441,295 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Fotini Christia
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 70건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 70건을 옮김(화면 문구 기준, 사람 검수 전). MIT 정치학과/IDSS 소속 Christia 교수 본인 사이트 Research 페이지에서 저서·논문·칼럼 등 70건 수집(기계과 명부에 올라 있으나 주 소속은 정치학·IDSS). 읽기 도구 특성상 일부 긴 저자 목록은 축약되었고, 연도 미표기 항목은 year 없음.
+
+출처: <https://fotini.mit.edu/research/>
 
 출처: <https://meche.mit.edu/people/faculty/cfotini@mit.edu>
+
+1. Fotini Christia, Graeme Blair, Jeremy Weinstein (eds.); "Crime, Insecurity, and Community Policing: Experiments on Building Trust"; Cambridge University Press; 2024
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Alliance Formation in Civil Wars"; Cambridge University Press; 2012
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Andrew Beath, Fotini Christia, Ruben Enikolopov; "Can development programs counter insurgencies? Evidence from a field experiment in Afghanistan"; American Economic Journal: Applied Economics, 17(3): 80–116; 2025
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Tugba Bozcaga, Fotini Christia; "Imams and Patrons: Service Provision by Islamist Non-State Actors"; Journal of Conflict Resolution; 2025
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Erin Walk, Elizabeth Parker-Magyar, Kiran Garimella, Ahmet Akbiyik, Fotini Christia; "Social Media Narratives Across Platforms in Conflict: Evidence from Syria"; The Journal of Politics, 87:2, 449–463; 2025
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Paolo Bertolotti, Aidan Milliff, Fotini Christia, Ali Jadbabaie; "Estimating the Impact of Drone Strikes on Civilians Using Call Detail Records"; British Journal of Political Science; 2025
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Jessy Xinyi Han, Andrew Cesare Miller, S. Craig Watkins, Christopher Winship, Fotini Christia, Devavrat Shah; Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES); 2024
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Horacio Larreguy, Manuel Quintero, Elizabeth Parker-Magyar, Fotini Christia; "Empowering women facing gender-based violence amid COVID-19 through media campaigns"; Nature Human Behaviour; 2023
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Erin Walk, Kiran Garimella, Fotini Christia; "Displacement and Return in the Internet Era: How Social Media Captures Migration Decisions in Northern Syria"; World Development, Vol. 168; 2023
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Hammaad Adam, Emily Alsentzer, Aparna Balagopalan, Marzyeh Ghassemi, Fotini Christia; "Mitigating the Impact of Biased Artificial Intelligence in Emergency Decision-Making"; Communications Medicine; 2022
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Elizabeth Dekeyser, Dean Knox, Fotini Christia; "Evidence on the nature of sectarian animosity from a geographically representative survey of Iraqi and Iranian Shia pilgrims."; Nature Human Behavior, 6(9): 1226–1233; 2022
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Graeme Blair, Jeremy Weinstein, Eric Arias, et al.; "Community Policing Does not Build Trust in Police or Reduce Crime in the Global South"; Science, 374, 1098; 2021
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Michael Curry, Constantinos Daskalakis, Erik Demaine, John P. Dickerson, Mohammad Taghi Hajiaghayi, Adam Hesterberg, Marina Knittel, Aidan Milliff, Fotini Christia; "Scalable Equilibrium Computation in Multi-agent Influence Games on Networks"; Proceedings of the 35th AAAI Conference on Artificial Intelligence (AAAI-21); 2021
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Peter Krause and Ora Szekely (eds.); "COVID-19 and Fieldwork: Challenges and Solutions"; PS: Political Science and Politics, 54(2): 264–269
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Michael Freedman, Spyros Zoumpoulis, Leon Yao, Ali Jadbabaei, Fotini Christia; "The Effect of Drone Strikes on Civilian Communication: Evidence from Yemen"; Political Science Research and Methods, 1–9
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Paolo Bertolotti, Ali Jadbabaei, Fotini Christia; "Tests for Network Cascades via Branching Processes"; IEEE Transactions on Network Science and Engineering, 7(4): 2693–2701; 2020
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Elissa Berwick; "State Capacity Redux: Integrating Classical and Experimental Contributions to an Enduring Debate"; Annual Review of Political Science, Vol. 21; 2018
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Andrew Beath, Ruben Enikolopov; "Direct Democracy and Resource Allocation: Experimental Evidence from Afghanistan"; Journal of Development Economics, 124, 199–213
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Andrew Beath, Georgy Egorov, Ruben Enikolopov; "Electoral Rules and Political Selection: Theory and Evidence from a Field Experiment in Afghanistan"; Review of Economic Studies, 83(3), 932–968
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Andrew Beath, Ruben Enikolopov; "Empowering Women through Development Aid: Evidence from a Field Experiment in Afghanistan"; American Political Science Review, 107(3): 540–557
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Marc Alexander, Fotini Christia; "Context Modularity of Human Altruism"; Science, 334(6061): 1392–1394
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Following the Money: Muslim versus Muslim in Bosnia's Civil War"; Comparative Politics, 40(4): 461–480
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Aidan Milliff; "Who Flees? A Big-Data Approach to the Determinants of Forced Migration"; Revise and Resubmit at Nature Communications
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Andrew Beath, Ruben Enikolopov; "Do Elected Councils Improve Governance? Experimental Evidence on Local Institutions in Afghanistan"; Under Review
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Timur Abbiasov, Jessy (Xinyi) Han, Fabio Duarte, Paolo Santi, Carlo Ratti; "The Effects of Body-Worn Cameras on Racial Disparities in Police-Caused Fatalities"; Under Review
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Timur Abbiasov, Jessy Xinyi Han, Fabio Duarte, Paolo Santi, Carlo Ratti, Fotini Christia; "Nationwide Effects of Body-Worn Cameras on Police Behavior, Safety, and Racial Disparities"; Under Review
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Umutcan Ay, Fotini Christia; "Virtual Reality Embodiment Experiences Reduce Transgender Prejudice"; Under Review
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Umutcan Ay, Stelios Michalopouls, Elias Papaioannou, Fotini Christia; "Art Extraction from Africa: Evidence from Museum Records"
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Dean Knox, Jaffar Al-Rikabi; "Networks of Sectarianism: Experimental Evidence on Access to Services in Baghdad."
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Michael Curry, Aidan Millif, Adam Hesterberg, Constantinos Daskalakis, Erik Demaine, John Dickerson, Mohammadtaghi Hajiaghayi, Fotini Christia; "Training Py Torch-Big Graph Embeddings on a Large Real World CDR Graph."
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Elizabeth Dekeyser, Dean Knox, Fotini Christia; "Piety and Religious Communalism among Shiites in Iraq and Iran,"; The Oxford Handbook of Politics in Muslim Societies, eds. Melani Cammett and Pauline Jones; Oxford University Press; 2020
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Navigating Data Collection in War Zones,"; Stories from the Field: A Guide to Navigating Fieldwork in Political Science, eds. Peter Krause and Ora Szekely; Columbia University Press; 2020
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Tugba Bozcaga, Constantinos Daskalakis, Elizabeth Harwood, Christos Papadimitriou, Fotini Christia; "Assessing Syrian Refugee Integration Using Call Detail Records from Turkey,"; Guide to Mobile Data Analytics in Refugee Scenarios, eds. Salah, Pentland, Lepri, Letouze, Vinck, de Montjoye and Dong; Springer; 2019
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Decentralization in Post-Conflict Settings: Assessing Community-Driven Development in the Wake of Violence,"; Decentralized Governance and Accountability, eds. Jonathan Rodden and Erik Wibbels; Cambridge University Press; 2019
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Saadia Gabriel, Jessy Han, Eric Liu, Isha Puri, Wonyoung So, Munzer Dahleh, Catherine D'Ignazio, Marzyeh Ghassemi, Peko Hosoi, Devavrat Shah, Fotini Christia; "Advancing Equality: Harnessing Generative AI to Combat Systemic Racism"
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Horacio Larreguy, Norhan Muhab, Elizabeth Parker-Magyar; "Violence Against Women amid COVID-19: The Effects of Social and Traditional Media Campaigns to Empower Women Pre-Analysis Plan"; AEA RCT Registry
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Review of The Historical Roots of Political Violence: Revolutionary Terrorism in Affluent Countries"; Perspectives on Politics, 18(2): 655–656; 2019
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Graeme Blair, Jeremy Weinstein, Fotini Christia; "Meta-Analysis Pre-Analysis Plan on Community Policing"; 2018
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Elizabeth Dekeyser, Dean Knox, Fotini Christia; "To Karbala: Surveying Religious Shi'a from Iran and Iraq"
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Erin York, Ruben Enikolopov; "Pre-Analysis Plan for an Impact Evaluation of USAID's 'Communities Thrive' Local Governance Program in the West Bank,"; 2018
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Erin York, Ruben Enikolopov; "Impact Evaluation Design for USAID's 'Communities Thrive' Local Governance Program in the West Bank,"; 2017
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Erin York, Ruben Enikolopov; "Baseline Report for USAID's 'Communities Thrive' Local Governance Program in the West Bank,"; 2017
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Andrew Beath, Ruben Enikolopov; "The National Solidarity Programme: Assessing the Effects of Community-Driven Development in Afghanistan"; International Peacekeeping, 22(4): 302–320
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Roundtable of Reviews for Paul Staniland's Networks of Rebellion: Explaining Insurgent Cohesion and Collapse"; H-Diplo; 2015
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Roundtable of Reviews for Alliance Formation in Civil Wars"; H-Diplo, 6(2); 2013
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Book Review of T. Barfield's Princeton University Press book: Afghanistan: A Cultural and Political History."; The Middle East Journal, 64(4): 650–651; 2010
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Symposium: Concepts that Hinder Understanding and What to Do About Them: Structuring Political Conflict: Ethnicity"; APSA-CP Newsletter, Vol. 20, No. 2, p. 13; 2009
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Houchang Chehabi; "The Art of State Persuasion: Iran's Post-Revolutionary Murals"; Persica, 22 (1–13); 2008
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Graeme Blair, Jeremy Weinstein, Fotini Christia; "Community Policing Is Not One Size Fits All,"; Foreign Policy; 2021
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Chappell Lawson; "Training the COVID-19 Cohort: Adapting and Preserving Social Science Research,"; SSRC Items: Insights from the Social Sciences; 2020
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Tehran Paints Over its AntiAmerican Murals,"; Foreign Policy; 2019
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Elizabeth Dekeyser, Dean Knox, Fotini Christia; "Even Conservative Iranians Want Closer Ties to the United States,"; Foreign Policy; 2019
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Tugba Bozcaga, Fotini Christia; "The Geography of Gulenism in Turkey,"; Foreign Policy; 2019
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Tugba Bozcaga, Fotini Christia; "Turkish Referendum Rallies in Europe Made Headlines. Did they Affect Election Results?"; Monkey Cage/The Washington Post; 2017
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Elizabeth Dekeyser, Dean Knox, Fotini Christia; "Shiites are Participating in the World's Largest Pilgrimage Today. Here is how they View the World,"; Monkey Cage/The Washington Post; 2016
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Elizabeth Dekeyser, Dean Knox, Fotini Christia; "Mapping Shiite Opinion: Insights from the Arba'een Pilgrimage,"; Foreign Affairs; 2016
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Leon Yao, Stephen Wittels, Jure Leskovec, Fotini Christia; "Yemen Calling: Seven Things Cell Data Reveal About Life in the Republic,"; Foreign Affairs; 2015
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Roundtable of Reviews for Paul Staniland's Networks of Rebellion: Explaining Insurgent Cohesion and Collapse"; H-Diplo, 7(16); 2015
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia, Ruben Enikolopov; "Too Much of a Good Thing,"; Foreign Policy; 2013
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "What Can Civil War Scholars Tell US about the Syrian Conflict"; The Political Science of Syria's War, POMEPS Briefings with Foreign Policy; 2013
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Roundtable of Reviews of Alliance Formation in Civil Wars"; H-Diplo, 6(2); 2013
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Thalia Chantziara, Fotini Christia; "Why I fight for a Free Syria: A graphic story of one man's struggle,"; Al Jazeera America; 2013
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "How Syrian Women are fueling the Resistance and Why Washington Should Support them,"; Foreign Affairs; 2013
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Doing the Least Harm: How to Prevent a Post-Withdrawal Resumption of Violence in Afghanistan and Iraq,"; Ethnopolitics, 11(1): 98–100; 2012
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Fotini Christia; "Letter from Kabul: Fear and Abandonment in Afghanistan,"; Foreign Affairs; 2011
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Stephen Biddle, J. Alexander Thier, Fotini Christia; "Defining Success in Afghanistan: What can the United States Accept,"; Foreign Affairs, 89(4): 48–60; 2010
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Thalia Chantziara, Fotini Christia; "Viewpoint: Measuring Success in Afghanistan,"; The BBC; 2010
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Michael Semple, Fotini Christia; "Co-opt the Commanders,"; The New York Times; 2009
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Thalia Chantziara, Fotini Christia; "Sartorial Stumping,"; The New York Times Op-Ed Page; 2009
+
+    게시 페이지: <https://fotini.mit.edu/research/>
+
+1. Michael Semple, Fotini Christia; "Flipping the Taliban How to Win in Afghanistan,"; Foreign Affairs, 88(4): 34–45; 2009
+
+    게시 페이지: <https://fotini.mit.edu/research/>
 
 ## MIT — Jung-Hoon Chun
 
@@ -4635,11 +5857,11 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Martin Culpepper
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Culpepper Lab · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Culpepper 연구실 사이트(사이트맵 전체 확인)에 논문 페이지가 없고 MIT 프로필에도 목록이 없어 찾지 못함.
 
 출처: <https://culpepper.mit.edu/>
 
@@ -4647,11 +5869,11 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Joseph Darcy
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Naval Construction and Engineering (2N) Program (director) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 교수(실무 겸임, 2N 해군건조 프로그램 책임자)로 MIT 프로필에 논문 목록이 없고, 검색으로도 연구실·개인 논문 페이지를 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/joedarcy@mit.edu>
 
@@ -4659,9 +5881,9 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 2026년 1월 부임한 신임 조교수로, MIT 프로필 외 연구실 사이트나 공식 논문 목록을 찾지 못함(검색에는 Caltech 학위논문·비공식 집계 사이트만 나옴).
 
 출처: <https://meche.mit.edu/people/faculty/akerson@mit.edu>
 
@@ -5847,13 +7069,319 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Elazer Edelman
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Edelman Lab · 논문·원고 76건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 76건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Edelman 연구실 사이트 Publications 페이지(총 301건, 최신이 2020년)에서 앞쪽 80건만 수집. 6명 초과 저자는 읽기 도구가 'et al.'로 줄였고, 페이지 자체에 중복 항목이 여럿 있음.
+
+출처: <https://edelmanlab.mit.edu/publications/>
 
 출처: <https://meche.mit.edu/people/faculty/ere@mit.edu>
+
+1. del Nido P, Hofferberth S, Edelman ER; "A geometrically adaptable heart valve replacement."; Science Translational Medicine; 2020
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Keshavarz-Motamed K, Edelman ER; "Mixed valvular disease following transcatheter aortic valve replacement: quantification and systematic differentiation using clinical measurements and image-based patient-specific in silico modeling."; JAHA; 2020
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Rocha-Singh K, Duval S, Jaff M, et al.; "Mortality and Paclitaxel-Coated Devices: An Individual Patient Data Meta-Analysis."; Circulation; 2020
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Chopra AM, Rapkiewicz A, Daggubati R, et al.; "Analysis: Intravascular Devices with a Higher Risk of Polymer Emboli: The Need for Particulate Generation Testing."; Biomedical Instrumentation and Technology; 2020
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Dikici S, Dikici BA, Bhaloo SI, et al.; "Assessment of the angiogenic potential of 2-deoxy-D-ribose using a novel in vitro 3D dynamic model in comparison with established in vitro assays."; Front. Bioeng. Biotechn.; 2020
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Kang HD, Ku D, Edelman ER; "Who Creates Jobs? Venture Capital, Research, Grants, and Regional Employment in the U.S."; Industry and Innovation; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Athanas LM, Nezami FR, Edelman ER; "Position Paper Computational Cardiology."; IEEE J Biomed Health Inform; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Wang P, Nezami FR, Bandpay MG, et al.; "Effect of working environment and procedural strategies on mechanical performance of bioresorbable vascular scaffolds."; Acta Biomaterialia; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Saemisch M, Balcells M, Riesinger et al.; "Subendothelial matrix components influence endothelial cell apoptosis in vitro."; AJP-Cell Physiology; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Olender M, Anthanasiou L, Assa EB, Nezami FR, Edelman ER; "A Mechanical Approach for Smooth Surface Fitting to Delineate Vessel Walls in Optical Coherence Tomography Images."; IEEE Transactions on Medical Imaging; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Krezdorn N, McLeod F, Tasigiorgos et al.; "24-hour ex vivo perfusion with acellular solution enables successful replantation of porcine forelimbs."; Plastic and Reconstructive Surgery; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Kalluri AS, Vellarikkal SK, Edelman ER, et al.; "Single cell analysis of the mouse aorta reveals functionally distinct endothelial cell popluations."; Circulation; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. El-Kurdi M, Soletti L, McGrath et al.; "Functional remodeling of an electrospun polydimethylsiloxane-based polyether urethane external vein graft support device in an ovine model."; Journal of Biomedical Materials Research; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Gijsen F, Katagiri Y, Barlis et al.; "Expert recommendations on the assessment of wall shear stress in human coronary arteries: existing methodologies, technical considerations, and clinical applications."; European Heart Journal; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Strecker S, Unterman S, Charles et al.; "Osterix-mCherry Expression Allows For Early Bone Detection In A Calvarial Defect Model."; Advanced Biosystems; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Chen C, Chen J, Wu et al.; "In vivo and in vitro evaluation of a biodegradable magnesium vascular sent designed by shape optimization strategy."; Biomaterials; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Gowrishankar A, Athanasiou LS, Olender ML, Edelman ER; "Neural Network Training Data Profoundly Impacts Texture-Based Intravascular Image Segmentation."; 19th IEEE International Conference on Bioinformatics and Bioengineering (BIBE 2019); 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Olender M, de la Torre Hernández J, Cascón et al.; "Algoritmo Computacional para Detectar el Borde Interno de la Capa Media de Arterias Coronarias Ateromatosas Mediante Tomografía de Coherencia Óptica."; Revista Española de Cardiología; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Mahfoud F, Edelman ER, Bhatt N; "Stereotactic Radiotherapy for Renal Denervation: To Beam or Not to Beam?"; Journal of the American College of Cardiology; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Tzafriri A, Parikh SA, Granada J, Edelman ER; "TCT-261 Identifying Conditions for Very Late Tissue Retention of Paclitaxel: Insights From Mechanistic Computational Modeling."; Journal of the American College of Cardiology; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Tzafriri A, Mahfoud F, Parikh et al.; "TCT-81 Quantification of Procedural and Anatomical Determinants of Multielectrode Renal Denervation."; Journal of the American College of Cardiology; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Albaghdadi M, Piao Z, Mauskapf et al.; "In vivo Imaging Assessment of Arterial Permeability Using Indocyanine Green: Implications for Optimizing Drug-Coated Balloon Treatment of Atherosclerosis."; Arteriosclerosis, Thrombosis, and Vascular Biology; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Ben-Assa E, Brown J, Keshavarz-Motamed Z, et al.; "Ventricular Stroke Work and Vascular Impedance Refine the Characterization of Patients with Aortic Stenosis."; Science Translational Medicine; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Ben Assa E, de la Torre Hernandez J, Brown et al.; "TCT-299 Pulse Wave Velocity and Aortic Distensibility in Patients with Hypertensive Response Post Transcatheter Aortic Valve Replacement."; Journal of the American College of Cardiology; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Tzafriri AR, Parikh SA, Edelman ER; "Taking paclitaxel coated balloons to a higher level: Predicting coating dissolution."; Journal of Controlled Release; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Fuimaono K, Mahfoud F, Tzafriri AR, Edelman ER; "Procedural and anatomical determinants of multi-electrode renal denervation efficacy – insights from preclinical models."; Hypertension; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Mahfoud F, Tschernig T, Edelman ER; "Aorticorenal Ganglia Pacing: A Step Forward in Unblinding Renal Denervation Procedures?"; Journal of American College of Cardiology: Cardiovascular Interventions; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Olender ML, Athanasiou LS, de la Torre Hernández JM, Ben-Assa E, Rikhtegar Nezami F, Edelman ER; "A Mechanical Approach for Smooth Surface Fitting to Delineate Vessel Walls in Optical Coherence Tomography Images."; IEEE Transactions on Medical Imaging; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Olender ML, Athanasiou LS, de la Torre Hernández JM, Ben-Assa E, Edelman ER; "Simultaneous Multi-Surface Fitting for Vessel Wall Layer Delineation."; IEEE EMBS International Conference on Biomedical & Health Informatics (BHI 2019); 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Olender M, Athanasiou L, de la Torre Hernández J, et al.; "Estimating the Internal Elastic Membrane Cross-Sectional Area of Coronary Arteries Autonomously using Optical Coherence Tomography Images."; IEEE EMBS International Conference on Biomedical & Health Informatics (BHI 2017); 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Athanasiou LS, Olender ML, de la Torre Hernandez JM, Ben-Assa E, Edelman ER; "A Deep Learning Approach to Classify Atherosclerosis Using Intracoronary Optical Coherence Tomography."; SPIE Medical Imaging 2019; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Chang BY, Keller SP, Edelman ER; "Leveraging device-arterial coupling to determine cardiac and vascular state."; IEEE Trans Biomed Eng; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Athanasiou L, Nezami FR, Edelman ER; "Position Paper Computational Cardiology."; IEEE J Biomed Health Inform; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Wang PJ, Rikhtegar F, Gorji et al.; "Effect of working environment and procedural strategies on mechanical performance of bioresorbable vascular scaffolds."; Acta Biomaterialia; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Nezami FR, Athanasiou L, Amrute J, Edelman ER; "Multilayer flow modulator enhances vital organ perfusion in patients with type B aortic dissection."; Am J Physiol Heart Circ Physiol; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Lesmes PM, Luquero A, Parra-Robert et al.; "Graphene–Dendrimer Nanostars for Targeted Macrophage Overexpression of Metalloproteinase 9 and Hepatic Fibrosis Precision Therapy."; American Chemical Society (Nano Letters); 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Weber B, Ge Y, Aghayev A, Steigner M, Edelman ER; "An Alternative Post-Anterior Myocardial Infarction Mechanical Complication."; Journal of the American College of Cardiology; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Rikhtegar F, Athanasiou L, Amrute JM, Edelman ER; "Multilayer ow modulator enhances vital organ perfusion in type B Aortic dissection patients."; American Journal of Physiology-Heart and Circulatory Physiology; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Amrute JM, Athanasiou LS, Rikhtegar F, de la Torre Hernandez JM, Camarer TG, Edelman ER; "Polymeric endovascular strut and lumen detection algorithm for intracoronary optical coherence tomography images."; Journal of Biomedical Optics; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Athanasiou L, Rikhtegar F, Galon MZ, Lopes AC, Lemos PA, Edelman ER; "Optimized automated segmentation and 3D reconstruction using intracoronary optical coherence tomography."; IEEE Journal of Biomedical and Health Informatics; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Drosu NC, Edelman ER, Housman DE; "Could antiretrovirals be treating EBV in MS? A case report."; Mult Scler Relat Disord; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Tzafrin AR, Garcia-Polite F, Li X, et al.; "Defining drug and target protein distributions after stent-based drug release: Durable versus deployable coatings."; Journal of Controlled Release; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Wang PJ, Edelman ER; "Strain-induced accelerated asymmetric spatial degradation of polymeric vascular scaffolds."; Proceedings of the National Academy of Sciences; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Chang BY, Keller SP, Bhavsar SS, Josephy N, Edelman ER; "Mechanical circulatory support device-heart hysteretic interaction can predict left ventricular end diastolic pressure."; Science Translational Medicine; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Brown J, O'Brien CC, Lopes AC, Kolandaivelu K, Edelman ER; "Quantification of thrombus formation in malapposed coronary stents deployed in vitro through imaging analysis."; J Biomech; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Mahfoud F, Bohm M, Edelman ER; "Catheter-based renal denervation in hypertension: heading for new shores."; Journal of Hypertension; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Kunio M, Wong G, Markham PM, Edelman ER; "Sex differences in the outcomes of stent implantation in mini-swine model."; PLoS One; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Miyakawa AA, Girão-Silva T, Krieger JE, Edelman ER; "Rapamycin activates TGF receptor independently of its ligand: implications for endothelial dysfunction."; Clin Sci (Lond); 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Saemisch M, Nickmann M, Riesinger L, Edelman ER, Methe H; "3D Matrix Embedding Inhibits Cycloheximide-mediated sensitization to TNF-alpha-induced Apoptosis of Human Endothelial Cells."; Journal of Tissue Engineering and Regenerative Medicine; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Menacho J, Rotllant L, Molins et al.; "Arterial pulse attenuation prediction using the decaying rate of a pressure wave in a viscoelastic material model."; Biomech Model Mechanobiol; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Miyakawa A, Krieger JE, Giryfe T, Edelman ER; "Rapamycin Activates TGF Receptor Independently of its Ligand: Implications for Endothelial Dysfunction"; Clinical Science (London); 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Kunio M, Wong G, Markham P, Edelman ER; "Sex Differences in the Outcomes of Stent Implantation in Mini-Swine Model."; PLOS ONE; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Brown J, O'Brien C, Lopes C, Kolandaivelu K, Edelman ER; "Quantification of Thrombus Formation in Malapposed Coronary Stents Deployed in-vitro Through Imaging Analysis."; Journal of Biomechanics; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Song HG, Rumma RT, Ozaki CK, Edelman ER, Chen CS; "Vascular Tissue Engineering: Progress, Challenges and Clinical Promise."; Cell Stem Cell; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Lauder L, Ewen S, Tzafriri AR, et al.; "Anatomical and procedural determinants of ambulatory blood pressure lowering following catheter-based renal denervation using radiofrequency."; Cardiovascular Revasc Med; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Drosu N, Edelman ER, Houseman DE; "Could antiretrovirals be treating EBV in MS? A case report."; Mult Scler Rela Disord; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Athanasiou L, Amrute J, Nezami FR, et al.; "Polymeric Endovascular Strut and Lumen Detection Algorithm for Intracoronary Optical Coherence Tomography Images."; Journal of Biomedical Optics; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Ewen S, Boehm M, Ukena C, et al.; "Renal artery anatomy assessed by quantitative analysis of selective renal artery in 1000 patients with hypertension."; EuroIntervention; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Melgar-Lesmes P, Sánchez-Herrero A, Lozano-Juan et al.; "Chondroitin sulphate attenuates atherosclerosis in ApoE Knockout mice involving cellular regulation of the inflammatory response."; Tromb Haemost; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Lopez-Moya M, Melgar-Lesmes P, Kolandaivelu K, de la Torre Hernańdez JM, Edelman ER, Balcells M; "Optimizing Glutaraldehyde-Fixed Tissue Heart Valves with Chondroitin Sulfate Hydrogel for Endothelialization and Shielding against Deterioration."; Biomacromolecules; 2018
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Conway C, Desany J, Bailey LR, Keating JH, Edelman ER; "Fracture in Drug-Eluting Stents Increases Focal Intimal Hyperplasia in the Atherosclerosed Rabbit Iliac Artery."; Catheterization and Cardiovascular Interventions; 2019
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Saemisch M, Nickmann M, Riesinger L, Edelman ER, Methe H; "3D Matrix Embedding Inhibits Cycloheximide-mediated sensitization to TNF-alpha-induced Apoptosis of Human Endothelial Cells."; Journal of Tissue Engineering and Regenerative Medicine; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Edelman ER, Wang PJ; "The Needle in our Technology Haystack: Defining Efficacy is Easy, Characterizing Complications is the Challenge."; Circulation: Cardiovascular Interventions; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Kunio M, Edelman ER; "Vessel Centerline Reconstruction from Non-isocentric and Non-orthogonal Paired Monoplane Angiographic Images."; International Journal of Cardiovascular Imaging; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Lemos PA, Galon MZ, Filho RK, et al.; "Baseline plaque composition and its effect on acute and long-term vascular response after coronary stenting: A sequential OCT imaging study."; International Journal of Cardiology; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Lemos PA, Brown J, Edelman ER; "Topographic pattern of valve calcification: a new determinant of disease severity in aortic valve stenosis."; JACC: Cardiovascular Imaging; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Edelman ER; "Optimized computer-aided segmentation and 3D reconstruction using intracoronary optical coherence tomography."; IEEE Journal of Biomedical and Health Informatics; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Shashar M, Belghasem M, Matsuura et al.; "Targeting STUB1 tissue factor axis normalizes hyperthrombotic uremic phenotype without increasing bleeding risk."; Science Translational Medicine; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Karanasiou G, Tachos N, Sakellarios et al.; "In silico assessment of the effects of material on stent deployment."; 17th IEEE International Conference on Bioinformatics and Bioengineering (BIBE 2017); 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Amrute JM, Athanasiou LS, Rikhtegar F, de la Torre Hernández JM, Camarer TM, Edelman ER; "Automated Segmentation of Bioabsorbable Stent Struts in Intracoronary Optical Coherence Tomography Images."; J Biomed Optics; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Tzafriri AR, Garcia-Polite F, Zani B, et al.; "Calcified Plaque Modification Alters Local Drug Delivery in the Treatment of Peripheral Atherosclerosis."; Journal of Controlled Release; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Conway C, McGarry JP, Edelman ER, McHugh PE; "Numerical Simulation of Stent Angioplasty with Predilation: An Investigation into Lesion Constitutive Representation and Calcification Influence."; Annals of Biomedical Engineering; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Kandzari DE, Pieter C. Smits PC, Love MP, et al.; "Randomized Comparison of Ridaforolimus-Eluting and Zotarolimus-Eluting Coronary Stents in Patients with Coronary Artery Disease: Primary Results from the Bionics Trial"; Circulation; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Abraham E, Gadish O, Franses JW, Chitalia VC, Artzi N, Edelman ER; "Matrix-Embedded Endothelial Cells Attain a Progenitor-Like Phenotype."; Advanced Biosystems; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. O'Rourke MF, Adji A, Nicols WW, Vlachopoulos C, Edelman ER; "Application of Arterial Hemodynamics to Clinical Practice: A Testament to Medical Science in London."; Artery Research; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
+
+1. Williams D, Edelman ER, Radisic M, Laurencin C, Untereker D; "Engagement of the Medical-technology Sector with Society."; Science Translational Medicine; 2017
+
+    게시 페이지: <https://edelmanlab.mit.edu/publications/>
 
 ## MIT — Daniel Frey
 
@@ -6563,13 +8091,143 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Linda Griffith
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Integration of Tissue Engineering and Systems Biology / Functional Biomaterials / Drug Development (Griffith lab site) · 논문·원고 32건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 32건을 옮김(화면 문구 기준, 사람 검수 전). Griffith 교수 연구실 사이트 Publications 페이지에서 32건 수집(1990~2007년만 있고 이후 갱신 안 됨; 1990년대 초 논문은 'L.G. Cima' 이름). 6명 초과 저자는 읽기 도구가 '외(et al.)'로 줄였고 긴 제목 2건은 말줄임됨.
+
+출처: <https://lgglab.mit.edu/publications>
 
 출처: <https://meche.mit.edu/people/faculty/GRIFF@MIT.EDU>
+
+1. Cima, L.G., C.R. Wilke and H.W. Blanch; "A theoretical and experimental evaluation of a novel radial-flow hollow fiber reactor for mammalian cell culture"; Bioprocess Eng.; 1990
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Aiken, J., L.G. Cima, B. Schloo, et al.; "Studies in rat liver perfusion for optimal harvest of hepatocytes"; J. Pediatr. Surg.; 1990
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Langer, R., H. Bernstein, L. Brown and L.G. Cima; "Medical reactors"; Chem. Eng. Sci.; 1990
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Cima, L.G., J.P. Vacanti, and R. Langer; "Polymers for tissue and organ culture"; J. Bioactive Comp. Pol.; 1991
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Mooney, D.J., L. Johnson, L.G. Cima, D.E. Ingber, R. Langer, and J.P. Vacanti; "Principles of tissue engineering and reconstruction using cell-polymer constructs"; MRS Proceedings; 1992
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Perez, E., L.G. Cima, E.W. Merrill; "Bilayer composite hydrogels for corneal epithelial cell growth"; MRS Proceedings; 1992
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Vacanti, C.A., Cima, L.G., Rodkowski, D., and Upton, J.; "Tissue engineering of new cartilage in the shape of a human ear using specially configured polymers seeded with chondrocytes"; MRS Proceedings; 1992
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Cima, L.G. and Langer, R.; "Tissue Engineering"; Chem. Eng. Progr.; 1993
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Royappa, A.T., S.T. Lopina, and L.G. Cima; "Synthesis and characterization of linear and star polyethylene oxide hydrogels for tissue engineering applications"; MRS Proceedings; 1994
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Hancock, E., and L.G. Cima; "Macromolecule diffusion limitations for encapsulated cells"; MRS Proceedings; 1994
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Hobbs, S.K., L.G. Cima, M. Nugent, and R. Jain; "The development of an in situ assay for b-FGF release"; MRS Proceedings; 1994
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Park, A., and L.G. Cima; "Characterization of biodegradable polyester films and their interactions with hepatocytes"; MRS Proceedings; 1994
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Cima, L.G. and S.T. Lopina; "Network structures of radiation-crosslinked star polymer gels"; Macromolecules; 1995
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. D.J. Irvine, A.M. Mayes, and L.G. Griffith-Cima; "Self-consistent field analysis of grafted star polymers"; Macromolecules; 1996
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Walton, D.G., P.P. Soo, A.M. Mayes, et al.; "Creation of stable hydrophilic surfaces with branched copolymers"; Macromolecules; 1997
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Mayes, A.M., D.J. Irivine, and L.G. Griffith; "Tailoring polymer surfaces for controlled cell behavior"; MRS Proceedings; 1998
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Griffith, L.G.; "Polymeric Biomaterials"; Acta Materialia; 2000
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Sperinde, J.J., and L.G. Griffith; "Control and Prediction of Gelation Kinetics in Enzymatically Crosslinked Poly(ethylene Glycol) Hydrogels"; Macromolecules; 2000
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Kaazempur-Mofrad, M.R., M. Bathe, H. Karcher, et al.; "Role of simulation in understanding biological systems"; Computers and Structures; 2003
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Lee, H.S., Crane, G.G., Merok, J.R., et al.; "Clonal expansion of adult rat hepatic stem cell lines by suppression of asymmetric cell kinetics (SACK)"; Biotech. Bioeng.; 2003
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Koegler, W.S., and Griffith L.G.; "Osteoblast response to PLGA tissue engineering scaffolds with PEO modified surface chemistries and demonstration of patterned cell response…"; Biomaterials; 2004
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Domansky, K., Sivaraman, A and Griffith, L.G.; "Micromachined bioreactor for in vitro cell self-assembly and 3D tissue formation"; Lab-on-a-chips for Cellomics: Micro and Nanotechnologies for Life Science (book chapter); 2004
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Taniguchi I, Mayes AM, Chan EWL, Griffith, L.G.; "A chemoselective approach to grafting biodegradable polyesters"; Macromolecules; 2005
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Griffith, L.G., Swartz, M. Tranquillo, R.; "Education for Careers in Tissue Engineering and Regenerative Medicine"; Ann. Biomed. Eng.; 2006
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Taniguchi, I., Kuhlman, W.A., Griffith, L.G. and Mayes, A.M.; "Macromonomer purification strategy for well-defined polymer amphiphiles incorporating poly(ethylene glycol) monomethacrylate…"; Macromol. Rapid Comm.; 2006
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Domansky, K., Inman, W., Serdy J., Griffith, L.G.; "3D Perfused Liver Microreactor Array in the Multiwell Cell Culture Plate Format"; Proceedings of the Ninth International Conference on Miniturized Systems for Chemistry and Life Sciences (µTAS); 2005
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Domansky, K., Inman, W., Serdy J., Griffith, L.G.; "Perfused Microreactors for Liver Tissue Engineering"; Proceedings of the 27th International Conference of the IEEE Engineering in Medicine and Biology Society (EMBS)
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Kuhlman, W., Olivetti, E.A., Griffith, L.G., Mayes, A.M.; "Chain conformations at the surface of a polydisperse comb co-polymer film"; Macromolecules; 2006
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. K. Domansky, W. Inman, J. Serdy, et al.; "Perfused Multiwell Tissue Culture Plates with Integrated Microfluidic System"; Proceedings of the 10th International Conference on Miniturized Systems for Chemistry and Life Sciences (µTAS); 2006
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. K. Domansky, W. Inman, J. Serdy, and L. G. Griffith; "Multiwell Cell Culture Plate Format with Integrated Microfluidic Perfusion System"; Proceedings of SPIE, Microfluidics, BioMEMS, and Medical Microsystems IV; 2006
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. W. Inman, K. Domansky, J. Serdy, B. Owens, D. Trumper, L.G. Griffith; "Design, modeling and fabrication of a constant-flow pneumatic pump"; J. Micromech. Microeng.; 2007
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
+
+1. Cima, L.G. and E.S. Ron, editors; "Tissue-Inducing Biomaterials" (book); MRS Symposium Proceedings, vol. 252; 1992
+
+    게시 페이지: <https://lgglab.mit.edu/publications>
 
 ## MIT — Ming Guo
 
@@ -7225,9 +8883,9 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필과 ILP 프로필 모두 논문 목록이 없고, 연구실 사이트도 찾지 못함(검색엔 비공식 집계 PDF만 나옴).
 
 출처: <https://meche.mit.edu/people/faculty/TRAKYLAS@MIT.EDU>
 
@@ -7499,11 +9157,11 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Douglas Hart
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Hatsopoulos Microfluids Laboratory (PI, per ILP) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·ILP 프로필에 논문 목록이 없고, 검색에 나온 mechanosynthesis.mit.edu는 다른 교수(A. John Hart)의 연구실이라 제외함.
 
 출처: <https://meche.mit.edu/people/faculty/dphart@mit.edu>
 
@@ -9099,13 +10757,251 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Robert Langer
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Langer Lab · 논문·원고 59건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 59건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Langer 연구실 사이트의 'Publications: 2022-' 페이지 59건(2022~2024)을 모두 수집. 2011~2021, 2001~2010 등 이전 기간은 별도 페이지에 수천 건이 있어 이번엔 최근 페이지만 담음(truncated). 6명 초과 저자는 'et al.'로 줄임.
+
+출처: <https://langerlab.mit.edu/publications-2022>
 
 출처: <https://meche.mit.edu/people/faculty/RLANGER@MIT.EDU>
+
+1. Peppas, N. and Langer, R.; "A bright future in medicine for chemical engineering."; Nature Chemical Engineering; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Lyu, Y., Huang, H., Su, Y. et al.; "Macroencapsulated bacteria for in vivo sensing and therapeutics"; Matter; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Witten, J., Hu, Y., Langer, R., Anderson, D.G.; "Recent advances in nanoparticle RNA delivery systems"; Proceedings of the National Academy of Sciences; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Alsaiari, S.K., Nadeef, S., Daristotle J.L. et al.; "Zeolitic imidazolate frameworks activate endosomal Toll-like receptors and potentiate immunogenicity of SARS-CoV-2 spike protein trimer."; Science Advances; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Collins, J., Han, J., Sarmadi, M. et al.; "On-Patient Temporary Medical Record for Accurate, Time-Sensitive Information at the Point of Care."; Advanced Functional Materials; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Eshaghi, B., Schudel, A., Sadeghi, I. et al.; "The role of engineered materials in mucosal vaccination strategies"; Nature Reviews Materials; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Clift, C.L., Blaser, M., Gerrits, W. et al.; "Intracellular proteomics and extracellular vesiculomics as a metric of disease recapitulation in 3D bioprinted aortic valve arrays"; Science Advances; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Liu, G., Pickett, M., Kuosmanen, J. et al.; "Drinkable, liquid in situ-forming and tough hydrogels for gastrointestinal therapeutics."; Nature Materials; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Jeang, W.J., Bochenek, M.A., Bose, S. et al.; "Silicone cryogel skeletons enhance survival and mechanical integrity of hydrogel-encapsulated cell therapies."; Science Advances; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Bernstock, J., Johnston, B., Friedman, G., Chiocca, E., Langer, R., Srubuvasan, S.; "Leveraging next-generation materials for cancer neuroscience therapies in the central nervous system."; Nature Reviews Materials; 2024
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Gao, J., Karp, J., Langer, R., Joshi, N.; "The future of drug delivery."; Chemistry of Materials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Liu, J., Spruift, E., Miserez, A., Langer, R.; "Peptide-based liquid droplets as emerging delivery vehicles."; Nature Reviews Materials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Segar, D.J., Bernstock, J., Arnout, O. et al.; "Modeling of intracranial tumor treating fields for the treatment of complex high-grade gliomas."; Scientific Reports; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Zhong, R., Talebian, S., Mendes, B. et al.; "Hydrogels for RNA delivery."; Nature Materials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Conde, J., Langer, R., Rueff, J.; "When genetics meets nanomedicine: The mRNA therapy as a breakthrough to all of us."; Nature Nanotechnology; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Li, B., Manan, R.S., Liang, S. et al.; "Combinatorial design of nanoparticles for pulmonary mRNA delivery and genome editing."; Nature Biotechnology; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Cao, Y., Langer, R., Ferrara, N.; "Targeting angiogenesis in oncology, ophthalmology and beyond."; Nature Reviews Drug Discovery; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Raimondo, T.R., Reed, K., Shi, D., Langer, R., Anderson, D.G.; "Delivering the next generation of cancer immunotherapies with RNA."; Cell; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Vander Straeten, A., Sarmadi, M., Daristotle, J.L. et al.; "A microneedle vaccine printer enables decentralized manufacturing of thermostable COVID-19 mRNA vaccines."; Nature Biotechnology; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Bhagchandani, S.H., Vohidov, F., Milling, L. et al.; "Engineering kinetics of TLR7/8 agonist release from bottlebrush prodrugs enables tumor-focused immune stimulation."; Science Advances; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Guimarães, P., Figueroa-Espada, C., Riley, R. et al.; "In Vivo bone marrow microenvironment siRNA delivery using lipid-polymer nanoparticles for multiple myeloma therapy."; Proceedings of the National Academy of Sciences; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Li, Z., Zhang, S., Zuber, F. et al.; "Topical application of Lactobacilli successfully eradicates Psuedomonas aeruginosa biofilms and promotes wound healing in chronic wounds."; Microbes and Infection; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Doloff, J., Ma, M., Sadraei, A. et al.; "Identification of a humanized mouse model for functional testing of immune-mediated biomaterial foreign body response."; Science Advances; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Herrera-Mora, G., Solis-Chaves, P., Hernandez-Aviles, G. et al.; "Ultrasonographic identification of shell surface types in commercially available silicone gel-filled breast implants."; Plastic and Reconstructive Surgery; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Srinivasan, S., Gfrerer, L., Karandikar, P. et al.; "Adaptive conductive electrotherapeutic scaffolds for enhanced peripheral nerve regeneration and stimulation."; Med; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Kanelli, M., Bardhan, N.M., Sarmadi, M. et al.; "A machine learning-optimized system for on demand, pulsatile, photo-and chemotherapeutic treatment using near-infrared responsiveness MoS2 based microparticles in a breast cancer model."; BioRxiv; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. McHugh, K., Baryakova, T., Pogostin, B., Langer, R.; "Overcoming barriers to patient adherence: the case for developing innovative drug delivery systems."; Nature Reviews Drug Discovery; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Chauhan, V., Sharp, P.A., Langer, R.; "Altered DNA repair pathway engagement by engineered CRISPR-Cas9 nucleases."; Proceedings of the National Academies of Science; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Liu, G., Guzman, E.B., Menon, N., Langer, R.; "Lipid nanoparticles for nucleic acid delivery to endothelial cells."; Pharmaceutical Research; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Conde, J., Langer, R., Rueff, J.; "mRNA therapy at the convergence of genetics and nanomedicine"; Nature Nanotechnology; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Abbasalizadeh, S., Babaee, S., Kowsari-Esfahan, R. et al.; "Continuous production of highly functional vascularized hepatobiliary organoids from pluripotent stem cells using a scalable microfluidic platform"; Advanced Functional Materials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Li, B., Jiang, A., Raji, I. et al.; "Enhacing the immunogencity of lipid-nanoparticle mRNA vaccines by adjuvanting the ionizable lipid and the mRNA."; Nature Biomedical Engineering; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Wang, E.Y., Sarmadi, M., Ying, B., Jaklenec, A., Langer, R.; "Recent advances in micro- and nanoscale carrier systems for controlled delivery of vaccines."; Biomaterials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Navamajiti, N., Reker, D., Langer, R., Traverso, G.; "Silk fibroin-based coatings for pancreatin-dependent drug delivey."; JPharmSci; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Rousseau, E., Raman, R., Tamir, T. et al.; "Actuated tissue engineered muscle grafts restore functional mobility after volumetric muscle loss."; Biomaterials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Krishnan, S.R., Liu, C., Bochenek, M. et al.; "A wireless, battery-free device enables oxygen generation and immune protection of therapeutic xenotransplants in vivo."; Proceedings of the National Academy of Sciences; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Traverso, G., Finomore, V., Mahoney, J. et al.; "First-in-human trial of an ingestible vitals monitoring pill."; Device; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Jiang, A.Y., Witten, J., Raji, I.O. et al.; "Combinatorial development of nebulized mRNA delivery formulations for the lungs."; Nature Nanotechnology; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Ralvenius, W.T., Andresen, J.L., Huston, M.M. et al.; "Nanoparticle-mediated delivery of anti-PU.1 siRNA via localized intracisternal administration reduces neuroinflammation."; Advances Materials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Salem, A., Kim, H., Kirtane, A.R. et al.; "Gastrointestinal delivery of an mRNA vaccine using immunostimulatory polymeric nanoparticles."; American Association of Pharmaceutical Scientists Journal; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Som, A., Rosenboom, J., Wehrenberg-Flee, E. et al.; "Percutaneous intratumoral immunoadjuvant gel increases the abscopal effect of cryoablation for checkpoint inhibitor resistant cancer."; Advanced Healthcare Materials; 2023
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Booty, M.G., Hlavaty, K.A., Stockmann, A. et al.; "Microfluidic squeezing enables MHC-I antigen presentation by diverse immune cells to elicit CD8+ T cell responses with anti-tumor activity."; The Journal of Immunology; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Ferdosi, S., Tangeysh, B., Brown, T.R. et al.; "Engineered nanoparticles enable deep proteomics studies at scale by leveraging tunable nano-bio Interactions."; Proceedings of the National Academy of Sciences; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Chen, W., Wainer, J., Ryoo, S.W. et al.; "Dynamic omni-directional adhesive microneedle system for oral macromolecular drug delivery."; Science Advances; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Kim, H., Lee, S., Wentworth, A. et al.; "Biodegradable ring-shaped implantable device for intravesical therapy of bladder disorders."; Biomaterials; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Rosenboom, J., Langer, R., Traverso, G.; "Bio-based polymers for a circular economy."; Nature Reviews Materials; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Abramson, A., Kirtane, A., Shi, Y. et al.; "Oral mRNA delivery using capsule-mediated gastrointestinal tissue injections."; Matter; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Sarmadi, M., Krishnan, S.R., Ramadi, K.B., Langer, R.; "The road ahead for application of mechanics in drug delivery."; Mechanics Research Communications; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Mead, B.E., Hattori, K., Levy, L. et al.; "Screening for modulators of the cellular composition of gut epithelia via organoid models of intestinal stem cell differentiation."; Nature Biomedical Engineering; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Kirtane, A.R., Karavasili, C., Wahane, A. et al.; "Development of oil-based gels as versatile drug delivery systems for pediatric applications."; Science Advances; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Sarmadi, M., Ta, C., VanLonkhuyzen, A.M. et al.; "Experimental and computational understanding of pulsatile release mechanism from biodegradable core-shell microparticles."; Science Advances; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Labouta, H.I., Langer, R., Cullis, P.R. et al.; "Role of drug delivery technologies in the success of COVID-19 vaccines: a perspective."; Drug Delivery and Translational Research; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Byrne, J.D., Gallo, D., Boyce, H. et al.; "Delivery of therapeutic carbon monoxide by gas entrapping materials."; Science Translational Medicine; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Subramanian, D.A., Langer, R., Traverso, G.; "Mucus interaction to improve gastrointestinal retention and pharmacokinetics of orally administered nano-drug delivery systems."; Journal of Nanobiotechnology; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Srinivasan, S.M., Alshareef, A., Hwang, A.V. et al.; "RoboCap: Robotic mucus-clearing capsule for enhanced drug delivery in the gastrointestinal tract."; Science Robotics; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Huang, X., Kong, N., Zhang, X., Cao, Y., Langer, R., Tao, W.; "The landscape of mRNA nanomedicine."; Nature Medicine; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Tang, W., Zhuang, J., Anselmo, A. et al.; "Enhanced stability and clinical absorption of a new form of encapsulated vitamin A for food fortification."; Proceedings of the National Academy of Sciences; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Shafiee, A., Ghadiri, E., Langer, R.; "Fabricating human tissues: How physics can help."; Physics Today; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
+
+1. Volpatti, L.R., Bochenek, M.A., Facklam, A.L. et al.; "Partially oxidized alginate as a biodegradable carrier for glucose-responsive insulin delivery and islet cell replacement therapy."; Advanced Healthcare Materials; 2022
+
+    게시 페이지: <https://langerlab.mit.edu/publications-2022>
 
 ## MIT — Steven Leeb
 
@@ -12139,13 +14035,199 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — John Liu
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+LEAP Group · 논문·원고 46건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 46건을 옮김(자바스크립트 페이지는 브라우저로 열어 화면 문구 기준, 사람 검수 전). LEAP Group 논문 페이지(자바스크립트로 표시)를 브라우저로 열어 46건 전부를 화면 그대로 옮김. 제목·저자·발표처를 '저자. 제목. 발표처' 순으로 이음.
+
+출처: <https://leapgroup.mit.edu/publications/>
 
 출처: <https://meche.mit.edu/people/faculty/johnhliu@mit.edu>
+
+1. R. Bautista-Montesano, Z. Chen, Y.J. Yoon, S.K. Tadeja, J. Liu. Investigating the Effects of Form Factor on Mobile Device-Based Robot Teleoperation for Dexterous Tasks. IEEE IROS 2026 [in press]
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. X. Tu, B. Hartmann, P. O. Kristensson, J. Liu, T. Bohne, S.K. Tadeja. Assessing the Readiness of Augmented Reality for Industrial Assembly: A Deployment Study Comparing Immersive and Non-Immersive Solutions. IEEE Transactions on Visualization and Computer Graphics (IEEE TVCG), 2026
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Z. Baylis, Z. Chen, R. Bautista-Montesano, Y.J. Yoon, T. Bohne, S.K. Tadeja, J. Liu. Exploring Haptic Augmentation and Language Design for Smartphone-Based Teleoperation. IEEE International Conference on Robotics and Automation (ICRA), 2026
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. A. Batalla, C. Saeedi-Givi, A. Peryt, J. Henkel, J. Liu, T. Bohne, S.K. Tadeja. Factors Influencing the Adoption of Advanced Robotics in Healthcare: Analyzing the Case of Robotic-Assisted Thoracic Surgery. 11th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob), 2026
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. S. Heidrich, C. Saeedi-Givi, J. Liu, T. Bohne, F. Forni, S.K. Tadeja. Does Personality Matter in Robot-Moderated Collaboration? Exploring the Personality Role in AR-Enabled Human-to-Human Tasks. 11th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob), 2026
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. R. Zubajlo, M. Mastronardi, J. Liu. Closing the Loop on Master’s in Manufacturing Programs: Student-informed Curriculum Design. NAMRC 2026 [in press]
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. C. Uz-Bilgin, M. Thompson, M. Mastronardi, J. Shoemaker, Z. Zhao, J. Liu. Student Profile of Participants in a New “Technologist” Program to Upskill Technicians to a Technical Leadership Role in Manufacturing Shop-Floor. 2026 ASEE Annual Conference and Exposition Proceedings [in press]
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. M. Mastronardi, C. Finn, R. Zubajlo, J. Liu. An Industry-Academia Collaborative Approach to Curriculum Design: Adaptation to the Modified Delphi Method Process in Manufacturing Engineering. 2026 ASEE Annual Conference and Exposition Proceedings [in press]
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. S.W. Huffman, K.P. Becker, J. Liu. A Plug and Play Guide to Efficient Oral Assessments in Mid to Large Sized Manufacturing Courses. 2026 ASEE Annual Conference and Exposition Proceedings [in press]
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. M. Igras-Cybulska, A. Cybulski, J. Liu, M. Kuczynska, A. Dopierala, R. Niewiadomski, D. Hemmerling, I. Leebe, G. Zapolski, S. K. Tadeja. Design and Development of Asymmetric VR Environment Supporting Collaborative Interaction of Physicians and Patients with MRI data. Computers & Graphics 103(104479), 2025
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. J. Liu. Innovations in Manufacturing Education. Manufacturing Letters 46, 138, 2025
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. J. Liu, D. Braconnier, Z. Zhao, K. Gee, K. Becker, A.J. Hart. A LEGO-themed Introduction to Manufacturing Course Developed for First-Year Undergraduate Students. Manufacturing Letters 46, 60-64, 2025
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Z. Zhao, M. Thompson, J. Liu. Improving Employer Participation in a Manufacturing Professional Workforce Development Program. Manufacturing Letters 46, 83-87, 2025
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Z. Chen, Z. Zhao, J. Liu. Application of Phone-Based Robotic Arm Teleoperation in Hands-On Labs for Engineering Education. Manufacturing Letters 46, 111-117, 2025
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. S.W. Huffman, K.P. Becker, R.E. Zubajlo, J. Liu, W. Seering. Reflections on the Implementation of Short, Authentic Oral Exams in a University Manufacturing Course. Manufacturing Letters 46, 97-101, 2025
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. J. Liu and S. Brunhaver. From the Margins to the Center: Repositioning Workforce Development in Engineering Education. J. Eng. Ed. 114.3, 2025. doi:10.1002/jee.70022
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. A. Hegde, R. Bautista-Montesano, T. Bohne, S. Pattinson, Z. Chen, Y. J. Yoon, S. Tadeja, J. Liu. Towards Expert Knowledge Capture with Virtual Reality: Exploring Immersive Elicitation of CAD Models for 3D Printing. Adjunct Proceedings of 2025 IEEE ISMAR
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. B. Matam, A. Mann, K. Studer, C. Gabbianelli, J. Liu, C. Silva, D. Turakhia. CLAd-VR: Cognitive Load-based Adaptive Training for Machining Tasks in Virtual Reality. Adjunct Proceedings of IEEE ISMAR 2025 [in press]
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. J. Liu, D. Braconnier, Z. Zhao, K. Gee, K. Becker, A.J. Hart. A LEGO-themed Introduction to Manufacturing Course Developed for First-Year Undergraduate Students. North American Manufacturing Research Conference (NAMRC) 53
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Z. Zhao, M. Thompson, J. Liu. Improving Employer Participation in a Manufacturing Professional Workforce Development Program. 2025 ASEE Annual Conference and Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Z. Chen, Z. Zhao, J. Liu. Application of Phone-Based Robotic Arm Teleoperation in Hands-On Labs for Engineering Education. 2025 ASEE Annual Conference and Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. E. Verlage, K. Studer, C. Gabbianelli, Z. Zhao, M. Thompson, J. Liu. Game-Based Learning in a Manufacturing Setting to Teach Statistical Process Control. 2025 ASEE Annual Conference and Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. S.W. Huffman, K.P. Becker, R.E. Zubajlo, J. Liu, W. Seering. Reflections on the Implementation of Short, Authentic Oral Exams in a University Manufacturing Course. 2025 ASEE Annual Conference and Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Z. Chen, Y.J. Yoon, R.B. Montesano, Z. Zhao, A. Mandlekar, J. Liu. TeleopLab: Towards Accessible and Intuitive Teleoperation for Remote Labs. arXiv preprint
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. A. Patel, D. G. Turakhia, O. Brunner, A. Mertens, J. Liu. Benchmarking Open-endedness of VR Training Systems in Manufacturing. Adjunct Proceedings of 2024 IEEE ISMAR
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. F. Sepulveda, Y. Fan, C. Gabbianelli, K. Studer, D. G. Turakhia, J. Liu. Using ACT-R Architecture in the Design of Intelligent Tutoring Systems for VR Training of Manufacturing Skills. Adjunct Proceedings of 2024 IEEE ISMAR
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. M. Perdue, J. Sandland, A. Joshi, J. Liu. Exploring the Integration of Social Practice into MOOC Peer Assessment. 2024 IEEE Digital Education and MOOCS Conference
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. D. Braconnier, J. Liu. Comments & Replies: Discussion Forum Interaction Networks Stimulated by Peer-Review Assignments. 2024 IEEE Digital Education and MOOCS Conference
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. K. Studer, I. Lie, B. Thomson, D. G. Turakhia, J. Liu. An Open-ended System in Virtual Reality for Training Machining Skills. Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (ACM CHI), 2024
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. R. Mok, C. Li, B. Comeau, E. Welsh, N. Fang, J. Liu. An Educational Simulation to Learn Image Artifacts of Atomic Force Microscopy. 2024 ASEE Annual Conference and Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, J. and Bonvillian, W. B.. The Technologist: A New Occupational Category to Enable Advanced Manufacturing. Issues in Science and Technology, 2024
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Lie, H., Studer, K., Zhao, Z., Thomson, B., Turakhia, D. G., Liu, J.. Training for Open-Ended Drilling through a Virtual Reality Simulation. 2023 IEEE ISMAR
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, J. and Kok, E.. CrowdLearn: Open Sourcing Learner Feedback to Enable Open-Ended Assessments for MOOCs. 2023 IEEE LWMOOCs
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Higgason, E., Enns, G., Wight, J., Welsh, E., Hart, A.J., Liu, J.. Physically Contextualized Machining Instructions through Augmented Reality. 2022 ASEE Annual Conference & Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Ovitigala, N., Comeau, B., Welsh, E., Fang, N., Liu, J.. Low-Cost Haptics and Visualization to Learn the Atomic Force Microscope Force-Distance Curve. 2022 ASEE Annual Conference & Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Ngo, M., Welsh, E., Studer, K., Comeau, B., Fang, N., Liu, J.. Opening Up the Black Box: an Augmented Reality Look into the Scanning Electron Microscope. 2022 ASEE Annual Conference & Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Killada, L., Bonvillian, W., Liu, J., Westerman, G., Rayyan, S., Nelson, S.. Benchmarking Advanced Manufacturing Education: Perspectives from Community Colleges and Employers. MIT Open Learning, 2022
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Welsh, E., Li, D., Hart, A. J., Liu, J.. Scaling Hands-On Learning Principles in Manufacturing through Augmented Reality Disassembly and Inspection of a Consumer Product. 2021 ASEE Annual Conference & Exposition Proceedings
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Hart, A. J., Wendell, D., Liu, J., Lewandowski, J., Funes-Lora, M., Shih, A. J.. Teaching Manufacturing Processes Using a Flipped Classroom Model. Procedia Manufacturing, 53, 773-781, 2021
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Westerman, G., Bonvillian, W., Clochard-Bossuet, A., Killada, L. A., Liu, J., Nelson, S.. MassBridge: Advanced Manufacturing Workforce Education Program — Benchmarking Study Phase One Report. MIT Open Learning, 2021
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, J., Shvonski, A.J., MacDonagh, A., French, J., Kessler, A.. Using the ICAP Framework to Map Student Opportunities for Engagement in Massively Open Online Courses. EARLI Sig 6-7 Meeting, 2020
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, B., Zhang, A., Liu, J., Han, Z., Xie, T.. Design and Evaluation of a Novel Rotatable One-Element Snake Bone for NOTES. Journal of Medical Devices, 12(2), 2018
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Zhang, A., Liu, B., Liu, J., Xie, T.. Design of a Rotatable One-Element Snake Bone for NOTES. Frontiers in Biomedical Devices (Vol. 40672), ASME, 2017
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, J., Hogan, N.C., Hunter, I.W.. Ampoule and Nozzle Development for Needle-Free Injections. 2017 39th Annual International Conference of the IEEE EMBC
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, J., Hogan, N.C., Hunter, I.W.. Intradermal Needle-Free Powdered Drug Injection by a Helium-Powered Device. 2012 Annual International Conference of the IEEE EMBC, pp. 2068-2071
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
+
+1. Liu, J., Chen, Y., Taylor, C. R., Scherer, A., Kartalov, E. P.. Elastomeric Microfluidic Diode and Rectifier Work with Newtonian Fluids. Journal of Applied Physics, 106(11), 114311, 2009
+
+    게시 페이지: <https://leapgroup.mit.edu/publications/>
 
 ## MIT — Anuradha M Annaswamy
 
@@ -12970,13 +15052,167 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Yuming Liu
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 38건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 38건을 옮김(화면 문구 기준, 사람 검수 전). MIT 기계과 사이트에 게시된 Yuming Liu 교수 CV(2017년 3월)의 'Select Publications in International Refereed Journals' 38건 수집. 2017년 이후 논문은 없음; 긴 제목 3건은 읽기 도구가 말줄임함.
+
+출처: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
 
 출처: <https://meche.mit.edu/people/faculty/yuming@mit.edu>
+
+1. Li, C. & Liu, Y.; "Nonlinear resonant waves in the gap between two neighboring ships"; Physics of Fluids (submitted); 2017
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Li, C. & Liu, Y.; "On the nonlinear solution of an oscillating and translating body near the critical frequency"; Journal of Fluid Mechanics (submitted); 2017
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Zhang, W., Liu, Y., Ratilal, P. & Makris, N.C.; "Nonlinear acoustics in the presence of an object with sum or difference frequency sensing"; Proc. R. Soc. A (submitted); 2017
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Campbell, B. & Liu, Y; "Nonlinear coupling of interfacial instabilities with resonant wave interactions in horizontal two-fluid..."; Journal of Fluid Mechanics; 2016
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Campbell, B. & Liu, Y; "A nonlinear flow-transition criterion for the onset of slugging in horizontal channels and pipes"; Physics of Fluids; 2016
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Miao, S. & Liu, Y.; "Wave pattern in the wake of an arbitrary moving surface pressure disturbance"; Physics of Fluids; 2015
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Nia, H.T., Jain, A.D., Liu, Y., Alam, M.-R., Barnas, R. & Makris, N.C.; "The evolution of air resonance power efficiency in the violin and its ancestors"; Proc. R. Soc. A; 2015
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Campbell, B. & Liu, Y.; "Sub-harmonic resonant wave interactions in the presence of a linear interfacial instability"; Physics of Fluids; 2014
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Campbell, B. & Liu, Y.; "Nonlinear resonant interaction of interfacial waves in horizontal stratified channel flows"; Journal of Fluid Mechanics; 2013
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Xiao, W., Liu. Y., Wu, G. & Yue, D.K.P.; "Rogue wave occurrence and dynamics by direct simulations of nonlinear wavefield evolution"; Journal of Fluid Mechanics; 2013
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Dickey, T. …Liu, Y., …; "Introduction to special section on recent advances in the study of optical variability in the near-surface and upper ocean"; Journal of Geophysical Research; 2012
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Yan, H. & Liu, Y.; "An efficient high-order boundary element method for nonlinear wave-wave and wave-body interactions"; Journal of Computational Physics; 2011
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Yan, H. & Liu, Y.; "Nonlinear computation of water impact of axisymmetric bodies"; Journal of Ship Research; 2011
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Alam, M.-R., Liu, Y. and Yue, D.K.P.; "Nonlinear wave signature of and oscillating and translating disturbance in two-layer fluid"; Journal of Fluid Mechanics; 2011
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Alam, M.-R., Liu, Y. and Yue, D.K.P.; "Attenuation of short surface waves by the sea floor via nonlinear sub-harmonic interaction"; Journal of Fluid Mechanics; 2011
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Lavos, S., Mei, C. C. & Liu, Y.; "Oscillating water column at a coastal corner for wavepower extraction"; Applied Ocean Research; 2010
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Alam, M.-R., Liu, Y. and Yue, D.K.P.; "Oblique sub- and super-harmonic Bragg resonance of surface waves by bottom ripples"; Journal of Fluid Mechanics; 2010
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Yan, H., Liu, Y., Kominiarczuk, J. & Yue, D.K.P.; "Cavity dynamics in water entry at low Froude numbers"; Journal of Fluid Mechanics; 2009
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Alam, M.-R., Liu, Y. & Yue, D.K.P.; "Bragg resonance of waves in a two-layer fluid propagating over bottom ripples. Part I. Perturbation analysis"; Journal of Fluid Mechanics; 2009
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Alam, M.-R., Liu, Y. & Yue, D.K.P.; "Bragg resonance of waves in a two-layer fluid propagating over bottom ripples. Part II. Numerical simulation"; Journal of Fluid Mechanics; 2009
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Alam, M.-R., Liu, Y. & Yue, D.K.P.; "Waves due to an oscillating and translating disturbance in a two-layer density stratified fluid"; Journal of Engineering Mathematics; 2009
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Zhu, Q., Liu, Y. & Yue, D.K.P.; "Resonant interaction of Kelvin ship waves and ambient waves"; Journal of Fluid Mechanics; 2008
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Mann, J., Liu, Y., Kim, Y. & Yue, D.K.P.; "Deterministic and stochastic predictions of motion dynamics of cylindrical mines falling through water"; IEEE Journal of Ocean Engineering; 2007
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Zhu, Q., Liu, Y. & Yue, D.K.P.; "Dynamics of a three-dimensional oscillating foil near the free surface"; AIAA Journal; 2006
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Wu, G. Liu, Y. & Yue, D.K.P.; "A note on stabilizing the Benjamin-Feir instability"; Journal of Fluid Mechanics; 2006
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Yan, H., Liu, Y., and Yue, D.K.P.; "An efficient computational method for nonlinear three-dimensional wave-wave and wave-body interactions"; Journal of Hydrodynamics, Ser. B.; 2006
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Zhu, Q., Liu, Y. & Yue, D.K.P.; "Three-dimensional instabilities of standing waves"; Journal of Fluid Mechanics; 2003
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Xue, M., Liu, Y. & Yue, D.K.P.; "Computations of fully-nonlinear three-dimensional wave-wave and wave-body interactions --- Part I:..."; Journal of Fluid Mechanics; 2001
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y., Xue, M. & Yue, D.K.P.; "Computations of fully-nonlinear three-dimensional wave-wave and wave-body interactions --- Part II:..."; Journal of Fluid Mechanics; 2001
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y., Zhu, Q., Yue, D.K.P.; "Nonlinear radiated and diffracted waves due to the motions of a submerged circular cylinder"; Journal of Fluid Mechanics; 1999
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Zhu, Q., Liu, Y., Yue, D.K.P. & Triantafyllou, M. S.; "Mechanics of nonlinear short-wave generation by a moored near-surface buoy"; Journal of Fluid Mechanics; 1999
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Mei, X., Liu, Y. & Yue, D.K.P.; "On the impact of two-dimensional bodies"; Journal of Applied Ocean Research; 1999
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y. & Yue, D.K.P.; "On generalized Bragg scattering of surface waves by bottom ripples"; Journal of Fluid Mechanics; 1998
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Tjavaras, A.A., Zhu, Q, Liu, Y., Yue, D.K.P. & Triantafyllou, M. S.; "The mechanics of highly-extensible cables"; Journal of Sound and Vibration; 1998
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y. & Yue, D.K.P.; "On the time dependence of the wave resistance of a body accelerating from rest"; Journal of Fluid Mechanics; 1996
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y., Yue, D.K.P. & Kim, M.H.; "First- and second-order responses of a floating toroidal structure in long-crested irregular seas"; Applied Ocean Research; 1993
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y. & Yue, D.K.P.; "On the solution near the critical frequency for an oscillating and translating body in or near a free surface"; Journal of Fluid Mechanics; 1993
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
+
+1. Liu, Y., Dommermuth, D.G. & Yue, D.K.P.; "A high-order spectral method for nonlinear wave-body interactions"; Journal of Fluid Mechanics; 1992
+
+    게시 페이지: <https://meche-r1.mit.edu/sites/default/files/cv/CV-Yuming%20Liu-March2017_0.pdf>
 
 ## MIT — Seth Lloyd
 
@@ -13072,21 +15308,287 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 실무 부교수(Professor of the Practice)로 MIT 프로필·ILP 프로필 모두 논문 목록이 없고 연구실 사이트도 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/maclean2@mit.edu>
 
 ## MIT — Nicholas Makris
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Laboratory for Undersea Remote Sensing · 논문·원고 66건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 교수 개인 사이트에서 논문 66건을 옮김(화면 문구 기준, 사람 검수 전). MIT acoustics 서버의 Makris 교수 페이지(Laboratory for Undersea Remote Sensing 책임자 명시) 'Chronological Papers' 67건 수집(학회 발표 목록은 제외). 긴 제목은 읽기 도구가 '…'로 줄였고, 페이지에 Icarus 2010 논문이 중복 기재됨.
+
+출처: <https://acoustics.mit.edu/faculty/makris.html>
 
 출처: <https://meche.mit.edu/people/faculty/MAKRIS@MIT.EDU>
+
+1. S. Pendekar, A. Jain, O. R. Godø, N.C. Makris; "Rapid predator-prey balance shift follows critical-population-density transmission between cod (Gadus morhua) and capelin…"; Communications Biology; 2024
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Pednekar S, Krishnadas A, Cho B, Makris NC; "Weber's Law of perception is a consequence of resolving the intensity of natural scintillating light and sound…"; Proceedings of the Royal Society A; 2023
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Zhu, C.; Gaggero, T.; Makris, N.C.; Ratilal, P.; "Underwater Sound Characteristics of a Ship with Controllable Pitch Propeller"; Journal of Marine Science and Engineering; 2022
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Duane, Daniel; Godø, Olav Rune; Makris, Nicholas C.; "Quantification of Wide-Area Norwegian Spring-Spawning Herring Population Density with Ocean Acoustic…"; Remote Sensing; 2021
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Duane, Daniel; Zhu, Chenyang; Piavsky, Felix; Godø, Olav Rune; Makris, Nicholas C.; "The Effect of Attenuation from Fish on Passive Detection of Sound Sources in Ocean Waveguide Environments"; Remote Sensing; 2021
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Cho, B., Makris, N.C.; "Predicting the Effects of Random Ocean Dynamic Processes on Underwater Acoustic Sensing and Communication"; Scientific Reports; 2020
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Daniel Duane, Byunggu Cho, Ankita D. Jain, Olav Rune Godø and Nicholas C. Makris; "The Effect of Attenuation from Fish Shoals on Long-Range, Wide-Area Acoustic Sensing in the Ocean"; Remote Sensing; 2019
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Makris NC, Godø OR, Yi DH, et al.; "Instantaneous areal population density of entire Atlantic cod and herring spawning groups and group size…"; Fish and Fisheries; 2019
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Heriberto A Garcia, Chenyang Zhu, Matthew E Schinault, Anna I Kaplan, Nils Olav Handegard, Olav Rune Godø, Heidi Ahonen, Nicholas C Makris, Delin Wang, Wei Huang, Purnima Ratilal; "Temporal– spatial, spectral, and source level distributions of fin whale vocalizations in the Norwegian Sea…"; ICES Journal of Marine Science; 2018
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. D. H. Yi, Z. Gong, J. M. Jech, P. Ratilal, and N. C. Makris; "Instantaneous 3D Continental-Shelf Scale Imaging of Oceanic Fish by Multi-Spectral Resonance Sensing Reveals…"; Remote Sensing; 2018
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Wenjun Zhang, Yuming Liu, Purnima Ratilal, Byung-gu Cho, and Nicholas C. Makris; "Active Nonlinear Acoustic Sensing of an Object with Sum or Difference Frequency Fields"; Remote Sensing; 2017
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. D. Wang, H. Garcia, W. Huang, D.D. Tran, A.D. Jain, D. H. Yi, Z. Gong, J. M. Jech, O. R. Godø, N. C. Makris, & P. Ratilal; "Vast assembly of vocal marine mammals from diverse species on fish spawning ground"; Nature; 2016
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Ankita D. Jain and Nicholas C. Makris; "Maximum Likelihood Deconvolution of Beamformed Images with Signal-Dependent Speckle Fluctuations…"; Remote Sensing; 2016
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Dong Hoon Yi and Nicholas C. Makris; "Feasibility of Acoustic Remote Sensing of Large Herring Shoals and Seafloor by Baleen Whales"; Remote Sensing; 2016
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Z. Gong, P. Ratilal, N.C. Makris; "Simultaneous localization of muliple broadbandnon-impulsive acoustic sources in an ocean waveguide using the array invariant."; Journal of the Acoustical Society of America; 2015
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. H. T. Nia, A. D. Jain, Y. Liu, M-R Alam, R. Barnas, and N. C. Makris; "The evolution of air resonance power efficiency in the violin and its ancestors"; Proceedings of the Royal Society A; 2015
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Z. Gong, A. D. Jain, D. D. Tran, D. H. Yi, F. Wu, A. Zorn, P. Ratilal, and N. C. Makris; "Ecosystem scale acoustic sensing reveals humpback whale behavior synchronous with herring spawning processes and…"; PLoS ONE; 2014
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. D. D. Tran, W. Huang, A. Bohn, D. Wang, Z. Gong, N. C. Makris, and P. Ratilal; "Using a coherent hydrophone array for observing sperm whale range, classification, and shallow-water dive profiles"; Journal of the Acoustical Society of America; 2014
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. A. Jain, A. Ignisca, D.H. Yi, P. Ratilal, N. C. Makris; "Feasibility of Ocean Acoustic Waveguide Remote Sensing (OAWRS) of Atlantic Cod with Seafloor Scattering Limitations"; Remote Sensing; 2013
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Z. Gong, T. Chen, P. Ratilal, and N.C. Makris; "Temporal coherence of the acoustic field forward propagated through a continental shelf with random internal waves"; Journal of the Acoustical Society of America; 2013
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. S. Jagannathan, Elizabeth T. Kusel, Purnima Ratilal and N. C. Makris; "Scattering from extended targets in range-dependent fluctuating ocean-waveguides with clutter from theory and experiments"; Journal of the Acoustical Society of America; 2012
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N.C. Makris; "New Sonar Technology Reveals City-size Schools of Fish Low-frequency sound waves improve ocean sensing"; IEEE Spectrum; 2011
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. I. Bertsatos and N.C. Makris; "Estimating the instantaneous velocity of randomly moving target swarms in a stratified ocean waveguide by Doppler analysis"; Journal of the Acoustical Society of America; 2011
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N.C. Makris and I. Bertsatos; "Resolving Lambertian surface orientation from fluctuating radiance"; Journal of the Acoustical Society of America; 2011
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. S. Jagannathan, B.K. Horn, P. Ratilal, N.C. Makris; "Force estimation and prediction from time-varying density images"; IEEE Transactions on Pattern Analysis and Machine Intelligence; 2011
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. M. Zanolin, S. Vitale, N. C. Makris; "Application of asymptotic expansions for maximum likelihood estimators errors to gravitational waves from binary…"; Physical Review D; 2010
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. I. Bertsatos and N. C. Makris; "Statistical biases and errors inherent in photoclinometric surface slope estimation with natural light"; Icarus; 2010
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N.C. Makris, S. Jagannathan, and A. Ignisca; "Ocean Acoustic Waveguide Remote Sensing: Visualizing Life Around Seamounts"; Oceanography; 2010
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. I. Bertsatos, M. Zanolin, T.R. Chen, P. Ratilal, N.C. Makris; "General second order covariance of Gaussian Maximum Likelihood Estimate applied to passive source localization in a…"; Journal of the Acoustical Society of America; 2010
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Z. Gong, M. Andrews, S. Jagannathan, R. Patel, J. M. Jech, N. C. Makris, P. Ratilal; "Low-frequency target strength and abundance of shoaling Atlantic herring Clupea harengus in the Gulf of Maine during…"; Journal of the Acoustical Society of America; 2010
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. S. Jagannathan, I. Bertsatos, D. Symonds, T. Chen, H. T. Nia, A. Jain, M. Andrews, Z. Gong, R. Nero, L. Ngor, M. Jech, O. R. Godø, S. Lee, P. Ratilal, Nicholas Makris; "Ocean Acoustics Waveguide Remote Sensing (OAWRS) of marine ecosystems"; Marine Ecology Progress Series; 2009
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Nicholas C. Makris, Purnima Ratilal, Srinivasan Jagannathan, Zheng Gong, Mark Andrews, Ioannis Bertsatos, Olav Rune Godoe, Redwood W. Nero, J. Michael Jech; "Critical Population Density Triggers Rapid Formation of Vast Oceanic Fish Shoals"; Science; 2009
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. T. Chen, P. Ratilal, N. C. Makris; "Temporal coherence after multiple forward scattering through random three-dimensional inhomogeneities in an ocean waveguide"; Journal of the Acoustical Society of America; 2008
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. J. D. Wilson and N. C. Makris; "Quantifying hurricane destructive power, wind speed, and air-sea material exchange with natural undersea sound"; Geophysical Research Letters; 2008
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. M. Betke, D. E. Hirsh, N. C. Makris, G. F. McCracken, M. Procopio, N. I. Hristov, S. Tang, A. Bagchi, J. Reichard, J. Horn, S. Crampton, C. J. Cleveland, and T. H. Kunz; "Thermal Imaging Reveals Significantly Smaller Brazilian Free-tailed Bat Colonies than Previously Estimated."; Journal of Mammalogy; 2008
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. A. Galinde, N. Donabed, S. Lee, N. C. Makris, and P. Ratilal; "Range-dependent waveguide scattering model calibrated for bottom reverberation in continental shelf environments"; Journal of the Acoustical Society of America; 2008
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N.C. Makris, P. Ratilal, D. Symonds, S. Jagannathan, S. Lee, R. Nero; "Fish population and behavior revealed by instantaneous continental-shelf-scale imaging"; Science; 2006
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. J. D. Wilson and N.C. Makris; "Ocean Acoustic Hurricane Classification"; Journal of the Acoustical Society of America; 2006
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. S. Lee and N.C. Makris; "The array invariant"; Journal of the Acoustical Society of America; 2006
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. P. Ratilal and N.C. Makris; "Mean and covariance of the forward field propagated through a stratified ocean waveguide with three-dimensional inhomogeneities"; Journal of the Acoustical Society of America; 2005
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. T.R. Chen, P. Ratilal and N.C. Makris; "Mean and variance of the forward field propagated through three-dimensional random internal waves in a continental-shelf waveguide"; Journal of the Acoustical Society of America; 2005
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. S. Lee, B. Pappalardo, N.C. Makris; "Mechanics of tidally induced fractures in Europa's ice shell"; Icarus; 2005
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Ratilal et al and N.C. Makris; "Long range remote imaging of the continental shelf environment: The Acoustic Clutter Reconnaissance Experiment 2001 Experiment"; Journal of the Acoustical Society of America; 2005
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. M. Zanolin, I. Ingram, A. Thode, N. C. Makris; "Asymptotic accuracy of geoacoustic inversions"; Journal of the Acoustical Society of America; 2004
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. S. Lee, M. Zanolin, A. Thode, R. Pappalardo, N.C. Makris; "Probing Europa's Interior with Natural Sound Sources"; Icarus; 2003
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. Yisan Lai and N. C. Makris; "Spectral and modal formulations for the Doppler-shifted field scattered from an object moving in a stratified medium"; Journal of the Acoustical Society of America; 2003
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. A. Thode, M. Zanolin, E. Naftali, I. Ingram, P. Ratilal and N. C. Makris; "Necessary conditions for a maximum likelihood estimate to become asymptotically unbiased and attain the Cramer-Rao…"; Journal of the Acoustical Society of America; 2002
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. P. Ratilal, Y. Lai and N. C. Makris; "Validity of the sonar equation and Babinet's principle for scattering in a stratified medium"; Journal of the Acoustical Society of America; 2002
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. P. Ratilal and N. C. Makris; "Extinction theorem for object scattering in a stratified medium"; Journal of the Acoustical Society of America; 2001
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. E. Naftali and N. C. Makris; "Necessary conditions for a maximum likelihood estimate to become asymptotically unbiased and attain the Cramer-Rao…"; Journal of the Acoustical Society of America; 2001
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. M. Betke and N. C. Makris; "Recognition, resolution and complexity of objects subject to affine transformation"; International Journal of Computer Vision; 2001
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris and P. Ratilal; "A unified model for reverberation and submerged object scattering in a stratified ocean waveguide"; Journal of the Acoustical Society of America; 2001
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. C. S. Chia, L., N. C. Makris and T. Fialkowski; "A comparison of bi-static scattering from two geologically distinct abyssal hills"; Journal of the Acoustical Society of America; 2000
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris, C. S. Chia, L. T. Fialkowski; "The bi-azimuthal scattering distribution of an abyssal hill"; Journal of the Acoustical Society of America; 1999
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris; "A spectral approach to 3-D object scattering in stratified media applied to scattering from submerged spheres"; Journal of the Acoustical Society of America; 1998
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris; "The effect of saturated transmission scintillation on ocean-acoustic intensity measurements"; Journal of the Acoustical Society of America; 1996
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris; "Parameter resolution bounds that depend on sample size"; Journal of the Acoustical Society of America; 1996
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris; "A foundation for logarithmic measures of fluctuating intensity in pattern recognition"; Optics Letters; 1995
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris, L. Avelino, R. Menis; "Deterministic reverberation from ocean ridges"; Journal of the Acoustical Society of America; 1995
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris, F. Ingenito and W. A. Kuperman; "Detection of a submerged object insonified by surface noise in an ocean waveguide"; Journal of the Acoustical Society of America; 1994
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. M. D. Collins, N. C. Makris and L. T. Fialkowski; "Noise-cancellation and source localization"; Journal of the Acoustical Society of America; 1994
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris and J. M. Berkson; "Long-range backscatter from the Mid-Atlantic Ridge"; Journal of the Acoustical Society of America; 1994
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris; "Imaging ocean-basin reverberation via inversion"; Journal of the Acoustical Society of America; 1993
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. M. D. Collins, J. M. Berkson, W. A. Kuperman, N. C. Makris, and J. S. Perkins; "Applications of optimal time-domain beamforming"; Journal of the Acoustical Society of America; 1993
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris and I. Dyer; "Environmental correlates of arctic ice edge noise"; Journal of the Acoustical Society of America; 1990
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
+
+1. N. C. Makris and I. Dyer; "Environmental correlates of pack ice noise"; Journal of the Acoustical Society of America; 1986
+
+    게시 페이지: <https://acoustics.mit.edu/faculty/makris.html>
 
 ## MIT — Scott Manalis
 
@@ -13128,13 +15630,415 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Wojciech Matusik
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Computational Design and Fabrication Group (CDFG), MIT CSAIL · 논문·원고 100건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 100건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Matusik 교수가 이끄는 CSAIL CDFG 연구실 Publications 페이지에서 최신 100건(2026~2024) 수집; 페이지가 길어 전체 건수는 확인 못함(truncated). 학위논문·arXiv 포함, 6명 초과 저자는 'et al.'로 줄임.
+
+출처: <https://cdfg.mit.edu/publications/>
 
 출처: <https://meche.mit.edu/people/faculty/wojciech@mit.edu>
+
+1. A. Lo, C. W. Coley, W. Matusik; "A Genetic Algorithm for Navigating Synthesizable Molecular Spaces"; ICLR; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. K. T. Wijaya, B. Hu, H. Seidel, W. Matusik, V. Babaei; "Bayesian Post Training Enhancement of Regression Models with Calibrated Rankings"; ICLR; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. A. Lo, L. Mucko, A. H. Cheng et al.; "Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching"; arXiv:2606.03199; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Yifei Li; "From Visual Computing to Physical AI: Simulation, Optimization, and Learning for Physical World"; MIT PhD thesis; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Liu, M. Guo, Y. Yang et al.; "Generative AI Meets Computer Graphics"; SIGGRAPH Technical Workshops; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. H. Wu, M. Guo, Z. Li et al.; "GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training"; arXiv:2602.20399; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Guo, M. K. Lukovic, Q. Huang et al.; "Graphics4Science 2026: Graphics for Cross-Scale Reliable Scientific Instruments"; SIGGRAPH Technical Workshops; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. E. Katary, K. Sekuła, D. Krok et al.; "Heat treatment design for additively manufactured nickel superalloy via Bayesian optimization of ultimate tensile strength and energy consumption"; Virtual and Physical Prototyping; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. C. Osborne, M. Guo, C. E. Owens, W. Matusik; "Hierarchical Transformer Preconditioning for Interactive Physics Simulation"; arXiv:2605.13343; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. Ma, J. Bi, Y. Deng et al.; "HumanScale: Egocentric Human Video Can Outperform Real-Robot Data for Embodied Pretraining"; arXiv:2606.20521; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Guo, V. B. Zordan, S. Andrews, W. Matusik, M. Agrawala, H. D. Liu; "Kinematic Kitbashing"; SIGGRAPH; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. S. Shan, C. Zhou, R. Wang et al.; "Learning Physical Interaction: A Survey of Tactile-and Force-aware Robot Learning"; arXiv preprint; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Z. He, D. Guo, M. Guo et al.; "M-ABD: Scalable, Efficient, and Robust Multi-Affine-Body Dynamics"; ACM Trans. Graph.; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. D. Xu, Y. Xie, M. Guo, H. Wu, W. Matusik; "Neural Statistical Functions"; arXiv:2605.11327; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Z. Dou, J. U. Onyemelukwe, H. Zhang et al.; "NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception"; RSS; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Wang, H. Yang, M. Guo et al.; "PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement"; arXiv:2602.14968; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. S. Chen, M. Guo, C. Wang et al.; "Physically Valid Biomolecular Interaction Modeling with Gauss-Seidel Projection"; ICLR; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Sun, W. Yuan, G. Liu, W. Matusik, M. Zitnik; "Protein Structure Tokenization via Geometric Byte Pair Encoding"; ICLR; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. A. Irger, E. Hugie, M. Guo et al.; "Raiven: LLM-Based Visualization Authoring via Domain-Specific Language Mediation"; arXiv:2604.10008; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Z. Dou, M. Guo, H. Wu, D. Roble, T. Stuyck, W. Matusik; "RigidFormer: Learning Rigid Dynamics using Transformers"; arXiv:2605.09196; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. J. Hinricher, K. P. Sokol, P. Simons et al.; "Roadmap for High-Throughput Ceramic Materials Synthesis and Discovery for Batteries"; Advanced Energy Materials; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. T. Chen, Y. Chen, Z. Li et al.; "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies"; arXiv:2607.04434; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Iinbor, Z. Dou, W. Matusik; "Soft Anisotropic Diagrams for Differentiable Image Representation"; ACM Trans. Graph.; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. X. Cong, Z. Li, Z. Dou et al.; "UMO: Unified In-Context Learning Unlocks Motion Foundation Model Priors"; arXiv:2603.15975; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Liane Makatura; "Unified Representation, Design, and Exploration of High-Performance Metamaterials"; MIT PhD thesis; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. D. Murphy, J. Zhu, A. Gadre et al.; "WiReSens Toolkit: An Open-source Platform towards Accessible Wireless Tactile Sensing"; TEI; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. C. Wang, M. Guo, S. Chen et al.; "WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer"; arXiv:2605.15305; 2026
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Rao, A. Meka, X. Zhou et al.; "3DPR: Single Image 3D Portrait Relighting with Generative Priors"; SIGGRAPH Asia; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. B. T. Jones, Z. Zhang, F. Hähnlein et al.; "A Solver-Aided Hierarchical Language for LLM-Driven CAD Design"; Comput. Graph. Forum; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Choi, S. Hwang, J. Moon et al.; "Adaptive Walker: User Intention and Terrain Aware Intelligent Walker with High-Resolution Tactile and IMU Sensor"; ICRA; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Devin Murphy; "Advancing Ubiquitous Tactile Sensing through Comprehensive Tooling for Resistive Matrix-Based Sensors"; MIT MS thesis; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Y. Chen, P. Ma, N. Hagemann et al.; "AI-Enhanced Automatic Design of Efficient Underwater Gliders"; ICRA; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Z. Lin, C. Tang, Y. Kong et al.; "AI-Guided Biomarker Panel Discovery and µChromaDot Array in a Handheld Multiplex Diagnostics"; medRxiv; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Pingchuan Ma; "Building World Models with Neural Physics"; MIT PhD thesis; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Sun, O. Foo, G. Liu, W. Matusik, J. Chen; "Directed Graph Grammars for Sequence-based Learning"; ICML; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. A. Pawlak, Y. Tian, W. Matusik; "Effective Data-Driven Multi-Criteria Optimization of Black-Box Processes: A Case Study of Pbf-Lb/M of a Magnesium Alloy"; SSRN preprint; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. X. Yang, B. Wang, V. R. Naranjo et al.; "Electronic-Free Particle Robots Communicate through Architected Tentacles"; Adv. Intell. Syst.; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Young Lee; "Enhancing Robotic Manipulation of Liquid Using a Digitally Fabricated Intelligent Wearable Device"; MIT MS thesis; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Tian, J. Jacob, Y. Huang et al.; "Fabrica: Dual-Arm Assembly of General Multi-Part Objects via Integrated Planning and Learning"; CoRL; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. D. Murphy, Y. Li, C. E. Owens et al.; "Fits like a Flex-Glove: Automatic Design of Personalized FPCB-Based Tactile Sensing Gloves"; CHI Extended Abstracts; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. H. Wu, M. Guo, Y. Ma et al.; "FlashBias: Fast Computation of Attention with Bias"; NeurIPS; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Sun, W. Yuan, G. Liu, W. Matusik, J. Chen; "Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Graph Languages"; ICML; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Y. Chen, M. Guo, H. Pfister et al.; "Graphics4Science: Computer Graphics for Scientific Impacts"; ACM SIGGRAPH Course; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Z. Liu, M. Tegmark, P. Ma, W. Matusik, Y. Wang; "Kolmogorov-Arnold Networks Meet Science"; Physical Review X; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Y. Chen, C. Liu, P. Ma et al.; "Learning Object Properties Using Robot Proprioception via Differentiable Robot-Object Interaction"; ICRA; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Makatura, B. T. Jones, S. Bian, W. Matusik; "MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation"; arXiv:2508.17568; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Cai, H. Xu, Y. Wang et al.; "Modular Self-Reconfigurable Continuum Robot for General Purpose Loco-Manipulation"; IEEE Robotics Autom. Lett.; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. G. Liu, M. Sun, W. Matusik, M. Jiang, J. Chen; "Multimodal Large Language Models for Inverse Molecular Design with Retrosynthetic Planning"; ICLR; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Li, H. Wu, Z. Xu, T. Stuyck, W. Matusik; "Neural Modular Physics for Elastic Simulation"; arXiv:2512.15083; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Ma, B. T. Jones, T. Wang et al.; "Newton to Einstein: Axiom-Based Discovery via Game Design"; arXiv:2509.05448; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. R. Song, J. Li, R. Fu et al.; "OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction"; arXiv:2512.16842; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. K. T. Wijaya, M. Sun, M. Guo, H. Seidel, W. Matusik, V. Babaei; "Post Hoc Regression Refinement via Pairwise Rankings"; NeurIPS; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Sun, A. Lo, M. Guo, J. Chen, C. W. Coley, W. Matusik; "Procedural Synthesis of Synthesizable Molecules"; ICLR; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Beichen Li; "Quality-Centric Single-Image Procedural Material Generation"; MIT PhD thesis; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Yunsheng Tian; "Scalable Assembly of General Objects"; MIT PhD thesis; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. C. Hartquist, S. Wang, Q. Cui, W. Matusik, B. Deng, X. Zhao; "Scaling Law for Intrinsic Fracture Energy of Diverse Stretchable Networks"; Physical Review X; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. Meindl, Y. Tian, T. Cui et al.; "SemanticOpt: Towards LLM-Based Semantic Black-Box Optimization"; arXiv:2510.25404; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. S. Hwang, S. Kang, J. Oh et al.; "TelePulse: Enhancing the Teleoperation Experience through Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality"; CHI; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Guo, B. Wang, K. He, W. Matusik; "TetSphere Splatting: Representing High-Quality Geometry with Lagrangian Volumetric Meshes"; ICLR; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Jamison Meindl; "Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization"; MIT MS thesis; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. K. T. Wijaya, M. Guo, M. Sun, H. Seidel, W. Matusik, V. Babaei; "Two-Stage Pretraining for Molecular Property Prediction in the Wild"; GenBio Workshop, ICML; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. B. Li, R. Wu, A. Solar-Lezama et al.; "VLMaterial: Procedural Material Generation with Large Vision-Language Models"; ICLR; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. Meindl, Y. Tian, T. Cui et al.; "ZeroShotOpt: Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization"; arXiv:2510.03051; 2025
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Rao, M. B. R., G. Fox et al.; "A Deeper Analysis of Volumetric Relightable Faces"; Int. J. Comput. Vis.; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. A. Elsharkawy, A. Ataya, D. Yeo et al.; "Adaptive In-Vehicle Virtual Reality for Reducing Motion Sickness: Manipulating Passenger Posture During Driving Events"; UbiComp Companion; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Luo, C. Liu, Y. J. Lee et al.; "Adaptive tactile interaction transfer via digitally embroidered smart gloves"; Nature Communications; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Tian, K. D. D. Willis, B. A. Omari et al.; "ASAP: Automated Sequence Planning for Complex Robotic Assembly with Physical Feasibility"; ICRA; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Tian, A. Zuniga, X. Zhang et al.; "Boundary Exploration for Bayesian Optimization With Unknown Physical Constraints"; ICML; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Li, K. Mo, Y. Duan et al.; "Category-Level Multi-Part Multi-Joint 3D Shape Assembly"; CVPR; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. A. Subramanian, W. Gao, R. Barzilay et al.; "Closing the Execution Gap in Generative AI for Chemicals and Materials: Freeways or Safeguards"; An MIT Exploration of Generative AI; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. B. Li, B. Deng, W. Shou et al.; "Computational discovery of microstructured composites with optimal stiffness-toughness trade-offs"; Science Advances; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Zhan, L. Shi, W. Matusik, Q. Sun, K. Aksit; "Configurable Holography: Towards Display and Scene Adaptation"; arXiv:2405.01558; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Li, H. Chen, E. Larionov, N. Sarafianos, W. Matusik, T. Stuyck; "DiffAvatar: Simulation-Ready Garment Optimization with Differentiable Simulation"; CVPR; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. H. Koo, Y. J. Lee, H. J. Kim, W. Matusik, D. Kim, H. Jeong; "Electronic Skin: Opportunities and Challenges in Convergence with Machine Learning"; Annual Review of Biomedical Engineering; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. K. Kavaklı, L. Shi, H. Urey, W. Matusik, K. Akşit; "Enhancing Brightness with Multi-Color Holography"; SID Symposium Digest; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Shi, D. Ryu, W. Matusik; "Ergonomic-Centric Holography: Optimizing Realism, Immersion, and Comfort for Holographic Display"; Laser & Photonics Reviews; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. W. Kim, M. Seong, J. DelPreto, W. Matusik, D. Rus, S. Kim; "Exploring Potential Application Areas of Artificial Intelligence-Infused System for Engagement Recognition: Insights from Special Education Experts"; UbiComp Companion; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Makatura, M. Foshey, B. Wang et al.; "How Can Large Language Models Help Humans in Design and Manufacturing? Part 1: Elements of the LLM-Enabled Computational Design and Manufacturing Pipeline"; Harvard Data Science Review; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Makatura, M. Foshey, B. Wang et al.; "How Can Large Language Models Help Humans in Design and Manufacturing? Part 2: Synthesizing an End-to-End LLM-Enabled Design and Manufacturing Workflow"; Harvard Data Science Review; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Seong, G. Kim, J. Lee et al.; "Intelligent Seat: Tactile Signal-Based 3D Sitting Pose Inference"; UbiComp Companion; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Yiyue Luo; "Intelligent Textiles for Physical Interactions"; MIT PhD thesis; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. L. Makatura, M. Foshey, B. Wang et al.; "Large Language Models for Design and Manufacturing"; An MIT Exploration of Generative AI; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Li, Y. Du, C. Liu et al.; "Learning to Jointly Understand Visual and Tactile Signals"; ICLR; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. Um, E. Jeon, Y. Kang et al.; "LegSense: Inducing Walking Sensation in Seated VR by Providing Movement Illusion via Electrical Muscle Stimulation"; UbiComp Companion; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. J. Zhu, Y. J. Lee, Y. Luo et al.; "Liquids Identification and Manipulation via Digitally Fabricated Impedance Sensors"; ICRA; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Rao, G. Fox, A. Meka et al.; "Lite2Relight: 3D-aware Single Image Portrait Relighting"; SIGGRAPH; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. P. Ma, T. Wang, M. Guo et al.; "LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery"; ICML; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Guo, B. Wang, W. Matusik; "Medial Skeletal Diagram: A Generalized Medial Axis Approach for Compact 3D Shape Representation"; ACM Trans. Graph.; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Tjandrasuwita, J. Xu, A. Solar-Lezama, W. Matusik; "MeMo: Meaningful, Modular Controllers via Noise Injection"; NeurIPS; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Megan Tjandrasuwita; "MeMo: Meaningful, Modular Controllers via Noise Injection"; MIT MS thesis; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Seong, G. Kim, D. Yeo et al.; "MultiSenseBadminton: Wearable Sensor--Based Biomechanical Dataset for Evaluation of Badminton Performance"; Scientific Data; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Y. Li, Y. Sun, P. Ma et al.; "NeuralFluid: Nueral Fluidic System Design and Control with Differentiable Simulation"; NeurIPS; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Guo, B. Wang, P. Ma et al.; "Physically Compatible 3D Object Modeling from a Single Image"; NeurIPS; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. B. Li, Y. Hu, P. Guerrero et al.; "Procedural Material Generation with Reinforcement Learning"; ACM Trans. Graph.; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. S. Hwang, S. Kang, J. Oh et al.; "Proposal of a Framework for Enhancing Teleoperation Experience with Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality"; UbiComp Companion; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. John Eastman; "Recovery of Herschel-Bulkley Fluid Parameters from Video via Differentiable Simulations"; MIT MS thesis; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. T. J. K. Buchner, S. Weirich, A. M. Kübler, W. Matusik, R. K. Katzschmann; "Replicating Human Anatomy with Vision Controlled Jetting - A Pneumatic Musculoskeletal Hand and Forearm"; RoboSoft; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. M. Sun, M. Guo, W. Yuan et al.; "Representing Molecules as Random Walks Over Interpretable Grammars"; ICML; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. Allan Zhao; "Robot Graph Grammars: Towards Custom Robots for Every Task"; MIT PhD thesis; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
+
+1. W. Chen, J. Cheng, L. Wang, W. Zhao, W. Matusik; "Sensor2Text: Enabling Natural Language Interactions for Daily Activity Tracking Using Wearable Sensors"; Proc. ACM IMWUT; 2024
+
+    게시 페이지: <https://cdfg.mit.edu/publications/>
 
 ## MIT — Gareth McKinley
 
@@ -13514,21 +16418,35 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — David Parks
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+ · 논문·원고 3건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). MIT CMRAE(고고·민족학 재료연구센터) 교수 소개 페이지의 'Selected Publications' 3건만 확보(2004~2007). 전체 목록이나 연구실 사이트는 찾지 못함; 긴 제목 2건은 읽기 도구가 말줄임함.
+
+출처: <https://cmrae.mit.edu/faculty/parks-david>
 
 출처: <https://meche.mit.edu/people/faculty/DMPARKS@MIT.EDU>
+
+1. Danielsson, M., D.M. Parks, and M.C. Boyce; "Micromechanics, Macromechanics, and Constitutive Modeling of the Elasto-viscoplastic Deformation of Rubber-toughened..."; Journal of the Mechanics and Physics of Solids, Vol. 55, pp. 533-561; 2007
+
+    게시 페이지: <https://cmrae.mit.edu/faculty/parks-david>
+
+1. Veprek, R.G., D.M. Parks, A.S. Argon, and S. Veprek; "Non-linear Finite Element Constitutive Modeling of Mechanical Properties of Hard and Superhard Materials..."; Materials Science and Engineering A, Vol. 422, pp. 205-217; 2006
+
+    게시 페이지: <https://cmrae.mit.edu/faculty/parks-david>
+
+1. Pantano, A., D.M. Parks, M.C. Boyce, and M.B. Nardelli; "Mixed Finite Element-tight-binding Electromechanical Analysis of Carbon Nanotubes"; Journal of Applied Physics, Vol. 96, no. 11, pp. 6756-6760; 2004
+
+    게시 페이지: <https://cmrae.mit.edu/faculty/parks-david>
 
 ## MIT — Anthony T Patera
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 기계과·CCSE·ILP 프로필 모두 논문 목록이 없고, 연구실/개인 논문 페이지를 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/patera@mit.edu>
 
@@ -13989,11 +16907,11 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Nicholas M Patrikalakis
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Design Laboratory (co-director) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·ILP 프로필에 논문 목록이 없고, 옛 Design Laboratory 페이지 사본은 접속되지 않아 공식 논문 목록을 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/NMP@MIT.EDU>
 
@@ -14729,9 +17647,9 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 프로필·ILP 프로필 모두 논문 목록이 없고, 검색에서도 연구실·개인 논문 페이지를 찾지 못함(뉴스·재단 소개만 나옴).
 
 출처: <https://meche.mit.edu/people/faculty/SACHS@MIT.EDU>
 
@@ -17774,13 +20692,519 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Jean-Jacques E Slotine
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Nonlinear Systems Laboratory (NSL) · 논문·원고 126건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 126건을 옮김(화면 문구 기준, 사람 검수 전). Slotine 교수의 Nonlinear Systems Laboratory 페이지에서 학술지 논문 118건(1983~2020)·저서 2권·'Recent Results' 학회논문 6건을 수집. 'Other Publications of Interest' 16건은 제외했고, 페이지는 2020년 이후 갱신되지 않음.
+
+출처: <https://web.mit.edu/nsl/www/>
 
 출처: <https://meche.mit.edu/people/faculty/JJS@MIT.EDU>
+
+1. Boffi, N.M., and Slotine, J.J.E.; "Implicit Regularization and Higher Order Algorithms for Nonlinearly Parameterized Adaptive Control"; Neural Computation; 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Wensing, P.M. and Slotine, J.J.E.; "Beyond Convexity -- Contraction and Global Convergence of Gradient Descent"; PLoS 1, 15(8); 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Tsukamoto, H., Chung S. J., and Slotine, J.J E.; "Neural Stochastic Contraction Metrics for Learning-Based Control and Estimation"; I.E.E.E. Control Systems Letters; 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lopez, B.T., Slotine, J.J.E., and How, J.P.; "Robust Adaptive Control Barrier Functions: An Adaptive and Data-Driven Approach to Safety"; I.E.E.E. Control Systems Letters, 5(3); 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Singh, S., Richards, S.M., Sindhwani, V., Slotine, J.J.E., and Pavone, M.; "Learning Stabilizable Nonlinear Dynamics with Contraction-Based Regularization"; International Journal of Robotics Research; 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Shnitzer, T., Talmon, R., and Slotine, J.J.E.; "Diffusion Maps Kalman Filter for a Class of Systems with Gradient Flows"; I.E.E.E. Transactions on Signal Processing 68; 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lopez, B.T., and Slotine, J.J.E.; "Adaptive Nonlinear Control with Contraction Metrics"; I.E.E.E. Control Systems Letters, 5(1); 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Boffi, N.M., and Slotine, J.J.E.; "A Continuous-Time Analysis of Distributed Stochastic Gradient"; Neural Computation, 32(1); 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Nguyen, H.D., Vu, T.L., Slotine, J.J.E., and Turitsyn, K.; "Contraction Analysis of Nonlinear DAE Systems"; I.E.E.E. Transactions on Automatic Control; 2020
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Kozachkov, L., Lundqvist, M., Slotine, J.J.E, and Miller, E.K.; "How Neural Circuits Achieve and Use Stable Dynamics"; NEURON, D; 2019
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Huber, L., Billard, A., and Slotine, J.J.E.; "Avoidance of Convex and Concave Obstacles with Convergence Ensured Through Contraction"; Robotics and Automation Letters, 4(2); 2019
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Haji Hosseinloo, A., Slotine, J.J.E., and Turitsyn, K.; "Robust Adaptive Control of Coexisting Attractors in Nonlinear Vibratory Energy Harvesters"; Journal of Vibration and Control, 24(12); 2018
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Nguyen, H.D., Vu, T.L., Turitsyn, K., and Slotine, J.J.E; "Contraction and Robustness of Continuous Time Primal-Dual Dynamics"; I.E.E.E. Control Systems Letters, 2(4); 2018
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Manchester, I.R., and Slotine, J.J.E.; "Robust Control Contraction Metrics: A Convex Approach to Nonlinear State-Feedback Control"; I.E.E.E. Control Systems Letters, 2(3); 2018
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Bousquet, G.D., Triantafyllou, M.S., and Slotine, J.J.E.; "Optimal Dynamic Soaring Consists of Successive Shallow Arcs"; Journal of The Royal Society Interface, 14(135); 2017
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Rutishauser, U., Slotine, J.J.E., and Douglas, R.; "Solving Large Constraint-Satisfaction Problems with Distributed Neocortical-Like Networks"; Neural Computation; 2017
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Wensing, P., and Slotine, J.J.E.; "Linear Matrix Inequalities for Physically Consistent System Identification"; I.E.E.E. Robotics and Automation Letters, 3(1); 2017
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Tan, F., Lohmiller, W., and Slotine, J.J.E.; "Analytical SLAM Without Linearization"; International Journal of Robotics Research; 2017
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Manchester, I.R., and Slotine, J.J.E.; "Control Contraction Metrics: Convex and Intrinsic Criteria for Nonlinear Feedback Design"; I.E.E.E. Transactions on Automatic Control, 62(6); 2017
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Dewolf, T., Stewart, T., Slotine, J.J.E., and Eliasmith, C.; "A Spiking Neural Model of Adaptive Arm Control"; Proceedings of the Royal Society B, 283; 2016
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Shnitzer, T., Talmon, R., and Slotine, J.J.E.; "Manifold Learning with Contracting Observers for Data-Driven Time Series"; I.E.E.E. Transactions on Signal Processing, 23; 2016
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Angulo, M.T., and Slotine, J.J.E.; "Qualitative Stability of Nonlinear Networked Systems"; I.E.E.E. Transactions on Automatic Control, 61(12); 2016
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Angulo, M.T., Liu, Y.Y., and Slotine, J.J.E.; "Network Motifs Emerge from Interconnections that Favor Stability"; Nature Physics, 11(10); 2015
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Rutishauser, U., Slotine, J.J.E., and Douglas, R.; "Computation in Dynamically Bounded Asymmetric Systems"; PLoS Computational Biology, 11(1); 2015
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yan, G., Tsekenis, G., Barzel, B., Slotine, J.J.E., Liu, Y.Y., and Barabasi, A.L.; "Spectrum of Controlling and Observing Complex Networks"; Nature Physics, 11(9); 2015
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Bonnabel, S., and Slotine, J.J.E.; "A Contraction Theory-Based Analysis of the Stability of the Deterministic Extended Kalman Filter"; I.E.E.E. Transactions on Automatic Control, 60(2); 2015
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Zhao, C., Wang, W.X., Liu, Y.Y., and Slotine, J.J.E.; "Intrinsic Dynamics Induce Global Symmetry in Network Controllability"; Scientific Reports, 5; 2015
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Manchester, I.R., and Slotine, J.J.E.; "Transverse Contraction Criteria for Existence, Stability, and Robustness of a Limit Cycle"; Systems & Control Letters, 63; 2014
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Dydek, Z.T., Annaswamy, A., Slotine, J.J.E., Lavretsky, E.; "Composite Adaptive Posicast Control"; Automatica, 49(6); 2014
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Liu, Y.Y., Slotine, J.J.E., and Barabasi, A.L.; "Observability of Complex Systems"; Proceedings of the National Academy of Sciences, 110(2460); 2013
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Mukovskiy, A., Slotine, J.J.E., and Giese, M.A.; "Dynamically Stable Control of Articulated Crowds"; Journal of Computational Science, 4(4); 2013
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Jia, T., Liu, Y.Y., Csoka, E., Posfai, M., Slotine, J.J.E., and Barabasi, A.L.; "Emergence of Bimodality in Controlling Complex Networks"; Nature Communications 4:2002, 1-6; 2013
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Perie, L, Aru, J., Kourilsky, P., and Slotine, J.J.E.; "Does a Quorum Sensing Mechanism Direct the Behavior of Immune Cells"; C.R. Biologies; 2013
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Del Vecchio, D., and Slotine, J.J.E.; "A Contraction Theory Approach to Singularly Perturbed Systems"; I.E.E.E. Transactions on Automatic Control, 58(3); 2013
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Liu, Y.Y., Slotine, J.J.E., and Barabasi, A.L.; "Control Centrality and Hierarchical Structure in Complex Networks"; PLoS One 7(10); 2012
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Landsman, A.S., and Slotine, J.J.E.; "Control of Traveling-Wave Oscillations and Bifurcation Behavior in Central Pattern Generators"; Physical Review E 86(4); 2012
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Laflamme, S., Slotine, J.J.E., and Connor, J.J.; "Self-Organizing Input Space for Control of Structures"; Smart Materials and Structures, 11; 2012
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Rutishauser, U., Slotine, J.J.E., and Douglas, R.J.; "Competition through Selective Inhibitory Synchrony"; Neural Computation, 24(8); 2012
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Liu, Y.Y.; "Complex networks: The Missing Link"; Nature Physics, 8(7); 2012
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Liu, Y.Y., Slotine, J.J.E., and Barabasi, A.L.; "Controllability of Complex Networks"; Nature, 473(7346); 2011
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Bouvrie, J., and Slotine, J.J.E.; "Synchronization and Redundancy: Implications for Robustness of Neural Learning and Decision Making"; Neural Computation, 23(10); 2011
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Russo, G., and Slotine, J.J.E.; "Symmetries, Stability, and Control in Nonlinear Systems and Networks"; Physical Review E 84(4); 2011
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Laflamme, S., Slotine, J.J.E., and Connor, J.J.; "Wavelet Network for Semi-Active Control"; A.S.C.E. Journal of Mechanics, 137(7); 2011
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Russo, G., and Slotine J.J.E.; "Global Convergence of Quorum Sensing Networks"; Physical Review E 82(4); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Cheah, C.C., Hou, S.P., Zhao, Y., and Slotine, J.J.E.; "Adaptive Vision and Force Tracking Control for Robots with Constraint Uncertainty"; I.E.E.E. Transactions on Mechatronics, 15(3); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Rutishauser, U., Douglas, R.J., and Slotine, J.J.E.; "Collective Stability of Networks of Winner-take-all Circuits"; Neural Computation, 22(12); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Schwager, M., Rus, D., and Slotine, J.J.E.; "Unifying Geometric, Probabilistic, and Potential Field Approaches to Multi-Robot Deployment"; International Journal of Robotics Research, 29(11); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Russo, G., di Bernardo, M., and Slotine, J.J.E.; "A Graphical Approach to Prove Contraction of Nonlinear Circuits and Systems"; I.E.E.E. Transactions on Circuits and Systems II, 57(11); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Tabareau, N., Slotine, J.J.E., and Pham, Q.C.; "How Synchronization Protects from Noise"; PLoS Computational Biology 6(1); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Seo, K., Chung, S.J., and Slotine, J.J.E.; "CPG-Based Control of a Turtle-like Underwater Vehicle"; Autonomous Robots, 28(3); 2010
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yu, G., and Slotine, J.J.E.; "Visual Grouping by Oscillator Networks"; I.E.E.E. Transactions on Neural Networks, 20(12); 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Pham, Q.C., Tabareau, N., and Slotine, J.J.E.; "A Contraction Theory Approach to Stochastic Incremental Stability"; I.E.E.E. Transactions on Automatic Control, 54(4); 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Cheah, C.C., Hou, S.P., and Slotine, J.J.E.; "Region-based Shape Control of Robotic Swarms"; Automatica, 45(9); 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Chung, S.J., and Slotine, J.J.E.; "Cooperative Robot Control and Concurrent Synchronization of Lagrangian Systems"; I.E.E.E. Transactions on Robotics, 25(3); 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Schwager, M., Rus, D., and Slotine, J.J.E.; "Adaptation and Consensus Learning for Decentralized Coverage Control of Networked Robots"; International Journal of Robotics Research, 28(2); 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Chung, S.J., Ahsun, U., and Slotine, J.J.E.; "Synchronization of Formation Flying Spacecraft"; A.I.A.A. Journal of Guidance, Control and Dynamics, 32(2); 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Faugeras, O., Grimbert, F., and Slotine, J.J.E.; "Stability and Synchronization in a Class of Neural Fields Models"; S.I.A.M. Journal on Applied Mathematics, 69(1); 2008
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Chung, S.J., Slotine, J.J.E., and Miller, D.W.; "Propellant-Free Tethered Formation Flight: Nonlinear Underactuated Control"; A.I.A.A. Journal of Guidance, Control, and Dynamics, 31(5); 2008
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Aylward, E., Parrilo, P., and Slotine, J.J.E.; "Robustness Analysis of Nonlinear Systems via Contraction Metrics and SOS Programming"; Automatica, 44(8); 2008
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Girard, B., Tabareau, N., Pham, Q.C., Berthoz, A., and Slotine, J.J.E.; "A Contracting Basal Ganglia Model for Action Selection"; Neural Networks, 21(5); 2008
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Liu, C., Cheah, C.C., and Slotine, J.J.E.; "Adaptive Task-Space Regulation of Flexible-Joint Robots with Uncertain Kinematics"; Automatica, 43; 2007
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Tabareau, N., Bennequin, D., Berthoz A., Slotine J.J.E., and Girard, B.; "Geometry of the Superior Colliculus Mapping and Efficient Oculomotor Computation"; Biological Cybernetics, 97(4); 2007
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. McIntyre, J.A., and Slotine, J.J.E.; "Does the Brain Use Wave Variables to Improve Stability?"; Brain Research Bulletin, 68; 2007
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Pham, Q.C., and Slotine, J.J.E.; "Stable Concurrent Synchronization in Dynamic System Networks"; Neural Networks, 20(1); 2007
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Chung, S.J., Slotine, J.J.E., and Miller, D.W.; "Nonlinear Model Reduction and Decentralized Control of Tethered Formation Flight"; A.I.A.A. Journal of Guidance, Control and Dynamics, 30(2); 2007
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. El Rifai, K., and Slotine, J.J.E.; "Compositional Contraction Analysis of Hybrid Nonlinear Systems"; I.E.E.E. Transactions on Automatic Control, 51(9); 2006
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Wang, W., and Slotine, J.J.E.; "A Theoretical Study of Different Leader Roles in Networks"; I.E.E.E. Transactions on Automatic Control, 51(7); 2006
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Cheah, C.C., Liu, C., and Slotine, J.J.E.; "Adaptive Tracking Control for Robots with Uncertainties in Kinematic, Dynamic and Actuator Models"; I.E.E.E. Transactions on Automatic Control, 51(6); 2006
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Wang, W., and Slotine, J.J.E.; "Contraction Analysis of Time-Delayed Communications and Group Cooperation"; I.E.E.E. Transactions on Automatic Control, 51(4); 2006
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Cheah, C.C., Liu, C., and Slotine, J.J.E.; "Adaptive Tracking Control for Robots with Unknown Kinematic and Dynamic Properties"; International Journal of Robotics Research, 25(3); 2006
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lohmiller, W., and Slotine, J.J.E.; "Contraction Analysis of Nonlinear Distributed Systems"; International Journal of Control, 78(9); 2005
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Zhao, Y., and Slotine, J.J.E.; "Discrete Nonlinear Observers for Inertial Navigation"; Systems and Control Letters, 54(6); 2005
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Wang, W., and Slotine, J.J.E.; "Fast Computation with Neural Oscillators"; Neurocomputing, 63; 2005
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Richardson, A., Slotine, J.J.E., Bizzi, E., and Tresch, M.; "Intrinsic Musculoskeletal Properties Stabilize Wiping Movements in the Spinalized Frog"; Journal of Neuroscience, 25(12); 2005
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Zuo, L., Slotine, J.J.E., and Nayfeh, S.; "Model Reaching Adaptive Control for Vibration Isolation"; I.E.E.E. Transactions on Control Systems Technology; 2005
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Wang, W., and Slotine, J.J.E.; "On Partial Contraction Analysis for Coupled Nonlinear Oscillators"; Biological Cybernetics, 92(1); 2005
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Niemeyer, G., and Slotine J.J.E.; "Telemanipulation with Time Delays"; International Journal of Robotics Research, 23(9); 2004
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lloyd, S., Landahl, A., and Slotine J.J.E.; "Universal Quantum Interfaces"; Physical Review A, 69; 2004
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Zuo, L., and Slotine, J.J.E.; "Robust Vibration Isolation via Frequency-Shaped Sliding Control and Modal Decomposition"; Journal of Sound and Vibration; 2004
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E.; "Modular Stability Tools for Distributed Computation and Control"; Int. J. Adaptive Control and Signal Processing, 17(6); 2003
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Hahnloser, R.H., Seung, H.S., and Slotine, J.J.E.; "Permitted and Forbidden Sets in Symmetric Threshold-Linear Networks"; Neural Computation, 15; 2003
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E.; "La Robotique à l'Heure des Neurosciences"; La Recherche, 350; 2002
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Lohmiller, W.; "Modularity, Evolution, and the Binding Problem: A View from Stability Theory"; Neural Networks, 14(2); 2001
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lloyd, S., and Slotine, J.J.E.; "Feedback Control of Quantum Systems Using Ensemble Measurements"; Physical Review A; 2000
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lohmiller, W., and Slotine, J.J.E.; "Nonlinear Process Control Using Contraction Theory"; A.I.Ch.E. Journal; 2000
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lohmiller, W., and Slotine, J.J.E.; "Control System Design for Mechanical Systems Using Contraction Theory"; I.E.E.E. Transactions on Automatic Control, 45(5); 2000
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lloyd, S., and Slotine, J.J.E.; "Analog Quantum Error Correction"; Physical Review Letters, 80(18); 1998
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lohmiller, W., and Slotine, J.J.E.; "On Contraction Analysis for Nonlinear Systems"; Automatica, 34(6); 1998
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Hanneton, S., Berthoz, A., Droulez, D., and Slotine J.J.E.; "Does the brain use sliding variables for the control of movements"; Biological Cybernetics, 77(6); 1998
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Massaquoi, S., and Slotine, J.J.E.; "The Intermediate Cerebellum may function as a Wave Variable Processor"; Neuroscience Letters, 215; 1996
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Lloyd, S., and Slotine, J.J.E.; "Information Theoretic Tools for Stable Adaptation and Learning"; Int. J. Adaptive Systems, 5(5); 1996
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Cannon, M., and Slotine, J.J.E.; "Space-Frequency Localized Basis Function Networks for Nonlinear Estimation and Control"; Neurocomputing, 9(3); 1995
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Sanner, R., and Slotine, J.J.E.; "Stable Robotic Learning using 'Neural' Networks"; Neural Computation, 7(4); 1995
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yang, H.S., and Slotine, J.J.E.; "Fast Algorithms for Near-Minimum-Time Robot Motion"; Int. J. Robotics Research, 13(6); 1994
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Hedrick, J.K.; "Robust Input-Output Feedback Linearization"; Int. J. Control, 57(5); 1993
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Sanner, R., and Slotine, J.J.E.; "Gaussian Networks for Direct Adaptive Control"; I.E.E.E. Transactions on Neural Networks, 3(6); 1992
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Niemeyer, G., and Slotine, J.J.E.; "Stable Adaptive Teleoperation,"; I.E.E.E. J. of Oceanic Engineering, 16(1); 1991
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Canudas, C., and Slotine, J.J.E.; "Nonlinear Observers for Robot Manipulators"; Automatica, 27(5); 1991
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Niemeyer, G., and Slotine, J.J.E.; "Performance in Adaptive Manipulator Control"; Int. J. Robotics Research, 10(2); 1991
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yoerger, D.R., Cooke, J.G., and Slotine, J.J.E.; "The Influence of Nonlinear Thruster Dynamics on Underwater Vehicle Behavior"; I.E.E.E. J. of Oceanic Engineering, 15(3); 1990
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and di Benedetto, M.D.; "Hamiltonian Adaptive Control of Spacecraft"; I.E.E.E. Transactions on Automatic Control, 35(7); 1990
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Li, W.; "Composite Adaptive Control of Robot Manipulators"; Automatica, 25(4); 1989
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Yang, H.S.; "Improving the Efficiency of Time-Optimal Path-Following Algorithms"; I.E.E.E. J. Robotics and Automation, 5(1); 1989
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Li, W., and J.J.E. Slotine; "An Indirect Adaptive Robot Controller"; Systems and Control Letters, 12(3); 1989
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Li, W.; "Adaptive Manipulator Control: A Case Study"; I.E.E.E. Transactions on Automatic Control, 11(3); 1988
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E.; "Putting Physics in Control"; I.E.E.E. Control Systems Magazine, 8(6); 1988
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Khatib, O.; "Robust Control in Operational Space for Goal-Positioned Manipulator Tasks"; Int. J. Robotics and Automation, 3(1); 1988
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yoerger, D.R., and Slotine, J.J.E.; "Task-Resolved Motion Control of Vehicle-Manipulator Systems"; Int. J. Robotics and Automation, 2(3); 1987
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., Hedrick, J.K., and Misawa, E.; "On Sliding Observers for Nonlinear Systems"; A.S.M.E. J. Dynamic Systems, Measurement, and Control, 109(3); 1987
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Li, W.; "On The Adaptive Control of Robot Manipulators"; Int. J. Robotics Research, 6(3); 1987
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Yoerger, D.R.; "A General Inverse Kinematics Algorithm for Redundant Manipulators"; Int. J. Robotics and Automation, 2(2); 1987
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yoerger, D.R., Newman, J.B., and Slotine, J.J.E.; "Supervisory Control System for the Jason ROV"; I.E.E.E. J. Oceanic Eng., 11(6); 1986
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Coetsee, J.A.; "Adaptive Sliding Controller Synthesis for Nonlinear Systems"; Int. J. Control, 43(4); 1986
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Spong, M.S.; "Robust Feedback Control of Robot Manipulators with Bounded Input Torques"; Int. J. Robotics Systems, 2(3); 1985
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yoerger, D.R., and Slotine, J.J.E.; "Robust Trajectory Control of Underwater Vehicles"; I.E.E.E. J. Oceanic Eng., 10(4); 1985
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E.; "The Robust Control of Robot Manipulators"; Int. J. Robotics Res., 4(2); 1985
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E.; "Sliding Controller Design for Nonlinear Systems"; Int. J. Control, 40(2); 1984
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Sastry, S.S.; "Tracking Control of Nonlinear Systems using Sliding Surfaces with Application to Robot Manipulators"; Int. J. Control, 38(2); 1983
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Slotine, J.J.E., and Li, W.; "Applied Nonlinear Control"; Prentice-Hall; 1991
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Asada, H., and Slotine, J.J.E.; "Robot Analysis and Control"; John Wiley & Sons, New York; 1986
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Schwager, M., Slotine J.J.E., and Rus, D.; "Unifying Geometric, Probabilistic, and Potential Field Approaches to Multi-Robot Coverage Control"; ISRR 2009, Lucerne, Switzerland; 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yu, G., and Slotine, J.J.E.; "Audio Classification from Time-Frequency Texture"; IEEE ICASSP 2009, Taipei, Taiwan; 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yu, G., and Slotine, J.J.E.; "Visual Grouping by Neural Oscillators"; IEEE ICASSP 2009, Taipei, Taiwan; 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Omlor, L., and Slotine, J.J.E.; "Continuous Non-Negative Matrix Factorization for Time-Dependent Data"; EUSIPCO 2009, Glasgow, Scotland; 2009
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Yu, G., and Slotine, J.J.E.; "Fast Wavelet-Based Visual Classification"; IEEE ICPR 2008, Tampa, Florida; 2008
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
+
+1. Neftci, E., Chicca, E., Indiveri, G., Slotine, J.J.E., and Douglas, R. J.; "Contraction Properties of VLSI Cooperative Competitive Neural Networks of Spiking Neurons"; NIPS 2008, Vancouver, Canada; 2008
+
+    게시 페이지: <https://web.mit.edu/nsl/www/>
 
 ## MIT — Peter So
 
@@ -17990,39 +21414,607 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Haoning Tang
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+MIT Reconfigurable Photonics Lab · 논문·원고 23건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 23건을 옮김(화면 문구 기준, 사람 검수 전). MIT 기계과 프로필에 연결된 Reconfigurable Photonics Lab 사이트(2026년 여름 개설 예정, Haoning Tang 관련 링크 포함)의 Publications 페이지에서 23건 수집. 페이지 본문에 PI 이름이 직접 적혀 있진 않고, 항목에 저자 없이 제목·학술지·연도만 있음.
+
+출처: <https://reconfigurablephotonics.mit.edu/publications.html>
 
 출처: <https://reconfigurablephotonics.mit.edu/>
 
 출처: <https://meche.mit.edu/people/faculty/haoning@mit.edu>
 
-출처: <https://reconfigurablephotonics.mit.edu/publications.html>
-
 출처: <https://meche.mit.edu/>
+
+1. Twist-Reconfigurable van der Waals Moiré Photonic Crystals. ArXiv. 2026
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Bilayer nonlocal flat optics. eLight. 2026
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Moiré nanophotonics: from fundamental concepts to device engineering. Optica. 2026
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Forbidden second harmonics in centrosymmetric bilayer crystals. ArXiv. 2026
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Dynamic control of intrinsic optical chirality via MEMS-integrated photonic crystals. Optica. 2026
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Moire-enabled optical vortex with tunable topological charge in twisted bilayer photonic crystals. ArXiv. 2025
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. A Van der Waals Moire Bilayer Photonic Crystal Cavity. Nano Letters. 2025
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. An adaptive moire sensor for spectro-polarimetric hyperimaging. Nature Photonics. 2025
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Control of chirality and directionality of nonlinear metasurface light source via twisting. Physical Review Letters. 2025
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Zero-Shot Autonomous Microscopy for Scalable and Intelligent Characterization of 2D Materials. ACS Nano. 2025
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. On-chip multi-degree-of-freedom control of two-dimensional materials. Nature. 2024
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Free-Space Beam Steering with Twisted Bilayer Photonic Crystal Slabs. ACS Photonics. 2024
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Three-Dimensional Reconfigurable Optical Singularities in Bilayer Photonic Crystals. Physical Review Letters. 2024
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Experimental probe of twist angle-dependent band structure of on-chip optical bilayer photonic crystal. Science Advances. 2024
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. GaN Magic Angle Laser in a Merged Moire Photonic Crystal. ACS Photonics. 2023
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Photonic flatband resonances for free-electron radiation. Nature. 2022
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. On-chip light trapping in bilayer moire photonic crystal slabs. Applied Physics Letters. 2022
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Extended many-body superradiance in diamond epsilon near-zero metamaterials. Applied Physics Letters. 2022
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Modeling the optical properties of twisted bilayer photonic crystals. Light: Science and Applications. 2021
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Design of a Horizontally Aligned Perovskite Nanowire LED With Improved Light Extraction. IEEE Journal of the Electron Device Society. 2021
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Low-Loss Zero-Index Materials. Nano Letters. 2020
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Ultra-low-loss on-chip zero-index materials. Light: Science and Applications. 2020
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
+
+1. Room-Temperature Phosphorescence and Low-Energy Induced Direct Triplet Excitation of Alq3 Engineered Crystals. The Journal of Physical Chemistry Letters. 2020
+
+    게시 페이지: <https://reconfigurablephotonics.mit.edu/publications.html>
 
 ## MIT — Alexandra H Techet
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Experimental Hydrodynamics Laboratory (EHL) · 논문·원고 18건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 18건을 옮김(화면 문구 기준, 사람 검수 전). Techet 교수 본인 홈페이지가 가리키는 Experimental Hydrodynamics Lab(EHL)의 Journal Papers 페이지에서 18건 수집(1998~2009년경, '심사 중' 항목 포함). 페이지가 오래되어 최근 논문은 없음.
+
+출처: <https://www.mit.edu/~ehl/Publications.html>
 
 출처: <https://meche.mit.edu/people/faculty/ahtechet@mit.edu>
 
+1. Epps, B. P., Truscott, T. T., and Techet, A. H.; "A robust method for curve fitting and evaluating derivatives of experimental data using smoothing splines"; Measurement Science and Technology; Under review
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Truscott, T. T. and Techet, A. H.; "Experimental investigation of water entry of hydrophobic and hydrophilic spheres with and without spin"; Physics of Fluids; Under review
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Belden, J., Truscott, T. T. and Techet, A. H.; "Three-dimensional particle imaging velocimetry using synthetic aperture imaging"; Measurement Science and Technology; Under review
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Jeffrey Aristoff, Tadd Truscott, Alexandra Techet, and John W. M. Bush; "The water entry of decelerating spheres"; Physics of Fluids; Under review
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Belden, J. and A. H. Techet; "Simultaneous quantitative flow measurement using PIV on both sides of the air-water interface for breaking waves"; Experiments in Fluids; Under review
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Epps, B. P. and A. H. Techet; "Biorthogonal decomposition of particle image velocimetry data: considering moving bodies and experimental error"; Experiments in Fluids; In press
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Epps, B. P., P. Valdivia y Alvarado, K. Youcef-Toumi, and A. H. Techet; "Swimming performance of biomimetic compliant fish-like robots"; Experiments in Fluids; 2009
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Truscott, T.T. and A.H. Techet; "Water entry of a spinning sphere"; Journal of Fluid Mechanics; 2009
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. J. Aristoff, T. T. Truscott, A. H. Techet and J. M. Bush; "The Life of a Water-Entry Cavity at Low Bond Number"; Physics of Fluids; 2008
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Techet, A.H.; "Propulsive Performance of Biologically-Inspired Flapping Foils at High Reynolds Numbers"; Journal Experimental Biology; 2008
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Epps, B. P. and A. H. Techet; "Impulse Forces Generated During Unsteady Maneuvering of Swimming Fish"; Experiments in Fluids; 2007
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Truscott, T.T, and A.H. Techet; "Air Cavity Formation in the Wake of a Spinning Sphere Impacting a Free Surface"; Physics of Fluids; 2006
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Triantafyllou, M. S., F. S. Hover, A. H. Techet, and D. K. P. Yue; "Review of Scaling Laws in Aquatic Locomotion and Fish-like Swimming"; Applied Mechanics Review; 2005
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Triantafyllou, M. S., A. H. Techet, and F. S. Hover; "Review of Experimental Work in Biomimetic Foils"; IEEE Journal of Oceanic Engineering; 2004
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Techet, Alexandra H., Franz S. Hover, and Michael S. Triantafyllou; "Separation and Turbulence Control in Biomimetic Flows"; Flow Turbulence and Combustion; 2003
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Triantafyllou, M. S., A. H. Techet, Q. Zhu, D. N. Beal, and F. S. Hover; "Vorticity Control in Fish-like Propulsion and Maneuvering"; Integrative and Comparative Biology; 2002
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Techet, A. H., F. S. Hover, and M. S. Triantafyllou; "Vortical Patterns Behind a Tapered Cylinder Oscillating Transversely to a Uniform Flow"; Journal of Fluid Mechanics; 1998
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
+1. Hover, F. S., A. H. Techet, and M. S. Triantafyllou; "Forces on Oscillating Uniform and Tapered Cylinders in Cross Flow"; Journal of Fluid Mechanics; 1998
+
+    게시 페이지: <https://www.mit.edu/~ehl/Publications.html>
+
 ## MIT — Russ Tedrake
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Robot Locomotion Group (MIT CSAIL) · 논문·원고 100건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 100건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. Tedrake 교수의 Robot Locomotion Group(CSAIL) 논문 페이지(약 268건, 학위논문 포함)에서 최신 100건(2025~2016)을 수집(truncated). 6명 초과 저자는 'et al.'로 줄임.
+
+출처: <https://locomotion.csail.mit.edu/pubs.shtml>
 
 출처: <https://meche.mit.edu/people/faculty/russt@mit.edu>
+
+1. Peter Werner, Richard Cheng, Tom Stewart, Russ Tedrake, and Daniela Rus. "Superfast configuration-space convex set computation on GPUs for online motion planning." arXiv:2504.10783 (preprint); 2025.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Adam Wei, Abhinav Agarwal, Boyuan Chen, Rohan Bosworth, Nicholas Pfaff, and Russ Tedrake. "Empirical analysis of sim-and-real cotraining of diffusion policies for planar pushing from pixels." arXiv:2503.22634 (preprint); 2025.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Thomas Cohn and Russ Tedrake. "Sampling-based motion planning with discrete configuration-space symmetries." arXiv:2503.00614 (preprint); 2025.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Shruti Garg, Thomas Cohn, and Russ Tedrake. "Planning shorter paths in graphs of convex sets by undistorting parametrized configuration spaces." IEEE Robotics and Automation Letters 10(6); 2025.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Peter Werner, Thomas Cohn, Rebecca H. Jiang, et al. "Faster algorithms for growing collision-free convex polytopes in robot configuration space." ISRR (accepted); 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Boyuan Chen, Diego Marti Monso, Yilun Du, Max Simchowitz, Russ Tedrake, and Vincent Sitzmann. "Diffusion forcing: Next-token prediction meets full-sequence diffusion." arXiv:2407.01392 (preprint); 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Thomas Cohn, Peter Werner, and Russ Tedrake. "Faster algorithms for growing collision-free regions of constrained bimanual configuration spaces." IROS 2025 Workshop on Frontiers in Dynamic, Intelligent, and Adaptive Multi-Arm Manipulation; 2025.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Thomas Cohn, Mark Petersen, Max Simchowitz, and Russ Tedrake. "Non-euclidean motion planning with graphs of geodesically convex sets." International Journal of Robotics Research 44(10-11); 2025.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Savva Morozov, Tobia Marcucci, Alexandre Amice, et al. "Multi-query shortest-path problem in graphs of convex sets." International Workshop on the Algorithmic Foundations of Robotics; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Shao Yuan Chew Chia, Rebecca H. Jiang, Bernhard Paus Graesdal, Leslie Pack Kaelbling, and Russ Tedrake. "Gcs*: Forward heuristic search on implicit graphs of convex sets." WAFR; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. David von Wrangel and Russ Tedrake. "Using graphs of convex sets to guide nonconvex trajectory optimization." IEEE/RSJ IROS; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Bernhard P Graesdal, Shao Yuan Chew Chia, Tobia Marcucci, et al. "Towards tight convex relaxations for contact-rich manipulation." Robotics: Science and Systems; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Cheng Chi, Zhenjia Xu, Siyuan Feng, et al. "Diffusion policy: Visuomotor policy learning via action diffusion." arXiv:2303.04137; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tobia Marcucci, Jack Umenberger, Pablo Parrilo, and Russ Tedrake. "Shortest paths in graphs of convex sets." SIAM Journal on Optimization 34(1); 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Peter Werner, Alexandre Amice, Tobia Marcucci, Daniela Rus, and Russ Tedrake. "Approximating robot configuration spaces with few convex sets using clique covers of visibility graphs." arXiv:2310.02875; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. H. J. Terry Suh, Glen Chou, Hongkai Dai, Lujie Yang, Abhishek Gupta, and Russ Tedrake. "Fighting uncertainty with gradients: Offline reinforcement learning via diffusion score matching." arXiv:2306.14079; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Lujie Yang, Hongkai Dai, Alexandre Amice, and Russ Tedrake. "Approximate optimal controller synthesis for cart-poles and quadrotors via sums-of-squares." IEEE Robotics and Automation Letters 8(11); 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Glen Chou and Russ Tedrake. "Synthesizing stable reduced-order visuomotor policies for nonlinear systems via sums-of-squares optimization." IEEE CDC; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Adam Block, Max Simchowitz, and Russ Tedrake. "Smoothed online learning for prediction in piecewise affine systems." arXiv:2301.11187; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Hongkai Dai, Alexandre Amice, Peter Werner, Annan Zhang, and Russ Tedrake. "Certified polyhedral decompositions of collision-free configuration space." International Journal of Robotics Research 43(9); 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tao Pang, H.J. Terry Suh, Lujie Yang, and Russ Tedrake. "Global planning for contact-rich manipulation via local smoothing of quasi-dynamic contact models." IEEE Transactions on Robotics 39(6); 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Thomas Cohn, Seiji Shaw, Max Simchowitz, and Russ Tedrake. "Constrained bimanual planning with analytic inverse kinematics." IEEE ICRA, Yokohama; 2024.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Adam Block, Ali Jadbabaie, Daniel Pfrommer, Max Simchowitz, and Russ Tedrake. "Provable guarantees for generative behavior cloning: Bridging low-level stability and high-level behavior." NeurIPS; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tobia Marcucci, Mark Petersen, David von Wrangel, and Russ Tedrake. "Motion planning around obstacles with convex optimization." Science Robotics 8(84); 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Thomas Cohn, Mark Petersen, Max Simchowitz, and Russ Tedrake. "Non-euclidean motion planning with graphs of geodesically-convex sets." Robotics: Science and Systems; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Lirui Wang, Kaiqing Zhang, Yunzhu Li, Yonglong Tian, and Russ Tedrake. "Does learning from decentralized non-iid unlabeled data benefit from self-supervision?" ICLR; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Yi Tian, Kaiqing Zhang, Russ Tedrake, and Suvrit Sra. "Can direct latent model learning solve linear quadratic gaussian control?" L4DC; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Danny Driess, Zhiao Huang, Yunzhu Li, et al. "Learning multi-object dynamics with compositional neural radiance fields." CoRL, PMLR vol. 205; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Alexandre Amice, Hongkai Dai, Peter Werner, Annan Zhang, and Russ Tedrake. "Finding and optimizing certified, collision-free regions in configuration space for robot manipulators." WAFR; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Guy Scher, Sadra Sadraddini, Russ Tedrake, and Hadas Kress-Gazit. "Elliptical slice sampling for probabilistic verification of stochastic systems with signal temporal logic specifications." HSCC; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Jack Umenberger, Max Simchowitz, Juan Perdomo, Kaiqing Zhang, and Russ Tedrake. "Globally convergent policy search for output estimation." NeurIPS vol. 35; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Jack Umenberger, Max Simchowitz, Juan C. Perdomo, et al. "Globally convergent policy search over dynamic filters for output estimation." arXiv:2202.11659; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. H. J. Terry Suh, Max Simchowitz, Kaiqing Zhang, and Russ Tedrake. "Do differentiable simulators give better policy gradients?" ICML, vol. 162; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. H.J. Terry Suh, Tao Pang, and Russ Tedrake. "Bundled gradients through contact via randomized smoothing." IEEE Robotics and Automation Letters 7(2); 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Lujie Yang, Kaiqing Zhang, Alexandre Amice, Yunzhu Li, and Russ Tedrake. "Discrete approximate information states in partially observable environments." American Control Conference; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tobia Marcucci, Jack Umenberger, Pablo A. Parrilo, and Russ Tedrake. "Shortest paths in graphs of convex sets." arXiv; 2023.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tao Pang and Russ Tedrake. "Easing reliance on collision-free planning with contact-aware control." IEEE ICRA; 2022.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Danny Driess, Jung-Su Ha, Marc Toussaint, and Russ Tedrake. "Learning models as functionals of signed-distance fields for manipulation planning." CoRL; 2021.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Hongkai Dai, Benoit Landry, Lujie Yang, Marco Pavone, and Russ Tedrake. "Lyapunov-stable neural-network control." Robotics: Science and Systems; 2021.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tao Pang, Jack Umenberger, and Russ Tedrake. "Identifying external contacts from joint torque measurements on serial robotic arms and its limitations." IEEE ICRA; 2021.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tao Pang and Russ Tedrake. "A convex quasistatic time-stepping scheme for rigid multibody systems with contact and friction." IEEE ICRA; 2021.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Wei Gao and Russ Tedrake. "kpam 2.0: Feedback control for generalizable manipulation." IEEE Robotics and Automation Letters; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Danny Driess, Jung-Su Ha, Russ Tedrake, and Marc Toussaint. "Learning geometric reasoning and control for long-horizon tasks from visual input." IEEE ICRA; 2021.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Hongkai Dai, Benoit Landry, Marco Pavone, and Russ Tedrake. "Counter-example guided synthesis of neural network lyapunov functions for piecewise linear systems." IEEE CDC; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Lucas Manuelli, Yunzhu Li, Pete Florence, and Russ Tedrake. "Keypoints into the future: Self-supervised correspondence in model-based reinforcement learning." CoRL; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Aman Sinha, Matthew O'Kelly, John Duchi, and Russ Tedrake. "Neural bridge sampling for evaluating safety-critical autonomous systems." NeurIPS 2020 pre-proceedings; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Shen Shen and Russ Tedrake. "Sampling quotient-ring sum-of-squares programs for scalable verification of nonlinear systems." IEEE CDC; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Aman Sinha, Matthew O'Kelly, Hongrui Zheng, Rahul Mangharam, John Duchi, and Russ Tedrake. "Formulazero: Distributionally robust online adaptation via offline population synthesis." ICML; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Jack Umenberger and Thomas B Schon. "Optimistic robust linear quadratic dual control." Learning for Dynamics and Control (PMLR); 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. H.J. Terry Suh and Russ Tedrake. "The surprising effectiveness of linear models for visual foresight in object pile manipulation." WAFR; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Sadra Sadraddini and Russ Tedrake. "Robust output feedback control with guaranteed constraint satisfaction." HSCC; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Naveen Kuppuswamy, Alex Alspach, Avinash Uttamchandani, Sam Creasey, Takuya Ikeda, and Russ Tedrake. "Soft-bubble grippers for robust and perceptive manipulation." IEEE/RSJ IROS; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Albert Wu, Sadra Sadraddini, and Russ Tedrake. "The nearest polytope problem: Algorithms and application to controlling hybrid systems." American Control Conference; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Wei Gao and Russ Tedrake. "kPAM 2.0: Feedback control for category-level robotic manipulation." RSS 2020 Workshop on Visual Learning and Reasoning for Robotic Manipulation; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Peter Florence, Lucas Manuelli, and Russ Tedrake. "Self-supervised correspondence in visuomotor policy learning." IEEE Robotics and Automation Letters 5(2); 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Gregory Izatt and Russ Tedrake. "Generative modeling of environments with scene grammars and variational inference." IEEE ICRA; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Albert Wu, Sadra Sadraddini, and Russ Tedrake. "R3t: Rapidly-exploring random reachable set tree for optimal kinodynamic planning of nonlinear hybrid systems." IEEE ICRA; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Naveen Kuppuswamy, Alejandro Castro, Calder Phillips-Grafflin, Alex Alspach, and Russ Tedrake. "Fast model-based contact patch and pose estimation for highly deformable dense-geometry tactile sensors." IEEE Robotics and Automation Letters 5(2); 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Weiqiao Han and Russ Tedrake. "Local trajectory stabilization for dexterous manipulation via piecewise affine approximations." IEEE ICRA; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tobia Marcucci and Russ Tedrake. "Warm start of mixed-integer programs for model predictive control of hybrid systems." IEEE Transactions on Automatic Control; 2020.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Lucas Manuelli, Wei Gao, Peter Florence, and Russ Tedrake. "kPAM: KeyPoint Affordances for Category-Level Robotic Manipulation." International Symposium of Robotics Research; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Sadra Sadraddini and Russ Tedrake. "Linear encodings for polytope containment problems." IEEE CDC; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Yunzhu Li, Jun-Yan Zhu, Russ Tedrake, and Antonio Torralba. "Connecting touch and vision via cross-modal prediction." CVPR; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Yunzhu Li, Jiajun Wu, Russ Tedrake, Joshua B. Tenenbaum, and Antonio Torralba. "Learning particle dynamics for manipulating rigid bodies, deformable objects, and fluids." ICLR; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tobia Marcucci and Russ Tedrake. "Mixed-integer formulations for optimal control of piecewise-affine systems." HSCC '19; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Robin Deits, Twan Koolen, and Russ Tedrake. "LVIS: Learning from value function intervals for contact-aware robot controllers." IEEE ICRA; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Yunzhu Li, Jiajun Wu, Jun-Yan Zhu, Joshua B. Tenenbaum, Antonio Torralba, and Russ Tedrake. "Propagation networks for model-based control under partial observation." IEEE ICRA; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Chris Sweeney, Greg Izatt, and Russ Tedrake. "A supervised approach to predicting noise in depth images." IEEE ICRA; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Sadra Sadraddini and Russ Tedrake. "Sampling-based polytopic trees for approximate optimal control of piecewise affine systems." IEEE ICRA; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Weiqiao Han and Russ Tedrake. "Controller synthesis for discrete-time hybrid polynomial systems via occupation measures." IEEE ICRA; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Jeong Joon Park, Peter Florence, Julian Straub, Richard Newcombe, and Steven Lovegrove. "DeepSDF: Learning continuous signed distance functions for shape representation." CVPR; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Hongkai Dai, Gregory Izatt, and Russ Tedrake. "Global inverse kinematics via mixed-integer convex optimization." International Journal of Robotics Research; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Alex Alspach, Kunimatsu Hashimoto, Naveen Kuppuswamy, and Russ Tedrake. "Soft-bubble: A highly compliant dense geometry tactile sensor for robot manipulation." RoboSoft; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Jonathan A. DeCastro, Lucas Liebenwein, Cristian Ioan Vasile, Russ Tedrake, Sertac Karaman, and Daniela Rus. "Counterexample-Guided Safety Contracts for Autonomous Driving." WAFR; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Wei Gao and Russ Tedrake. "Filterreg: Robust and efficient probabilistic point-set registration using gaussian filter and twist parameterization." CVPR; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Peter R. Florence, Lucas Manuelli, and Russ Tedrake. "Dense object nets: Learning dense visual object descriptors by and for robotic manipulation." CoRL; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Matthew O'Kelly, Aman Sinha, Hongseok Namkoong, Russ Tedrake, and John Duchi. "Scalable end-to-end autonomous vehicle testing via rare-event simulation." NeurIPS; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Weiqiao Han and Russ Tedrake. "Controller synthesis for discrete-time polynomial systems via occupation measures." IEEE/RSJ IROS; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tao Pang and Russ Tedrake. "A robust time-stepping scheme for quasistatic rigid multibody systems." IEEE/RSJ IROS; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Wei Gao and Russ Tedrake. "Surfelwarp: Efficient non-volumetric single view dynamic reconstruction." Robotics: Science and Systems; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Andrew Spielberg, Brandon Araki, Cynthia Sung, Russ Tedrake, and Daniela Rus. "Functional co-optimization of articulated robots." IEEE ICRA; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Vincent Tjeng, Kai Xiao, and Russ Tedrake. "Evaluating robustness of neural networks with mixed integer programming." ICLR; 2019.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Shen Shen and Russ Tedrake. "Compositional verification of large-scale nonlinear systems via sums-of-squares optimization." American Control Conference; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Peter R. Florence, John Carter, Jake Ware, and Russ Tedrake. "Nanomap: Fast, uncertainty-aware proximity queries with lazy search over local 3d data." IEEE ICRA; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Pat Marion, Peter R. Florence, Lucas Manuelli, and Russ Tedrake. "A pipeline for generating ground truth labels for real RGBD data of cluttered scenes." IEEE ICRA; 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Gregory Izatt, Hongkai Dai, and Russ Tedrake. "Globally optimal object pose estimation in point clouds with mixed-integer programming." International Symposium on Robotics Research; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Hongkai Dai, Gregory Izatt, and Russ Tedrake. "Global inverse kinematics via mixed-integer convex optimization." International Symposium on Robotics Research; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Nima Fazeli, Russ Tedrake, and Alberto Rodriguez. "Identifiability analysis of planar rigid-body frictional contact." International Symposium on Robotics Research; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Nima Fazeli, Roman Kolbert, Russ Tedrake, and Alberto Rodriguez. "Parameter and contact force estimation of planar rigid-bodies undergoing frictional contact." International Journal of Robotics Research 36(13-14); 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Tobia Marcucci, Robin Deits, Marco Gabiccini, Antonio Bicchi, and Russ Tedrake. "Approximate hybrid model predictive control for multi-contact push recovery in complex environments." IEEE-RAS Humanoids; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Weiqiao Han and Russ Tedrake. "Feedback design for multi-contact push recovery via LMI approximation of the piecewise-affine quadratic regulator." IEEE-RAS Humanoids; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Michael Posa, Twan Koolen, and Russ Tedrake. "Balancing and step recovery capturability via sums-of-squares optimization." Robotics: Science and Systems; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Felix Naser, David Dorhout, Stephen Proulx, et al. "A parallel autonomy research platform." Intelligent Vehicles Symposium; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Anirudha Majumdar and Russ Tedrake. "Funnel libraries for real-time robust feedback motion planning." International Journal of Robotics Research 36(8); 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Andrew J. Barry, Peter R. Florence, and Russ Tedrake. "High-speed autonomous obstacle avoidance with pushbroom stereo." Journal of Field Robotics 35(1); 2018.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Gregory Izatt, Geronimo Mirano, Edward Adelson, and Russ Tedrake. "Tracking objects with point clouds from vision and touch." IEEE ICRA; 2017.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Hongkai Dai and Russ Tedrake. "Planning robust walking motion on uneven terrain via convex optimization." IEEE-RAS Humanoids; 2016.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Twan Koolen, Michael Posa, and Russ Tedrake. "Balance control using center of mass height variation: limitations imposed by unilateral contact." IEEE-RAS Humanoids; 2016.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Peter R. Florence, John Carter, and Russ Tedrake. "Integrated perception and control at high speed: Evaluating collision avoidance maneuvers without maps." WAFR 2016; 2016.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
+
+1. Lucas Manuelli and Russ Tedrake. "Localizing external contact using proprioceptive sensors: The contact particle filter." IEEE/RSJ IROS; 2016.
+
+    게시 페이지: <https://locomotion.csail.mit.edu/pubs.shtml>
 
 ## MIT — Federico Tessari
 
@@ -18146,11 +22138,11 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Tian Tian
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Sloan Automotive Laboratory – Consortium on Lubrication in IC Engines (lead) · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. Tian Tian(수석 연구엔지니어, Sloan 자동차연구소 윤활 컨소시엄 책임)의 MIT 프로필·CCSE 프로필·연구소 사이트 어디에도 논문 목록이 없음.
 
 출처: <https://meche.mit.edu/people/faculty/TIANTIAN@mit.edu>
 
@@ -20268,9 +24260,9 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
  · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. MIT 기계과·ILP·MIT 디자인 아카데미(MAD) 프로필 모두 논문 목록이 없고 연구실 사이트도 찾지 못함.
 
 출처: <https://meche.mit.edu/people/faculty/DRWALLAC@MIT.EDU>
 
@@ -20362,11 +24354,161 @@ Design Computation and Digital Engineering (DeCoDE) Lab · 논문·원고 139건
 
 ## MIT — Sherrie Wang
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
+Earth Intelligence Lab · 논문·원고 37건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-15T07:16:05.726725+00:00
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: 공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).
+수집 범위: 2026-12-26 후속 조사: 연구실 사이트에서 논문 37건을 옮김(화면 문구 기준, 사람 검수 전). 본인 사이트에서 MIT Earth Intelligence Lab의 PI임을 확인하고, 연구실 Publications 페이지에서 프리프린트 5건 포함 37건(2019~2026) 수집. 6명 초과 저자는 'et al.'로 줄임.
+
+출처: <https://earthintelligence.mit.edu/publications>
 
 출처: <https://meche.mit.edu/people/faculty/sherwang@mit.edu>
+
+1. Jonathan Giezendanner, Qidong Yang, Eric Schmitt, et al. "Partial recovery of meter-scale surface weather." arXiv; 2026+
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Xin-Yi Tong, Sherrie Wang. "Invariant features for global crop type classification." arXiv; 2026+
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Ruizhe Huang and Sherrie Wang. "Global variability in the detectability of power plant NO2 plumes from space." Atmospheric Measurement Techniques (to appear); 2026
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Qidong Yang, Qianyu Julie Zhu, Jonathan Giezendanner, Youssef Marzouk, Stephen Bates, Sherrie Wang. "Conformal prediction for generative models via adaptive cluster-based density estimation." Transactions on Machine Learning Research (to appear); 2026
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Dan Kluger, Kerri Lu, Tijana Zrnic, Sherrie Wang, Stephen Bates. "Prediction-powered inference with imputed covariates and nonuniform sampling." arXiv; 2026+
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Kerri Lu, Dan Kluger, Stephen Bates, Sherrie Wang. "Conformal prediction sets for instance segmentation." UAI; 2026
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Matteo Peduto, Qidong Yang, Jonathan Giezendanner, Devis Tuia, Sherrie Wang. "Observation-driven correction of numerical weather prediction for marine winds." Journal of Geophysical Research: Machine Learning and Computation; 2026
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sujay Nair, Evan Coleman, Sherrie Wang, Elsa Olivetti. "Masked mineral modeling: Continent-scale mineral prospecting via geospatial infilling." AAAI; 2026
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sijia Feng, Aoyang Li, Rui Zhou, et al. "Global daily 9 km remotely sensed soil moisture (2015–2025) with microwave radiative transfer-guided learning." Scientific Data; 2026
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Qidong Yang, Jonathan Giezendanner, Daniel Salles Civitarese, et al. "Local off-grid weather forecasting with multi-modal Earth observation data." Journal of Advances in Modeling Earth Systems; 2025
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Chen Zhang, Hannah Kerner, Sherrie Wang, et al. "Remote sensing for crop mapping: A perspective on current and future crop-specific land cover data products." Remote Sensing of Environment; 2025
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Kerri Lu, Stephen Bates, Sherrie Wang. "Regression coefficient estimation from remote sensing maps." Remote Sensing of Environment; 2025
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Philippe Rufin, Patrick Meyfroidt, Felicia O Akinyemi, et al. "To enhance sustainable development goal research, open up commercial satellite image archives." Proceedings of the National Academy of Sciences; 2025
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Mutlu Ozdogan, Sherrie Wang, Devaki Ghose, Eduardo Pinheiro Fraga, Ana M Fernandes, Gonzalo Varela. "Field-scale rice area and yield mapping in Sri Lanka with optical remote sensing and limited training data." Remote Sensing; 2025
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Philippe Rufin, Sherrie Wang, Sá Nogueira Lisboa, Jan Hemmerling, Mirela G Tulbure, Patrick Meyfroidt. "Taking it further: leveraging pseudo labels for field delineation across label-scarce smallholder regions." International Journal of Applied Earth Observation and Geoinformation; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Stefania di Tommaso, Sherrie Wang, Rob Strey, David B Lobell. "Mapping sugarcane globally at 10m resolution using GEDI and Sentinel-2." ESSD; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Chenhui Zhang, Sherrie Wang. "Good at captioning, bad at counting: Benchmarking GPT-4V on Earth observation data." CVPR EarthVision; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. A. Patrick Behrer, Sherrie Wang. "Current benefits of wildfire smoke for yields in the US Midwest may dissipate by 2050." Environmental Research Letters; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Jordi Laguarta, Thomas Friedel, Sherrie Wang. "Combining deep learning and street view imagery to map smallholder crop types." AAAI (Oral Presentation); 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Simon Greenhill, Hannah Druckenmiller*, Sherrie Wang*, et al. "Machine Learning Predicts Which Rivers, Streams, and Wetlands the Clean Water Act Regulates." Science; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Marc Rußwurm, Sherrie Wang, Benjamin Kellenberger, Ribana Roscher, Devis Tuia. "Meta-learning to address diverse Earth observation problems across resolutions." Communications Earth & Environment; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sherrie Wang, George Azzari. "Chapter A1.1: Agricultural Applications." Cloud-Based Remote Sensing with Google Earth Engine; 2024
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Stefania Di Tommaso, Sherrie Wang, Vivek Vajipey, Noel Gorelick, Rob Strey, David B Lobell. "Annual field-scale maps of tall and short crops at the global scale using GEDI and Sentinel-2." Remote Sensing; 2023
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sherrie Wang, Francois Waldner, David B Lobell. "Unlocking large-scale crop field delineation in smallholder farming systems with transfer learning and weak supervision." Remote Sensing; 2022
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Marissa Childs, Jessica Li, Jeffrey Wen, et al. "Daily Local-Level Estimates of Ambient Wildfire Smoke PM2.5 for the Contiguous US." Environmental Science & Technology; 2022
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Marc Rußwurm, Sherrie Wang, Devis Tuia. "Humans are Poor Few-Shot Classifiers for Sentinel-2 Land Cover." IGARSS; 2022
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Ju Young Lee, Sherrie Wang, Anjuli Jain Figueroa, et al. "Mapping Sugarcane in Central India with Smartphone Crowdsourcing." Remote Sensing; 2022
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Stefania Di Tommaso, Sherrie Wang, David B Lobell. "Combining GEDI and Sentinel-2 for wall-to-wall mapping of tall and short crops." Environmental Research Letters; 2021
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Dan M Kluger, Sherrie Wang, David B Lobell. "Two shifts for crop mapping: Leveraging aggregate crop statistics to improve satellite-based maps in new regions." Remote Sensing of Environment; 2021
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Christopher Yeh*, Chenlin Meng*, Sherrie Wang*, et al. "SustainBench: Benchmarks for Monitoring the Sustainable Development Goals with Machine Learning." NeurIPS Datasets and Benchmarks; 2021
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sherrie Wang, Stefania Di Tommaso, Jillian M Deines, David B Lobell. "Mapping twenty years of corn and soybean across the US Midwest using the Landsat archive." Scientific Data; 2020
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sherrie Wang, Stefania Di Tommaso, Joey Faulkner, et al. "Mapping Crop Types in Southeast India with Smartphone Crowdsourcing and Deep Learning." Remote Sensing; 2020
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sherrie Wang, William Chen, Sang Michael Xie, George Azzari, David B Lobell. "Weakly supervised deep learning for segmentation of remote sensing imagery." Remote Sensing; 2020
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Marc Rußwurm*, Sherrie Wang*, Marco Korner, David Lobell. "Meta-learning for few-shot land cover classification." CVPR EarthVision; 2020
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Jillian M Deines, Sherrie Wang, David B Lobell. "Satellites reveal a small positive yield effect from conservation tillage across the US Corn Belt." Environmental Research Letters; 2019
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Neal Jean, Sherrie Wang, Anshul Samar, George Azzari, David Lobell, Stefano Ermon. "Tile2vec: Unsupervised representation learning for spatially distributed data." AAAI (Oral Presentation); 2019
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
+
+1. Sherrie Wang, George Azzari, David B Lobell. "Crop type mapping without field-level labels: Random forest transfer and unsupervised clustering techniques." Remote Sensing of Environment; 2019
+
+    게시 페이지: <https://earthintelligence.mit.edu/publications>
 

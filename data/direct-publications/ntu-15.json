@@ -10,34 +10,73 @@
   ],
   "visibleTXT": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-15.visible.txt",
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    {
-      "profile_url": "https://dr.ntu.edu.sg/cris/rp/rp01016",
-      "resolved_url": "https://dr.ntu.edu.sg/entities/person/Ho-Jin-Yao",
-      "identity_evidence": "Asst Prof Ho Jin Yao",
-      "affiliation_evidence": "Professor, School of Mechanical & Aerospace Engineering",
-      "website_links": [
-        {
-          "label": "Website",
-          "url": "https://scholar.google.com/citations?hl=en&user=6CE5eKkAAAAJ&view_op=list_works&sortby=pubdate"
-        }
-      ]
-    },
-    "Official profile captured. Full research-lab publication investigation pending. No repository/aggregator papers imported.",
-    "Laboratory discovery search returned profile/aggregator results and unrelated Yao/Ho labs. No verified independent official lab identified; not full_site_attempted.",
-    {
-      "source_page_manifest": [
-        {
-          "source_url": "https://www.bing.com/search?q=Ho+Jin+Yao+laboratory+publications+NTU&rdr=1&rdrig=DC5214D6F54A494EAFCCFB7605F7BB1C",
-          "note": "Discovery evidence only, not publication source"
-        }
-      ],
-      "visible_txt": "/Users/garden/Documents/formyresearch/data/direct-publications/ntu-15.visible.txt"
-    }
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 7건을 옮김(화면 문구 기준, 사람 검수 전). DR-NTU 프로필(rp01016, Dr Ho Jin Yao, MAE) 본문에 라벨 없이 실린 저널 논문 7편(2019–2021)을 복사함. 이 사본은 박사후연구원 시절 프로필이라 최근 논문은 없음.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://dr.ntu.edu.sg/cris/rp/rp01016",
+        "kind": "institutional_repository",
+        "total_on_page": 7,
+        "truncated": false,
+        "copied": 7
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://dr.ntu.edu.sg/explore/researchoutputs",
+        "result": "no list (previous pass)"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "An experimental investigation of a PCM-based heat sink enhanced with a topology-optimized tree-like structure",
+      "year": 2021,
+      "citation_raw": "J.Y. Ho, Y.S. See, K.C. Leong, T.N. Wong, An experimental investigation of a PCM-based heat sink enhanced with a topology-optimized tree-like structure, Energy Conversion and Management, 245, Article 114608 (2021)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    },
+    {
+      "title": "Dropwise condensation of low surface tension fluids on lubricant infused surfaces: droplet size distribution and heat transfer analysis",
+      "year": 2021,
+      "citation_raw": "J.Y. Ho, K.F. Rabbi, S. Sett, T.N. Wong, N. Miljkovic, Dropwise condensation of low surface tension fluids on lubricant infused surfaces: droplet size distribution and heat transfer analysis, International Journal of Heat and Mass Transfer, 172, Article 121149 (2021)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    },
+    {
+      "title": "A theoretical analysis of filmwise condensation on three-dimensional pin fins fabricated by additive manufacturing",
+      "year": 2021,
+      "citation_raw": "J.Y. Ho, P. Liu, K.C. Leong, T.N. Wong, N. Miljkovic, A theoretical analysis of filmwise condensation on three-dimensional pin fins fabricated by additive manufacturing, International Journal of Heat and Mass Transfer, 171, Article 121092 (2021)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    },
+    {
+      "title": "Additively-manufactured metallic porous lattice heat exchangers for air-side heat transfer enhancement",
+      "year": 2020,
+      "citation_raw": "J.Y. Ho, K.C. Leong, T.N. Wong, Additively-manufactured metallic porous lattice heat exchangers for air-side heat transfer enhancement, International Journal of Heat and Mass Transfer, 150, Article 119262 (2020)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    },
+    {
+      "title": "Effects of fin pitch on the filmwise condensation of steam on three-dimensional conical pin fin arrays: a comparative study",
+      "year": 2020,
+      "citation_raw": "J.Y. Ho, K.C. Leong, Effects of fin pitch on the filmwise condensation of steam on three-dimensional conical pin fin arrays: a comparative study, International Journal of Heat and Mass Transfer, 150, Article 119328 (2020)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    },
+    {
+      "title": "Convective condensation and pressure drop of R134a in horizontal tubes with three-dimensional conical pin fin structures",
+      "year": 2019,
+      "citation_raw": "J.Y. Ho, K.C. Leong, T.N. Wong, Convective condensation and pressure drop of R134a in horizontal tubes with three-dimensional conical pin fin structures, International Journal of Heat and Mass Transfer, 114, Article 118599 (2019)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    },
+    {
+      "title": "Filmwise condensation of steam on sinusoidal pin fin arrays: Effects of fin height and fin pitch",
+      "year": 2019,
+      "citation_raw": "J.Y. Ho, K.C. Leong, T.N. Wong, Filmwise condensation of steam on sinusoidal pin fin arrays: Effects of fin height and fin pitch, International Journal of Heat and Mass Transfer, 130, 1004 - 1015 (2019)",
+      "source_url": "https://dr.ntu.edu.sg/cris/rp/rp01016"
+    }
+  ]
 }

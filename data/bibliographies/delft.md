@@ -6330,11 +6330,33 @@ Extreme Materials & Mechanics (X2M) · 논문·원고 5건 · 기타 성과 0건
 
 ## Delft University of Technology — G.V. Vdovine
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Integral Design of High Resolution Optical Systems (chair) · 논문·원고 5건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:24.262Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile visited. Publications/lab follow-up pending; no completeness claim. / Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL.
+수집 범위: 2026-12-26 후속 조사: 학과·기관 프로필에서 논문 5건을 옮김(화면 문구 기준, 사람 검수 전). 영문 직원 페이지(/en/staff/g.v.vdovine/, 3ME Delft Center for Systems and Control 시간제 교수)의 논문 5편을 옮김. 게재지 정보는 페이지에 없음.
+
+출처: <https://www.tudelft.nl/en/staff/g.v.vdovine/>
+
+1. P.O. Oyibo / T.E. Agbana / Lisette van Lieshout / Wellington Oyibo / J.C. Diehl / Gleb Vdovin (2024). An automated slide scanning system for membrane filter imaging in diagnosis of urogenital schistosomiasis
+
+    게시 페이지: <https://www.tudelft.nl/en/staff/g.v.vdovine/>
+
+1. Louise Makau-Barasa / Liya Assefa / Jacob Solomon / Juliana A-Enegela / James G. Damen / Samuel Popoola / Jan‑Carel Diehl / Gleb Vdovin / Temitope Agbana / More Authors (2023). Performance evaluation of the AiDx multi-diagnostic automated microscope for the detection of schistosomiasis in Abuja, Nigeria
+
+    게시 페이지: <https://www.tudelft.nl/en/staff/g.v.vdovine/>
+
+1. Prosper Oyibo / Brice Meulah / Michel Bengtson / Lisette van Lieshout / Wellington Oyibo / Jan-Carel Diehl / Gleb Vdovine / Temitope E. Agbana (2023). Two-stage automated diagnosis framework for urogenital schistosomiasis in microscopy images from low-resource settings
+
+    게시 페이지: <https://www.tudelft.nl/en/staff/g.v.vdovine/>
+
+1. Bas de Bruijne / Gleb Vdovin / Oleg Soloviev (2022). Extended scene deep learning wavefront sensing
+
+    게시 페이지: <https://www.tudelft.nl/en/staff/g.v.vdovine/>
+
+1. Louise Makau-Barasa / Moses O. Aderogba / David Bell / Samuel Popoola / T.E. Agbana / J.C. Diehl / Gleb Vdovin (2022). Performance Evaluation of the AiDx Multi-Diagnostic Automated Microscope For the Detection of Lymphatic Filariasis in Ogun State, Nigeria: A Technical Report
+
+    게시 페이지: <https://www.tudelft.nl/en/staff/g.v.vdovine/>
 
 ## Delft University of Technology — H.E.J. Veeger
 
@@ -6678,11 +6700,11 @@ Extreme Materials & Mechanics (X2M) · 논문·원고 5건 · 기타 성과 0건
 
 ## Delft University of Technology — G.J.F. van Heijst
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:24.282Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile visited. Publications/lab follow-up pending; no completeness claim. / Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL.
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. TU Delft 직원 페이지는 404이고 검색으로도 TU Delft 공식 프로필·포털 페이지를 찾지 못함. 유체역학 분야의 G.J.F. van Heijst는 주로 TU Eindhoven 소속으로 알려져 있어 로스터 오류 가능성이 있음(확인 필요).
 
 ## Delft University of Technology — B.H.W. Hendriks
 
@@ -6861,11 +6883,11 @@ Extreme Materials & Mechanics (X2M) · 논문·원고 5건 · 기타 성과 0건
 
 ## Delft University of Technology — J. Klein
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 0건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:24.293Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile visited. Publications/lab follow-up pending; no completeness claim. / Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL.
+수집 범위: 2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 직원 페이지 404. 이니셜만으로는 3mE 소속 J. Klein을 특정할 수 없었고(검색에선 S.A. Klein 등 다른 인물만 나옴), 공식 목록을 찾지 못함.
 
 ## Delft University of Technology — D.J.E.M. Roekaerts
 
@@ -6904,19 +6926,183 @@ Extreme Materials & Mechanics (X2M) · 논문·원고 5건 · 기타 성과 0건
 
 ## Delft University of Technology — A.I. Stankiewicz
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+Intensified Reaction & Separation Systems · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:24.297Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile visited. Publications/lab follow-up pending; no completeness claim. / Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL.
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. TU Delft Repository 인물 페이지(총 46건, 3쪽 중 1쪽 20건)를 옮김. 2·3쪽은 URL을 임의로 만들 수 없어 미수집(truncated). 직원 페이지(tudelft.nl/staff/a.i.stankiewicz)의 5편은 모두 이 목록에 포함.
+
+출처: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Jose L. Hueso, Andrzej Stankiewicz (2026). Papers presented at the 3rd international conference on unconventional catalysis, reactors and applications (UCRA-3). [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Xiangguo Zhang, Xueqiang Zhang, Nien Chu Lai, Chunhuan Luo, Andrzej Stankiewicz, Cheng Bao (2026). Optimal design of CO selective methanation reactor based on field synergy principle for process intensification. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Andrzej I. Stankiewicz, Jeffrey A. Hoffman (2025). Process intensification in space exploration. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Mirko Skiborowski, Andrzej Stankiewicz (2022). Editorial for the Andrzej Górak Festschrift. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Vimal Kumar, Arnab Atta, Kamal K. Pant, Andrzej Stankiewicz (2022). Prospective trends in design and operations of chemical processes. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. E. M. Moghaddam, E.A. Foumeny, A. I. Stankiewicz, J. T. Padding (2021). Heat transfer from wall to dense packing structures of spheres, cylinders and Raschig rings. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. A. Martinez Gonzalez, A.I. Stankiewicz, H. Nigar (2021). Catalyst Heating Characteristics in the Traveling-Wave Microwave Reactor. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Peng Yan, Andrzej I. Stankiewicz, Farnaz Eghbal Sarabi, Hakan Nigar (2021). Microwave heating in heterogeneous catalysis. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Farnaz Eghbal Sarabi, J. Liu, Andrzej I. Stankiewicz, Hakan Nigar (2021). Reverse traveling microwave reactor – Modelling and design considerations. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. E. M. Moghaddam, Esmail A. Foumeny, A. I. Stankiewicz, J. T. Padding (2021). Multiscale modelling of wall-to-bed heat transfer in fixed beds with non-spherical pellets. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Ignacio de Dios García, Andrzej Stankiewicz, Hakan Nigar (2021). Syngas production via microwave-assisted dry reforming of methane. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. David Fernandez Rivas, Daria C. Boffito, Jean Marc Commenge, Jean Luc Dubois, Federico Galli, Jean Paul Gueneau de Mussy, Jan Harmsen, Siddharth Kalra, Frerich J. Keil, Ruben Morales-Menendez, Francisco J. Navarro-Brull, Timothy Noël, Jimmy Faria-Albanese, Kim Ogden, Gregory S. Patience, David Reay, Rafael M. Santos, Ashley Smith-Schoettker, Andrzej I. Stankiewicz, Henk van den Berg, Tom van Gerven, Jeroen van Gestel, Michiel van der Stelt, Jarka Glassey, Mark van de Ven, R. S. Weber, Nona Afraz, Henk Akse, Kamelia V.K. Boodhoo, Rene Bos, Judith Cantin, Yi Wai (Emily) Chiang (2020). Process intensification education contributes to sustainable development goals. Part 2. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. A.I. Stankiewicz, H. Nigar (2020). Beyond Electrolysis: Old Challenges and New Concepts of Electricity-Driven Chemical Reactors. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. E. M. Moghaddam, E. A. Foumeny, A. I. Stankiewicz, J. T. Padding (2020). Hydrodynamics of narrow-tube fixed bed reactors filled with Raschig rings. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Farnaz Eghbal Sarabi, Meisam Ghorbani, Andrzej Stankiewicz, Hakan Nigar (2020). Coaxial traveling-wave microwave reactors. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. David Fernandez Rivas, Daria C. Boffito, Jean Marc Commenge, Jean Luc Dubois, Federico Galli, Jean Paul Gueneau de Mussy, Jan Harmsen, Siddharth Kalra, Frerich J. Keil, Ruben Morales-Menendez, Francisco J. Navarro-Brull, Timothy Noël, Jimmy Faria-Albanese, Kim Ogden, Gregory S. Patience, David Reay, Rafael M. Santos, Ashley Smith-Schoettker, Andrzej I. Stankiewicz, Henk van den Berg, Tom van Gerven, Jeroen van Gestel, Michiel van der Stelt, Jarka Glassey, Mark van de Ven, R. S. Weber, Nona Afraz, Henk Akse, Kamelia V.K. Boodhoo, Rene Bos, Judith Cantin, Yi Wai (Emily) Chiang (2020). Process intensification education contributes to sustainable development goals. Part 1. [Review]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Andrzej Stankiewicz, T Van Gerven, GD Stefanidis (2019). The Fundamentals of Process Intensification. [Book]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Andrzej I. Stankiewicz, Peng Yan (2019). 110th Anniversary: The Missing Link Unearthed. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. Elyas Mohammadzadeh Moghaddam, E. A. Foumeny, A. I. Stankiewicz, J. T. Padding (2019). Fixed bed reactors of non-spherical pellets. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
+
+1. H. Nigar, G. S.J. Sturm, B. Garcia-Baños, F. L. Peñaranda-Foix, J. M. Catalá-Civera, R. Mallada, A. Stankiewicz, J. Santamaría (2019). Numerical analysis of microwave heating cavity. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_d0cffbc4-3b11-4b2f-a2fa-457c2a1f92fb>
 
 ## Delft University of Technology — D. Stapersma
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:24.299Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile visited. Publications/lab follow-up pending; no completeness claim. / Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL.
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. 직원 페이지는 404. TU Delft Repository 인물 페이지(총 22건, 1쪽 20건)를 옮김. 2쪽 2건은 URL을 임의로 만들 수 없어 미수집. 은퇴 교수로 보이며 연구실 페이지는 없음.
+
+출처: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Jasper Vollbrandt, Andrea Coraddu, Rinze Geertsma, Douwe Stapersma (2026). High-fidelity mean value first principle modelling of dynamic response in spark-ignited marine engines. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Congbiao Sui, Peter de Vos, Douwe Stapersma, Klaas Visser, Hans Hopman, Yu Ding (2022). Mean value first principle engine model for predicting dynamic behaviour of two-stroke marine diesel engine in various ship propulsion operations. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Congbiao Sui, Peter de Vos, Hans Hopman, Klaas Visser, Douwe Stapersma, Yu Ding (2022). Effects of adverse sea conditions on propulsion and manoeuvring performance of low-powered ocean-going cargo ship. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. J. J. Reijmers, M. L. Kaminski, D. Stapersma (2022). Analytical formulations and comparison of collapse models for risk analysis of axisymmetrically imperfect ring-stiffened cylinders under hydrostatic pressure. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Congbiao Sui, Peter de Vos, Douwe Stapersma, Klaas Visser, Yu Ding (2020). Fuel consumption and emissions of ocean-going cargo ship with hybrid propulsion and different fuels over voyage. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. A.C. Habben Jansen, P. de Vos, E.A.E. Duchateau, D. Stapersma, J.J. Hopman, B.J. van Oers, A.A. Kana (2020). A framework for vulnerability reduction in early stage design of naval ship systems. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Congbiao Sui, Douwe Stapersma, Klaas Visser, Peter de Vos, Yu Ding (2019). Energy effectiveness of ocean-going cargo ship under various operating conditions. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. A.C. Habben Jansen, P. de Vos, E.A.E. Duchateau, D. Stapersma, J.J. Hopman, B.J. van Oers, A.A. Kana (2019). A framework for vulnerability reduction in early stage design of naval ship systems. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. F. A.G. Jacobs, K. Visser, D. Stapersma (2018). Maritime environmental performance indicators for urban waterways in Amsterdam. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Peter de Vos, Douwe Stapersma, Etienne Duchateau, Bart van Oers (2018). Design space exploration for on-board energy distribution systems. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Peter de Vos, Douwe Stapersma (2018). Automatic topology generation for early design of on-board energy distribution systems. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Congbiao Sui, Enzhe Song, Douwe Stapersma, Yu Ding (2017). Mean value modelling of diesel engine combustion based on parameterized finite stage cylinder process. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Douwe Stapersma (2017). Werktuigbouwkunde en het machine-laboratorium. [Book chapter]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Arthur Vrijdag, Douwe Stapersma (2017). Extension and application of a linearised ship propulsion system model. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Douwe Stapersma, Arthur Vrijdag (2017). Linearisation of a ship propulsion system model. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Harsh Sapra, Milinko Godjevac, Klaas Visser, Douwe Stapersma, Chris Dijkstra (2017). Experimental and simulation-based investigations of marine diesel engine performance against static back pressure. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Douwe Stapersma (2017). Main propulsion arrangement and power generation concepts. [Book chapter]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Milinko Godjevac, J. Drijver, L. de Vries, Douwe Stapersma (2016). Evaluation of losses in maritime gearboxes. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. D Stapersma, P de Vos (2015). Dimension prediction models of ship system components based on first principles. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
+
+1. Arthur Vrijdag, Douwe Stapersma, G. Grunditz (2012). Adjustable bolted propellers: mitigating uncertainty. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_c416bb72-4d0d-42e3-a417-8b1ecf66b302>
 
 ## Delft University of Technology — H.A. Terryn
 
@@ -7055,11 +7241,93 @@ Extreme Materials & Mechanics (X2M) · 논문·원고 5건 · 기타 성과 0건
 
 ## Delft University of Technology — R. Ross
 
- · 논문·원고 0건 · 기타 성과 0건 · 상태: blocked
+ · 논문·원고 20건 · 기타 성과 0건 · 상태: partial
 
-확인일: 2026-11-11T13:56:24.308Z
+확인일: 2026-12-26T00:00:00+00:00
 
-수집 범위: Official profile visited. Publications/lab follow-up pending; no completeness claim. / Attempted original official staff URL returned university 404 page; no professor identity/publication list available at this URL.
+수집 범위: 2026-12-26 후속 조사: 대학 연구성과 저장소에서 논문 20건을 옮김(화면 문구 기준, 사람 검수 전). 목록 일부만 옮김. TU Delft Repository 인물 페이지 'R. Ross'(총 32건, 2쪽 중 1쪽 20건)를 옮김. 연구 분야(고전압 절연·부분방전)로 보아 소속은 3ME보다 전기공학(EEMCS) 쪽일 가능성이 있어 로스터 학과 표기 확인 필요.
+
+출처: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Henk Ruiter, Robert Ross, Ed Vosselman, Koos Wagensveld (2024). The energy transition as a social phenomenon. [Book chapter]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. D.P. Wikkerink, Mladen Gagic, A. R. Mor, H. Polinder, Robert Ross (2024). Cryogenic H-Bridge Converter for HTS Degaussing Application. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Robert Ross, Aart Jan De Graaf (2024). Diagnostics, Prognostics and Selection Methodologies for Uninterrupted Functionality of K-Out-Of-N Systems. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Yun Chen, Luis Carlos Castro Heredia, Johan J. Smit, Mohamad Ghaffarian Niasar, Robert Ross (2023). Partial discharge detection on power equipment using a magneto-resistive sensor. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Y. Chen, L.C. Castro Heredia, M. Ghaffarian Niasar, Robert Ross, J.J. Smit, Mingli Fu, Licheng Li (2023). A sensitive non-contacting partial discharge detection method on power equipment using a magneto-resistive sensor. [Preprint]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Y. Chen, L.C. Castro Heredia, M. Ghaffarian Niasar, Robert Ross, J.J. Smit, Yanpeng Hao, Licheng Li (2023). Electronic circuitry for a non-contacting partial discharge GMR sensor. [Preprint]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Robert Ross (2023). Strategic Role of Diagnostics in Asset Management under Ageing, Climate Change & Earthquake. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Yun Chen, Luis Carlos Castro Heredia, Johan J. Smit, Mohamad Ghaffarian Niasar, Robert Ross (2023). Giant Magneto-Resistive (GMR) Sensors for Non-Contacting Partial Discharge Detection. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Devayan Basu, Babak Gholizad, Rob Ross, Shima Mousavi Gargari (2022). Thermal Aging Based Degradation Parameters Determination for Grid-Aged Oil Paper Insulation. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Robert Ross, Gerben Koopmans (2022). Reliability and Degradation of Power Electronic Materials. [Book chapter]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Robert Ross (2022). Power Function Algorithm for Linear Regression Weights with Weibull Data Analysis. [Book chapter]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Djurre Wikkerink, Armando Rodrigo Mor, Henk Polinder, Robert Ross (2022). Magnetic Signature Reduction by Converter Switching Frequency Modulation in Degaussing Systems. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Devayan Basu, Babak Gholizad, Rob Ross, Shima Mousavi Gargari (2022). Temperature Effect on Electrical Aging Model for Field-Aged Oil Impregnated Paper Insulation. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Robert Ross, Peter A.C. Ypma, Gerben Koopmans (2022). Data Analytics for Grid Resilience with Early Failures and Wear-out Failures. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Djurre Wikkerink, Armando Rodrigo Mor, Henk Polinder, Robert Ross (2022). Converter Design for High Temperature Superconductive Degaussing Coils. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Saliha Abdul Madhar, Armando Rodrigo Mor, Petr Mraz, Rob Ross (2021). Study of DC partial discharge on dielectric surfaces: Mechanism, patterns and similarities to AC. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Robert Ross, P.A.C. Ypma, Gerben Koopmans (2021). Weighted Linear Regression based Data Analytics for Decision Making after Early Failures. [Conference paper]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Naoki Hayakawa, Christian Eric Bruzek, Boxue Du, J Kephart, B Lee, Robert Ross, Sergey Samoilenkov, X Zong, J.J. Smit, More Authors... (2021). Electrical Insulation Systems at Cryogenic Temperatures. [Report]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Alessandro Iannarelli, Mohamad Ghaffarian Niasar, Rob Ross (2020). Electrode interface polarization formation in dielectric elastomer actuators. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
+
+1. Saliha Abdul Madhar, Petr Mraz, Armando Rodrigo Mor, Rob Ross (2020). Empirical analysis of partial discharge data and innovative visualization tools for defect identification under DC stress. [Journal article]
+
+    게시 페이지: <https://repository.tudelft.nl/person/Person_e3ca596f-792c-4ca6-aa64-36c0967333d3>
 
 ## Delft University of Technology — J. Dankelman
 

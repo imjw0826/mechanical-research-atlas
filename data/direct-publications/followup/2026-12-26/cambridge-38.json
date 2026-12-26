@@ -1,0 +1,33 @@
+{
+ "id": "cambridge-38",
+ "pi": "John Miles",
+ "status": "blocked",
+ "identity_ok": true,
+ "lab_name": null,
+ "lab_url": "https://www.eng.cam.ac.uk/profiles/jcm91",
+ "tried": [
+  {
+   "url": "https://www.eng.cam.ac.uk/profiles/jcm91",
+   "result": "no list (previous pass)"
+  },
+  {
+   "url": "https://www.eprg.group.cam.ac.uk/john-miles/",
+   "result": "EPRG profile, no list"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/jcm91",
+   "result": "client_error (official 'Publications by ...' page in the Engineering Department publications database, found via search; research_db pages would not load from this environment)"
+  },
+  {
+   "url": "http://publications.eng.cam.ac.uk/",
+   "result": "robots.txt unreachable (CUED Publications database)"
+  },
+  {
+   "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+   "result": "browser: 403 Forbidden (same server for all research_db pages)"
+  }
+ ],
+ "note": "공학과·EPRG 프로필에는 논문 목록이 없음. 공학과 논문 DB의 'Publications by Prof. John Miles' 페이지(research_db/jcm91)가 공식 목록이지만 client_error로 열리지 않음. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+ "papers": [],
+ "sources": []
+}

@@ -10,12 +10,29 @@
   ],
   "investigation_stage": "full_site_attempted",
   "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Personal website: http://www-edc.eng.cam.ac.uk/people/alj3.html"
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 공식 사이트에서 논문 목록을 찾지 못함. 공학과 프로필에 논문이 없고, 예전 공학설계센터(EDC) 개인 페이지는 사라져 '사람 없음'으로 나옴. 검색에서도 본인 논문 DB 페이지나 연구실 사이트를 찾지 못함.",
   "status": "partial",
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "not_found",
+    "sources": [],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/alj3",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://www-edc.eng.cam.ac.uk/people/alj3.html",
+        "result": "EDC directory: 'No people found'"
+      },
+      {
+        "url": "https://www-edc.eng.cam.ac.uk/people/academic-staff",
+        "result": "not listed on page 1 of EDC academic staff"
+      }
+    ],
+    "identity_ok": true
+  },
   "papers": []
 }

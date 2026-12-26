@@ -2,9 +2,12 @@
   "university": "University of Cambridge",
   "university_key": "cambridge",
   "pi": "Chez Hall",
-  "lab_name": null,
-  "lab_url": "https://www.eng.cam.ac.uk/profiles/cah1003",
+  "lab_name": "Whittle Laboratory",
+  "lab_url": "https://whittle.eng.cam.ac.uk/?p=395",
   "publication_urls": [
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/5/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/7/",
+    "https://whittle.eng.cam.ac.uk/lab/publications/page/8/",
     "https://www.eng.cam.ac.uk/profiles/cah1003"
   ],
   "visible_txt_path": "/Users/garden/Documents/formyresearch/data/direct-publications/cambridge-8.visible.txt",
@@ -16,14 +19,67 @@
     }
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official profile visited. Publications/lab follow-up pending; no completeness claim.",
-    "Discovered Energy, Fluids and Turbomachinery: https://www.eng.cam.ac.uk/node/38",
-    "Research-group route inspected beyond department profile. Whittle Laboratory Research topics followed; author all-years publications still not found. Further discovery pending; stage not marked full_site_attempted."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 연구실 사이트에서 논문 3건을 옮김(화면 문구 기준, 사람 검수 전). Whittle Laboratory 공식 사이트의 연구소 전체 논문 목록(10쪽)에서 'Hall, C. A.'(Cesare A. Hall)가 저자인 3편만 확인됨(Chez Hall과 동일인으로 보았으나 페이지에 명시되진 않음). 1편은 제목 대신 URL이 적혀 있어 title을 비움. 전체 업적과는 거리가 멂.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/5/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/7/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/lab/publications/page/8/",
+        "kind": "lab_site",
+        "total_on_page": 9,
+        "copied": 1,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "https://www.eng.cam.ac.uk/profiles/cah1003",
+        "result": "no list (previous pass)"
+      },
+      {
+        "url": "https://whittle.eng.cam.ac.uk/?p=395",
+        "result": "Whittle Lab team profile (Professor Chez Hall), no list"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Loss and Deviation in Windmilling Fans",
+      "year": null,
+      "citation_raw": "Loss and Deviation in Windmilling Fans — Gunn, Ewan J.; Hall, Cesare A. — DOI: 10.1115/1.4033163",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/5/"
+    },
+    {
+      "title": null,
+      "year": 2017,
+      "citation_raw": "http://turbomachinery.asmedigitalcollection.asme.org/pdfaccess.ashx?resourceid=14342458&pdfsource=13 — Gunn, E. J.; Hall, C. A. — DOI: 10.1115/GT2017-63082 — 2017",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/7/"
+    },
+    {
+      "title": "Predicting the Operability of Damaged Compressors Using Machine Learning",
+      "year": null,
+      "citation_raw": "Predicting the Operability of Damaged Compressors Using Machine Learning — Taylor, J., Conduit, B., Dickens, A., Hall, C., Hillel, M., & Miller, R. — DOI: 10.17863/CAM.38691",
+      "source_url": "https://whittle.eng.cam.ac.uk/lab/publications/page/8/"
+    }
+  ]
 }

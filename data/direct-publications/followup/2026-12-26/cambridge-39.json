@@ -1,0 +1,33 @@
+{
+ "id": "cambridge-39",
+ "pi": "Ashwin Seshia",
+ "status": "blocked",
+ "identity_ok": true,
+ "lab_name": null,
+ "lab_url": "http://www3.eng.cam.ac.uk/research_db/publications/aas41",
+ "sources": [],
+ "tried": [
+  {
+   "url": "https://www.eng.cam.ac.uk/profiles/aas41",
+   "result": "no list (previous pass)"
+  },
+  {
+   "url": "https://www.eng.cam.ac.uk/node/658",
+   "result": "503 Service Temporarily Unavailable"
+  },
+  {
+   "url": "http://www3.eng.cam.ac.uk/research_db/publications/aas41",
+   "result": "client_error (official 'Publications by Professor Ashwin Seshia' page in the department publications database; found via search, would not load)"
+  },
+  {
+   "url": "http://publications.eng.cam.ac.uk/",
+   "result": "robots.txt unreachable (CUED Publications database)"
+  },
+  {
+   "url": "https://www3.eng.cam.ac.uk/research_db/publications/aas41",
+   "result": "browser: 403 Forbidden (same server for all research_db pages)"
+  }
+ ],
+ "note": "공학과 논문 DB에 'Publications by Professor Ashwin Seshia' 공식 페이지(research_db/publications/aas41)가 있지만 클라우드에서 열리지 않음(client_error). 공학과 프로필(node/658)은 503 오류였고, 별도 연구실 사이트는 찾지 못함. 브라우저로 다시 열어도 같은 서버가 403 Forbidden으로 거절함(2026-12-26).",
+ "papers": []
+}

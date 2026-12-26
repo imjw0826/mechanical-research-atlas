@@ -5,17 +5,209 @@
   "lab_name": null,
   "lab_url": "http://blog.nus.edu.sg/limkm",
   "publication_urls": [
+    "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf",
     "http://blog.nus.edu.sg/limkm"
   ],
   "investigation_stage": "full_site_attempted",
-  "extraction": "auto_heuristic_v1",
-  "previous_coverage_notes": [
-    "Official page heading: Lim Kian Meng's Homepage / Menu / Lim Kian Meng",
-    "Profile visible text preserved. Independent lab identity/full-list verification not yet exhaustive.",
-    "No exact Publications/Papers navigation link resolved in captured profile."
-  ],
-  "accessed_at": "2026-11-15T07:16:05.726725+00:00",
-  "coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "extraction": "followup_fetch_fields_v1",
+  "previous_coverage_notes": "공식 사이트에서 논문 목록을 찾지 못함(프로필·연구실 홈만 확인).",
+  "accessed_at": "2026-12-26T00:00:00+00:00",
+  "coverage_notes": "2026-12-26 후속 조사: 교수 개인 사이트에서 논문 29건을 옮김(화면 문구 기준, 사람 검수 전). 본인 NUS 블로그에 링크된 CV PDF(2025년 8월)의 'Selected Publications' 29편(저널 28+학회 1)을 저자·제목·게재지 필드별로 옮겨 합침. 두 번째 항목 제목은 PDF에서 두 줄로 나뉜 것을 이어 붙임.",
   "status": "partial",
-  "papers": []
+  "followup_search": {
+    "date": "2026-12-26",
+    "result": "found",
+    "sources": [
+      {
+        "url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf",
+        "kind": "personal_site",
+        "total_on_page": 29,
+        "copied": 29,
+        "truncated": false
+      }
+    ],
+    "tried": [
+      {
+        "url": "http://blog.nus.edu.sg/limkm",
+        "result": "no list on page; links CV PDF (Limkm_CV.pdf), which redirects to wpmucdn host"
+      }
+    ],
+    "identity_ok": true
+  },
+  "papers": [
+    {
+      "title": "Bayesian algorithm optimized deep model for multi-signal fault identification of hydraulic pumps",
+      "year": 2025,
+      "citation_raw": "Tang S., Jiang Y., Zhou T., Zhu Y., Lim K.M., Bayesian algorithm optimized deep model for multi-signal fault identification of hydraulic pumps, Alexandria Engineering Journal 121, pp 465–483. (2025)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Predicting wave attenuation in sonic crystals using complex band structures calculated by boundary DOF replacement Bloch Mode Synthesis (BDR-BMS) for Unfitted Boundary Meshes",
+      "year": 2025,
+      "citation_raw": "Li Y., Sun Y., Chong Y.B., Lim K.M., Lee H.P., Predicting wave attenuation in sonic crystals using complex band structures calculated by boundary DOF replacement Bloch Mode Synthesis (BDR-BMS) for Unfitted Boundary Meshes, Journal of Sound and Vibration 601, 118928. (2025)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Design, modeling, and experiment of a multi-degree-of-freedom pneumatic soft bionic actuator",
+      "year": 2025,
+      "citation_raw": "Zhao W., Zhang Y., Lim K.M., Yang L., Wang N., Peng L., Design, modeling, and experiment of a multi-degree-of-freedom pneumatic soft bionic actuator, Mechanics of Advanced Materials and Structures 32, pp 2793–2806. (2025)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Experimental and Numerical Study of Underwater Acoustic Scattering from Cylinder with Air Cavity",
+      "year": 2024,
+      "citation_raw": "Lim K.M., Mohapatra A.R., Ma N., Nyang K.M., Chia C.S., How B., Wong B., Experimental and Numerical Study of Underwater Acoustic Scattering from Cylinder with Air Cavity, OCEANS 2024 Singapore. (2024)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Reconfigurable 3D printed acoustic metamaterial chamber for sound insulation",
+      "year": 2024,
+      "citation_raw": "Chen Z., Chong Y.B., Lim K.M., Lee H.P., Reconfigurable 3D printed acoustic metamaterial chamber for sound insulation, International Journal of Mechanical Sciences 266, 108978. (2024)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Wave attenuation of a laminated acoustic black hole array in a load-bearing beam structure",
+      "year": 2023,
+      "citation_raw": "He C., Zhang F., Lim K.M., Jiang J., Zhao J., Wave attenuation of a laminated acoustic black hole array in a load-bearing beam structure, Thin-Walled Structures 188, 110821. (2023)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "A systematic review of emerging ventilated acoustic metamaterials for noise control",
+      "year": 2023,
+      "citation_raw": "Ang L.Y.L., Cui F., Lim K.M., Lee H.P., A systematic review of emerging ventilated acoustic metamaterials for noise control, Sustainability 15, 4113. (2023)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Development and Performance Analysis of Pneumatic Soft-Bodied Bionic Flipper",
+      "year": 2022,
+      "citation_raw": "Zhao W., Zhang Y., Lim K.M., Luo J., Wang N., Development and Performance Analysis of Pneumatic Soft-Bodied Bionic Flipper, Advanced Engineering Materials 24, 2101566. (2022)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Acoustofluidics 24: theory and experimental measurements of acoustic interaction force",
+      "year": 2022,
+      "citation_raw": "Sepehrirahnama S., Mohapatra A.R., Oberst S., Chiang Y.K., Powell D.A., Lim K.M., Acoustofluidics 24: theory and experimental measurements of acoustic interaction force, Lab on a Chip 22, pp. 3290-3313. (2022)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Acoustophoretic agglomeration patterns of particulate phase in a host fluid",
+      "year": 2021,
+      "citation_raw": "Sepehrirahnama S. and Lim K.M., Acoustophoretic agglomeration patterns of particulate phase in a host fluid, Microfluidics and Nanofluidics 24, pp. 1–14. (2021)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Generalized potential theory for close-range acoustic interactions in the Rayleigh limit",
+      "year": 2020,
+      "citation_raw": "Sepehrirahnama S. and Lim K.M., Generalized potential theory for close-range acoustic interactions in the Rayleigh limit, Physical Review E 102, 043307. (2020)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Numerical modeling of free-surface wave effects on flexural vibration of floating structures",
+      "year": 2020,
+      "citation_raw": "Sepehrirahnama S., Ong E.T., Lee H.P. and Lim K.M., Numerical modeling of free-surface wave effects on flexural vibration of floating structures, International Journal of Computational Methods, 17, 1940016. (2020)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Fast computation for vibration study of partially submerged structures using low resolution hydrodynamic model",
+      "year": 2019,
+      "citation_raw": "Sepehrirahnama S., Ong E.T., Lee H.P. and Lim K.M., Fast computation for vibration study of partially submerged structures using low resolution hydrodynamic model, Journal of Fluids and Structures. 91, 102756. (2019)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Numerical Evaluation of Stationkeeping Strategies for Stratospheric Balloons",
+      "year": 2018,
+      "citation_raw": "Ramesh S.S., Ma J., Lim K.M., Lee H.P. and Khoo B.C., Numerical Evaluation of Stationkeeping Strategies for Stratospheric Balloons, Aerospace Science and Technology, 80, pp. 288–300. (2018)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Interparticle Force and Torque on Spheroidal Particles in Acoustophoresis",
+      "year": 2018,
+      "citation_raw": "Wijaya F.B., Sepehrirahnama S. and Lim K.M., Interparticle Force and Torque on Spheroidal Particles in Acoustophoresis, Wave Motion, 81, pp 28–45. (2018)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Experimental measurement of interparticle acoustic radiation Force in the Rayleigh limit",
+      "year": 2018,
+      "citation_raw": "Mohapatra A.R., Sepehrirahnama S. and Lim K.M., Experimental measurement of interparticle acoustic radiation Force in the Rayleigh limit, Physical Review E, 97, Article 053105. (2018)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Reduced-order model for underwater target identification using proper orthogonal decomposition",
+      "year": 2017,
+      "citation_raw": "Ramesh S.S. and Lim K.M., Reduced-order model for underwater target identification using proper orthogonal decomposition, Journal of Sound and Vibration, 391, pp. 50-72. (2017)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Numerical Calculation of Acoustic Radiation Force and Torque Acting on Non-spherical Rigid Particles",
+      "year": 2015,
+      "citation_raw": "Wijaya F.B. and Lim K.M., Numerical Calculation of Acoustic Radiation Force and Torque Acting on Non-spherical Rigid Particles, Acta Acustica united with Acustica, 101, pp. 531 – 542. (2015)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "An Axisymmetric Hypersingular Boundary Integral Formulation for Simulating Acoustic Wave Propagation in Supercavitating Flows",
+      "year": 2012,
+      "citation_raw": "Ramesh S.S., Lim K.M. and Khoo B.C., An Axisymmetric Hypersingular Boundary Integral Formulation for Simulating Acoustic Wave Propagation in Supercavitating Flows, Journal of Sound and Vibration, 331, pp. 4313–4342. (2012)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "On-Chip Measurements of Cell Compressibility via Acoustic Radiation",
+      "year": 2011,
+      "citation_raw": "Hartono D., Liu Y., Tan P.L., Then X.Y.S., Yung L.Y.L and Lim K.M., On-Chip Measurements of Cell Compressibility via Acoustic Radiation, Lab on a Chip, 11, pp 4072–4080. (2011)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Particle Separation in Microfluidics using a Switching Ultrasonic Field",
+      "year": 2011,
+      "citation_raw": "Liu Y. and Lim K.M., Particle Separation in Microfluidics using a Switching Ultrasonic Field, Lab on a Chip, 11, pp 3167–3173. (2011)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Separation of particles by pulsed dielectrophoresis",
+      "year": 2009,
+      "citation_raw": "Cui H.H., Voldman J., He X.F. and Lim K.M., Separation of particles by pulsed dielectrophoresis, Lab on a Chip, 9, pp 2306–2312. (2009)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "An implicit immersed boundary method for three-dimensional fluid-membrane interactions",
+      "year": 2009,
+      "citation_raw": "Le D.V., White J., Peraire J., Lim K.M. and Khoo B.C., An implicit immersed boundary method for three-dimensional fluid-membrane interactions, Journal of Computational Physics, 228, pp 8427–8449. (2009)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Fast BEM solvers for Poisson-type equations",
+      "year": 2008,
+      "citation_raw": "He X.F., Lim K.M. and Lim S.P., Fast BEM solvers for Poisson-type equations, Computer Methods in Engineering and Sciences, 35, pp 21–48. (2008)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "An implicit-forcing immersed boundary method for simulating viscous flows in irregular domains",
+      "year": 2008,
+      "citation_raw": "Le D.V., Khoo B.C. and Lim K.M., An implicit-forcing immersed boundary method for simulating viscous flows in irregular domains, Computer Methods in Applied Mechanics and Engineering, 197, pp 2119–2130. (2008)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "Three-dimensional singular boundary elements for corner and edge singularites in potential problems",
+      "year": 2005,
+      "citation_raw": "Ong E.T. and Lim K.M., Three-dimensional singular boundary elements for corner and edge singularites in potential problems, Engineering Analysis with Boundary Elements, 29, pp 175–189. (2005)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "A fast Fourier transform on multipoles (FFTM) algorithm for solving Helmholtz equation in acoustics analysis",
+      "year": 2004,
+      "citation_raw": "Ong E.T., Lee H.P. and Lim K.M., A fast Fourier transform on multipoles (FFTM) algorithm for solving Helmholtz equation in acoustics analysis, Journal for the Acoustical Society of America, 116, pp 1362–1371. (2004)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "A fast algorithm for three-dimansional potential fields calculation: Fast Fourier Transform on Multipole (FFTM).",
+      "year": 2003,
+      "citation_raw": "Ong E.T., Lim K.M., Lee K.H. and Lee H.P., A fast algorithm for three-dimansional potential fields calculation: Fast Fourier Transform on Multipole (FFTM)., Journal of Computational Physics, 192, pp 244–261. (2003)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    },
+    {
+      "title": "A three-dimensional nonlinear active cochlear model analyzed by the WKB-numeric method",
+      "year": 2002,
+      "citation_raw": "Lim K.M. and Steele C.R., A three-dimensional nonlinear active cochlear model analyzed by the WKB-numeric method, Hearing Research 170 pp 190–205. (2002)",
+      "source_url": "https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/e/3746/files/2025/08/Limkm_CV.pdf"
+    }
+  ]
 }
